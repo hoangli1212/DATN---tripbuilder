@@ -1,0 +1,46 @@
+{
+ "Do tu dien (tour_chuoi)": {
+  "nguyen_cum": {
+   "precision": 0.269,
+   "recall": 0.289,
+   "f1": 0.278,
+   "so_du_doan": 1958,
+   "so_nhan": 1820
+  },
+  "mot_phan": {
+   "precision": 0.377,
+   "recall": 0.402,
+   "f1": 0.389
+  }
+ },
+ "NER LogReg (tung am tiet)": {
+  "nguyen_cum": {
+   "precision": 0.456,
+   "recall": 0.419,
+   "f1": 0.437,
+   "so_du_doan": 1673,
+   "so_nhan": 1820
+  },
+  "mot_phan": {
+   "precision": 0.637,
+   "recall": 0.571,
+   "f1": 0.602
+  }
+ },
+ "NER LogReg + Viterbi": {
+  "nguyen_cum": {
+   "precision": 0.773,
+   "recall": 0.155,
+   "f1": 0.259,
+   "so_du_doan": 366,
+   "so_nhan": 1820
+  },
+  "mot_phan": {
+   "precision": 0.839,
+   "recall": 0.169,
+   "f1": 0.282
+  }
+ },
+ "so_ngay_train": 8669,
+ "so_ngay_test": 436
+}

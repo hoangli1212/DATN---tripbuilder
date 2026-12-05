@@ -1,0 +1,8 @@
+[
+ {"vung": "ha_noi", "ten": "Núi Hàm Lợn", "kl": "chua_thay_phi", "ghi": "một nguồn nói có thu phí cổng nhưng không ghi số tiền"},
+ {"vung": "ha_tien", "ten": "Núi Đá Dựng", "kl": "chua_thay_phi"},
+ {"vung": "phan_thiet", "ten": "Núi Tà Cú", "kl": "chua_thay_phi", "ghi": "cáp treo tính riêng"},
+ {"vung": "sa_pa", "ten": "Núi Hoàng Liên Sơn", "kl": "chua_thay_phi", "ghi": "lên đỉnh Fansipan bằng cáp treo tính riêng"},
+ {"vung": "tay_bac", "ten": "Núi Phu Luông", "kl": "chua_thay_phi"},
+ {"vung": "vung_tau", "ten": "Núi Thị Vải", "kl": "chua_thay_phi"}
+]

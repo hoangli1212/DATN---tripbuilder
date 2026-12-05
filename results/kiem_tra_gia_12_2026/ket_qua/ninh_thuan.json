@@ -1,0 +1,52 @@
+{
+ "vung": "ninh_thuan",
+ "nguon": {
+  "bt": {
+   "url": "https://vinpearl.com/vi/bao-tang-ninh-thuan-khanh-hoa",
+   "ngay": "",
+   "ten": "Vinpearl: Bảo tàng Ninh Thuận người lớn 15.000 đ, trẻ em 7.000 đ"
+  },
+  "bs_1": {
+   "url": "https://vinwonders.com/vi/bai-viet-du-lich/kham-pha-vinh-vinh-hy/",
+   "ngay": "",
+   "ten": "Vinwonders: tàu đáy kính ngắm san hô ~80.000 đ/người (gồm phí bảo tồn)"
+  },
+  "bs_2": {
+   "url": "https://newlifetravel.vn/thap-po-klong-garai/",
+   "ngay": "2026",
+   "ten": "Review Tháp Po Klong Garai (2026): 20.000 đ người lớn, 10.000 đ trẻ em – thu theo NQ 32/2017, 12/2019, 13/2020 HĐND Ninh Thuận"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Bảo Tàng Ninh Thuận",
+   "kl": "doi",
+   "gia": 15000,
+   "tre": 7000,
+   "n": "bt"
+  },
+  {
+   "ten": "Làng Gốm Bàu Trúc",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Vịnh Vĩnh Hy",
+   "kl": "doi",
+   "gia": 80000,
+   "ghi": "ca-nô + tắm, lặn 150.000–200.000 đ",
+   "n": "bs_1"
+  },
+  {
+   "ten": "Tháp Pô Klong Garai",
+   "kl": "doi",
+   "gia": 20000,
+   "tre": 10000,
+   "ghi": "xe điện 25.000 đ khứ hồi tính riêng",
+   "n": "bs_2"
+  },
+  {
+   "ten": "Tháp Chàm",
+   "kl": "chua_thay_phi"
+  }
+ ]
+}

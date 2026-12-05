@@ -1,0 +1,78 @@
+{
+ "cau_hinh_tot": {
+  "sasrec_day_du": {
+   "kieu": "sasrec",
+   "thong_tin": "day_du",
+   "d": 64,
+   "lop": 1,
+   "drop": 0.2
+  },
+  "gru_day_du": {
+   "kieu": "gru",
+   "thong_tin": "day_du",
+   "d": 64,
+   "lop": 1,
+   "drop": 0.5
+  },
+  "gru_id": {
+   "kieu": "gru",
+   "thong_tin": "id",
+   "d": 64,
+   "lop": 1,
+   "drop": 0.5
+  },
+  "sasrec_id": {
+   "kieu": "sasrec",
+   "thong_tin": "id",
+   "d": 64,
+   "lop": 2,
+   "drop": 0.2
+  }
+ },
+ "kieu_lam_dac_trung": "sasrec_day_du",
+ "co_dinh": {
+  "lr": 0.001,
+  "wd": 0.0001,
+  "batch": 256,
+  "epoch_max": 200,
+  "kien_nhan": 10,
+  "dau": 2
+ },
+ "do_dai": 30,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "thiet_bi": "cuda",
+ "torch": "2.6.0+cu124",
+ "epoch": {
+  "sasrec_day_du_s0": 45,
+  "sasrec_day_du_s1": 31,
+  "sasrec_day_du_s2": 45,
+  "gru_day_du_s0": 82,
+  "gru_day_du_s1": 84,
+  "gru_day_du_s2": 81,
+  "gru_id_s0": 7,
+  "gru_id_s1": 8,
+  "gru_id_s2": 13,
+  "sasrec_id_s0": 13,
+  "sasrec_id_s1": 7,
+  "sasrec_id_s2": 7
+ },
+ "NDCG10_B": {
+  "sasrec_day_du_s0": 0.5834,
+  "sasrec_day_du_s1": 0.5828,
+  "sasrec_day_du_s2": 0.5881,
+  "gru_day_du_s0": 0.583,
+  "gru_day_du_s1": 0.5852,
+  "gru_day_du_s2": 0.5787,
+  "gru_id_s0": 0.4936,
+  "gru_id_s1": 0.492,
+  "gru_id_s2": 0.49,
+  "sasrec_id_s0": 0.4922,
+  "sasrec_id_s1": 0.4931,
+  "sasrec_id_s2": 0.4861
+ },
+ "giay": 1309
+}

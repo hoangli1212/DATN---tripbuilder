@@ -1,0 +1,30 @@
+tap B: 18 vung du ngay tour (8+): {'can_tho': 38, 'cao_bang': 22, 'chau_doc': 15, 'con_dao': 20, 'da_lat': 105, 'ha_long': 37, 'ha_noi': 68, 'my_tho_ben_tre': 23, 'nha_trang': 98, 'ninh_binh': 28, 'ninh_thuan': 10, 'phong_nha': 9, 'phu_quoc': 44, 'phu_yen': 52, 'quy_nhon': 28, 'sa_pa': 18, 'tay_nguyen': 15, 'tphcm': 15}
+day_du xong
+          giong_tour  phu_phai_di  diem_ngay  km_giua_diem  ngay_it_diem  ty_le_chi
+cau_hinh                                                                           
+day_du        0.4074       0.8974     4.8009       56.0857        0.0509     0.8109
+ghi d:\DoAnTotNghiep\tripbuilder\results\danh_gia_toan_quoc_app_B_tuan_tu_goc.csv
+tap B: 18 vung du ngay tour (8+): {'can_tho': 38, 'cao_bang': 22, 'chau_doc': 15, 'con_dao': 20, 'da_lat': 105, 'ha_long': 37, 'ha_noi': 68, 'my_tho_ben_tre': 23, 'nha_trang': 98, 'ninh_binh': 28, 'ninh_thuan': 10, 'phong_nha': 9, 'phu_quoc': 44, 'phu_yen': 52, 'quy_nhon': 28, 'sa_pa': 18, 'tay_nguyen': 15, 'tphcm': 15}
+dong xong
+          giong_tour  phu_phai_di  diem_ngay  km_giua_diem  ngay_it_diem  ty_le_chi
+cau_hinh                                                                           
+dong          0.4043       0.8951     4.8179       55.8424        0.0509     0.8152
+ghi d:\DoAnTotNghiep\tripbuilder\results\danh_gia_toan_quoc_app_B_tuan_tu_v1_l0.5.csv
+tap B: 18 vung du ngay tour (8+): {'can_tho': 38, 'cao_bang': 22, 'chau_doc': 15, 'con_dao': 20, 'da_lat': 105, 'ha_long': 37, 'ha_noi': 68, 'my_tho_ben_tre': 23, 'nha_trang': 98, 'ninh_binh': 28, 'ninh_thuan': 10, 'phong_nha': 9, 'phu_quoc': 44, 'phu_yen': 52, 'quy_nhon': 28, 'sa_pa': 18, 'tay_nguyen': 15, 'tphcm': 15}
+dong xong
+          giong_tour  phu_phai_di  diem_ngay  km_giua_diem  ngay_it_diem  ty_le_chi
+cau_hinh                                                                           
+dong          0.4092       0.8966     4.7747       53.7241        0.0509     0.8083
+ghi d:\DoAnTotNghiep\tripbuilder\results\danh_gia_toan_quoc_app_B_tuan_tu_v1_l1.0.csv
+tap B: 18 vung du ngay tour (8+): {'can_tho': 38, 'cao_bang': 22, 'chau_doc': 15, 'con_dao': 20, 'da_lat': 105, 'ha_long': 37, 'ha_noi': 68, 'my_tho_ben_tre': 23, 'nha_trang': 98, 'ninh_binh': 28, 'ninh_thuan': 10, 'phong_nha': 9, 'phu_quoc': 44, 'phu_yen': 52, 'quy_nhon': 28, 'sa_pa': 18, 'tay_nguyen': 15, 'tphcm': 15}
+dong xong
+          giong_tour  phu_phai_di  diem_ngay  km_giua_diem  ngay_it_diem  ty_le_chi
+cau_hinh                                                                           
+dong          0.4037        0.892     4.8102       55.9864        0.0556     0.8129
+ghi d:\DoAnTotNghiep\tripbuilder\results\danh_gia_toan_quoc_app_B_tuan_tu_v2_l0.5.csv
+tap B: 18 vung du ngay tour (8+): {'can_tho': 38, 'cao_bang': 22, 'chau_doc': 15, 'con_dao': 20, 'da_lat': 105, 'ha_long': 37, 'ha_noi': 68, 'my_tho_ben_tre': 23, 'nha_trang': 98, 'ninh_binh': 28, 'ninh_thuan': 10, 'phong_nha': 9, 'phu_quoc': 44, 'phu_yen': 52, 'quy_nhon': 28, 'sa_pa': 18, 'tay_nguyen': 15, 'tphcm': 15}
+dong xong
+          giong_tour  phu_phai_di  diem_ngay  km_giua_diem  ngay_it_diem  ty_le_chi
+cau_hinh                                                                           
+dong          0.4099       0.8966     4.8071       55.0175        0.0556     0.8094
+ghi d:\DoAnTotNghiep\tripbuilder\results\danh_gia_toan_quoc_app_B_tuan_tu_v2_l1.0.csv

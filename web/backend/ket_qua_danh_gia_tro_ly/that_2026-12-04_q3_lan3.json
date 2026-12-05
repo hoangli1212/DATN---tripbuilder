@@ -1,0 +1,53 @@
+{
+ "che_do": "that",
+ "ngay": "2026-12-04",
+ "tom_tat": {
+  "so_cau": 1,
+  "dung_cong_cu": 1,
+  "ty_le_dung_cong_cu": 1.0,
+  "co_so_chua_doi_chieu": 0,
+  "loi": 0,
+  "tong_token": 4529,
+  "tb_token": 4529,
+  "tb_giay": 1.9,
+  "gui_ca_15": false,
+  "mo_hinh": "openai/gpt-oss-120b",
+  "hoi_quy": {
+   "so_cau": 0,
+   "dat": 0
+  }
+ },
+ "cau": [
+  {
+   "ma": 3,
+   "nhom": "Chỗ ở / chi phí",
+   "cau": "Khách sạn 3 sao ở Đà Lạt khoảng bao nhiêu tiền?",
+   "can": [
+    [
+     "chi_phi_vung"
+    ],
+    [
+     "tim_web"
+    ]
+   ],
+   "da_goi": [
+    "chi_phi_vung",
+    "tim_web"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 4529,
+   "giay": 1.9,
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "- **Giá phòng 3 sao ở Đà Lạt (theo web):** khoảng **500.000 – 2.500.000 đồng/đêm**. \n - Newlifetravel.vn ghi mức giá trung bình **700.000 – 1.000.000 đồng/đêm** cho phòng đôi tiêu chuẩn (ngày thường). \n - Azgotravel.vn liệt kê khoảng **500.000 – 2.500.000 đồng/đêm** (tùy loại phòng). \n *Thông tin trên web, ngày truy cập 04/12/2026; vui lòng kiểm tra lại tại trang chính thức hoặc quầy lễ tân.*\n\n- **Ước lượng của ứng dụng\u0001** 3 sao ≈ **700.000 đồng/đêm** (giá thấp nhất được KAYAK đưa ra). \n\n> Đây là mức giá tham khảo; thực tế có thể thay đổi tùy thời gian, chương trình khuyến mãi và loại phòng."
+  }
+ ],
+ "hoi_quy": []
+}

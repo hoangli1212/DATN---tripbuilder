@@ -1,0 +1,1638 @@
+﻿id,ten,ten_ascii,ten_khac,fclass,fcode,lat,lon,vung
+1559985,You Lang,You Lang,"You,You Lang",P,PPL,15.9,107.85,da_nang_hoi_an
+1560020,Yeu,Yeu,"Hieu,Yeu",P,PPLQ,15.9,107.88333,da_nang_hoi_an
+1560151,Yến Nê,Yen Ne,"Yen Ne,Yen Ne Nam,Yến Nê",P,PPL,15.96209,108.18081,da_nang_hoi_an
+1560152,Yến Nê,Yen Ne,"Ye-Ne,Yen Ne,Yến Nê",P,PPL,15.97612,108.17435,da_nang_hoi_an
+1560348,Núi Yên Bầu,Nui Yen Bau,,T,HLL,16.58333,107.31667,hue
+1560355,Yến Bằc,Yen Bac,"Yen Bac,Yen Ne Bac,Yến Bằc",P,PPL,15.98333,108.18333,da_nang_hoi_an
+1560358,Sông Yên,Song Yen,"Song Yen,Sông Yên,Yen River,Yên River",H,STM,15.99311,108.16382,da_nang_hoi_an
+1560419,Sông Yang,Song Yang,"Song Viang,Song Yang,Sông Yang",H,STM,15.88333,107.88333,da_nang_hoi_an
+1560451,Xuyên Tấu,Xuyen Tau,,P,PPL,15.83333,108.26667,da_nang_hoi_an
+1560495,Xuân Tiên,Xuan Tien,"Xuan Thien,Xuan Tien,Xuân Tiên",P,PPL,16.11667,108.13333,da_nang_hoi_an
+1560582,Xuân Kinh,Xuan Kinh,"Duan Kinh,Duân Kinh,Xuan Kinh,Xuân Kinh",P,PPL,16.75,107.25,hue
+1560623,Xuân Diêm,Xuan Diem,,P,PPL,15.93333,108.16667,da_nang_hoi_an
+1560730,Xóm Vĩnh Định,Xom Vinh GJinh,"Thi Ong,Xom Vinh Dinh,Xóm Vĩnh Định",P,PPL,16.75,107.3,hue
+1560863,Xóm Thương Hòa,Xom Thuong Hoa,"Thuong Hoa,Thương Hoa,Xom Thuong Hoa,Xóm Thương Hòa",P,PPL,16.73333,107.26667,hue
+1560864,Xóm Thượng An,Xom Thuong An,,P,PPL,16.75,107.25,hue
+1560877,Xóm Thủ Lễ,Xom Thu Le,"Thu Le,Xom Thu Le,Xóm Thủ Lễ",P,PPL,16.56667,107.55,hue
+1560974,Xóm Sơn Thủy,Xom Son Thuy,,P,PPL,16.0,108.26667,da_nang_hoi_an
+1561084,Xóm Phước Lâm,Xom Phuoc Lam,"Ha Do Ap,Xom Phuoc Lam,Xóm Phước Lâm",P,PPL,16.6,107.55,hue
+1561166,Xóm Nhân Hòa,Xom Nhan Hoa,,P,PPL,16.05,108.18333,da_nang_hoi_an
+1561254,Xóm Mộc Đức,Xom Moc GJuc,"Moc Duc,Xom Moc Duc,Xóm Mộc Đức",P,PPL,16.43333,107.75,hue
+1561578,Xóm Đức Tích,Xom GJuc Tich,,P,PPL,16.61667,107.38333,hue
+1561633,Xóm Đông Bình Trung Hòa,Xom GJong Binh Trung Hoa,"Lam Thuy,Xom Dong Binh Trung Hoa,Xóm Đông Bình Trung Hòa",P,PPL,16.76667,107.26667,hue
+1561648,Xóm Đông,Xom GJong,,P,PPL,16.58333,107.58333,hue
+1561704,Đa Me,GJa Me,"Da Me,Xom Da Me,Xóm Đa Mẹ,Đa Me",P,PPL,16.01892,108.25522,da_nang_hoi_an
+1561741,Xóm Cống Quan,Xom Cong Quan,,P,PPL,16.35,107.76667,hue
+1561877,Cát Thượng,Cat Thuong,"Cat Thuong,Cát Thượng,Xom Cat Thuong,Xóm Cát Thượng",P,PPL,16.34672,107.72552,hue
+1561954,Xóm Bơ,Xom Bo,"Thon Chua,Thôn Chùa,Xom Bo,Xóm Bơ",P,PPL,16.65,107.35,hue
+1562102,Xóm An Cư,Xom An Cu,"An Cu,Xom An Cu,Xóm An Cư",P,PPL,16.35,107.71667,hue
+1562158,Ga Xe Lữa,Ga Xe Lua,"Ga Xe Lua,Ga Xe Lữa,Gare de Huong Thuy,Gare de Hương Thuy",S,RSTN,16.41667,107.66667,hue
+1562314,Xa Đương,Xa GJuong,,P,PPL,16.0,107.91667,da_nang_hoi_an
+1562326,Xa Diêm,Xa Diem,,P,PPL,16.01667,107.88333,da_nang_hoi_an
+1562445,Sông Vu Gia,Song Vu Gia,"Song Vi Gia,Song Vu Gia,Sông Vu Gia",H,STM,15.8975,108.13694,da_nang_hoi_an
+1562702,Vĩnh Lộc,Vinh Loc,,P,PPL,16.36667,107.85,hue
+1562759,Sông Vĩnh Định,Song Vinh Dinh,,H,STM,16.73333,107.28333,hue
+1562761,Sông Vĩnh Điện,Song Vinh Dien,,H,STM,16.01667,108.23333,da_nang_hoi_an
+1562792,Vinh An,Vinh An,"Trung Phuong,Trung Phường,Vinh An",P,PPL,16.41667,107.83333,hue
+1562816,Viêu,Vieu,,P,PPL,15.91667,107.83333,da_nang_hoi_an
+1562822,Socialist Republic of Vietnam,Socialist Republic of Vietnam,"Bhiet-Nam,Bietnam,Biyetinam,Cong Hoa Xa Hoi Chu Nghia Viet Nam,Công Hòa Xã Hội Chủ Nghĩa Việt Nam,Fetinami,Fietnam,Fiyetnaam,Fjetnam,Fẹtinami,Socialist Republic of Vietnam,V'etnam,Vetnam,Viet Nam,Vietinami,Vietinamu,Vietna,Vietnaem,Vietnam,Vietnam nutome,Vietnamaen,Vietnamas,Vietname,Vietnami,Vietnamia,Vietnamu,Vietnamän,Vietnám,Vietnã,Vietnäm,Vijetnam,Vitneam,Viyetiname,Viyetinamu,Viyetinamɛ,Viyetnam,Viètnam,Viêt Nam,Viëtnam,Viɛtnam,Việt Nam,Vjetnam,Vjetnama,Vjetnamio,Vjetnamo,Vyetinaamu,Vyetnam,Víetnam,Vítneam,Vʼetnam,Whitinamu,Whitināmu,Wietnam,Witnam,Wiyetnaam,Wiyetnam,Wiyɛtinamu,Wyetnam,Wýetnam,beteunam,betonamu,bhi'etanam,bhi'etanama,bhiyetanama,campadesa,fytnam,i-Vietnam,il-Vjetnam,prathes weiydnam,vetinaም,vhi'etanama,vi'atanama,vietʼnami,viyarrnam,viyatanama,viyatnam,viyetanama,viyetnam,vyyېtnam,weiydnam,wwyʻtnʼam,wytnam,wyytnʼm,wyٹinam,wېtnam,yue nan,Βιετνάμ,Вʼєтнам,Ветнам,Виетнам,Вијетнам,Вьетнам,Вєтнам,В’етнам,Վիետնամ,וויעטנאַם,וייטנאם,فيتنام,ويتنام,ویتنام,ویٹِنام,وېتنام,ڤیەتنام,ۋىيېتنام,ۋيېتنام,चम्पादेश,भिएतनाम,वियतनाम,व्हिएतनाम,ভিয়েটনাম,ভিয়েতনাম,ভিয়েতনাম,ਵੀਅਤਨਾਮ,વિયેતનામ,ଭିଏତନାମ୍,வியட்நாம்,వియట్నాం,వియత్నాం,ವಿಯೆಟ್ನಾಮ್,വിയറ്റ്നാം,වියට්නාමය,ประเทศเวียดนาม,เวียดนาม,ຫວຽດນາມ,བཊ་ནམ,བི་དི་ནམ།,བེཊ་ནཱམ,ဗီယက်နမ်,ვიეტნამი,ቬትናም,វៀតណាម,ベトナム,越南,베트남",A,PCLI,16.16667,107.83333,da_nang_hoi_an
+1562843,Viêm Tây,Viem Tay,"Tay Viem,Tây Viêm,Viem Tay,Viêm Tây",P,PPL,15.94917,108.20944,da_nang_hoi_an
+1562873,Khé Vé,Khe Ve,,T,PK,16.0,107.85,da_nang_hoi_an
+1562907,Trạm Văn Xá,Tram Van Xa,"Ga Van Xa,Station Van Xa,Tram Van Xa,Trạm Văn Xá",S,RSTN,16.51667,107.5,hue
+1562914,Văn Vân,Van Van,,P,PPL,16.75,107.23333,hue
+1562983,Ván Quật,Van Quat,,P,PPL,15.83333,108.3,da_nang_hoi_an
+1563123,Sông Văn Dương,Song Van Duong,"Arroyo de Van Duong,Song Van Duong,Sông Văn Dương",H,STM,16.46667,107.61667,hue
+1563136,Vân Đóa,Van GJoa,,P,PPL,15.75,108.4,da_nang_hoi_an
+1563290,Tuyên Hóa,Tuyen Hoa,,P,PPL,16.03333,108.21667,da_nang_hoi_an
+1563389,Cửa Tư Hiền,Cua Tu Hien,"Cua Tu Hien,Cửa Tư Hiền,Passe de Tu Hien,Tuhien Pass",H,STMM,16.3555,107.9184,hue
+1563408,Tư Câu,Tu Cau,"Tu Cau,Tư Câu",P,PPL,15.96418,108.23306,da_nang_hoi_an
+1563425,Núi Tung Tang,Nui Tung Tang,,T,MT,15.8,107.8,da_nang_hoi_an
+1563427,Trung Sơn,Trung Son,"Tang Son,Trung Son,Trung Sơn,Tung Son,Tung Sơn",P,PPL,16.0129,108.04783,da_nang_hoi_an
+1563437,Tung Hêo Bắc,Tung Heo Bac,"Tung Heo,Tung Heo Bac,Tung Hêo Bắc",P,PPL,15.96667,107.91667,da_nang_hoi_an
+1563560,Trường Sanh,Truong Sanh,"Thon Giap Hau,Thôn Giáp Hậu,Truong Sanh,Trường Sanh",P,PPL,16.66667,107.28333,hue
+1563562,Núi Trường Phườc,Nui Truong Phuoc,,T,HLL,16.63333,107.23333,hue
+1563576,Trường Giang,Truong Giang,"Thuong Giang,Truong Giang,Truong Giong,Trường Giang",H,STM,15.83333,108.35,da_nang_hoi_an
+1563578,Trương Định,Truong GJinh,"Truong Dinh,Trương Định,Trường Định",P,PPL,16.11093,108.08839,da_nang_hoi_an
+1563593,Trung Hiệp Ba,Trung Hiep Ba,"My An,Trung Hiep,Trung Hiep 3,Trung Hiep Ba,Trung Hiệp 3,Trung Hiệp Ba,Trưng Hiệp",P,PPL,15.82659,107.86536,da_nang_hoi_an
+1563600,Sông Truồi,Song Truoi,"Song Truoi,Sông Truồi",H,STM,16.3523,107.78963,hue
+1563601,Ga Truồi,Ga Truoi,"Ga Truoi,Ga Truồi,Gare de Truoi",S,RSTN,16.31667,107.78333,hue
+1563602,Động Truồi,GJong Truoi,,T,MT,16.23333,107.75,hue
+1563643,Trung Thôn,Trung Thon,,P,PPL,16.63333,107.51667,hue
+1563661,Trung Phường,Trung Phuong,,P,PPL,16.45,107.76667,hue
+1563882,Triều Châu,Trieu Chau,,P,PPL,15.83333,108.31667,da_nang_hoi_an
+1563884,Triềm Nam,Triem Nam,,P,PPL,15.86722,108.28139,da_nang_hoi_an
+1563911,Động Tre Gong,GJong Tre Gong,,T,MT,16.11667,107.43333,hue
+1563928,Khê Trà Vê,Khe Tra Ve,,H,STM,16.26667,107.5,hue
+1564048,Rào Tráng,Rao Trang,"Rao Trang,Roa Trang,Rào Tràng,Rào Tráng",H,STM,16.38313,107.35199,hue
+1564096,Trà Lộ,Tra Lo,,P,PPL,15.96667,108.28333,da_nang_hoi_an
+1564104,Trà Kiều Tây,Tra Kieu Tay,,P,PPL,15.8,108.23333,da_nang_hoi_an
+1564107,Trà Khê,Tra Khe,"Tra Khe,Trà Khê",P,PPL,15.96868,108.27785,da_nang_hoi_an
+1564233,Trà Đóa,Tra GJoa,,P,PPL,15.76667,108.4,da_nang_hoi_an
+1564270,Sơn Trà,Son Tra,"Son Tra,Son Tra Mountain,Sơn Trà,Sơn Trà Mountain",T,MT,16.11972,108.28667,da_nang_hoi_an
+1564313,To Tou,To Tou,"To Tau,To Tou",P,PPL,16.11667,107.93333,da_nang_hoi_an
+1564418,Tong,Tong,,P,PPL,16.01667,107.93333,da_nang_hoi_an
+1564501,Ti Tou,Ti Tou,,T,HLL,16.13333,108.08333,da_nang_hoi_an
+1564526,Sông Tĩnh Yên,Song Tinh Yen,"Song Thinh Yen River,Song Tinh Yen,Sông Tĩnh Yên",H,STMX,15.81667,108.08333,da_nang_hoi_an
+1564618,Núi Tiền Sơn,Nui Tien Son,,T,PK,15.88333,107.93333,da_nang_hoi_an
+1564628,Tiên Phước,Tien Phuoc,,P,PPL,15.75,108.43333,da_nang_hoi_an
+1564728,Tích Phú,Tich Phu,,P,PPL,15.9,108.13333,da_nang_hoi_an
+1564766,Đầm Thủy Tù,GJam Thuy Tu,"Dam Dong,Dam Phug Tu,Dam Phuy Tu,Dam Thuy Tu,Lagune de l'Est,Lagune de l’Est,Đầm Thủy Tù",H,LGN,16.43333,107.76667,hue
+1564785,Tuý Loan,Tuy Loan,"Thay Boan,Thuy Loan,Tuy Loan,Tuý Loan",P,PPL,15.98333,108.11667,da_nang_hoi_an
+1564786,Sông Thủy Loan,Song Thuy Loan,"Song Thuy Loan,Suoi Thuy Loan,Suoi Thuy Loun,Sông Thuy Loan,Sông Thủy Loan,Thuy Loan",H,STM,15.99396,108.16328,da_nang_hoi_an
+1564877,Thượng Phường,Thuong Phuong,,P,PPL,16.45,107.75,hue
+1564894,Thương Nguyên,Thuong Nguyen,,P,PPL,16.38333,107.58333,hue
+1564940,Thượng Đưc,Thuong GJuc,"Ha Tan,Hà Tân,Thuong Duc,Thượng Đưc",P,PPL,15.83333,107.93333,da_nang_hoi_an
+1564988,Ga Thừa Lưu,Ga Thua Luu,"Ga Thua Luu,Ga Thừa Lưu,Station de Thua Luu,Station de Thuah Luu",S,RSTN,16.28333,108.0,hue
+1565029,Thu Bồn,Thu Bon,,P,PPL,15.81667,108.08333,da_nang_hoi_an
+1565030,Sông Thu Bồn,Song Thu Bon,"Song Thi Bon,Song Thu Bon,Sông Thu Bồn,Thibon River",H,STM,15.86259,108.27367,da_nang_hoi_an
+1565033,Thừa Thiên Huế,Thua Thien Hue,"Gobolka Thua Thien Hue,Godinaanta Thua Thien Hue,Mkoa wa Thua Thien Hue,Province de Thua Thien Hue,Provincia de Thua Thien Hue,Provinsi Thua Thien Hue,Provinz Thua Thien Hue,Província de Thua Thien Hue,Thua Thien Hue,Thua Thien Hue Lardin,Thua Thien Hue Province,Thua Thien Hue chokusu,Thua Thien Hue vilayəti,Thua Thien Hue viloyati,Thua Thien Hue чокусу,Thừa Thiên Huế,Thừa Thiên Huế Province,Tinh Thua Thien-Hue,Tua Tien Khjueh oblysy,Tua Tien Khjueh өlkəse,Tỉnh Thừa Thiên-Huế,Vilojati Tua Tien Khjueh,astan twa tyn hwh,d thwa tyn hwh wlayt,thu'a thi'ena hu'e suba,thuya thiyena huye pradesa,touatienfue sheng,tuwa tien ሁwa kiልል,Вилояти Туа Тиен Хюэ,Туа Тиен Хюэ облысы,Туа Тиен Хюэ өлкәсе,استان توا تین هوه,د تهوا تین هوه ولایت,থুয়া থিয়েন হুয়ে প্রদেশ,ਥੁਆ ਥਿਏਨ ਹੁਏ ਸੂਬਾ,ቱዋ ቲen ሁዋ ክልል,トゥアティエンフエ省",A,ADM1,16.33333,107.58333,hue
+1565105,Cửa Thuận An,Cua Thuan An,"Cua Thuan An,Cửa Thuận An",H,STMM,16.56743,107.62396,hue
+1565106,Barre de Thuan An,Barre de Thuan An,"Barre de Thuan An,Thuan An Bar",T,BAR,16.58333,107.61667,hue
+1565108,Thuận An,Thuan An,"Binh Duong,Thuan An,Thuận An",P,PPL,15.85,108.38333,da_nang_hoi_an
+1565139,Tho Thenon,Tho Thenon,,T,MT,15.91667,107.98333,da_nang_hoi_an
+1565144,Thọ Sơn,Tho Son,,P,PPL,15.83333,108.18333,da_nang_hoi_an
+1565173,Thôn Xuân Thiên Thượng,Thon Xuan Thien Thuong,"Thon Xuan Thien Thuong,Thôn Xuân Thiên Thượng,Xuan Thien",P,PPL,16.46667,107.78333,hue
+1565174,Thôn Xuân Thiên Hạ,Thon Xuan Thien Ha,"Thon Xuan Thien Ha,Thôn Xuân Thiên Hạ,Xuan Thien Ha,Xuân Thiên Hạ",P,PPL,16.45,107.78333,hue
+1565177,Thôn Xuân Ổ,Thon Xuan O,"Thon Xuan O,Thôn Xuân Ổ,Xuan O",P,PPL,16.5,107.7,hue
+1565178,Thôn Xuân Ổ,Thon Xuan O,"Thon Xuan O,Thôn Xuân Ổ,Xuan O,Xuân Ô",P,PPL,16.5,107.68333,hue
+1565180,Thôn Xuân Lỗ,Thon Xuan Lo,,P,PPL,16.31667,107.78333,hue
+1565181,Xuân Lộc,Xuan Loc,"Tan Luong,Thon Xuan Loc,Thôn Xuân Lộc,Tân Lương,Xuan Loc,Xuân Lộc",P,PPL,16.61989,107.29606,hue
+1565182,Thôn Xuân Lâm,Thon Xuan Lam,"Thon Xuan Lam,Thôn Xuân Lâm,Xuan Lam",P,PPL,16.68333,107.23333,hue
+1565186,Thôn Xuán Hồi,Thon Xuan Hoi,,P,PPL,16.33333,107.75,hue
+1565190,Thôn Xuân Dương,Thon Xuan Duong,,P,PPL,16.76667,107.25,hue
+1565191,Thôn Xuân An,Thon Xuan An,"An Phu Ha,Thon Xuan An,Thôn Xuân An,Truoi",P,PPL,16.31667,107.78333,hue
+1565192,Xuân Viên,Xuan Vien,"Thon Xan Vien,Thôn Xán Viên,Xuan Vien,Xuân Viên",P,PPL,16.71796,107.34261,hue
+1565193,Thôn Vỹ Da,Thon Vy Da,"Dien Phai,Thon Vy Da,Thôn Vỹ Da",P,PPL,16.48333,107.63333,hue
+1565194,Thôn Vực Kè,Thon Vuc Ke,"Tan Luong,Thon Vuc Ke,Thôn Vực Kè",P,PPL,16.61667,107.3,hue
+1565197,Thôn Vĩnh Vệ,Thon Vinh Ve,"Thon Vinh Ve,Thôn Vĩnh Vệ,Vinh Ve",P,PPL,16.48333,107.63333,hue
+1565199,Vĩnh Trí,Vinh Tri,"Thon Vinh Tri,Thôn Vĩnh Tri,Vinh Tri,Vĩnh Trí",P,PPL,16.59028,107.58325,hue
+1565205,Thôn Vinh Mai,Thon Vinh Mai,"Mai Vinh,Thon Vinh Mai,Thôn Vinh Mai",P,PPL,16.46667,107.75,hue
+1565206,Thôn Vĩnh Lưu,Thon Vinh Luu,"An Luu,Thon Vinh Luu,Thôn Vĩnh Lưu",P,PPL,16.46667,107.71667,hue
+1565207,Thôn Vĩnh Lộc,Thon Vinh Loc,"Thon Vinh Loc,Thôn Vĩnh Lộc,Vinh Loc",P,PPL,16.53333,107.6,hue
+1565208,Thôn Vĩnh Lại,Thon Vinh Lai,"Thon Vinh Lai,Thôn Vĩnh Lại,Vinh Lai",P,PPL,16.53333,107.6,hue
+1565209,Thôn Vinh Hòa,Thon Vinh Hoa,"Thon Vinh Hoa,Thôn Vinh Hòa,Vinh Hoa",P,PPL,16.35,107.9,hue
+1565213,Vĩ Dạ,Vi Da,"Thon Vi Da Thuong,Thôn Vi Dạ Thương,Vi Da,Vi Gia Thuong,Vĩ Dạ",P,PPL,16.3573,107.6107,hue
+1565214,Văn Xá Tây,Van Xa Tay,"Thon Van Xa,Thôn Văn Xá,Van Xa,Van Xa Tay,Văn Xá Tây",P,PPL,16.48936,107.47637,hue
+1565215,Văn Trạch Hóc,Van Trach Hoc,"Thon Van Trach Hoa,Thôn Vân Trạch Hòa,Van Trach Hoc,Van Trinh,Văn Trạch Hóc",P,PPL,16.57782,107.34503,hue
+1565216,Thôn Vân Thê,Thon Van The,"Thon Van The,Thôn Vân Thê,Van The",P,PPL,16.48333,107.65,hue
+1565217,Thôn Văn Quĩ,Thon Van Qui,"Thon Van Qui,Thon Van Tr,Thôn Văn Quĩ,Thôn Văn Tr,Van Qui",P,PPL,16.66667,107.35,hue
+1565218,Thôn Vân Quât Đông,Thon Van Quat GJong,"An Lai,An Lại,Thon Van Quat Dong,Thôn Vân Quât Đông,Van Quat,Vân Quất",P,PPL,16.56667,107.58333,hue
+1565220,Thôn Văn Phòng,Thon Van Phong,"Thon Van Phong,Thôn Văn Phòng,Van Phong",P,PPL,16.78333,107.25,hue
+1565221,Thôn Văn Phong,Thon Van Phong,"Thon Van Phong,Thôn Văn Phong,Van Qui Phuong,Văn Qui Phương",P,PPL,16.61667,107.33333,hue
+1565222,Thôn Vạn Nghi Giang,Thon Van Nghi Giang,"Nghi Gian,Nghi Giang,Thon Van Nghi Giang,Thôn Vạn Nghi Giang",P,PPL,16.36667,107.86667,hue
+1565224,Thôn Văn Hoa,Thon Van Hoa,"Thon Van Hoa,Thôn Văn Hoa,Van Hoa",P,PPL,16.8,107.2,hue
+1565225,Thôn Văn Giang Trung,Thon Van Giang Trung,"Thon Van Giang Trung,Thôn Văn Giang Trung,Van Giang,Van Giang Trung Giap,Văn Giang Trung Giáp",P,PPL,16.45,107.7,hue
+1565226,Thôn Văn Dương,Thon Van Duong,"Thon Van Duong,Thôn Văn Dương,Van Duong",P,PPL,16.46667,107.63333,hue
+1565229,Tùng Sơn,Tung Son,"Thon Tung Son,Thôn Tùng Sơn,Tong Son,Tung Son,Tùng Sơn",P,PPL,16.06864,108.09742,da_nang_hoi_an
+1565230,Trường Xuân,Truong Xuan,"Thon Truong Xuan,Thôn Trường Xuân,Troung Xuan,Truong Xuan,Trường Xuân",P,PPL,16.6505,107.27504,hue
+1565231,Trường Thọ,Truong Tho,"Thon Truong Tho,Thôn Trường Thọ,Truong Tho,Trường Tho,Trường Thọ",P,PPL,16.65996,107.27066,hue
+1565237,Trung Phúc,Trung Phuc,"Dai Nai,Thon Truong Phuoc,Thôn Trương Phước,Trung Phuc,Trung Phúc",P,PPL,16.68006,107.23959,hue
+1565239,Thôn Trường Giang,Thon Truong Giang,"Phuoc Qua,Thon Truong Giang,Thôn Trường Giang",P,PPL,16.45,107.6,hue
+1565241,Thôn Trung Lương,Thon Trung Luong,"Thon Trung Luong,Thôn Trung Lương,Trung Luong",P,PPL,16.01667,108.23333,da_nang_hoi_an
+1565242,Thôn Trùng Hà,Thon Trung Ha,"Thon Trung Ha,Thôn Trùng Hà,Trung Ha",P,PPL,16.41667,107.78333,hue
+1565244,Thôn Trung An,Thon Trung An,"Thon Trung An,Thôn Trung An,Trung An",P,PPL,16.76667,107.23333,hue
+1565245,Trung An,Trung An,"Thon Trung An,Thôn Trung An,Trung An",P,PPL,16.7516,107.36822,hue
+1565247,Thôn Trung,Thon Trung,,P,PPL,16.5,107.5,hue
+1565255,Thôn Triều Sơn Trung,Thon Trieu Son Trung,"Thon Trieu Son Trung,Thôn Triều Sơn Trung,Trieu Son Trung",P,PPL,16.5,107.55,hue
+1565256,Thôn Triều Sơn Đông,Thon Trieu Son GJong,"Thon Trieu Son Dong,Thôn Triều Sơn Đông,Trieu Son Dong",P,PPL,16.51667,107.58333,hue
+1565263,Thôn Tô Đà,Thon To GJa,"Thon To Da,Thôn Tô Đà,To Da",P,PPL,16.4,107.73333,hue
+1565264,Thôn Tiên Nộn,Thon Tien Non,"Thon Tien Non,Thôn Tiên Nộn,Tien Non,Tiên Nơn",P,PPL,16.5,107.58333,hue
+1565265,Thôn Tiên Lộc,Thon Tien Loc,"Thon Tien Loc,Thôn Tiên Lộc,Tien Loc",P,PPL,16.51667,107.51667,hue
+1565267,Thủy Yên,Thuy Yen,"Phu Cuong,Thon Thuy Yen,Thuy Gam Ap,Thuy Gam Ấp,Thuy Yen,Thôn Thủy Yên,Thủy Yên",P,PPL,16.26276,107.94009,hue
+1565269,Thủy Dương,Thuy Duong,"Thon Thuy Duon,Thon Thuy Duong,Thuy Duong,Thôn Thủy Dươn,Thôn Thủy Dương,Thủy Dương",P,PPL,16.25779,107.98256,hue
+1565270,Thôn Thương Xá,Thon Thuong Xa,"Thon Thuong Xa,Thuong Xa,Thôn Thương Xá",P,PPL,16.71667,107.23333,hue
+1565271,Thôn Thương Trạch,Thon Thuong Trach,"Thon Thuong Trach,Thuong Trach,Thôn Thương Trạch,Thượng Trạch",P,PPL,16.8,107.25,hue
+1565278,Thôn Thương,Thon Thuong,,P,PPL,16.48333,107.48333,hue
+1565286,Thế Mỹ B,The My B,"The My,The My B,Thon The My B,Thôn Thế Mỹ B,Thế Mỹ,Thế Mỹ B",P,PPL,16.67877,107.46824,hue
+1565287,Thôn Thế Chí Tây,Thon The Chi Tay,"The Chi Tay,Thon The Chi Tay,Thôn Thế Chí Tây",P,PPL,16.66667,107.45,hue
+1565288,Thôn Thế Chí Đông,Thon The Chi GJong,"The Chi Dong,Thon The Chi Dong,Thôn Thế Chí Đông",P,PPL,16.65,107.48333,hue
+1565293,Thôn Thanh Thủy Thượng,Thon Thanh Thuy Thuong,"Thanh Thuy,Thanh Thuy Thuong,Thon Than Phu,Thon Thanh Thuy Thuong,Thôn Thanh Thủy Thượng,Thôn Thần Phù",P,PPL,16.43333,107.63333,hue
+1565294,Thôn Thanh Thủy Chành,Thon Thanh Thuy Chanh,"Than Thay Chanh Giap,Than Thảy Chánh Giáp,Thon Thanh Thuy Chanh,Thôn Thanh Thủy Chành",P,PPL,16.45,107.65,hue
+1565295,Thôn Thanh Lam Trung,Thon Thanh Lam Trung,"Thanh Lam Trung,Thon Thanh Lam Trung,Thôn Thanh Lam Trung",P,PPL,16.45,107.75,hue
+1565296,Thôn Thanh Lam Bồ,Thon Thanh Lam Bo,"Thanh Lam Bo,Thon Thanh Lam Bo,Thôn Thanh Lam Bồ",P,PPL,16.4,107.78333,hue
+1565297,Thôn Thanh Lam,Thon Thanh Lam,"Thach Ha,Thon Thanh Lam,Thôn Thanh Lam",P,PPL,16.43333,107.66667,hue
+1565298,Thôn Thanh Hương,Thon Thanh Huong,"Thanh Huong,Thanh Hương,Thon Thanh Huong,Thôn Thanh Hương",P,PPL,16.7,107.36667,hue
+1565302,Thành Khe,Thanh Khe,"Tham Khe,Thanh Khe,Thon Tham Khe,Thành Khe,Thâm Khê,Thôn Thâm Khê",P,PPL,16.74213,107.38393,hue
+1565305,Thôn Thái Dương Thượng,Thon Thai Duong Thuong,"Thai Duong Thuong,Thon Thai Duong Thuong,Thôn Thái Dương Thượng",P,PPL,16.58333,107.61667,hue
+1565306,Thôn Thái Dương Hạ,Thon Thai Duong Ha,"Thai Duong,Thai Duong Ha,Thon Thai Duong Ha,Thôn Thái Dương Hạ",P,PPL,16.55,107.66667,hue
+1565309,Thôn Tân Tô,Thon Tan To,"Tan To,Thon Tan To,Thôn Tân Tô",P,PPL,16.4,107.73333,hue
+1565313,Thôn Tân Sa,Thon Tan Sa,"Tan Sa,Thon Tan Sa,Thôn Tân Sa",P,PPL,16.46667,107.76667,hue
+1565315,Thôn Tân Mỹ,Thon Tan My,"Tan My,Thon Tan My,Thôn Tân Mỹ",P,PPL,16.55,107.63333,hue
+1565320,Tân Hội,Tan Hoi,"Tan Hoi,Thon Tan Hoi,Thôn Tân Hôi,Tân Hội",P,PPL,16.7039,107.43333,hue
+1565323,Thôn Tân Điền,Thon Tan GJien,"Tan Dien,Thon Tan Dien,Thôn Tân Điền",P,PPL,16.61667,107.31667,hue
+1565324,Thôn Tân An,Thon Tan An,"Tan An,Thon Tan An,Thôn Tân An",P,PPL,16.8,107.35,hue
+1565325,Thôn Tân An,Thon Tan An,"Tan An,Tan An Ap,Thon Tan An,Thôn Tân An,Tân An",P,PPL,16.3,107.93333,hue
+1565331,Thôn Tài Lương,Thon Tai Luong,"Tai Luong,Thon Tai Luong,Thôn Tài Lương",P,PPL,16.78333,107.23333,hue
+1565346,Thôn Quy Lai,Thon Quy Lai,"Qui Lai,Thon Quy Lai,Thôn Quy Lai",P,PPL,16.55,107.6,hue
+1565348,Thôn Quảng Xuyên,Thon Quang Xuyen,"Quang Xuyen,Thon Quang Xuyen,Thôn Quảng Xuyên",P,PPL,16.48333,107.71667,hue
+1565350,Thôn Phú Xuyên,Thon Phu Xuyen,"Phu Xuyen,Phú Xuyên,Thon Phu Xuyen,Thôn Phú Xuyên",P,PPL,16.28333,107.93333,hue
+1565356,Thôn Phương Lang Tây,Thon Phuong Lang Tay,"Phuong Lang,Phuong Lang Tay,Thon Phuong Lang Tay,Thôn Phương Lang Tây",P,PPL,16.76667,107.28333,hue
+1565357,Thôn Phương Lang Đông,Thon Phuong Lang GJong,"Phuong Lang Dong,Thon Phuong Lang Dong,Thôn Phương Lang Đông",P,PPL,16.76667,107.28333,hue
+1565358,Phương Diên,Phuong Dien,"Phuong Dien,Phương Diên,Thon Phuong Dien,Thôn Phương Diên",P,PPL,16.48222,107.76204,hue
+1565363,Phước Sơn,Phuoc Son,"Phuoc Son,Phước Sơn,Thon Phuoc Son,Thôn Phước Sơn",P,PPL,16.04695,108.06783,da_nang_hoi_an
+1565366,Thôn Phước Lộc,Thon Phuoc Loc,"Phuoc Loc,Phước Lộc,Thon Phuoc Loc,Thôn Phước Lộc",P,PPL,16.28333,107.98333,hue
+1565369,Phước Hưng,Phuoc Hung,"Phuoc Hung,Phước Hưng,Thon Phuoc Hung,Thôn Phước Hung",P,PPL,16.27695,107.94896,hue
+1565371,Phước Đông,Phuoc GJong,"Phuoc Dong,Phước Đông,Thon Phuoc Dong,Thôn Phước Đông",P,PPL,16.0548,108.08238,da_nang_hoi_an
+1565373,Thôn Phước Điên,Thon Phuoc GJien,"Phuuc Dien,Phưức Điên,Thon Phuoc Dien,Thôn Phước Điên",P,PPL,16.71667,107.31667,hue
+1565374,Thôn Phước An,Thon Phuoc An,"Phuoc An,Thon Phuoc An,Thôn Phước An",P,PPL,16.26667,107.98333,hue
+1565377,Thôn Phụ Ổ,Thon Phu O,"Phu O,Phụ Ồ,Thon Phu O,Thôn Phụ Ổ",P,PPL,16.48333,107.51667,hue
+1565378,Thôn Phụng Chánh,Thon Phung Chanh,"Phung Chanh,Phung Chinh,Phụng Chánh,Thon Phung Chanh,Thôn Phụng Chánh",P,PPL,16.36667,107.85,hue
+1565382,Thôn Phú Liễu,Thon Phu Lieu,"Phu Lieu,Thon Phu Lieu,Thôn Phú Liễu",P,PPL,16.8,107.21667,hue
+1565383,Thôn Phú Kinh,Thon Phu Kinh,"Phu Kinh,Phú Kinh,Thon Phu Kinh,Thôn Phú Kinh",P,PPL,16.68333,107.35,hue
+1565384,Thôn Phú Khê,Thon Phu Khe,"Phu Khe,Thon Phu Khe,Thôn Phú Khê",P,PPL,16.5,107.61667,hue
+1565388,Thôn Phú Hải,Thon Phu Hai,"Phu Hai,Thon Phu Hai,Thôn Phú Hải",P,PPL,16.76667,107.26667,hue
+1565390,Thôn Phú Ha,Thon Phu Ha,"Phu Ha,Thon Phu Ha,Thôn Phú Ha",P,PPL,16.03333,108.1,da_nang_hoi_an
+1565395,Thôn Phú Cường,Thon Phu Cuong,"Phu Cuong Ap,Thon Phu Cuong,Thôn Phú Cường",P,PPL,16.28333,107.93333,hue
+1565397,Thôn Phú An,Thon Phu An,"Phu An,Thon Phu An,Thôn Phú An",P,PPL,16.36667,107.91667,hue
+1565398,Thôn Phổ Trì,Thon Pho Tri,"Pho Tri,Thon Pho Tri,Thôn Phổ Trì",P,PPL,16.5,107.61667,hue
+1565400,Phong Bắc,Phong Bac,"Phong Bac,Phong Bắc,Thon Phong Bac,Thôn Phong Bắc",P,PPL,16.00351,108.19218,da_nang_hoi_an
+1565402,Thôn Phổ Nam,Thon Pho Nam,"Nam Pho,Nam Pho Nam,Thon Pho Nam,Thôn Phổ Nam",P,PPL,16.5,107.61667,hue
+1565421,Thôn Nguyệt Biều,Thon Nguyet Bieu,"Nguyet Bieu,Thon Nguyet Bieu,Thôn Nguyệt Biều",P,PPL,16.45,107.55,hue
+1565427,Thôn Nghi An,Thon Nghi An,"Nghi An,Thon Nghi An,Thôn Nghi An",P,PPL,16.03333,108.18333,da_nang_hoi_an
+1565428,Thôn Nghĩa Lạp,Thon Nghia Lap,"Nghia Lap,Thon Nghia Lap,Thôn Nghĩa Lạp",P,PPL,16.4,107.81667,hue
+1565433,Thôn Nam Phổ Cần,Thon Nam Pho Can,"Dong Di,Dong Di Ap,Thon Nam Pho Can,Thôn Nam Phổ Cần,Đông Di",P,PPL,16.31667,107.78333,hue
+1565436,Mỹ Thủy,My Thuy,"My Thuy,Mỹ Thuy,Mỹ Thủy,Thon My Thuy,Thôn Mỹ Thủy",P,PPL,16.77844,107.33243,hue
+1565438,Mỹ Thị,My Thi,"My Thi,Mỹ Thị,Thon My Thi,Thồn Mỹ Thi",P,PPL,16.04111,108.24509,da_nang_hoi_an
+1565450,Thôn Mỹ Khê,Thon My Khe,"My Khe,Thon My Khe,Thôn Mỹ Khê",P,PPL,16.76667,107.25,hue
+1565451,Thôn Mỹ Khánh,Thon My Khanh,,P,PPL,16.5,107.75,hue
+1565453,Thôn Mỹ Hòa,Thon My Hoa,"My Hoa,Mỹ Hòa,Thon My Hoa,Thôn Mỹ Hòa",P,PPL,16.78333,107.45,hue
+1565457,Thôn Mỹ Chánh,Thon My Chanh,"My Chanh,Thon My Chanh,Thôn Mỹ Chánh",P,PPL,16.63333,107.31667,hue
+1565460,Thôn Mụ Khâm,Thon Mu Kham,,P,PPL,16.25,107.7,hue
+1565468,Thôn Mâu Tài,Thon Mau Tai,"Mau Tai,Thon Mau Tai,Thôn Mâu Tài",P,PPL,16.51667,107.58333,hue
+1565472,Thôn Mai Đang,Thon Mai GJang,"Mai Dang Phuong,Thon Mai Dang,Thôn Mai Đang",P,PPL,16.7,107.23333,hue
+1565475,Thôn Lưu Khánh,Thon Luu Khanh,"Luu Khanh,Thon Luu Khanh,Thôn Lưu Khánh",P,PPL,16.51667,107.61667,hue
+1565476,Thôn Lương Viên,Thon Luong Vien,"Luong Vien,Lương Viên,Thon Luong Vien,Thôn Lương Viên",P,PPL,16.45,107.73333,hue
+1565477,Thôn Lương Viên,Thon Luong Vien,"Luong Vien,Thon Luong Vien,Thôn Lương Viên",P,PPL,16.4,107.85,hue
+1565478,Thôn Lương Văn,Thon Luong Van,"Luong Van,Thon Luong Van,Thôn Lương Văn",P,PPL,16.43333,107.71667,hue
+1565479,Thôn Lương Quán,Thon Luong Quan,"Luong Quan,Lương Quán,Thon Luong Quan,Thôn Lương Quán",P,PPL,16.43333,107.53333,hue
+1565480,Thôn Lương Lộc,Thon Luong Loc,"Luong Loc,Thon Luong Loc,Thôn Lương Lộc",P,PPL,16.43333,107.7,hue
+1565482,Thôn Lương Điên,Thon Luong GJien,"Luong Dien,Thon Luong Dien,Thôn Lương Điên",P,PPL,16.65,107.31667,hue
+1565483,Thôn Lương Điền Đông,Thon Luong GJien GJong,"Luong Dien Dong,Thon Luong Dien Dong,Thôn Lương Điền Đông",P,PPL,16.31667,107.8,hue
+1565484,Thôn Lương Chánh,Thon Luong Chanh,"Luong Chanh,Thon Luong Chanh,Thôn Lương Chánh",P,PPL,16.73333,107.28333,hue
+1565486,Thôn Long Hưng,Thon Long Hung,"Long Hung,Thon Long Hung,Thôn Long Hưng",P,PPL,16.73333,107.2,hue
+1565488,Linh Chiểu,Linh Chieu,"Linh Chieu,Linh Chiẻu,Linh Chiểu,Thon Linh Chieu,Thôn Linh Chiểu",P,PPL,16.7792,107.26728,hue
+1565490,Thôn Liều Cốc Thượng,Thon Lieu Coc Thuong,"Lien Coc Thuong,Lieu Coc Thuong,Liêu Côc Thương,Thon Lieu Coc Thuong,Thôn Liều Cốc Thượng",P,PPL,16.5,107.53333,hue
+1565491,Thôn Liêu Cốc Hạ,Thon Lieu Coc Ha,"Giap Thuong,Giáp Thương,Thon Lieu Coc Ha,Thôn Liêu Cốc Hạ",P,PPL,16.5,107.53333,hue
+1565492,Lê Xá Đông,Le Xa GJong,"Le Xa,Le Xa Dong,Lè Xá,Lê Xá Đông,Thon Le Xa Dong,Thôn Lê Xá Đông",P,PPL,16.46308,107.70181,hue
+1565495,Thôn La Vang Chinh,Thon La Vang Chinh,"La Vang,Thon La Vang Chinh,Thôn La Vang Chinh,la wang,luo rong,لا وانگ,羅榮",P,PPL,16.71667,107.23333,hue
+1565496,Thôn La Sơn,Thon La Son,"La Son,Thon La Son,Thôn La Sơn",P,PPL,16.33333,107.75,hue
+1565500,Thôn Lại Thê,Thon Lai The,,P,PPL,16.48333,107.6,hue
+1565501,Thôn Lai Thế,Thon Lai The,"Lai The Ha,Thon Lai The,Thôn Lai Thế",P,PPL,16.31667,107.78333,hue
+1565504,Thôn La Chữ,Thon La Chu,"La Chu,Thon La Chu,Thôn La Chữ",P,PPL,16.48333,107.53333,hue
+1565506,Thôn Kim Long,Thon Kim Long,"Kim Long,Thon Kim Long,Thôn Kim Long",P,PPL,16.46667,107.58333,hue
+1565507,Thôn Kim Long,Thon Kim Long,"Kim Long,Kim Lung,Thon Kim Long,Thôn Kim Long",P,PPL,16.73333,107.35,hue
+1565508,Thôn Kim Đôi,Thon Kim GJoi,"Kim Doi,Thon Kim Doi,Thôn Kim Đôi",P,PPL,16.55,107.58333,hue
+1565519,Thôn Kế Võ,Thon Ke Vo,,P,PPL,16.46667,107.76667,hue
+1565520,Kế Sung Hạ,Ke Sung Ha,"Ke Sung,Ke Sung Ha,Kế Sung Hạ,Thon Ke Sung,Thôn Kế Sung",P,PPL,16.49453,107.74644,hue
+1565521,Kế Môn,Ke Mon,"Ke Mon,Kế Môn,Thon Ke Mon,Thôn Kế Môn",P,PPL,16.69338,107.3982,hue
+1565522,Thôn Kẻ Bàng,Thon Ke Bang,,P,PPL,16.28333,107.76667,hue
+1565524,Thôn Hùynh An,Thon Huynh An,"Huynh An,Thon Huynh An,Thôn Hùynh An",P,PPL,16.41667,107.68333,hue
+1565527,Thôn Hương Cần,Thon Huong Can,"Huong Can,Hượng Cần,Thon Huong Can,Thôn Hương Cần",P,PPL,16.51667,107.53333,hue
+1565528,Thôn Hưng Thái,Thon Hung Thai,"My Xuyen,Thon Hung Thai,Thôn Hưng Thái",P,PPL,16.55,107.31667,hue
+1565529,Thôn Hưng Nhơn,Thon Hung Nhon,"Hung Nhon,Thon Hung Nhon,Thôn Hưng Nhơn",P,PPL,16.66667,107.33333,hue
+1565532,Thôn Hội Yên,Thon Hoi Yen,"Hoi Giao,Hôi Giáo,Thon Hoi Yen,Thôn Hội Yên",P,PPL,16.73333,107.28333,hue
+1565533,Thôn Hội Yên,Thon Hoi Yen,"Hoi An,Thon Hoi Yen,Thôn Hội Yên",P,PPL,16.73333,107.3,hue
+1565541,Hòa Yên,Hoa Yen,"Hoa Yen,Hòa Yên,Thon Hoa Yen,Thôn Hòa Yên",P,PPL,16.05337,108.16977,da_nang_hoi_an
+1565542,Hòa Trung,Hoa Trung,"Hoa Trung,Hòa Trung,Thon Hoa Trung,Thôn Hòa Trung,Trung An",P,PPL,16.06042,108.04708,da_nang_hoi_an
+1565544,Hòa Thạnh,Hoa Thanh,"Hoa Thanh,Hòa Thạnh,Thon Hoa Thanh,Thôn Hòa Thạnh",P,PPL,16.06734,108.10663,da_nang_hoi_an
+1565545,Thôn Hòa Phong,Thon Hoa Phong,"Hoa Phong,Hòa Phong,Thon Hoa Phong,Thôn Hòa Phong",P,PPL,16.41667,107.73333,hue
+1565549,Thôn Hòa Đa Tây,Thon Hoa GJa Tay,"Hoa Da Tay,Thon Hoa Da Tay,Thôn Hòa Đa Tây",P,PPL,16.43333,107.71667,hue
+1565550,Thôn Hòa Đa Đông,Thon Hoa GJa GJong,"Hoa Da Dong,Hòa Đa Đông,Thon Hoa Da Dong,Thôn Hòa Đa Đông",P,PPL,16.41667,107.71667,hue
+1565555,Thôn Hà Vĩnh,Thon Ha Vinh,"Ha Vinh,Thon Ha Vinh,Thôn Hà Vĩnh",P,PPL,16.35,107.76667,hue
+1565556,Thôn Hà Vĩnh,Thon Ha Vinh,,P,PPL,16.31667,107.76667,hue
+1565557,Thôn Hà Úc,Thon Ha Uc,"Ha Uc,Thon Ha Uc,Thôn Hà Úc",P,PPL,16.41667,107.81667,hue
+1565558,Hà Trữ A,Ha Tru A,"Ha Tru,Ha Tru A,Hà Trữ A,Thon Ha Tru Mot,Thôn Hà Trữ Một",P,PPL,16.38965,107.77296,hue
+1565559,Thôn Hà Trung Năm,Thon Ha Trung Nam,"Ha Trung,Hà Trung,Thon Ha Trung Nam,Thôn Hà Trung Năm",P,PPL,16.36667,107.81667,hue
+1565560,Hà Trung,Ha Trung,"Ha Trung,Hà Trung,Thon Ha Trung Mot,Thôn Hà Trung Một",P,PPL,16.37734,107.80534,hue
+1565561,Thôn Hà Trung Hai,Thon Ha Trung Hai,"Ha Trung,Thon Ha Trung Hai,Thôn Hà Trung Hai",P,PPL,16.38333,107.8,hue
+1565562,Thôn Hà Trung Ba,Thon Ha Trung Ba,"Phung Chinh,Thon Ha Trung Ba,Thôn Hà Trung Ba",P,PPL,16.4,107.83333,hue
+1565564,Thôn Hà Thanh,Thon Ha Thanh,"Ha Thanh,Thon Ha Thanh,Thôn Hà Thanh",P,PPL,16.43333,107.8,hue
+1565566,Hà Nam,Ha Nam,"Ha Nam,Hà Nam,Thon Ha Nam,Thôn Hà Nam",P,PPL,16.33583,107.7706,hue
+1565570,Thôn Hà Lang,Thon Ha Lang,"Ha Lang,Thon Ha Lang,Thôn Hà Lang",P,PPL,16.51667,107.48333,hue
+1565581,Thôn Hải Các,Thon Hai Cac,"Thon Hai Cac,Thôn Hải Các,Xom Con,Xóm Côn",P,PPL,16.4,107.56667,hue
+1565583,Thôn Hà Bắc,Thon Ha Bac,"Ha Bac,Thon Ha Bac,Thôn Hà Bắc",P,PPL,16.4,107.78333,hue
+1565614,Hậu Thon,Hau Thon,"Hau Thon,Hậu Thon",P,PPL,16.66667,107.28333,hue
+1565615,Thôn Gia Đẳng I,Thon Gia GJang I,"Gia Dang,Thon Gia Dang I,Thôn Gia Đẳng I",P,PPL,16.8,107.28333,hue
+1565616,Thôn Gia Đẳng,Thon Gia GJang,"Gia Dang Phung,Gia Đằng Phưng,Thon Gia Dang,Thôn Gia Đẳng",P,PPL,16.8,107.3,hue
+1565628,Thôn Dương Xuân Hạ,Thon Duong Xuan Ha,"Noi Binh,Thon Duong Xuan Ha,Thôn Dương Xuân Hạ",P,PPL,16.45,107.56667,hue
+1565629,Thôn Dương Xuân Hạ,Thon Duong Xuan Ha,"Gia Le Thuong,Gia Lê Thuong,Thon Duong Xuan Ha,Thôn Dương Xuân Hạ",P,PPL,16.4,107.61667,hue
+1565630,Thôn Dương Sơn,Thon Duong Son,"Duong Son,Dương Sơn,Thon Duong Son,Thôn Dương Sơn",P,PPL,16.51667,107.51667,hue
+1565631,Thôn Dương Phẩm,Thon Duong Pham,"Duong Pham,Thon Duong Pham,Thôn Dương Phẩm",P,PPL,16.43333,107.61667,hue
+1565632,Thôn Dương Phẩm,Thon Duong Pham,,P,PPL,16.38333,107.58333,hue
+1565639,Thôn Đơn Quế,Thon GJon Que,"Don Que,Thon Don Que,Thôn Đơn Quế,Đơn Quề",P,PPL,16.73333,107.31667,hue
+1565641,Thôn Đông Lưu,Thon GJong Luu,"Dong Luu,Thon Dong Luu,Thôn Đông Lưu,Truc Luu Ap,Trúc Lưu Âp,Đong Lưu",P,PPL,16.26667,107.88333,hue
+1565644,Thôn Dõng Dương,Thon Dong Duong,"Dong Duong,Thon Dong Duong,Thôn Dõng Dương",P,PPL,16.36667,107.9,hue
+1565645,Thôn Đông Dương,Thon GJong Duong,"Then Dong Duong,Thon Dong Duong,Thôn Đông Dương",P,PPL,16.23333,108.08333,da_nang_hoi_an
+1565648,Thôn Đông Am,Thon GJong Am,"Dong Am,Thon Dong Am,Thôn Đông Am",P,PPL,16.35,107.9,hue
+1565649,Thôn Đốc Sơ,Thon GJoc So,"Doc So,Thon Doc So,Thôn Đốc Sơ",P,PPL,16.48333,107.56667,hue
+1565651,Thôn Dịnh Môn,Thon Dinh Mon,"Dinh Mon,Dinh Mong,Thon Dinh Mon,Thôn Dịnh Môn",P,PPL,16.36667,107.61667,hue
+1565653,Thôn Diên Trường,Thon Dien Truong,"Dien Truong,Diên Trường,Thon Dien Truong,Thôn Diên Trường",P,PPL,16.7,107.3,hue
+1565655,Đà Sơn,GJa Son,"Da Son,Thon Da Son,Thôn Đà Sơn,Đà Sơn",P,PPL,16.05251,108.15336,da_nang_hoi_an
+1565656,Thôn Đạo Đầu,Thon GJao GJau,"Dao Dau,Thon Dao Dau,Thôn Đạo Đầu,Đạo Đầu",P,PPL,16.76667,107.23333,hue
+1565660,Thôn Dại Lộc,Thon Dai Loc,"Dai Loc,Thon Dai Loc,Thôn Dại Lộc",P,PPL,16.7,107.45,hue
+1565672,Thôn Cử Lại,Thon Cu Lai,"Cu Lai,Cu Lei,Thon Cu Lai,Thôn Cử Lại",P,PPL,16.53333,107.71667,hue
+1565674,Thôn Cu Hoan,Thon Cu Hoan,"Thon Cu Hoan,Thôn Cu Hoan,Xom Thuan",P,PPL,16.71667,107.28333,hue
+1565676,Thôn Công Lương,Thon Cong Luong,"Cong Luong,Công Lương,Thon Cong Luong,Thôn Công Lương",P,PPL,16.48333,107.63333,hue
+1565677,Thôn Cổ Lủy,Thon Co Luy,"Co Luy,Thon Co Luy,Thôn Cổ Lủy",P,PPL,16.75,107.3,hue
+1565681,Thôn Chiết Bi Ha,Thon Chiet Bi Ha,"Chiet Bi Ha,Thon Chiet Bi Ha,Thôn Chiết Bi Ha",P,PPL,16.4,107.71667,hue
+1565684,Thôn Châu Chữ,Thon Chau Chu,"Chau Chu,Thon Chau Chu,Thôn Châu Chữ",P,PPL,16.4,107.6,hue
+1565686,Thôn Câu Nhi,Thon Cau Nhi,"Cau Nhi,Thon Cau Nhi,Thôn Câu Nhi",P,PPL,16.65,107.31667,hue
+1565689,Thôn Cao Đôi Ấp,Thon Cao GJoi Ap,"Cac Dai Ap,Thon Cao Doi Ap,Thôn Cao Đôi Ấp",P,PPL,16.26667,107.9,hue
+1565691,Cảnh Dương,Canh Duong,"Canh Duong,Cua Kieng,Cảnh Dương,Thon Canh Duong,Thôn Cảnh Dương",P,PPL,16.30313,107.98016,hue
+1565707,Thôn Bình Thái,Thon Binh Thai,"Binh Thai,Thon Binh Thai,Thôn Bình Thái",P,PPL,16.01667,108.2,da_nang_hoi_an
+1565713,Thôn Bến Tàu,Thon Ben Tau,,P,PPL,16.26667,107.71667,hue
+1565718,Thôn Bát Sơn,Thon Bat Son,"Luong Dien Dong Xa,Thon Bat Son,Thôn Bát Sơn",P,PPL,16.3,107.81667,hue
+1565721,Thôn Bao Vinh,Thon Bao Vinh,,P,PPL,16.31667,107.75,hue
+1565724,Thôn Bàng Môn,Thon Bang Mon,"Ban Mon,Bang Mon,Thon Bang Mon,Thôn Bàng Môn",P,PPL,16.33333,107.8,hue
+1565725,Thôn Bạng Lẫng,Thon Bang Lang,"Bang Lang,Thon Bang Lang,Thôn Bạng Lẫng",P,PPL,16.38333,107.58333,hue
+1565727,Thôn Ba Lăng,Thon Ba Lang,"Ba Lang,Thon Ba Lang,Thôn Ba Lăng",P,PPL,16.46667,107.71667,hue
+1565731,Thôn Bạch Thạch,Thon Bach Thach,"Bach Thach,Bach Thach Ap,Bạch Thạch,Thon Bach Thach,Thôn Bạch Thạch",P,PPL,16.28333,107.85,hue
+1565734,Thôn An Vân Thượng,Thon An Van Thuong,"An Van Thuong,Thon An Van Thuong,Thôn An Vân Thượng",P,PPL,16.45,107.53333,hue
+1565735,Thôn An Truyền,Thon An Truyen,"An Truyen,Thon An Truyen,Thôn An Truyền",P,PPL,16.5,107.63333,hue
+1565736,Thôn An Thuân,Thon An Thuan,"An Thuan,Thon An Thuan,Thôn An Thuân",P,PPL,16.53333,107.55,hue
+1565737,Thôn An Thôn,Thon An Thon,"Tan Loc,Thon An Thon,Thôn An Thôn,Tân Lộc",P,PPL,16.56667,107.33333,hue
+1565738,Thôn An Thanh,Thon An Thanh,"An Thanh,Thon An Thanh,Thôn An Thanh",P,PPL,16.53333,107.58333,hue
+1565741,Thôn An Thái,Thon An Thai,"An Thai,An Thài,Thon An Thai,Thôn An Thái",P,PPL,16.73333,107.21667,hue
+1565742,Thôn An Thạch,Thon An Thach,"An Thach,An Thạch,Thon An Thach,Thôn An Thạch",P,PPL,16.35,107.75,hue
+1565744,Thôn An Nông,Thon An Nong,"An Nong,Thon An Nong,Thôn An Nông,Xom Con Tan,Xóm Cồn Tán",P,PPL,16.36667,107.75,hue
+1565747,Thôn An Nhơn,Thon An Nhon,"An Nhon,Thon An Nhon,Thôn An Nhơn",P,PPL,16.71667,107.38333,hue
+1565750,Thôn An Lưu,Thon An Luu,"An Luu,Thon An Luu,Thôn An Lưu",P,PPL,16.8,107.25,hue
+1565751,Thôn An Lại,Thon An Lai,"An Lai,Thon An Lai,Thôn An Lại",P,PPL,16.56667,107.6,hue
+1565753,Thôn An Hòa,Thon An Hoa,"An Hoa,Thon An Hoa,Thôn An Hòa",P,PPL,16.48333,107.56667,hue
+1565754,Thôn An Hảo,Thon An Hao,,P,PPL,16.25,108.08333,da_nang_hoi_an
+1565755,An Dương,An Duong,"An Duong,An Dương,Thon An Duong,Thôn An Dương",P,PPL,16.53553,107.69,hue
+1565757,An Đô,An GJo,"An Do,An Đô,Thon An Do,Thôn An Đô",P,PPL,16.48938,107.50006,hue
+1565759,An Cư Xây,An Cu Xay,"An Cu,An Cu Xay,An Cư Xây,Thon An Cu Dong,Thôn An Cư Đông",P,PPL,16.22634,108.03702,da_nang_hoi_an
+1565943,Thê Nhơn,The Nhon,,P,PPL,15.85,108.25,da_nang_hoi_an
+1565951,Thế Đại,The GJai,,T,HLL,16.46667,107.46667,hue
+1565982,Động Tháp,GJong Thap,,T,MT,16.11667,107.73333,hue
+1566008,Thanh Xuyên,Thanh Xuyen,"Thanh Xuyen,Thanh Xuyên,Thinh My",P,PPL,15.78333,108.06667,da_nang_hoi_an
+1566062,Thanh Quít,Thanh Quit,"Thanh Qua,Thanh Quat,Thanh Quit,Thanh Quít",P,PPL,15.93639,108.2425,da_nang_hoi_an
+1566073,Thanh Phước An,Thanh Phuoc An,"Dien Ban,Thanh Chiem,Thanh Phuoc An,Thanh Phước An",P,PPL,15.86667,108.26667,da_nang_hoi_an
+1566074,Thanh Phước,Thanh Phuoc,,P,PPL,16.53333,107.58333,hue
+1566101,Thành Mỹ,Thanh My,"Hoi Son Phuong,Thanh My,Thành Mỹ",P,PPL,15.85,108.36667,da_nang_hoi_an
+1566102,Thanh Mỹ,Thanh My,,P,PPL,15.83333,108.16667,da_nang_hoi_an
+1566142,Đầm Thanh Lam,GJam Thanh Lam,"Dam Thanh Lam,Lagune de Thanh Lam,Đầm Thanh Lam,Đầm Thanh Lâm",H,LGN,16.52755,107.66315,hue
+1566189,Thanh Đông,Thanh GJong,,P,PPL,15.88333,108.36667,da_nang_hoi_an
+1566202,Thanh Đại,Thanh GJai,"Thanh Dai,Thanh Đại",P,PPL,15.86839,107.89857,da_nang_hoi_an
+1566217,Thạnh Bình,Thanh Binh,,P,PPL,15.81667,108.3,da_nang_hoi_an
+1566330,Thái Lai,Thai Lai,,P,PPL,16.01667,108.11667,da_nang_hoi_an
+1566361,Sông Thác Mã,Song Thac Ma,"Rao Tach Ma,Rao Thac Ma,Song Thac Ma,Song Thac Na,Sông Thác Ma,Sông Thác Mã,Sông Thác Na",H,STM,16.64048,107.30629,hue
+1566408,Thạch Khê,Thach Khe,,P,PPL,15.76667,108.31667,da_nang_hoi_an
+1566550,Tây Thành,Tay Thanh,,P,PPL,15.83333,108.35,da_nang_hoi_an
+1566555,Tây Phái,Tay Phai,,P,PPL,16.61667,107.53333,hue
+1566573,Tây Câu Nhi,Tay Cau Nhi,,P,PPL,15.9,108.23333,da_nang_hoi_an
+1566574,Tây Bắng An,Tay Bang An,"Lien Tri,Tay Bang An,Tây Bắng An",P,PPL,15.9,108.21667,da_nang_hoi_an
+1566596,Động Ta Vô,GJong Ta Vo,,T,MT,16.21667,107.53333,hue
+1566607,Ta Ui,Ta Ui,,P,PPL,15.95,107.85,da_nang_hoi_an
+1566624,Sông Tả Trạch,Song Ta Trach,"Song Ta Trach,Sông Tá Trạch,Sông Tả Trạch",H,STM,16.38858,107.57672,hue
+1566662,Khê Ta Ra,Khe Ta Ra,,H,STM,16.25,107.45,hue
+1566698,Ta Pheng,Ta Pheng,"Ta Phang,Ta Pheng",P,PPL,16.0,107.95,da_nang_hoi_an
+1566782,Tân Thành,Tan Thanh,"Phuc Trach,Tan Thanh,Tân Thành",P,PPL,15.9,108.35,da_nang_hoi_an
+1566824,Tân Phước,Tan Phuoc,"Tan Phuc,Tan Phuoc,Tap Phuc,Tân Phước",P,PPL,15.8,108.05,da_nang_hoi_an
+1566862,Tân Mỹ,Tan My,"Tan My,Tân Mỹ",P,PPL,15.89972,108.26944,da_nang_hoi_an
+1566863,Đại Tân,GJai Tan,,P,PPL,15.83333,108.05,da_nang_hoi_an
+1566882,Tân Lưu,Tan Luu,,P,PPL,15.99806,108.26472,da_nang_hoi_an
+1566940,Tan Hom,Tan Hom,,P,PPLQ,16.11667,107.63333,hue
+1566960,Tân Hiệp,Tan Hiep,"Tan Hiep,Tan Hop Phuong,Tân Hiệp",P,PPL,15.95,108.5,da_nang_hoi_an
+1567051,Ta Nao,Ta Nao,,H,STM,16.13333,107.91667,da_nang_hoi_an
+1567056,Tân An,Tan An,,P,PPL,15.78333,108.41667,da_nang_hoi_an
+1567060,Tân An Phương,Tan An Phuong,"Tan An Phuong,Tân An Phương",P,PPL,16.02507,108.0635,da_nang_hoi_an
+1567064,Tân An,Tan An,,P,PPL,15.9875,108.27639,da_nang_hoi_an
+1567159,Tâm Hiêp,Tam Hiep,"Ha Vi,Tam Hiep,Tâm Hiêp",P,PPL,15.86667,107.98333,da_nang_hoi_an
+1567162,Động Tam Hanh,GJong Tam Hanh,,T,MT,16.38333,107.28333,hue
+1567166,Phá Tam Giang,Pha Tam Giang,"Dam Tay,Lagune de l Ouest,Pha Tam Giang,Phá Tam Giang,West Lagoon",H,LGN,16.6056,107.53384,hue
+1567182,Tam Dầm,Tam Dam,,P,PPL,16.4,107.25,hue
+1567204,Khê Taman,Khe Taman,,H,STM,16.1,107.7,hue
+1567227,Núi Talou,Nui Talou,,T,MT,16.15,107.61667,hue
+1567241,Khê Ta Li,Khe Ta Li,,H,STM,16.2,107.38333,hue
+1567267,Tà Lai,Ta Lai,"Ta Lai,Tu Lai,Tà Lai",P,PPL,16.19477,107.37591,hue
+1567307,Hòn Tai,Hon Tai,"Hon Tai,Hòn Tai,Ile Sud,Île Sud",T,ISL,15.90611,108.53685,da_nang_hoi_an
+1567354,Khê Tac Chân,Khe Tac Chan,,H,STM,16.26667,107.5,hue
+1567371,Ta Bat,Ta Bat,,P,PPL,16.21667,107.26667,hue
+1567418,Khê Suối Nỗi,Khe Suoi Noi,,H,STM,15.81667,108.23333,da_nang_hoi_an
+1567577,Soung,Soung,,P,PPLQ,15.96667,107.88333,da_nang_hoi_an
+1567592,Hầm Số Tám,Ham So Tam,"Ham So 8,Ham So Tam,Hâm Số 8,Hầm Số Tám",R,TNLRR,16.26667,107.91667,hue
+1567614,Bán Đảo Sơn Trà,Ban GJao Son Tra,"Ban Dao Son Tra,Ban Dao Tien Sa,Bán Đảo Sơn Trà,Bán Đảo Tien Sa,Presquile de Tien Sha,Presquĩle de Tien Sha,Tien Cha Peninsula",T,PEN,16.11765,108.2737,da_nang_hoi_an
+1567647,Núi Sơn Gâ,Nui Son Ga,,T,HLL,15.91667,108.08333,da_nang_hoi_an
+1567666,Hòn Sơn Chà,Hon Son Cha,"Culao Han,Hon Son Cha,Hon Son Tra,Hòn Son Trà,Hòn Sơn Chà,Kulao Han",T,ISL,16.21788,108.20505,da_nang_hoi_an
+1567819,Khê Sóc Chàng,Khe Soc Chang,,H,STM,16.46667,107.46667,hue
+1567833,Động So,GJong So,,T,RDGE,16.3,107.2,hue
+1568018,Núi Sa Trúc,Nui Sa Truc,,T,MT,16.33333,107.56667,hue
+1568233,Ruộng Ruồng,Ruong Ruong,,P,PPL,16.13333,107.7,hue
+1568304,Động Rong,GJong Rong,"Dong Rong,Động Rong",T,MT,16.11667,107.86667,da_nang_hoi_an
+1568327,Baie du Rocher Noir,Baie du Rocher Noir,,H,BAY,16.09722,108.26083,da_nang_hoi_an
+1568376,Tam Riong,Tam Riong,,H,STM,15.96667,107.93333,da_nang_hoi_an
+1568423,Động Re Lao,GJong Re Lao,Dong Re Lao Mountain,T,MT,16.3,107.25,hue
+1568461,Động Râp,Dong Rap,,T,RDGE,16.08333,107.8,da_nang_hoi_an
+1568523,Quy Thiện,Quy Thien,,P,PPL,16.76667,107.2,hue
+1568683,Quan Nam,Quan Nam,,P,PPL,16.1,108.08333,da_nang_hoi_an
+1568735,Ga Quảng Trị,Ga Quang Tri,"Ga La Vang,Ga Quang Tri,Ga Quảng Trị,Station La Vang",S,RSTN,16.73333,107.23333,hue
+1568738,Quảng Trị,Quang Tri,"AQT,Kang Tri,Kuang-tri,Kwangtri,Quang Tri,Quảng Trị",P,PPL,16.75,107.2,hue
+1568805,Quảng Hà,Quang Ha,"Ha Quang,Quang Ha,Quảng Hà",P,PPL,15.93333,108.26667,da_nang_hoi_an
+1568815,Quang Đông,Quang GJong,"Dong Quang,Quang Dong,Quang Đông",P,PPL,15.93333,108.18333,da_nang_hoi_an
+1568816,Quang Đông,Quang GJong,,P,PPL,15.91667,108.18333,da_nang_hoi_an
+1568818,Quảng Điền,Quang GJien,,P,PPL,16.56667,107.51667,hue
+1568822,Quảng Đại,Quang GJai,,P,PPL,15.83333,108.11667,da_nang_hoi_an
+1568898,Pu Neo,Pu Neo,"Pu Neo,Pu Nep",P,PPLQ,16.0,107.9,da_nang_hoi_an
+1568914,Pu Chang,Pu Chang,,P,PPL,15.96667,107.91667,da_nang_hoi_an
+1568957,Tam Prang,Tam Prang,"Se Kalam,Tam Brang,Tam Prang",H,STM,15.88333,107.81667,da_nang_hoi_an
+1569850,Phú Vang,Phu Vang,"Phu Vang,Phú Vang",P,PPLA2,16.43911,107.71438,hue
+1569870,Phú Trach,Phu Trach,,P,PPL,15.78333,108.28333,da_nang_hoi_an
+1569871,Ga Phú Trach,Ga Phu Trach,"Ga Phu Trach,Ga Phu-Thach,Ga Phú Trach,Gare de Phu-Trach",S,RSTN,15.76667,108.28333,da_nang_hoi_an
+1569877,Phú Thượng Xã,Phu Thuong Xa,,P,PPL,16.05,108.11667,da_nang_hoi_an
+1569878,Phú Thượng Thôn,Phu Thuong Thon,"Phu Thuong,Phu Thuong Thon,Phú Thương Thôn,Phú Thượng Thôn",P,PPL,16.0532,108.10152,da_nang_hoi_an
+1569937,Phú Tây,Phu Tay,,P,PPL,15.85,108.16667,da_nang_hoi_an
+1569954,Phú Sơn Chính,Phu Son Chinh,,P,PPL,15.8,108.18333,da_nang_hoi_an
+1569986,Phú Phong,Phu Phong,,P,PPL,15.83333,108.06667,da_nang_hoi_an
+1569994,Phương Xuân Hòa,Phuong Xuan Hoa,"Phuong Xuan Hoa,Phương Xuân Hòa,Xuan Hoa",P,PPL,16.06333,108.18694,da_nang_hoi_an
+1570014,Phương Trì,Phuong Tri,,P,PPL,15.85,108.4,da_nang_hoi_an
+1570016,Phương Trà,Phuong Tra,,P,PPL,15.86667,108.23333,da_nang_hoi_an
+1570026,Phường Sơn Công,Phuong Son Cong,"Phuong Son Cong,Phường Sơn Công,Son Tong Thuong",P,PPL,16.63333,107.46667,hue
+1570030,Phường Rạnh,Phuong Ranh,"Phuong Ranh,Phường Rạnh,Trung An",P,PPL,15.75,108.06667,da_nang_hoi_an
+1570032,Phường Quang San,Phuong Quang San,,P,PPL,16.1,108.25,da_nang_hoi_an
+1570038,Phường Mỹ Thành,Phuong My Thanh,"My Khe,My Thanh,Mỹ Thành,Phuong My Thanh,Phường Mỹ Thành",P,PPL,16.06389,108.23861,da_nang_hoi_an
+1570062,Phường Hà Khê,Phuong Ha Khe,"Ha Khe,Phuong Ha Khe,Phường Hà Khê",P,PPL,16.06667,108.18333,da_nang_hoi_an
+1570065,Giáp Tây,Giap Tay,"Giap Tay,Giáp Tây,Phuong Giap Tay,Phường Giáp Tây,Trung Dong",P,PPL,16.73424,107.39518,hue
+1570066,Giáp Đông,Giap GJong,"Dong Giap,Dông Giáp,Giap Dong,Giáp Đông,Phuong Giap Dong,Phường Giáp Đông",P,PPL,16.72289,107.4076,hue
+1570104,Phường An Thương,Phuong An Thuong,"An Thuong,An Thương,Phuong An Thuong,Phường An Thương",P,PPL,16.04944,108.24194,da_nang_hoi_an
+1570146,Phước Ninh,Phuoc Ninh,"Phuoc Ninh,Phước Ninh",P,PPL,15.96667,108.1,da_nang_hoi_an
+1570147,Phước Ninh,Phuoc Ninh,"Haong Lam,Huong Lam,Phuoc Ninh,Phước Ninh",P,PPL,15.97404,108.13341,da_nang_hoi_an
+1570151,Phước Nhân,Phuoc Nhan,"Phuoc Nhan,Phước Nhân",P,PPL,15.96137,108.09869,da_nang_hoi_an
+1570153,Phước Mỹ,Phuoc My,"Long Phuoc,Phuoc My,Phước Mỹ",P,PPL,15.83333,108.28333,da_nang_hoi_an
+1570178,Đại Đồng,GJai GJong,"An Dinh,Phuoc Loc,Phước Lôc,Phước Lộc",P,PPL,15.87439,108.02133,da_nang_hoi_an
+1570190,Phước Lâm,Phuoc Lam,,P,PPL,15.83333,107.95,da_nang_hoi_an
+1570222,Phước Giang,Phuoc Giang,,P,PPL,15.96667,108.08333,da_nang_hoi_an
+1570233,Phước Châu,Phuoc Chau,,P,PPL,15.76667,108.4,da_nang_hoi_an
+1570245,Phước Ấm,Phuoc Am,,P,PPL,15.75,108.4,da_nang_hoi_an
+1570266,Phú Nhuận,Phu Nhuan,"Phu Nhuan,Phú Nhuận,Thanh Chau",P,PPL,15.8,108.11667,da_nang_hoi_an
+1570290,Phú Nham Tây,Phu Nham Tay,,P,PPL,15.8,108.21667,da_nang_hoi_an
+1570291,Phú Nham Đông,Phu Nham GJong,,P,PPL,15.8,108.21667,da_nang_hoi_an
+1570334,Phú Nam,Phu Nam,,P,PPL,15.81667,108.06667,da_nang_hoi_an
+1570468,Phú Lợi,Phu Loi,"An Le,Phu Loi,Phú Lợi",P,PPL,15.81667,108.03333,da_nang_hoi_an
+1570487,Phú Lộc,Phu Loc,,P,PPL,15.86667,108.11667,da_nang_hoi_an
+1570489,Phú Lộc,Phu Loc,"Phu Loc,Phú Lộc",P,PPL,15.79345,108.1856,da_nang_hoi_an
+1570496,Phú Lộc,Phu Loc,"Cao Doi Xa,Cao Đôi Xa,Phu Loc,Phú Lộc,Quan Phu Loc,Quan Phú Lộc",P,PPL,16.28035,107.85898,hue
+1570534,Phú Lạc,Phu Lac,,P,PPL,15.81667,108.11667,da_nang_hoi_an
+1570587,Phú Hòa,Phu Hoa,"Phu Hoa,Phu Rao,Phú Hòa",P,PPL,15.95,107.95,da_nang_hoi_an
+1570592,Phú Hòa,Phu Hoa,"Phu Hoa,Phú Hòa",P,PPL,15.99995,108.14952,da_nang_hoi_an
+1570602,Phu Heui,Phu Heui,"Phu Heui,Phu Hoi,Phú Heui,Phú Hôi",P,PPL,15.95637,107.9819,da_nang_hoi_an
+1570613,Phú Hạnh Đông,Phu Hanh GJong,"Hanh Dong (1),Hanh Đông (1),Phu Hanh Dong,Phú Hạnh Đông",P,PPL,15.8,108.06667,da_nang_hoi_an
+1570624,Hầm Phú Gia,Ham Phu Gia,,R,TNLRR,16.25,108.03333,da_nang_hoi_an
+1570647,Phú Đa,Phu GJa,,P,PPL,15.78333,108.06667,da_nang_hoi_an
+1570660,Phú Cường,Phu Cuong,,P,PPL,15.75,108.31667,da_nang_hoi_an
+1570762,Đại Cường,GJai Cuong,"Phu Binh,Phu Thuan,Phú Bình",P,PPL,15.85,108.08333,da_nang_hoi_an
+1570768,Phù Bao,Phu Bao,,P,PPL,15.95,107.9,da_nang_hoi_an
+1570772,Sông Phú Bài,Song Phu Bai,"Song Phu,Song Phu Bai,Sông Phú Bài,Sông Phư",H,STM,16.4,107.75,hue
+1570773,Ga Phú Bài,Ga Phu Bai,"Ga Phu Bai,Ga Phú Bài,Station Phu Bai",S,RSTN,16.39255,107.69816,hue
+1570774,Phú Bai,Phu Bai,"Ap Phu Bai,Ap Phu Bai VI,Phu Bai,Phú Bai,Ấp Phú Bai,Ấp Phú Bài VI",P,PPL,16.36667,107.73333,hue
+1570775,Ga Phú Bac,Ga Phu Bac,"Ga Phu Bac,Ga Phú Bac,Station de Da Bac",S,RSTN,16.28333,107.85,hue
+1570793,Ga Phô Trạm,Ga Pho Tram,,S,RSTN,16.6,107.33333,hue
+1570794,Pho Trach,Pho Trach,,P,PPL,16.58333,107.36667,hue
+1570813,Phong Thử,Phong Thu,,P,PPL,15.88333,108.18333,da_nang_hoi_an
+1570839,Phong Ngũ,Phong Ngu,,P,PPL,15.91667,108.23333,da_nang_hoi_an
+1570849,Phong Lê,Phong Le,"Phong Le,Phong Lê,Phong Lệ",P,PPL,15.99644,108.19335,da_nang_hoi_an
+1570853,Phong Hồ,Phong Ho,"Phong Ho,Phong Hồ",P,PPL,15.925,108.25333,da_nang_hoi_an
+1570859,Phong Hà,Phong Ha,,P,PPL,15.93333,108.28333,da_nang_hoi_an
+1570863,Phong Điền,Phong GJien,"Fong Zien,Phong Dien,Phong Điền,Фонг Зиен",P,PPLA2,16.58321,107.36438,hue
+1570873,Phố Nam Thượng Hạ,Pho Nam Thuong Ha,"Pho Nam Thuong Ha,Phố Nam Thượng Hạ",P,PPL,16.13333,108.06667,da_nang_hoi_an
+1571375,Pa Du,Pa Du,,P,PPL,16.23333,107.21667,hue
+1571376,Pa Du,Pa Du,,P,PPL,16.23333,107.23333,hue
+1571526,Khé Ouaun,Khe Ouaun,"Khe Ouaon,Khe Ouaun,Khé Ouaun",H,STM,16.41667,107.25,hue
+1571550,Núi Ông Tre,Nui Ong Tre,,T,HLL,16.46667,107.41667,hue
+1571577,Khe Ông Mi,Khe Ong Mi,,H,STM,16.25,107.95,da_nang_hoi_an
+1571596,Núi Ông Dôn,Nui Ong Don,,T,MT,16.46667,107.36667,hue
+1571651,Ngọn Ô Lâu,Ngon O Lau,"Ngon O Lau,Ngọn Ô Lâu,Song O Lau,Sông Ô Lâu",H,STM,16.63973,107.30716,hue
+1571661,Sông Ô Hô,Song O Ho,"Khe Ho,Khe O Ho,Song O Ho,Sông Ô Hô",H,STM,16.51667,107.43333,hue
+1571662,Sông Ô Giang,Song O Giang,"O Giang,Or Giang,Song O Giang,Sông Ô Giang",H,STM,16.65,107.31667,hue
+1571708,Ga Nước Ngọt,Ga Nuoc Ngot,"Ga Nuoc Ngot,Ga Nước Ngọt,Station de Nuoc Ngoi,Station de Nuoc Ngot",S,RSTN,16.28333,107.93333,hue
+1571801,Nông Trường Tà Rầu,Nong Truong Ta Rau,"Nong Truong Ta Rau,Nông Trường Tà Rầu,Ta Rau",P,PPL,16.15,107.7,hue
+1571802,Nông Trường Quả Hợp,Nong Truong Qua Hop,,P,PPL,16.15,107.71667,hue
+1571803,Nông Trường Ngã Hai,Nong Truong Nga Hai,,P,PPL,16.13333,107.7,hue
+1571804,Nông Trường Nam Đồng,Nong Truong Nam GJong,"Dinh Dien Nam Dong,Nam Dong,Nong Truong Nam Dong,Nông Trường Nam Đồng",P,PPL,16.11667,107.68333,hue
+1571805,Nông Trường Hai Đông,Nong Truong Hai GJong,,P,PPL,16.16667,107.73333,hue
+1571806,Nông Trường Hai Đông,Nong Truong Hai GJong,"Hai Dong,Nong Truong Hai Dong,Nông Trường Hai Đông,Rou Rouey",P,PPL,16.16667,107.71667,hue
+1571825,Đại Quang,GJai Quang,"Dai Phuoc An,Nong Lam,Nông Lâm",P,PPL,15.86667,108.05,da_nang_hoi_an
+1571842,Sông Nông,Song Nong,,H,STM,16.36667,107.76667,hue
+1571849,Sông Nam,Song Nam,"Song Nam,Song Nom,Sông Nam,Sông Nom",H,STM,16.12047,107.98363,da_nang_hoi_an
+1571853,Động Nôm,GJong Nom,,T,MT,16.18333,107.78333,hue
+1572002,Động Nhụt,GJong Nhut,,T,MT,16.3,107.93333,hue
+1572044,Sông Nhũng,Song Nhung,"Nhung Giang,Song Nhung,Sông Nhùng,Sông Nhũng",H,STM,16.76327,107.22574,hue
+1572053,Khe Nhui,Khe Nhui,"Khe Nhai,Khe Nhui",H,STM,16.26667,107.51667,hue
+1572112,Rào Nhỏ,Rao Nho,,H,STM,16.3,107.36667,hue
+1572125,Nhị Kinh,Nhi Kinh,,P,PPL,15.86667,108.21667,da_nang_hoi_an
+1572158,Nhà Thờ Trung Đôn,Nha Tho Trung GJon,"Nha Tho Trung Don,Nhà Thờ Trung Đôn,Trung Don",P,PPL,16.71667,107.3,hue
+1572228,Núi Nhà Muỗi,Nui Nha Muoi,"Nui Nha Muoi,Núi Nhà Muỗi",T,MT,15.75,108.2,da_nang_hoi_an
+1572296,Núi Ngu Binh,Nui Ngu Binh,"Mount Ngu Binh,Mount Ngự Bình,Nui Ngu Binh,Nui Ngu Binh),Núi Ngu Binh,Núi Ngự Bình)",T,HLL,16.43333,107.6,hue
+1572394,Ngọc Sơn,Ngoc Son,,P,PPL,15.76667,108.36667,da_nang_hoi_an
+1572448,Ngoc Kinh,Ngoc Kinh,"Ngoc Kinh,Ngoc Kinh Dong",P,PPL,15.85,107.98333,da_nang_hoi_an
+1572449,Ngọc Kinh,Ngoc Kinh,"Hoa Dau,Ngoc Kinh,Ngọc Kinh",P,PPL,15.83333,107.93333,da_nang_hoi_an
+1572454,Ngọc Kê Trai,Ngoc Ke Trai,,H,STM,16.43333,107.41667,hue
+1572610,Ngât Trên,Ngat Tren,,P,PPL,15.91667,107.8,da_nang_hoi_an
+1572613,Ngât Duôi,Ngat Duoi,,P,PPL,15.9,107.8,da_nang_hoi_an
+1572622,Ngân Trung,Ngan Trung,"Ngan Trung,Ngân Trung",P,PPL,15.94583,108.23917,da_nang_hoi_an
+1572656,Ngân Câu,Ngan Cau,,P,PPL,15.96667,108.25,da_nang_hoi_an
+1572657,Ngân Câu,Ngan Cau,"Ngan Cau,Ngân Câu",P,PPL,15.94694,108.25417,da_nang_hoi_an
+1572691,Ngải Lê,Ngai Le,,P,PPL,15.83333,108.38333,da_nang_hoi_an
+1572707,Động Ngai,GJong Ngai,"Dong Ngai,Dông Ngai,Động Ngai",T,MT,16.3611,107.22468,hue
+1572708,Động Ngãi,GJong Ngai,,T,HLL,16.41667,107.5,hue
+1573101,Nam Yên,Nam Yen,"Nam Yen,Nam Yên",P,PPL,16.13406,108.05029,da_nang_hoi_an
+1573298,Trạm Nam Ô,Tram Nam O,"Station de Nam O,Tram Nam O,Trạm Nam Ô",S,RSTN,16.11667,108.13333,da_nang_hoi_an
+1573299,Pointe de Nam Ô,Pointe de Nam O,"Pointe de Nam O,Pointe de Nam Ô",T,PT,16.11806,108.13417,da_nang_hoi_an
+1573457,Nam Hoa,Nam Hoa,,P,PPL,16.38333,107.58333,hue
+1573551,Vịnh Nam Chơn,Vinh Nam Chon,"Baie de Nam Chon,Vinh Nam Chon,Vung Nam Chon,Vịnh Nam Chơn,Vụng Nam Chon",H,BAY,16.15735,108.14177,da_nang_hoi_an
+1573596,Nam An,Nam An,,P,PPL,15.83333,108.03333,da_nang_hoi_an
+1573771,Rào Nái,Rao Nai,"Rao Nai,Rào Nái",H,STM,16.38258,107.3521,hue
+1574050,Mỹ Sơn,My Son,"My Son,Mỹ Sơn",P,PPL,15.8,108.11667,da_nang_hoi_an
+1574087,Mỹ Lộc,My Loc,"Gia Hoa,My Loc,Mỹ Lộc",P,PPL,15.81667,108.11667,da_nang_hoi_an
+1574127,Mỹ Hòa,My Hoa,,P,PPL,15.86667,108.06667,da_nang_hoi_an
+1574145,Mỹ Hiệp,My Hiep,,P,PPL,15.75,107.81667,da_nang_hoi_an
+1574147,Mỹ Hiệp,My Hiep,"Lam Vieng,My Hiep,Mỹ Hiệp",P,PPL,15.86667,108.08333,da_nang_hoi_an
+1574154,Mỹ Hạt,My Hat,,P,PPL,15.83333,108.28333,da_nang_hoi_an
+1574200,Rạch Mỹ Chanh,Rach My Chanh,"Rach My Chanh,Rao My Chanh,Riviere de Mu Chanh,Riviere de My Chanh,Rivière de Mu Chanh,Rivière de My Chanh,Rào Mỹ Chanh,Rạch Mỹ Chanh,Song My Chanh",H,STMX,16.6,107.25,hue
+1574201,Ga Mỹ Chánh,Ga My Chanh,"Ga My Chanh,Ga Mỹ Chánh,Station de My Chanh",S,RSTN,16.61667,107.31667,hue
+1574349,Đèo Mũi Trâu,GJeo Mui Trau,"Col de Mui Trau,Deo Mui Trau,Đèo Mũi Trâu",T,PASS,16.11667,107.96667,da_nang_hoi_an
+1574434,Núi Mỏ Tàu,Nui Mo Tau,,T,HLL,16.3,107.66667,hue
+1574491,Mông Nghê,Mong Nghe,,P,PPL,15.8,108.31667,da_nang_hoi_an
+1574496,Mông Lãnh,Mong Lanh,,P,PPL,15.81667,108.31667,da_nang_hoi_an
+1574523,Khe Môn,Khe Mon,"Khe Mon,Khe Môn,Khe Nom",H,STM,16.15,107.73333,hue
+1574586,Hòn Mô,Hon Mo,"Hon Mo,Hòn Mô",T,ISL,15.93228,108.47394,da_nang_hoi_an
+1574609,Tam Mit,Tam Mit,,H,STM,15.9,107.88333,da_nang_hoi_an
+1574618,Minh Tân,Minh Tan,,P,PPL,15.85,108.03333,da_nang_hoi_an
+1574669,Miễu Bông,Mieu Bong,"Mieu Bong,Mieu Dong,Miếu Đông,Miễu Bông",P,PPL,15.96667,108.2,da_nang_hoi_an
+1574762,Núi Mày Nhà,Nui May Nha,,T,HLL,16.35,107.43333,hue
+1574769,Ma Xoa,Ma Xoa,,T,MT,16.18333,107.66667,hue
+1574784,Mâu Hòa,Mau Hoa,"Dong Phuc,Mau Hoa,Mâu Hòa",P,PPL,15.78333,108.26667,da_nang_hoi_an
+1574790,Mậu Chánh,Mau Chanh,,P,PPL,15.78333,108.08333,da_nang_hoi_an
+1574801,Núi Măt Răng,Nui Mat Rang,"Nui Mat Rang,Núi Măt Răng",T,MT,15.75,108.18333,da_nang_hoi_an
+1574838,Montagnes de Marbre,Montagnes de Marbre,,T,HLLS,16.0,108.26667,da_nang_hoi_an
+1574899,Mân Quan,Man Quan,"Man Quan,Mân Quan",P,PPL,15.98326,108.22574,da_nang_hoi_an
+1574920,Mang Son,Mang Son,,P,PPL,15.95,108.06667,da_nang_hoi_an
+1574930,Mang May,Mang May,,P,PPL,15.96667,107.93333,da_nang_hoi_an
+1574931,Mang May,Mang May,"Mang May,Mong May",P,PPL,15.95,107.91667,da_nang_hoi_an
+1574942,Mang Cuei,Mang Cuei,,P,PPL,15.95,107.98333,da_nang_hoi_an
+1574944,Động Mang Chang,GJong Mang Chang,"Dong Mang Chang,Dong Mang Chau,Động Mang Chang",T,MT,16.23333,107.58333,hue
+1574946,Mang Cà,Mang Ca,,P,PPL,16.23333,107.53333,hue
+1574956,Núi Mang,Nui Mang,"Nui Mang,Núi Mang",T,MT,16.05458,107.82332,da_nang_hoi_an
+1575022,Maï Quy,Mai Quy,,T,MT,15.8,107.86667,da_nang_hoi_an
+1575140,Sông Lý Lý,Song Ly Ly,"Song Ly,Song Ly Ly,Sông Lý Lý",H,STM,15.81667,108.31667,da_nang_hoi_an
+1575253,Lươi Cái,Luoi Cai,,T,MT,16.25,107.85,da_nang_hoi_an
+1575393,Lung Gieu,Lung Gieu,,T,MT,16.01667,107.93333,da_nang_hoi_an
+1575769,Long Châu,Long Chau,"Hoa Quan Chau,Long Chau,Long Châu",P,PPL,15.85,108.28333,da_nang_hoi_an
+1575806,Khe Lô Môi,Khe Lo Moi,"Khe La Moi,Khe Le Mai,Khe Le Moi,Khe Lo Moi,Khe Lô Môi,Khê Lâ Môi",H,STM,16.21667,107.66667,hue
+1575817,Sông Lơi Nong,Song Loi Nong,"Canal de Phu Cam,Kinh Phu Cam,Song Loi Nong,Sông Lơi Nong",H,CNL,16.45,107.66667,hue
+1575834,Lô Giang,Lo Giang,"Lo Gian,Lo Giang,Lô Giang",P,PPL,15.98333,108.21667,da_nang_hoi_an
+1575837,Sông Lỗ Đông,Song Lo GJong,"Song Lo Dong,Sông Lỗ Đông",H,STM,15.98287,108.07658,da_nang_hoi_an
+1575862,Lộc Phước,Loc Phuoc,,P,PPL,15.86667,108.01667,da_nang_hoi_an
+1575932,Núi Linh Thái,Nui Linh Thai,"Linh Thai Son,Nui Linh Thai,Núi Linh Thái",T,HLL,16.36667,107.91667,hue
+1575940,Linh Hiệp,Linh Hiep,"Hoi Khach,Hoi Khat,Linh Hiep,Linh Hiệp",P,PPL,15.81667,107.9,da_nang_hoi_an
+1575955,Động Li Hi,GJong Li Hi,,T,HLL,16.25,107.7,hue
+1575958,Liêu Trì,Lieu Tri,,P,PPL,15.76667,108.35,da_nang_hoi_an
+1575978,Ga Liên Trì,Ga Lien Tri,"Ga Lien Tri,Ga Liên Trì,Gare de Lien Tri,Station de Lien Tri",S,RSTN,16.05,108.2,da_nang_hoi_an
+1576014,Ga Liên Chiểu,Ga Lien Chieu,,S,RSTN,16.13333,108.11667,da_nang_hoi_an
+1576078,Lê Sơn,Le Son,,P,PPL,15.95,108.15,da_nang_hoi_an
+1576079,Lê Sơn,Le Son,"Le Son,Lê Sơn,Xuan Son",P,PPL,15.94984,108.16765,da_nang_hoi_an
+1576094,Khê Le No,Khe Le No,,H,STM,16.16667,107.71667,hue
+1576180,Khé La Vòng,Khe La Vong,,T,MT,16.16667,107.95,da_nang_hoi_an
+1576185,Khê La Vân,Khe La Van,,H,STM,16.11667,107.7,hue
+1576198,Khê Lâu,Khe Lau,,H,STM,16.35,107.61667,hue
+1576210,La Thọ Nam,La Tho Nam,"La Tho,La Tho Nam,La Thọ Nam",P,PPL,15.9,108.2,da_nang_hoi_an
+1576236,Lập Thuận,Lap Thuan,,P,PPL,15.85,107.96667,da_nang_hoi_an
+1576253,Đầm Lập An,GJam Lap An,"Dam An Cu,Dam Lap An,Fu Ya Lagoon,Lagune de Phu Gia,Vung An Cu,Vụng An Cư,Đầm An Cu,Đầm Lập An",H,LGN,16.2381,108.05707,da_nang_hoi_an
+1576305,Khe Laoai,Khe Laoai,"Khe Laoai,Lavai",H,STM,16.15,107.7,hue
+1576347,Lãnh Đông,Lanh GJong,,P,PPL,15.83333,108.21667,da_nang_hoi_an
+1577111,Làng La Vang Tả,Lang La Vang Ta,,P,PPL,16.71667,107.2,hue
+1577430,Làng Đông,Lang GJong,,P,PPL,15.85,108.35,da_nang_hoi_an
+1577567,Ga Lăng Cô,Ga Lang Co,"Ga Lang Co,Ga Lăng Cô,Station Lang Co",S,RSTN,16.21667,108.08333,da_nang_hoi_an
+1577940,Lai Nghê,Lai Nghe,,P,PPL,15.91667,108.28333,da_nang_hoi_an
+1577960,Lại Ân,Lai An,,P,PPL,16.51667,107.58333,hue
+1577968,La Huân,La Huan,,P,PPL,15.91667,108.18333,da_nang_hoi_an
+1577972,La Hòa,La Hoa,,P,PPL,15.9,108.2,da_nang_hoi_an
+1578016,Lạc Thành Tây,Lac Thanh Tay,"Lac Thanh,Lac Thanh Tay,Lar Thanh,Lạc Thành Tây",P,PPL,15.9,108.13333,da_nang_hoi_an
+1578055,La Châu,La Chau,"La Chau,La Châu",P,PPL,15.96878,108.13933,da_nang_hoi_an
+1578076,Lạc Câu,Lac Cau,,P,PPL,15.81667,108.36667,da_nang_hoi_an
+1578091,Rao La,Rao La,,H,STM,16.38333,107.36667,hue
+1578105,Hòn La,Hon La,"Hon La,Hon Lao,Hòn La,Hòn Lá,Ile Nord,Île Nord",T,ISL,15.97338,108.44793,da_nang_hoi_an
+1578149,Kỳ Lam Tây,Ky Lam Tay,"Ky Lam,Ky Lam Tay,Ky Lom,Kỳ Lam Tây",P,PPL,15.86667,108.2,da_nang_hoi_an
+1578242,Đá Krenh,GJa Krenh,,T,MT,15.93333,107.88333,da_nang_hoi_an
+1578511,Kon Tom,Kon Tom,,P,PPL,16.2,107.3,hue
+1578901,Vũng Kim Liên,Vung Kim Lien,"Baie de Lien Chieu,Baie de Lieu Cheou,Vung Kim Lien,Vũng Kim Liên",H,BAY,16.13133,108.12877,da_nang_hoi_an
+1578965,Kiều Thượng,Kieu Thuong,,P,PPL,15.8,108.23333,da_nang_hoi_an
+1579045,Khu Triệu Bình,Khu Trieu Binh,,P,PPL,16.08333,108.23333,da_nang_hoi_an
+1579048,Khu Phố Tân Thái,Khu Pho Tan Thai,"Khu Pho Tan Thai,Khu Phố Tân Thái,Phong Tan Thai,Phong Tân Thái",P,PPL,16.08694,108.24944,da_nang_hoi_an
+1579049,Khu Phố Nam Thọ,Khu Pho Nam Tho,"Khu Pho Nam Tho,Khu Phố Nam Thọ,Nam Tho,Phong Nam Tho,Phong Nam Thọ",P,PPL,16.1054,108.2593,da_nang_hoi_an
+1579057,Khương Mỹ,Khuong My,"Khuong My,Khương Mỹ",P,PPL,15.98458,108.10897,da_nang_hoi_an
+1579159,Khúc Lý,Khuc Ly,,P,PPL,15.86667,108.25,da_nang_hoi_an
+1579356,Khé Tac,Khe Tac,"Khe Tac,Khe Tao,Khé Tac",P,PPL,16.13333,107.95,da_nang_hoi_an
+1579407,Động Khê Mễ,GJong Khe Me,,T,MT,16.48333,107.28333,hue
+1579516,Núi Khé Ba,Nui Khe Ba,,T,MT,15.85,107.88333,da_nang_hoi_an
+1579852,Kédê,Kede,,P,PPLQ,16.1,107.61667,hue
+1579989,Pointe Isabelle,Pointe Isabelle,Pointe Isabelle,T,PT,16.1625,108.15389,da_nang_hoi_an
+1580040,Hựu Trinh,Huu Trinh,"Huu Trinh,Hựu Trinh",T,PK,15.8,107.93333,da_nang_hoi_an
+1580041,Sông Hữu Trạch,Song Huu Trach,"Song Huu Trach,Sông Hữu Trạch",H,STM,16.38892,107.57533,hue
+1580082,Hương Xuân,Huong Xuan,"Huong Loc,Huong Xuan,Hương Xuân,Xuan An",P,PPL,15.78333,108.33333,da_nang_hoi_an
+1580092,Hương Trà,Huong Tra,"Huong Tra,Hương Trà",P,PPLA2,16.52539,107.4755,hue
+1580093,Hương Thủy,Huong Thuy,"Huong Thuy,Hương Thũy,Hương Thủy",P,PPL,16.42184,107.63999,hue
+1580102,Hương Quế,Huong Que,,P,PPL,15.78333,108.31667,da_nang_hoi_an
+1580130,Hướng Điền,Huong GJien,,P,PPL,16.65,107.46667,hue
+1580140,Sông Hương,Song Huong,"Dai Giang,Huong Giang,Parfuem-Fluss,Parfüm-Fluss,Perfume River,Rio Perfume,Riviere des Parfums,Rivière des Parfums,Río Perfume,Song Hue,Song Huong,Song Thuong thien,Sông Hương",H,STM,16.54674,107.6258,hue
+1580240,Huế,Hue,"Choue,HUI,Hue,Huje,Hujė,Hué,Huế,Khjue,Khjueh,Khue,Sun-fa-su,Sun-fa-sṳ,Thanh pho Hue,Thành phố Huế,fue,hi'u,hue,hwyh,hyu,hyw,shun hua,shun hua shi,we,Χουέ,Хуе,Хюе,Хюэ,הואה,هوئه,هيو,ہوائے,ह्यू,হিউ,ਹਿਊ,เว้,ჰუე,ሁwe,ሁዌ,フエ,順化,順化市,顺化市,후에",P,PPLA,16.4619,107.59546,hue
+1580308,Khê Houa,Khe Houa,,H,STM,15.8,107.9,da_nang_hoi_an
+1580372,Núi Hòn Ngang,Nui Hon Ngang,,T,HLL,15.76667,108.13333,da_nang_hoi_an
+1580487,Hối Vúc,Hoi Vuc,"Hoi Vuc,Hối Vúc,Hội Vực",P,PPL,15.99626,108.06303,da_nang_hoi_an
+1580521,Hội Khách,Hoi Khach,"Hoi Khach,Hoi Khack,Hội Khách",P,PPL,15.81667,107.91667,da_nang_hoi_an
+1580538,Hội An Thượng,Hoi An Thuong,"Hoi An Thuong,Hội An Thượng",P,PPL,16.13849,108.058,da_nang_hoi_an
+1580540,Sông Hội An,Song Hoi An,"Song Fai Fo,Song Hoi An,Sông Hội An",H,STM,15.86139,108.35861,da_nang_hoi_an
+1580541,Hoi An,Hoi An,"Cidade Antiga de Hoi An,Faifo,Faifoh,Faifoo,Feifu,Hoi An,Hojanas,Hôi An,Hội An,Khoj An,Khoj An',Khojan,ho'i ena pracina sahara,hoi-ani,hoian,hui an,hui an shi,hwy an,hx yxan,Хой Ань,Хойан,Хоян,Хој Ан,הוי אן,هوي أن,ہؤئی آن,होइ एन प्राचीन सहर,ฮอยอัน,ჰოი-ანი,ホイアン,會安,會安市,호이안",P,PPL,15.87944,108.335,da_nang_hoi_an
+1580543,Núi Hoi,Nui Hoi,,T,MT,16.18333,108.1,da_nang_hoi_an
+1580593,Hòa Vang,Hoa Vang,"Hoa Vang,Hòa Vang",P,PPLA2,15.98764,108.13893,da_nang_hoi_an
+1580633,Hòa Phú,Hoa Phu,,P,PPL,15.86667,108.11667,da_nang_hoi_an
+1580680,Hoáng Phước Bắc,Hoang Phuoc Bac,"Hoang Phuoc,Hoang Phuoc Bac,Hoáng Phước Bắc,Mau Lam,Truc Ha",P,PPL,15.86667,107.9,da_nang_hoi_an
+1580736,Núi Hoàn Gây,Nui Hoan Gay,"Nui Hoan Gay,Núi Hoàn Gây,On Gai",T,MT,16.35,107.58333,hue
+1580737,Hoa Ngan,Hoa Ngan,Hoa Ngan,T,MT,15.75,108.03333,da_nang_hoi_an
+1580743,Hòa Mỹ,Hoa My,,P,PPL,15.78333,108.26667,da_nang_hoi_an
+1580747,Ga Hoa My,Ga Hoa My,"Ga Hoa My,Station de Hoa My",S,RSTN,16.06667,108.16667,da_nang_hoi_an
+1580762,Hòa Lơi,Hoa Loi,,L,LCTY,15.93333,108.16667,da_nang_hoi_an
+1580784,Hòa Khuê Đông,Hoa Khue GJong,"Hoa Khue,Hoa Khue Dong,Hòa Khuê,Hòa Khuê Đông",P,PPL,16.0393,108.24005,da_nang_hoi_an
+1580803,Hòa Hiệp,Hoa Hiep,,P,PPL,15.78333,107.83333,da_nang_hoi_an
+1580813,Hòa Duân,Hoa Duan,,P,PPL,15.9,108.11667,da_nang_hoi_an
+1580883,Hiếu Nhơn,Hieu Nhon,"Hieu Nhon,Hiếu Nhơn,Thanh Taxy,Thanh Tâxy",P,PPL,15.88333,108.36667,da_nang_hoi_an
+1580888,Hiếu Đức,Hieu GJuc,,P,PPL,16.0,108.08333,da_nang_hoi_an
+1580917,Hiên Wơ,Hien Wo,"Hien No,Hien Wo,Hiên Nô,Hiên Wơ",P,PPL,15.88333,107.83333,da_nang_hoi_an
+1580923,Ga Hiền Sĩ,Ga Hien Si,,S,RSTN,16.53333,107.45,hue
+1580926,Hiên Nhiêu,Hien Nhieu,,P,PPL,15.88333,107.86667,da_nang_hoi_an
+1580932,Hiền Lương,Hien Luong,,P,PPL,15.81667,108.35,da_nang_hoi_an
+1580939,Hiên Bồn,Hien Bon,,P,PPL,15.86667,107.81667,da_nang_hoi_an
+1581032,Đầm Hà Trung,GJam Ha Trung,"Dam Ha Trung,Đầm Hà Trung",H,LGN,16.44885,107.75936,hue
+1581053,Ha Tia,Ha Tia,,P,PPL,16.3,107.21667,hue
+1581079,Hà Tây,Ha Tay,"Ha Tay,Ha Thanh,Hà Tây",P,PPL,15.95,108.2,da_nang_hoi_an
+1581080,Hà Tây,Ha Tay,,P,PPL,15.8,108.41667,da_nang_hoi_an
+1581091,Ha Ra,Ha Ra,,H,STM,15.75,107.83333,da_nang_hoi_an
+1581092,Hà Quảng,Ha Quang,"Ha Quang,Hà Quảng",P,PPL,15.94639,108.29222,da_nang_hoi_an
+1581097,Hạ Phường,Ha Phuong,,P,PPL,16.43333,107.76667,hue
+1581127,Hà Nông Trung,Ha Nong Trung,,P,PPL,15.88333,108.2,da_nang_hoi_an
+1581146,Hà Nhà,Ha Nha,,P,PPL,15.85,108.0,da_nang_hoi_an
+1581185,Hà Nà,Ha Na,"Ha Na,Hà Nà,Vinh Phuoc",P,PPL,15.85,107.98333,da_nang_hoi_an
+1581196,Sông Hàn,Song Han,"Han River,Han giang,Hàn River,Hàn giang,Riviere de Tourane,Rivière de Tourane,Song Da Nang,Song Han,Song Nang,Sông Hàn",H,STM,16.09693,108.22014,da_nang_hoi_an
+1581207,Hà My Tây,Ha My Tay,,P,PPL,15.91667,108.31667,da_nang_hoi_an
+1581286,Đèo Hải Vân,GJeo Hai Van,"Col des Nuages,Deo Hai Van,Đèo Hải Vân",T,PASS,16.19275,108.13091,da_nang_hoi_an
+1581302,Khe Hai Nhứt,Khe Hai Nhut,"Khe Ha Nhut,Khe Hai Nhut,Khe Hai Nhứt",H,STM,16.11667,107.7,hue
+1581317,Hải Lăng,Hai Lang,"Hai Lang,Hải Lăng,Thon Dien Sanh,Thôn Diên Sanh",P,PPLA2,16.69347,107.25124,hue
+1581331,Hải Châu,Hai Chau,"Khai Chau,Хаи Чау",P,PPL,15.91667,108.13333,da_nang_hoi_an
+1581362,Rào Hà Đông,Rao Ha Dong,"Rao Ha Dong,Rao He Dong,Rào Hà Đông",H,STM,16.48333,107.33333,hue
+1581397,Hà Bình,Ha Binh,"Ha Binh,Hà Bình",P,PPL,15.77379,108.42815,da_nang_hoi_an
+1581403,Hà Bàng,Ha Bang,"Ha Ba,Ha Bang,Hà Bàng",P,PPL,15.93333,108.3,da_nang_hoi_an
+1581451,Grand Sommet,Grand Sommet,Grand Sommet,T,PK,16.2,107.95,da_nang_hoi_an
+1581590,Khê Giờ,Khe Gio,,H,STM,15.78333,108.01667,da_nang_hoi_an
+1581695,Núi Gio,Nui Gio,,T,HLL,16.43333,107.45,hue
+1581729,Cồn Giả Viên,Con Gia Vien,"Con Gia Vien,Cồn Giả Viên,Ile du Roi,Île du Roi",T,ISL,16.45,107.58333,hue
+1581809,Giáo Đông,Giao GJong,"Giao Ai Dong,Giao Dong,Giáo Đông",P,PPL,15.88333,108.11667,da_nang_hoi_an
+1581833,Giảng Hòa,Giang Hoa,,P,PPL,15.83333,108.1,da_nang_hoi_an
+1581836,Giang Đông,Giang GJong,,P,PPL,15.96667,108.2,da_nang_hoi_an
+1581904,Hòn Giai,Hon Giai,"Hon Dai,Hon Giai,Hòn Dài,Hòn Giai,Ile du Miheu,Île du Miheu",T,ISL,15.94371,108.48085,da_nang_hoi_an
+1582036,Eo Som,Eo Som,,T,HLL,15.78333,107.86667,da_nang_hoi_an
+1582062,Duy Xuyên,Duy Xuyen,"Duy Xuyen,Duy Xuyên,Nam Phuoc,Nam Phước",P,PPLA2,15.82898,108.25956,da_nang_hoi_an
+1582073,Duyên Sơn,Duyen Son,"Duyen Son,Duyên Sơn",P,PPL,15.96036,108.13926,da_nang_hoi_an
+1582082,Duy Đông,Duy GJong,,P,PPL,15.85,108.25,da_nang_hoi_an
+1582110,Ga Dương Sơn,Ga Duong Son,"Ga Duong Son,Ga Dương Sơn,Gare de Duong Son,Station de Duong Son",S,RSTN,15.96667,108.18333,da_nang_hoi_an
+1582131,Đường Lâm,GJuong Lam,"Duong Lam,Duong Son,Dương Lâm,Đường Lâm",P,PPL,15.99039,108.1413,da_nang_hoi_an
+1582178,Đức Tây,GJuc Tay,,P,PPL,15.85,107.95,da_nang_hoi_an
+1582206,Đức Ký,GJuc Ky,,P,PPL,15.91667,108.18333,da_nang_hoi_an
+1582216,Đức Dục,GJuc Duc,"An Hoa,An Hòa,Duc Duc,Đức Dục",P,PPL,15.76667,108.05,da_nang_hoi_an
+1582255,Hòn Dun,Hon Dun,,T,MT,16.2,108.05,da_nang_hoi_an
+1582388,Đồn Ồ Ồ,GJon O O,,P,PPL,16.5,107.36667,hue
+1582528,Đông Tiên,GJong Tien,,P,PPL,15.91667,108.21667,da_nang_hoi_an
+1582557,Đông Thôi,GJong Thoi,"Dong Ap,Dong Thoi,Đông Thôi",P,PPL,15.93333,108.28333,da_nang_hoi_an
+1582572,Đông Thanh,GJong Thanh,"Dong Giap,Dong Thanh,Đông Thanh",P,PPL,15.85,108.35,da_nang_hoi_an
+1582576,Động Tham,GJong Tham,,P,PPL,16.13333,107.96667,da_nang_hoi_an
+1582610,Đông Sơn,GJong Son,"Dong Son,Đông Sơn",P,PPL,15.83278,108.40698,da_nang_hoi_an
+1582659,Đông Phú,GJong Phu,,P,PPL,15.93333,108.15,da_nang_hoi_an
+1582677,Đông Phái,GJong Phai,,P,PPL,16.6,107.55,hue
+1582709,Đông Nghê,GJong Nghe,"Dong Nghe,Đông Nghê",P,PPL,15.95328,108.08611,da_nang_hoi_an
+1582767,Đông Lũy Tây,GJong Luy Tay,"Dong Luy Tay,Hal Luy,Uat Luy,Đông Lũy Tây",P,PPL,15.89417,108.25056,da_nang_hoi_an
+1582785,Dông Lộc,Dong Loc,"Dong Loc,Dong Loe,Dông Lộc",P,PPL,16.48333,107.7,hue
+1582800,Đông Liên,GJong Lien,,P,PPL,15.9,108.21667,da_nang_hoi_an
+1582820,Núi Dông Lâm,Nui Dong Lam,"Nui Dong Lam,Nui Dong Lani,Núi Dông Lâm",T,MT,15.9,108.03333,da_nang_hoi_an
+1582821,Núi Động Lâm,Nui GJong Lam,,T,HLL,16.55,107.36667,hue
+1582986,Đồng Đen,GJong GJen,,T,MT,16.1,108.05,da_nang_hoi_an
+1583045,Đông Cham,GJong Cham,,P,PPL,15.88333,107.85,da_nang_hoi_an
+1583156,Đồn Bãi Cả,GJon Bai Ca,"Bai Ca,Don Bai Ca,Đồn Bãi Cả",P,PPL,16.21667,108.11667,da_nang_hoi_an
+1583180,Doi Son,Doi Son,"Dai Son,Doi Son,Tai Son,Đài Son",P,PPL,15.86667,107.93333,da_nang_hoi_an
+1583193,Núi Đồi Đất,Nui GJoi GJat,,T,MT,15.91667,107.93333,da_nang_hoi_an
+1583257,Sông Dò,Song Do,,H,CRKT,15.88333,108.36667,da_nang_hoi_an
+1583258,Núi Đỗ,Nui GJo,,T,HLL,15.78333,108.16667,da_nang_hoi_an
+1583264,Động Do,GJong Do,"Dong Do,Động Do",T,MT,16.16667,107.58333,hue
+1583267,Động Đlip,GJong GJlip,,T,MT,16.16667,107.83333,da_nang_hoi_an
+1583341,Đình Liên Chiểu,GJinh Lien Chieu,"Dinh Lien Chieu,Lien Chieu,Lieu Cheou,Đình Liên Chiểu",P,PPL,16.15,108.11667,da_nang_hoi_an
+1583369,Hòa Mỹ,Hoa My,"Dinh Dien Hoa My,Dinh Điền Hòa Mỹ,Hoa My,Hòa Mỹ",P,PPL,16.51557,107.3004,hue
+1583459,Diẻn Pha Phương,Dien Pha Phuong,,P,PPL,16.36667,107.56667,hue
+1583478,Điện Bàn,GJien Ban,"Dien Ban,Kwang Nam,Quang Nam,Vinh Dien,Vĩnh Điện,Zien Ban,Điện Bàn,Зиен Бан",P,PPLA2,15.88853,108.25447,da_nang_hoi_an
+1583534,Sông Để Võng,Song GJe Vong,,H,CRKT,15.89528,108.36222,da_nang_hoi_an
+1583565,Đèo Sơn Na,GJeo Son Na,"Deo Son Na,Đèo Sơn Na",T,MT,16.31667,107.48333,hue
+1583668,Đèo Đê Bay,GJeo GJe Bay,"Col Debay,Deo De Bay,Deo Debay,Deo Khiem Quang,Đèo Debay,Đèo Đê Bay",T,PASS,16.1382,107.86334,da_nang_hoi_an
+1583685,Khê Đây,Khe Day,"Khe Dai,Khe Day,Khê Đây",H,STM,16.36667,107.56667,hue
+1583724,Dạt Tâm,Dat Tam,,P,PPL,15.76667,107.81667,da_nang_hoi_an
+1583988,Vịnh Đà Nẵng,Vinh GJa Nang,"Baie de Tourane,Vinh Da Nang,Vung Da Nang,Vũng Đà Nẵng,Vịnh Đà Nẵng",H,BAY,16.13109,108.17705,da_nang_hoi_an
+1583989,Mũi Đà Nẵng,Mui GJa Nang,"Cap Tourane,Cape Turan,Mui Da Nang,Mui Dat Da Nang,Mũi Đà Nẵng,Tien Sha",T,CAPE,16.11963,108.33713,da_nang_hoi_an
+1583992,Da Nang,Da Nang,"DAD,Da Nang,Danan,Danang,GJa Nang,Thanh Thai Phien,Thành Thái Phien,Tourane,Turan,da nam,da nanga,da naniግ,da nanj,danan,danang,xian gang,Đà Nẵng,Да Нанг,Данан,Дананг,Дананґ,دا نانج,دانانگ,ڈa nang,ڈا نانگ,दा नांग,দা নাং,ਦਾ ਨਾਂਗ,ዳ ናንግ,ダナン,岘港,峴港,다낭",P,PPLA,16.06778,108.22083,da_nang_hoi_an
+1583995,Núi Đá Nai,Nui GJa Nai,,T,HLL,16.35,107.68333,hue
+1584271,Dai Son,Dai Son,,P,PPL,15.75,107.83333,da_nang_hoi_an
+1584274,Đại Phước,GJai Phuoc,,P,PPL,15.85,108.1,da_nang_hoi_an
+1584301,Đại Lộc,GJai Loc,"Ai Nghia,Dai Loc,Ái Nghĩa,Đại Lộc",P,PPLA2,15.88214,108.12092,da_nang_hoi_an
+1584311,Đại Khương,GJai Khuong,,P,PPL,15.8,108.03333,da_nang_hoi_an
+1584326,Đại Hiệp,GJai Hiep,,P,PPL,15.81667,107.95,da_nang_hoi_an
+1584335,Sông Đại Giang,Song Dai Giang,"Dai Guaig,Song Dai Giang,Sông Đại Giang",H,STM,16.36667,107.78333,hue
+1584388,Đại An,GJai An,,P,PPL,15.91667,108.1,da_nang_hoi_an
+1584389,Đai An,GJai An,,P,PPL,15.85,107.95,da_nang_hoi_an
+1584483,Núi Đá Bạc,Nui GJa Bac,,T,HLL,16.58333,107.28333,hue
+1584536,Sông Cựu Hà,Song Cuu Ha,"Clu Ha,Song Cau,Song Cau Ha,Song Cuu Ha,Sông Cựu Hà",H,STM,16.7,107.36667,hue
+1584585,Cư Chinh,Cu Chinh,"Cu Chanh,Cu Chinh,Cư Chinh",P,PPL,16.41667,107.56667,hue
+1584604,Cửa Đại,Cua GJai,"Cua Dai,Cửa Đại,Faifo,Song Cila Dai,Song Cua Dai,Sông Cửa Đai",H,STMM,15.872,108.39332,da_nang_hoi_an
+1584605,Pointe de Cửa Đai,Pointe de Cua GJai,"Pointe de Cua Dai,Pointe de Cửa Đai",T,PT,15.88583,108.3875,da_nang_hoi_an
+1584621,Động Củng Cáp,GJong Cung Cap,,T,HLL,16.45,107.33333,hue
+1584629,Khê Cù Mông,Khe Cu Mong,,H,STM,16.31667,107.51667,hue
+1584630,Động Cù Mông,GJong Cu Mong,,T,MT,16.26667,107.41667,hue
+1584653,Sông Cu Đê,Song Cu GJe,"Song Ca De,Song Cu De,Sông Ca Đê,Sông Cu Đê",H,STM,16.12323,108.12547,da_nang_hoi_an
+1584666,Cú Ban,Cu Ban,,P,PPL,15.83333,108.15,da_nang_hoi_an
+1584671,Hòn Cụ,Hon Cu,"Hon Cu,Hòn Cụ",T,ISL,15.97306,108.4175,da_nang_hoi_an
+1584732,Động Cô Tiên,GJong Co Tien,,T,MT,16.38333,107.25,hue
+1584798,Con Tom,Con Tom,"Con Tom,Kon Tom",P,PPL,16.23243,107.2687,hue
+1584928,Sông Côn,Song Con,,H,STM,15.85,107.95,da_nang_hoi_an
+1584943,Cô Mân,Co Man,,P,PPL,16.08333,108.23333,da_nang_hoi_an
+1584944,Cổ Mân,Co Man,,P,PPL,15.98333,108.21667,da_nang_hoi_an
+1584948,Cổ Lưu,Co Luu,,P,PPL,15.9,108.26667,da_nang_hoi_an
+1585161,Hòn Cô,Hon Co,"Hon Co,Hon Kho,Hòn Cô,Hòn Khô",T,ISL,15.97327,108.42229,da_nang_hoi_an
+1585199,Động Chuoi,GJong Chuoi,,T,MT,16.5,107.23333,hue
+1585244,Động Chuc Mao,GJong Chuc Mao,,T,MT,16.28333,107.48333,hue
+1585291,Cho Rong,Cho Rong,,P,PPLQ,15.98333,107.81667,da_nang_hoi_an
+1585318,Mũi Chơn Mây Tây,Mui Chon May Tay,"Cap Chon May Ouest,Chumai West Cape,Mui Chan May Tay,Mui Chon May,Mui Chon May Tay,Mũi Chơn Mây Tây",T,PT,16.35,107.95,hue
+1585319,Vũng Chơn Mây,Vung Chon May,"Baie de Tuamoi,Tua Moi Bay,Vung Chon May,Vũng Chơn Mây",H,BAY,16.33333,108.0,hue
+1585321,Khê Chơn,Khe Chon,,H,STM,16.35,107.63333,hue
+1585386,Karum Chomon,Karum Chomon,,H,STM,16.13333,107.76667,hue
+1585548,Ga Chiêm Sơn,Ga Chiem Son,"Ga Chiem Son,Ga Chiêm Sơn,Gare de Chiem Son",S,RSTN,15.81667,108.21667,da_nang_hoi_an
+1585557,Động Chi Chi,GJong Chi Chi,"Dong Chi Chi,Dong Chi Chu,Động Chi Chi",T,MT,16.33333,107.31667,hue
+1585600,Hòn Cháy,Hon Chay,"Hon Chay,Hòn Cháy",T,MT,16.2,108.01667,da_nang_hoi_an
+1585627,Châu Sơn,Chau Son,"Chau Son,Chu Buoi,Châu Sơn",P,PPL,15.91667,108.15,da_nang_hoi_an
+1585630,Châu Sơn,Chau Son,,P,PPL,15.85,107.93333,da_nang_hoi_an
+1585638,Châu Phong,Chau Phong,,P,PPL,15.81667,108.15,da_nang_hoi_an
+1585728,Chánh Son,Chanh Son,,P,PPL,15.86667,107.91667,da_nang_hoi_an
+1585772,Sông Cha Nay,Song Cha Nay,"Song Cha Nay,Sông Cha Nay",H,STM,16.15936,107.9215,da_nang_hoi_an
+1585797,Cù Lao Chàm,Cu Lao Cham,"Cu Lao Cham,Cù Lao Chàm,Kulao Cham",T,ISL,15.95562,108.51574,da_nang_hoi_an
+1585839,Động Cha Bôn,GJong Cha Bon,,T,MT,16.2,107.45,hue
+1585860,Cao Sung,Cao Sung,"Cao Sung,Cay Sung,Cây Sung",P,PPL,15.98082,108.05907,da_nang_hoi_an
+1585954,Sông Câu Nhi,Song Cau Nhi,,H,STM,16.63333,107.33333,hue
+1585978,Câu Hà,Cau Ha,,P,PPL,15.96667,108.28333,da_nang_hoi_an
+1585979,Ga Cầu Hai,Ga Cau Hai,,S,RSTN,16.26667,107.9,hue
+1585980,Đầm Cầu Hai,GJam Cau Hai,"Dam Cau Hai,Kau Hai Lagoon,Lagune de Cau Hai,Truoi Lagoon,Đầm Cầu Hai",H,LGN,16.31828,107.86376,hue
+1585988,Sông Cầu Đỏ,Song Cau GJo,"Song Cam,Song Cam Le,Song Cau Do,Song Cua Do,Sông Cua Do,Sông Cầu Đỏ",H,STM,16.02824,108.23022,da_nang_hoi_an
+1586080,Động Cá Puy,GJong Ca Puy,,T,MT,16.41667,107.31667,hue
+1586094,Khê Câp,Khe Cap,,H,STM,16.28333,107.31667,hue
+1586190,Rào Cảo,Rao Cao,,H,STM,16.51667,107.31667,hue
+1586198,Roche Canton,Roche Canton,"Canton Rock,Roche Canton,Rocher Canton",T,RK,16.16083,108.24444,da_nang_hoi_an
+1586237,Núi Ca Nhong,Nui Ca Nhong,"Nui Ca Nhong,Núi Ca Nhong",T,RDGE,16.03333,107.91667,da_nang_hoi_an
+1586320,Câm Vân,Cam Van,,P,PPL,15.9,108.16667,da_nang_hoi_an
+1586345,Cẩm Sơn,Cam Son,,P,PPL,15.78333,108.25,da_nang_hoi_an
+1586368,Cẩm Nê,Cam Ne,"Cam Ne,Cẩm Nê",P,PPL,15.98237,108.16036,da_nang_hoi_an
+1586388,Cẩm Lâu Nam,Cam Lau Nam,"Cam Lau,Cam Lau Nam,Cẩm Lâu Nam",P,PPL,15.85,108.23333,da_nang_hoi_an
+1586448,Cẫm-An,Cam-An,,L,LCTY,15.9,108.35,da_nang_hoi_an
+1586491,Núi Cai Tong,Nui Cai Tong,"Nui Cai Tong,Núi Cai Tong",T,PK,16.21667,107.98333,da_nang_hoi_an
+1586540,Núi Cai Muong,Nui Cai Muong,,T,HLL,16.56667,107.25,hue
+1586625,Sông Cái,Song Cai,"Song Cai,Sông Cái",H,STM,15.81672,107.84956,da_nang_hoi_an
+1587225,Sông Bu Lu,Song Bu Lu,,H,STM,16.31667,107.98333,hue
+1587388,Song Boung,Song Boung,,H,STM,15.81667,107.85,da_nang_hoi_an
+1587389,Sông Boung,Song Boung,"Song Boung,Song Bung,Sông Boung",H,STM,15.81667,107.85,da_nang_hoi_an
+1587400,Bou Aie Tuong,Bou Aie Tuong,,P,PPL,16.21667,107.21667,hue
+1587401,Bou Aie Piaum,Bou Aie Piaum,,P,PPL,16.21667,107.21667,hue
+1587402,Bou Aie Ha,Bou Aie Ha,"Bau Ale Ha,Bou Aie Ha",P,PPL,16.2,107.2,hue
+1587511,Bôn Duối,Bon Duoi,,P,PPL,15.88333,107.8,da_nang_hoi_an
+1587568,Bôlô Sơn,Bolo Son,,P,PPL,15.96667,107.8,da_nang_hoi_an
+1587570,Bôlô Hiên,Bolo Hien,,P,PPLQ,15.96667,107.8,da_nang_hoi_an
+1587661,Sông Bồ,Song Bo,"Bo Giang,Song Bo,Sông Bồ",H,STM,16.52799,107.57327,hue
+1587730,Bình Yên,Binh Yen,"Binh Yen,Bình Yên,Lang Gi",P,PPL,15.8,108.41667,da_nang_hoi_an
+1587743,Bình Trung,Binh Trung,,P,PPL,15.78333,108.38333,da_nang_hoi_an
+1587778,Bình Thái,Binh Thai,,P,PPL,16.01667,108.06667,da_nang_hoi_an
+1587833,Bình Kỳ,Binh Ky,"Binh Ky,Bình Kỳ,Phi Binh",P,PPL,15.98333,108.25,da_nang_hoi_an
+1587873,Rào Bình Điên,Rao Binh Dien,,H,STM,16.36667,107.51667,hue
+1587941,Bích Nam,Bich Nam,"Bich Nam,Bich Tram,Bích Nam",P,PPL,15.93333,108.18333,da_nang_hoi_an
+1587943,Bích Khê,Bich Khe,,P,PPL,16.76667,107.2,hue
+1587951,Bích Bắc,Bich Bac,,P,PPL,15.93333,108.18333,da_nang_hoi_an
+1587992,Ben Ten Ngay,Ben Ten Ngay,,H,STM,15.95,107.8,da_nang_hoi_an
+1588023,Bên Hiên Pi Karung,Ben Hien Pi Karung,"Ben Hien Pi Karung,Ben Hieng Pi Karung,Bên Hiên Pi Karung",P,PPL,15.88333,107.81667,da_nang_hoi_an
+1588045,Bến Dầu,Ben Dau,"An Ninh,Ben Dau,Bến Dầu,Duc Duc,Đức Dục",P,PPL,15.78333,108.05,da_nang_hoi_an
+1588068,Núi Ben,Nui Ben,,T,MT,15.75,107.91667,da_nang_hoi_an
+1588073,Be Loung,Be Loung,,P,PPL,16.11667,107.41667,hue
+1588109,Ba Yé,Ba Ye,,T,SPUR,16.16667,107.9,da_nang_hoi_an
+1588167,Bá Tùng,Ba Tung,"Ba Tung,Bà Tùng,Bá Tùng",P,PPL,15.99508,108.23964,da_nang_hoi_an
+1588225,Sông Bà Rẻn,Song Ba Ren,"Song Ba Ken,Song Ba Ren,Sông Bà Rẻn",H,STMA,15.83333,108.33333,da_nang_hoi_an
+1588227,Động Bà Ràng,GJong Ba Rang,,T,MT,16.21667,107.41667,hue
+1588228,Karum Baran,Karum Baran,"Kamim Baran,Kamin Baran,Karum Baran",H,STM,16.16667,107.68333,hue
+1588297,Bào Bình Hạ,Bao Binh Ha,,P,PPL,15.81667,108.4,da_nang_hoi_an
+1588302,Khé Bao,Khe Bao,,T,MT,16.08333,107.88333,da_nang_hoi_an
+1589990,Bản Lảnh,Ban Lanh,,P,PPL,15.85,108.21667,da_nang_hoi_an
+1590498,Bang Young,Bang Young,,P,PPLQ,15.93333,107.83333,da_nang_hoi_an
+1590622,Bàu Bàng,Bau Bang,"Bao Bang,Bau Bang,Bàu Bàng",H,LK,15.75,108.36667,da_nang_hoi_an
+1590623,Bang,Bang,,P,PPLQ,15.91667,107.83333,da_nang_hoi_an
+1591234,Khé Bana,Khe Bana,,H,STM,16.0,107.9,da_nang_hoi_an
+1591236,Bà Nà,Ba Na,Ba Na,P,PPL,15.98333,107.98333,da_nang_hoi_an
+1591237,Ba Na,Ba Na,,T,MT,15.98333,107.98333,da_nang_hoi_an
+1591265,Ba Lien,Ba Lien,,P,PPLQ,15.96667,107.85,da_nang_hoi_an
+1591352,Núi Bại Cây Tất,Nui Bai Cay Tat,"Nui Bai Cay Tat,Núi Bại Cây Tất",T,MT,16.48333,107.36667,hue
+1591495,Động Bạch Mã,GJong Bach Ma,"Dong Bach Ma,Nui Bach Ma,Động Bạch Mã",T,MT,16.16667,107.83333,da_nang_hoi_an
+1591496,Bạch Mã,Bach Ma,,P,PPL,16.2,107.86667,da_nang_hoi_an
+1591604,A Xiêm,A Xiem,,P,PPL,16.11667,107.78333,hue
+1591622,Động A Tạy,GJong A Tay,,T,MT,16.25,107.35,hue
+1591631,A Sầu,A Sau,"A Sau,A Shau,A Sầu",H,STM,16.11667,107.35,hue
+1591632,A Sầu,A Sau,"A Sau,A Shau,A Sầu",P,PPL,16.1,107.36667,hue
+1591633,A Sáp,A Sap,,P,PPL,16.11667,107.33333,hue
+1591636,Động A Rur,GJong A Rur,,T,MT,16.21667,107.3,hue
+1591641,Khê Aroh,Khe Aroh,,H,STM,16.11667,107.66667,hue
+1591642,Aroh,Aroh,,P,PPLQ,16.13333,107.65,hue
+1591647,A Re,A Re,,P,PPL,16.11667,107.76667,hue
+1591658,Ấp Xuân Tùy,Ap Xuan Tuy,"Ap Xuan Tuy,Xuan Tuy,Ấp Xuân Tùy",P,PPL,16.55,107.51667,hue
+1591659,Ấp Xuân Thiều,Ap Xuan Thieu,"Ap Xuan Thieu,Xuan Thieu,Xuân Thiều,Ấp Xuân Thiều",P,PPL,16.09556,108.12278,da_nang_hoi_an
+1591673,Xuân Dương,Xuan Duong,"Ap Xuan Duong,Xuan Duong,Xuân Dương,Ấp Xuân Dương",P,PPL,16.11526,108.12864,da_nang_hoi_an
+1591698,Ấp Vĩnh Xương,Ap Vinh Xuong,"Ap Vinh Xuong,Vinh Xuong,Ấp Vĩnh Xương",P,PPL,16.7,107.4,hue
+1591731,Ấp Vĩnh Nẩy,Ap Vinh Nay,,P,PPL,16.6,107.43333,hue
+1591794,Vân Tình,Van Tinh,"Ap Van Trinh,Van Tinh,Van Trinh,Vân Tình,Ấp Vạn Trình",P,PPL,16.69671,107.35602,hue
+1591800,Vân Dương,Van Duong,"Ap Van Duong,Van Duong,Vân Dương,Ấp Vân Dương",P,PPL,16.08807,108.10337,da_nang_hoi_an
+1591802,Ấp Uát Mâu,Ap Uat Mau,"Ap Uat Mau,Uat Mau,Ấp Uát Mâu",P,PPL,16.58333,107.53333,hue
+1591812,Ấp Tư Tây,Ap Tu Tay,,P,PPL,16.43333,107.6,hue
+1591849,Ấp Trung Sơn,Ap Trung Son,,P,PPL,16.08333,108.11667,da_nang_hoi_an
+1591855,Ấp Trung Kiều,Ap Trung Kieu,"Ap Trung Kieu,Phong Lai,Ấp Trung Kiều",P,PPL,16.63333,107.43333,hue
+1591877,Ấp Triệu Dương,Ap Trieu Duong,"Ap Trieu Duong,Trieu Duong,Ấp Triệu Dương",P,PPL,16.6,107.45,hue
+1591889,Ấp Tráng Lưc,Ap Trang Luc,"Ap Trang Luc,Trang Luc,Ấp Tráng Lưc",P,PPL,16.58333,107.53333,hue
+1591909,Ấp Trạch Phổ,Ap Trach Pho,"Ap Trach Pho,Trach Pho,Ấp Trạch Phổ",P,PPL,16.65,107.35,hue
+1591910,Ấp Trạch Phổ,Ap Trach Pho,"Ap Trach Pho,Uu Diem,Ấp Trạch Phổ",P,PPL,16.63333,107.36667,hue
+1591925,Thủy Tú,Thuy Tu,"Ap Thuy Tu,Thuy Tu,Thủy Tú,Ấp Thủy Tú",P,PPL,16.11567,108.10234,da_nang_hoi_an
+1591929,Thủy Lập,Thuy Lap,"Ap Thuy Lap,Thuy Lap,Thủy Lập,Ấp Thủy Lập",P,PPL,16.59239,107.48421,hue
+1591936,Thượng Hòa,Thuong Hoa,"Ap Thuong Hoa,Thuong Hoa,Thượng Hòa,Ấp Thượng Hòa",P,PPL,16.57384,107.39734,hue
+1591937,Thượng An,Thuong An,"Ap Thuong An,Thuong An,Thương An,Thượng An,Ấp Thượng An",P,PPL,16.53762,107.44376,hue
+1592019,Ấp Thanh Vinh,Ap Thanh Vinh,,P,PPL,16.08333,108.13333,da_nang_hoi_an
+1592035,Ấp Thanh Tân,Ap Thanh Tan,"Ap Thanh Tan,Thanh Tan,Ấp Thanh Tân",P,PPL,16.48333,107.4,hue
+1592088,Ấp Thanh Cần,Ap Thanh Can,"Ap Thanh Can,Thanh Can,Ấp Thanh Cần",P,PPL,16.56667,107.48333,hue
+1592089,Ấp Thanh Bình,Ap Thanh Binh,"Ap Thanh Binh,Thach Binh,Ấp Thanh Bình",P,PPL,16.58333,107.53333,hue
+1592114,Thạch Nhơn,Thach Nhon,"Ap Thach Nham,Thach Nhon,Thạch Nhơn,Ấp Thạch Nham",P,PPL,16.0091,108.14523,da_nang_hoi_an
+1592126,Tây Hoàng,Tay Hoang,"Ap Tay Hoang,Tay Hoang,Táy Hoàng,Tây Hoàng,Ấp Tây Hoàng",P,PPL,16.63971,107.41865,hue
+1592128,Ấp Tây Hồ,Ap Tay Ho,"Ap Tay Ho,Tay Ho,Ấp Tây Hồ",P,PPL,16.45,107.66667,hue
+1592342,Ấp Sư Lỗ Thượng,Ap Su Lo Thuong,"Ap Su Lo Thuong,Su Lo Thuong,Ấp Sư Lỗ Thượng",P,PPL,16.46667,107.65,hue
+1592360,Ấp Sơn Công,Ap Son Cong,"Ap Son Cong,Son Cong Thuong,Ấp Sơn Công",P,PPL,16.51667,107.46667,hue
+1592382,Ấp Siêu Quần,Ap Sieu Quan,"Ap Sieu Quan,Thien Quan,Ấp Siêu Quần",P,PPL,16.68333,107.35,hue
+1592430,Quan Nam,Quan Nam,"Ap Quan Nam,Le My,Quan Nam,Ấp Quan Nam",P,PPL,16.09909,108.10495,da_nang_hoi_an
+1592502,Ấp Phước Thuận,Ap Phuoc Thuan,"Ap Phuoc Thuan,Phuc Thuan,Ấp Phước Thuận",P,PPL,16.01667,108.13333,da_nang_hoi_an
+1592556,Ấp Phú Ốc,Ap Phu Oc,"Ap Phu Oc,Phu Oc,Ấp Phú Ốc",P,PPL,16.53333,107.46667,hue
+1592557,Ấp Phú Nông,Ap Phu Nong,"Ap Phu Nong,Phu Nong,Ấp Phú Nông",P,PPL,16.68333,107.38333,hue
+1592565,Ấp Phú Ngan,Ap Phu Ngan,"Ap Phu Ngan,Phu Ngan,Ấp Phú Ngan",P,PPL,16.53333,107.56667,hue
+1592598,Ấp Phú Lễ,Ap Phu Le,"Ap Phu Le,Phu Le,Ấp Phú Lễ",P,PPL,16.53333,107.46667,hue
+1592652,Ấp Phú Bài I,Ap Phu Bai I,"Ap Phu Bai,Ap Phu Bai I,Ấp Phú Bài,Ấp Phú Bài I",P,PPL,16.36667,107.71667,hue
+1592660,Ấp Phò Trạch,Ap Pho Trach,,P,PPL,16.65,107.35,hue
+1592661,Ấp Phò Ninh,Ap Pho Ninh,"Ap Pho Ninh,Pho Ninh,Ấp Phò Ninh",P,PPL,16.53333,107.45,hue
+1592825,Nam Ô,Nam O,"Ap Nam O,Nam O,Nam Ô,Ấp Nam Ô",P,PPL,16.1079,108.12969,da_nang_hoi_an
+1592835,Mỹ Xuyên,My Xuyen,"Ap My Xuyen,My Xuyen,Mỹ Xuyên,Ấp Mỹ Xuyên",P,PPL,16.64608,107.31883,hue
+1592837,Ấp Mỹ Xá,Ap My Xa,"Ap My Xa,My Xa,Ấp Mỹ Xá",P,PPL,16.55,107.55,hue
+1592899,Ấp Mỹ Phú,Ap My Phu,,P,PPL,16.63333,107.41667,hue
+1592917,Ấp Mỹ Lội Một,Ap My Loi Mot,"Ap My Loi Mot,My Loi,Ấp Mỹ Lội Một",P,PPL,16.4,107.86667,hue
+1592982,Ấp Một,Ap Mot,"Ap Mot,My A,My Al,Mỹ A,Ấp Một",P,PPL,16.36667,107.9,hue
+1592983,Ấp Một,Ap Mot,,P,PPL,15.83333,108.31667,da_nang_hoi_an
+1592991,Ấp Minh Hương,Ap Minh Huong,"Ap Minh Huong,Minh Huong Ap,Ấp Minh Hương",P,PPL,16.65,107.51667,hue
+1593005,Lương Mát,Luong Mat,"Ap Luong Mai,Luong Mai,Luong Mat,Lương Mát,Ấp Lương Mai",P,PPL,16.6654,107.36775,hue
+1593089,Ấp Long Hồ Hạ,Ap Long Ho Ha,"Ap Long Ho Ha,Suoc Du,Ấp Long Hồ Hạ",P,PPL,16.45,107.55,hue
+1593148,Ấp Lảnh Thủy,Ap Lanh Thuy,"Ap Lanh Thuy,Linh Thuy,Ấp Lảnh Thủy",P,PPL,16.63333,107.53333,hue
+1593171,Ấp Lai Xá Ha,Ap Lai Xa Ha,"Ap Lai Xa Ha,Cao Xa Ha,Ấp Lai Xá Ha",P,PPL,16.55,107.5,hue
+1593172,Ấp Lai Thánh,Ap Lai Thanh,"Ap Lai Thanh,Lai Thanh,Ấp Lai Thánh",P,PPL,16.53333,107.45,hue
+1593176,Lại Hà,Lai Ha,"Ap Lai Ha,Lai Ha,Lại Hà,Ấp Lại Hà",P,PPL,16.64653,107.42172,hue
+1593177,Ấp Lai Bằng,Ap Lai Bang,"Ap Lai Bang,Lai Bang,Ấp Lai Bằng",P,PPL,16.5,107.43333,hue
+1593203,Kim Liên,Kim Lien,"Ap Kim Lien,Kim Lien,Kim Liên,Ấp Kim Liên",P,PPL,16.13554,108.11949,da_nang_hoi_an
+1593211,Ấp Khuông Phò,Ap Khuong Pho,"Ap Khuong Pho,Khuong Pho,Ấp Khuông Phò",P,PPL,16.56667,107.53333,hue
+1593222,Ấp Khánh Mỹ,Ap Khanh My,"Ap Khanh My,Khanh My,Khánh Mỹ,Ấp Khánh Mỹ",P,PPL,16.56667,107.38333,hue
+1593247,Hương Phước,Huong Phuoc,"Ap Huong Phuoc,Huong Phuoc,Hương Phước,Ấp Hương Phước",P,PPL,16.07606,108.09695,da_nang_hoi_an
+1593335,Ấp Hòa Lương,Ap Hoa Luong,,P,PPL,16.35,107.61667,hue
+1593346,Hòa Khương,Hoa Khuong,"Ap Hoa Khuong,Hoa Khuong,Hòa Khương,Ấp Hòa Khương",P,PPL,16.01587,108.13169,da_nang_hoi_an
+1593387,Hiền Sĩ,Hien Si,"Ap Hien Si,Hien Si,Hiền Sĩ,Ấp Hiền Sĩ",P,PPL,16.5128,107.43507,hue
+1593388,Ấp Hiền Lương,Ap Hien Luong,"Ap Hien Luong,Hien Luong,Ấp Hiền Lương",P,PPL,16.55,107.46667,hue
+1593389,Ấp Hiền An,Ap Hien An,"Ap Hien An,Hien An,Ấp Hiền An",P,PPL,16.5,107.38333,hue
+1593401,Ấp Hà Lạc,Ap Ha Lac,"Ap Ha Lac,Bac Vong,Ha Lac,Ấp Hà Lạc",P,PPL,16.61667,107.45,hue
+1593405,Hải Nhuận A,Hai Nhuan A,"Ap Hai Nhuan,Hai Nhuan A,Hải Nhuận A,Ấp Hải Nhuận",P,PPL,16.65492,107.49618,hue
+1593406,Ấp Hai,Ap Hai,,P,PPL,16.03333,108.21667,da_nang_hoi_an
+1593407,Ấp Hà Dồ,Ap Ha Do,"Ap Ha Do,Ha Do Ap,Hà Đô Àp,Ấp Hà Dồ",P,PPL,16.58333,107.51667,hue
+1593409,Ấp Hà Cảng,Ap Ha Cang,"Ap Ha Cang,Ha Cang,Ấp Hà Cảng",P,PPL,16.53333,107.48333,hue
+1593451,Ấp Gia Viên,Ap Gia Vien,"Ap Gia Vien,Gia Vien,Ấp Gia Viên",P,PPL,16.56667,107.46667,hue
+1593497,Ấp Đồng Thanh,Ap GJong Thanh,,P,PPL,16.46667,107.66667,hue
+1593523,Ấp Đông Lâm,Ap GJong Lam,"Ap Dong Lam,Dong Lam,Ấp Đông Lâm",P,PPL,16.55,107.51667,hue
+1593527,Ấp Đồng Hô,Ap GJong Ho,"Ap Dong Ho,Dong Ho,Đông Hô,Ấp Đồng Hô",P,PPL,16.61667,107.45,hue
+1593531,Ấp Đồng Gi,Ap GJong Gi,"Ap Dong Gi,Dong Gi,Ấp Đồng Gi",P,PPL,16.48333,107.68333,hue
+1593579,Đa Phước,GJa Phuoc,"Ap Da Phuoc,Da Phuoc,Đa Phước,Ấp Đa Phước",P,PPL,16.07155,108.1421,da_nang_hoi_an
+1593597,Đại La,GJai La,"Ap Dai La,Dai La,Đại La,Ấp Đại La",P,PPL,16.03219,108.12117,da_nang_hoi_an
+1593604,Ấp Co18 Xuân,Ap Co18 Xuan,"Ap Co18 Xuan,Co Xuan,Ấp Co18 Xuân",P,PPL,16.53333,107.38333,hue
+1593606,Ấp Co18 Tháp,Ap Co18 Thap,,P,PPL,16.55,107.46667,hue
+1593608,Ấp Co18 Bi,Ap Co18 Bi,"Ap Co18 Bi,Co Bi,Ấp Co18 Bi",P,PPL,16.5,107.45,hue
+1593640,Ấp Chinh An,Ap Chinh An,"Ap Chinh An,Phuong Chanh,Ấp Chinh An",P,PPL,16.66667,107.41667,hue
+1593683,Ấp Cao Bằng,Ap Cao Bang,"Ap Cao Bang,Cao Bang,Ấp Cao Bằng",P,PPL,16.56667,107.46667,hue
+1594006,Ấp Bách Thạnh,Ap Bach Thanh,,P,PPL,16.58333,107.43333,hue
+1594018,Ấp Ba,Ap Ba,"Ap Ba,Atba village,Ấp Ba",P,PPL,16.04056,108.2125,da_nang_hoi_an
+1594028,Ấp An Xuân,Ap An Xuan,"An Xuan,Ap An Xuan,Ấp An Xuân",P,PPL,16.56667,107.56667,hue
+1594096,Tân Lộc,Tan Loc,"An Loc,Ap An Loc A,Tan Loc,Tân Lộc,Ấp An Lộc A",P,PPL,16.60521,107.56553,hue
+1594098,Ấp An Lỗ,Ap An Lo,"An Lo,Ap An Lo,Ấp An Lỗ",P,PPL,16.55,107.46667,hue
+1594147,A Pan,A Pan,,H,STM,15.96667,107.8,da_nang_hoi_an
+1594176,Đầm An Truyền,GJam An Truyen,"Dam An Truyea,Dam An Truyen,Đầm An Truyền",H,COVE,16.51667,107.63333,hue
+1594190,An Trạch,An Trach,"An Trach,An Trạch",P,PPL,15.95887,108.16347,da_nang_hoi_an
+1594222,An Thành,An Thanh,,P,PPL,15.76667,108.26667,da_nang_hoi_an
+1594224,An Thanh,An Thanh,,P,PPL,15.76667,108.4,da_nang_hoi_an
+1594248,An Tâm,An Tam,"An Tam,An Tâm,Tan Phong",P,PPL,15.81667,108.15,da_nang_hoi_an
+1594268,An Phú Phương,An Phu Phuong,,P,PPL,15.8,108.38333,da_nang_hoi_an
+1594274,An Phước,An Phuoc,,P,PPL,15.85,108.3,da_nang_hoi_an
+1594321,An Mỹ,An My,,P,PPL,15.9,108.13333,da_nang_hoi_an
+1594340,An Lương,An Luong,"An Luong,An Lương,Tca Lo,Tra Lo",P,PPL,15.86417,108.38583,da_nang_hoi_an
+1594342,Mũi An Lương,Mui An Luong,"Mui An Luong,Mũi An Lương,Pointe de An Luong",T,PT,15.87944,108.40028,da_nang_hoi_an
+1594389,An Lac,An Lac,,P,PPL,15.83333,108.33333,da_nang_hoi_an
+1594390,An Lộc,An Loc,"An Lac,An Loc,An Lạc,An Lộc",P,PPL,15.77606,108.27975,da_nang_hoi_an
+1594436,An Hải,An Hai,,P,PPL,16.06667,108.23333,da_nang_hoi_an
+1594444,An Giáo,An Giao,,P,PPL,15.78333,108.4,da_nang_hoi_an
+1594476,An Điềm,An GJiem,"An Diem,An Dien,An Diềm,An Điềm",P,PPL,15.87801,107.87828,da_nang_hoi_an
+1594494,An Chinh,An Chinh,,P,PPL,15.78333,108.1,da_nang_hoi_an
+1594520,An Bàn,An Ban,"An Ban,An Bàn,Dai An",P,PPL,15.9,108.33333,da_nang_hoi_an
+1594521,An Bằng,An Bang,"An Bang,An Bằng,Phuc Khuong",P,PPL,15.78333,108.01667,da_nang_hoi_an
+1594523,An Bang,An Bang,,T,MT,15.78333,107.95,da_nang_hoi_an
+1594548,A Lưới,A Luoi,"A Luoi,A Lưới",P,PPLA2,16.27228,107.23385,hue
+1594555,Ale Ninh,Ale Ninh,,P,PPL,16.26667,107.21667,hue
+1594558,Động A La,GJong A La,,T,MT,16.35,107.35,hue
+1594598,Coc A Bo,Coc A Bo,,T,MT,16.43333,107.23333,hue
+1901049,Thuận An Bang,Thuan An Bang,,P,PPL,16.58333,107.65,hue
+1905250,Huyện Hải Lăng,Huyen Hai Lang,"Hai Lang District,Huyen Hai Lang,Huyện Hải Lăng,Hải Lăng District",A,ADM2,16.67574,107.23388,hue
+1905468,Thành Phố Đà Nẵng,Thanh Pho GJa Nang,"Da Nang,Da-Nang,Danan,Danang,Dananga,Danangas,Danango,Dananq,GJa Nang,IDanang,Nta Nan'nk,Thanh Pho GJa Nang,Thành Phố Đà Nẵng,da nang,da nanga,da nangh,da nanj,da nanګ,dana ng,danam,danan,danang,dananga,dananq,dnng,ta nan,tuo nang cheng bu,xian gang shi,Đà Nẵng,Ντα Νανγκ,Да Нанг,Да-Нанг,Данан,Дананг,Данаң,Դանանգ,דא נאנג,דננג,دا نانج,دا نانغ,دا نانګ,دا نانگ,دانانق,دانانگ,दा नांग,दानांग,ডানাং,ਡਾ ਨਾਂਗ,દાનાંગ,தா நாங்,డానాంగ్,ದಾನಂಗ್,ඩනන්,ดานัง,ဒါနန်မြို့,ዳ ናንግ,ដាណាំង,ダナン,岘港市,峴港市,沱㶞城庯,다낭",A,ADM1H,16.08333,108.08333,da_nang_hoi_an
+1905469,Quận Thanh Khê,Quan Thanh Khe,"Quan Thanh Khe,Quận Thanh Khê",A,ADM2,16.06726,108.1846,da_nang_hoi_an
+1905470,Quận Sơn Trà,Quan Son Tra,"Son Tra District,Sơn Trà District",A,ADM2,16.11082,108.2641,da_nang_hoi_an
+1905471,Quận Ngũ Hành Sơn,Quan Ngu Hanh Son,"Quan Ngu Hanh Son,Quận Ngũ Hành Sơn",A,ADM2,16.0,108.25,da_nang_hoi_an
+1905472,Quận Liên Chiểu,Quan Lien Chieu,"Quan Lien Chieu,Quận Liên Chiểu",A,ADM2,16.11477,108.12431,da_nang_hoi_an
+1905473,Huyện Hòa Vang,Huyen Hoa Vang,"Huyen Hoa Vang,Huyện Hòa Vang",A,ADM2,16.05208,108.06443,da_nang_hoi_an
+1905518,Thành Phố Hội An,Thanh Pho Hoi An,"Thanh Pho Hoi An,Thi Xa Hoi An,Thành Phố Hội An,Thị Xã Hôi An",A,ADM2,15.88339,108.34198,da_nang_hoi_an
+1905521,Huyện Duy Xuyên,Huyen Duy Xuyen,"Duy Xuyen District,Duy Xuyên District,Huyen Duy Xuyen,Huyện Duy Xuyên",A,ADM2,15.8084,108.22165,da_nang_hoi_an
+1905522,Huyện Điện Bàn,Huyen GJien Ban,"GJien Ban District,Huyen Dien Ban,Huyện Điện Bàn,Điện Bàn District",A,ADM2,15.89917,108.2247,da_nang_hoi_an
+1905523,Huyện Đại Lộc,Huyen GJai Loc,"GJai Loc District,Huyen Dai Loc,Huyện Đại Lộc,Đại Lộc District",A,ADM2,15.83721,107.97894,da_nang_hoi_an
+1905524,Huyện Hiên,Huyen Hien,,A,ADM2H,15.91667,107.83333,da_nang_hoi_an
+1905644,Thành Phố Huế,Thanh Pho Hue,"Thanh Pho Hue,Thành Phố Huế",A,ADM2,16.45618,107.57633,hue
+1905645,Thị Xã Hương Thủy,Thi Xa Huong Thuy,"Huyen Huong Thuy,Huyện Hương Thủy,Thi Xa Huong Thuy,Thị Xã Hương Thủy",A,ADM2,16.31472,107.62439,hue
+1905646,Huyện Phú Vang,Huyen Phu Vang,"Huyen Phu Vang,Huyện Phú Vang,Phu Vang District,Phú Vang District",A,ADM2,16.47007,107.71458,hue
+1905647,Huyện Quảng Ðiền,Huyen Quang Dien,"Quang GJien District,Quảng Điền District",A,ADM2,16.57941,107.4937,hue
+1905648,Huyện Phong Điền,Huyen Phong GJien,"Huyen Phong Dien,Huyện Phong Điền,Phong GJien District,Phong Điền District",A,ADM2,16.50859,107.28439,hue
+1905649,Thị Xã Hương Trà,Thi Xa Huong Tra,"Huyen Huong Tra,Huyện Hương Trà,Thi Xa Huong Tra,Thị Xã Hương Trà",A,ADM2,16.4358,107.4836,hue
+1905650,Huyện A Lưới,Huyen A Luoi,"A Luoi District,A Lưới District,Huyen A Luoi,Huyện A Lưới",A,ADM2,16.23422,107.3065,hue
+1905651,Huyện Nam Đông,Huyen Nam GJong,"Huyen Nam Dong,Huyện Nam Đông,Nam GJong District,Nam Đông District",A,ADM2,16.12396,107.6927,hue
+1905652,Huyện Phú Lộc,Huyen Phu Loc,"Huyen Phu Loc,Huyện Phú Lộc,Phu Loc District,Phú Lộc District",A,ADM2,16.27066,107.88545,hue
+1905868,Quận Hải Châu,Quan Hai Chau,"Quan Hai Chau,Quận Hải Châu",A,ADM2,16.04176,108.21346,da_nang_hoi_an
+6301169,Da Nang International Airport,Da Nang International Airport,"Aerborzh etrebroadel GJa Nang,Aerborzh etrebroadel Đà Nẵng,Aereoporto de Da Nang,Aerfort Da Nang,Aerodrom Danang,Aerodromio Nta Nan'nk,Aerogara de Da Nang,Aeroport Internacional de Da Nang,Aeroport de Da Nang,Aeroport ed GJa Nang,Aeroport international de GJa Nang,Aeroporti Da Nang,Aeroporto Anternacional Da Nang,Aeroporto Internacional de Da Nang,Aeroporto International Da Nang,Aeroporto de Da Nang,Aeroporto internaciona de Da Nang,Aeroporto internaçionâ de Da Nang,Aeroportul International Da Nang,Aeroportul Internațional Da Nang,Aeroportus Internationalis Da Nang,Aeropuart di Da Nang,Aeropueltu Da Nang,Aeropuerto Internacional de GJa Nang,Aeropuerto Internacional de Đà Nẵng,Aeropuerto de Da Nang,Aeropuertu de Da Nang,Aeropòrt de Da Nang,Aeropòrt ëd Đà Nẵng,Aeruportu di Da Nang,Aewopo Da Nang,Aewopò Da Nang,Amafag n Da Nang,Areyopoirt di Da Nang,Ariuporti di Da Nang,Ayrborth Da Nang,Ayroporto Internasional Da Nang,Aèrogâra de Da Nang,Aéroport de Da Nang,Aéroport dé Da Nang,Aéroport international de Đà Nẵng,Balafirgeha Da Nange,Balafirgeha Da Nangê,Bandar Udara Antar Nanggroe Da Nang,Bandar Udara Antar Nanggroë Da Nang,Bandar Udara Antarbangsa Da Nang,Bandar Udara Internasional Da Nang,Bandara Internasional Da Nang,DAD,Da Nang,Da Nang Airport,Da Nang Filin,Da Nang Floghavn,Da Nang Internasionale Lughawe,Da Nang International Airport,Da Nang Lufthavn,Da Nang Uluslararasi Havaalani,Da Nang Uluslararası Havaalanı,Da Nang aeroportu,Da Nang aireportua,Da Nang antanka pampa,Da Nang internaciona aeroportuo,Da Nang internasjonale lufthavn,Da Nang internationella flygplats,Da Nang lufthamn,Da Nang-flugvoellur,Da Nang-flugvöllur,Da Nangin kansainvaelinen lentoasema,Da Nangin kansainvälinen lentoasema,Danang,Danangas lidosta,Danango tarptautinis oro uostas,Ehecalquixohuayan itlalpancalactihuechiliz Da Nang,Ehēcalquixohuayān ītlālpancalactihuechiliz Da Nang,Eroport da Da Nang,Fleanfjild Da Nang,Flochhaven Da Nang,Fluchhafen Da Nang,Flughafe Da Nang,Flughafen Da Nang,Flughaveno Da Nang,GJa Nang repueloter,GJa Nangi lennujaam,Garoonka Diyaaradaha ee Da Nang,Internationale Luchthaven GJa Nang,Internationale Luchthaven Đà Nẵng,Lapangan Terbang Antarabangsa Da Nang,Letalisce GJa Nang,Letališče Đà Nẵng,Letisko GJa Nang,Letisko Đà Nẵng,Letiste GJa Nang,Letiště Đà Nẵng,Libándá lya Ndáko ya mpɛ́pɔ ya Da Nang,Lochhave Da Nang,Lotniczo hawyna Da Nang,Lotńiczo hawyna Da Nang,Lucht'aeven Da Nang,Lufthoawen Da Nang,Luparan han Da Nang,Maes Awyr Rhyngwladol Da Nang,Megunarodni aerodrom Da Nang,Mezhdunarodnyj aehroport Danang,Međunarodni aerodrom Da Nang,Mittarfik Da Nang,Mizhnarodny aehraport Danang,Paliparang Pandaigdig ng Da Nang,Papa Oko Ofurufu Da Nang,Port lotniczy GJa Nang,Port lotniczy Đà Nẵng,Pápá Ọkọ̀ Òfurufú Da Nang,San bay Quoc te GJa Nang,Sân bay Quốc tế Đà Nẵng,Tugpahanang Internasyonal sa Da Nang,Uwanja wa Ndege wa Da Nang,VVDN,Vliegpling van Da Nang,Zracna luka GJa Nang,Zračna luka Đà Nẵng,aeroporto internazionale di Da Nang,da nanga antarrastriya vimanaksetra,da nangh ka maw,danan guo ji kong gang,danang gugjegonghang,frwdgah byn‌almlly da nang,mtar da nangh aldwly,mtar da nanj aldwly,tha xakasyan nana cha ti dana ng,xian gang guo ji ji chang,Đà Nẵng repülőtér,Đà Nẵngi lennujaam,Αεροδρόμιο Ντα Νανγκ,Аеродром Дананг,Дананг,Международный аэропорт Дананг,Міжнародны аэрапорт Дананг,נמל התעופה דנאנג,دا نانغ كا ماو,فرودگاه بین‌المللی دا نانگ,مطار دا نانج الدولى,مطار دا نانغ الدولي,दा नांग अन्तर्राष्ट्रीय विमानक्षेत्र,ท่าอากาศยานนานาชาติดานัง,ສະໜາມບນສາກນເຫາສດ,ສະໜາມບິນສາກົນເຫຼ້າສຸດ,ဒါနန် အပြည်ပြည်ဆိုင်ရာ လေဆိပ်,ዳ ናንግ አለም አቀፍ አውሮፕላን ማረፊያ,ダナン国際空港,岘港国际机场,峴港國際機場,다낭 국제공항",S,AIRP,16.04392,108.19937,da_nang_hoi_an
+6301172,Phu Bai International Airport,Phu Bai International Airport,"Aeroport international de Phu Bai,Aéroport international de Phú Bài,HUI,Mezhdunarodnyj aehroport Fubaj,Phu Bai International Airport,VVPB,fu pai guo ji ji chang,fubai guo ji kong gang,hue gugjegonghang,Международный аэропорт Фубай,フバイ国際空港,富牌国际机场,富牌國際機場,후에 국제공항",S,AIRP,16.39928,107.70136,hue
+6491373,Long Life Hotel (also known as Thanh Xuan Hotel),Long Life Hotel (also known as Thanh Xuan Hotel),,S,HTL,15.8756,108.3431,da_nang_hoi_an
+6492527,Saigon Morin Hotel,Saigon Morin Hotel,,S,HTL,16.4666,107.6,hue
+6492567,Pilgrimage Village,Pilgrimage Village,,S,HTL,16.4666,107.6,hue
+6492788,Hoai Thanh Hotel,Hoai Thanh Hotel,,S,HTL,15.8833,108.2666,da_nang_hoi_an
+6492926,Hoi An Trails Resort,Hoi An Trails Resort,,S,HTL,15.8756,108.3431,da_nang_hoi_an
+6494524,Thien Thanh Hotel,Thien Thanh Hotel,,S,HTL,15.875,108.336,da_nang_hoi_an
+6494763,Hoi An Indochine Hotel,Hoi An Indochine Hotel,,S,HTL,15.875,108.336,da_nang_hoi_an
+6494907,Hoi An Nhi Nhi Hotel,Hoi An Nhi Nhi Hotel,,S,HTL,15.8756,108.3413,da_nang_hoi_an
+6494963,Hoian Trade Union Hotel,Hoian Trade Union Hotel,,S,HTL,15.875,108.336,da_nang_hoi_an
+6495013,Hoi An Phuong Nam Hotel,Hoi An Phuong Nam Hotel,,S,HTL,15.875,108.336,da_nang_hoi_an
+6495048,Green Field Hotel,Green Field Hotel,,S,HTL,15.87,108.33,da_nang_hoi_an
+6495766,Swiss-Belhotel Golden Sand Resort,Swiss-Belhotel Golden Sand Resort,,S,HTL,15.875,108.336,da_nang_hoi_an
+6496941,Furama Resort Danang,Furama Resort Danang,,S,HTL,16.0515,108.2152,da_nang_hoi_an
+6498313,Glory Hotel Hoian,Glory Hotel Hoian,,S,HTL,15.8749,108.336,da_nang_hoi_an
+6498835,Hoian Lotus Hotel,Hoian Lotus Hotel,,S,HTL,15.8749,108.336,da_nang_hoi_an
+6499468,Ancient House Resort,Ancient House Resort,,S,HTL,15.8756,108.3431,da_nang_hoi_an
+6499569,Hoi An Pacific Hotel,Hoi An Pacific Hotel,,S,HTL,15.8749,108.336,da_nang_hoi_an
+6694226,Mỹ Sơn,My Son,"Mi Son,Mishon,Misonas,Mišonas,My Son,Sanctuaire de My Son,Sanctuaire de Mỹ Sơn,Santuario Mi-Soen,Santuario Mi-Sön,Santuario de Mi-soen,Santuário de Mi-sön,Thanh gia My Son,Thánh địa Mỹ Sơn,hmi sein,mei shan sheng de,mi can,mi-soni,mison sheng yu,mqds my swn,Ми Сон,Мишон,מקדש מי סון,மீ சன்,หมีเซิน,მი-სონი,ミーソン聖域,美山聖地",S,ANS,15.76296,108.12402,da_nang_hoi_an
+6942035,Tomb of Khai Dinh,Tomb of Khai Dinh,,P,PPL,16.41076,107.57042,hue
+6942036,Tomb of Tu Duc,Tomb of Tu Duc,,P,PPL,16.48787,107.65509,hue
+8440876,Marble Moutain,Marble Moutain,Marble Moutain,S,AIRP,16.02809,108.25194,da_nang_hoi_an
+8650864,Xã Triệu Sơn,Xa Trieu Son,"Xa Trieu Son,Xã Triệu Sơn",A,ADM3,16.7961,107.25315,hue
+8650865,Xã Triệu Trung,Xa Trieu Trung,"Xa Trieu Trung,Xã Triệu Trung",A,ADM3,16.77469,107.23411,hue
+8650866,Xã Triệu Tài,Xa Trieu Tai,"Xa Trieu Tai,Xã Triệu Tài",A,ADM3,16.77707,107.21359,hue
+8650874,Xã Hải Sơn,Xa Hai Son,"Xa Hai Son,Xã Hải Sơn",A,ADM3,16.60637,107.23473,hue
+8650875,Xã Hải Chánh,Xa Hai Chanh,"Xa Hai Chanh,Xã Hải Chánh",A,ADM3,16.59358,107.27875,hue
+8650876,Xã Hải Trường,Xa Hai Truong,"Xa Hai Truong,Xã Hải Trường",A,ADM3,16.64355,107.25258,hue
+8650877,Xã Hải Thọ,Xa Hai Tho,"Xa Hai Tho,Xã Hải Thọ",A,ADM3,16.67537,107.24901,hue
+8650879,Xã Hải Thượng,Xa Hai Thuong,"Xa Hai Thuong,Xã Hải Thượng",A,ADM3,16.72118,107.22492,hue
+8650880,Xã Hải Quy,Xa Hai Quy,"Xa Hai Quy,Xã Hải Quy",A,ADM3,16.75597,107.21986,hue
+8650881,Xã Hải Xuân,Xa Hai Xuan,"Xa Hai Xuan,Xã Hải Xuân",A,ADM3,16.75151,107.24812,hue
+8650882,Xã Hải Vĩnh,Xa Hai Vinh,"Xa Hai Vinh,Xã Hải Vĩnh",A,ADM3,16.73664,107.26775,hue
+8650883,Xã Hải Thiện,Xa Hai Thien,"Xa Hai Thien,Xã Hải Thiện",A,ADM3,16.7179,107.27727,hue
+8650884,Xã Hải Thành,Xa Hai Thanh,"Xa Hai Thanh,Xã Hải Thành",A,ADM3,16.70541,107.30433,hue
+8650885,Xã Hải Tân,Xa Hai Tan,"Xa Hai Tan,Xã Hải Tân",A,ADM3,16.66347,107.30909,hue
+8650886,Xã Hải Hòa,Xa Hai Hoa,"Xa Hai Hoa,Xã Hải Hòa",A,ADM3,16.68667,107.32188,hue
+8650887,Xã Hải Dương,Xa Hai Duong,"Xa Hai Duong,Xã Hải Dương",A,ADM3,16.72385,107.34062,hue
+8650888,Xã Hải Khê,Xa Hai Khe,"Xa Hai Khe,Xã Hải Khê",A,ADM3,16.74646,107.36709,hue
+8650889,Xã Hải An,Xa Hai An,"Xa Hai An,Xã Hải An",A,ADM3,16.77501,107.32634,hue
+8650890,Xã Hải Quế,Xa Hai Que,"Xa Hai Que,Xã Hải Quế",A,ADM3,16.74586,107.32248,hue
+8650891,Xã Hải Ba,Xa Hai Ba,"Xa Hai Ba,Xã Hải Ba",A,ADM3,16.76609,107.29125,hue
+8650892,Thị Trấn Hải Lăng,Thi Tran Hai Lang,"Thi Tran Hai Lang,Thị Trấn Hải Lăng",A,ADM3,16.6947,107.24723,hue
+8650893,Khe Chè,Khe Che,"Khe Che,Khe Chè",P,PPL,16.60136,107.31591,hue
+8650894,Như Sơn,Nhu Son,"Nhu Son,Như Sơn",P,PPL,16.6283,107.29496,hue
+8650895,Đa Nai,GJa Nai,"Da Nai,Đa Nai",P,PPL,16.7203,107.2218,hue
+8650896,Lương Ba,Luong Ba,"Luong Ba,Lương Ba",P,PPL,16.77199,107.28164,hue
+8650897,Đa Nghi,GJa Nghi,"Da Nghi,Đa Nghi",P,PPL,16.74943,107.30289,hue
+8650898,Thuân Đầu,Thuan GJau,"Thuan Dau,Thuân Đầu",P,PPL,16.79604,107.31001,hue
+8650899,Diên Khánh,Dien Khanh,"Dien Khanh,Diên Khánh",P,PPL,16.72889,107.3341,hue
+8651668,Thị Trấn Phú Đa,Thi Tran Phu GJa,"Thi Tran Phu Da,Thị Trấn Phú Đa,Xa Phu Da,Xã Phú Đa",A,ADM3,16.43665,107.73546,hue
+8651678,Phường Vỹ Dạ,Phuong Vy Da,"Phuong Vi Da,Phuong Vy Da,Phường Vĩ Dạ,Phường Vỹ Dạ",A,ADM3,16.47522,107.60302,hue
+8653947,Phường Hương Sơ,Phuong Huong So,"Phuong Huong So,Phường Hương Sơ",A,ADM3,16.49559,107.55489,hue
+8653948,Phường An Hòa,Phuong An Hoa,"Phuong An Hoa,Phường An Hòa",A,ADM3,16.48585,107.55832,hue
+8653949,Phường Hương Long,Phuong Huong Long,"Phuong Huong Long,Phường Hương Long",A,ADM3,16.46444,107.54186,hue
+8653950,Phường Kim Long,Phuong Kim Long,"Phuong Kim Long,Phường Kim Long",A,ADM3,16.46224,107.56299,hue
+8653951,Phường Tây Lộc,Phuong Tay Loc,"Phuong Tay Loc,Phường Tây Lộc",A,ADM3,16.47418,107.56779,hue
+8655452,Phường Thuận Lộc,Phuong Thuan Loc,"Phuong Thuan Loc,Phường Thuận Lộc",A,ADM3,16.48036,107.57657,hue
+8655453,Phường Phú Bình,Phuong Phu Binh,"Phuong Phu Binh,Phường Phú Bình",A,ADM3,16.48667,107.57904,hue
+8655454,Phường Phú Hậu,Phuong Phu Hau,"Phuong Phu Hau,Phường Phú Hậu",A,ADM3,16.49037,107.58974,hue
+8655455,Phường Phú Hiệp,Phuong Phu Hiep,"Phuong Phu Hiep,Phường Phú Hiệp",A,ADM3,16.48296,107.58659,hue
+8655456,Phường Phú Cát,Phuong Phu Cat,"Phuong Phu Cat,Phường Phú Cát",A,ADM3,16.47802,107.58988,hue
+8655457,Phường Phú Hòa,Phuong Phu Hoa,"Phuong Phu Hoa,Phường Phú Hòa",A,ADM3,16.47363,107.59125,hue
+8655458,Phường Thuận Thành,Phuong Thuan Thanh,"Phuong Thuan Thanh,Phường Thuận Thành",A,ADM3,16.47061,107.58302,hue
+8655459,Phường Thuận Hòa,Phuong Thuan Hoa,"Phuong Thuan Hoa,Phường Thuận Hòa",A,ADM3,16.458,107.579,hue
+8655460,Phường Phú Thuận,Phuong Phu Thuan,"Phuong Phu Thuan,Phường Phú Thuận",A,ADM3,16.46197,107.57877,hue
+8655461,Phường Thủy Biều,Phuong Thuy Bieu,"Phuong Thuy Bieu,Phường Thủy Biều",A,ADM3,16.43988,107.55146,hue
+8655462,Phường Thủy Xuân,Phuong Thuy Xuan,"Phuong Thuy Xuan,Phường Thủy Xuân",A,ADM3,16.4359,107.57602,hue
+8655463,Phường Phường Đúc,Phuong Phuong GJuc,"Phuong Phuong Duc,Phường Phường Đúc",A,ADM3,16.45346,107.56765,hue
+8655464,Phường Trường An,Phuong Truong An,"Phuong Truong An,Phường Trường An",A,ADM3,16.44433,107.58434,hue
+8655465,Phường Phước Vĩnh,Phuong Phuoc Vinh,"Phuong Phuoc Vinh,Phường Phước Vĩnh",A,ADM3,16.44894,107.58988,hue
+8655466,Phường An Tây,Phuong An Tay,"Phuong An Tay,Phường An Tây",A,ADM3,16.42342,107.60085,hue
+8655467,Phường An Cựu,Phuong An Cuu,"Phuong An Cuu,Phường An Cựu",A,ADM3,16.44674,107.59921,hue
+8655468,Phường An Đông,Phuong An GJong,"Phuong An Dong,Phường An Đông",A,ADM3,16.45703,107.61307,hue
+8655469,Phường Xuân Phú,Phuong Xuan Phu,"Phuong Xuan Phu,Phường Xuân Phú",A,ADM3,16.478,107.577,hue
+8655470,Phường Phú Hội,Phuong Phu Hoi,"Phuong Phu Hoi,Phường Phú Hội",A,ADM3,16.46362,107.59784,hue
+8655471,Phường Phú Nhuận,Phuong Phu Nhuan,"Phuong Phu Nhuan,Phường Phú Nhuận",A,ADM3,16.45732,107.59589,hue
+8655472,Phường Vĩnh Ninh,Phuong Vinh Ninh,"Phuong Vinh Ninh,Phường Vĩnh Ninh",A,ADM3,16.45827,107.58796,hue
+8656085,Xã Hồng Kim,Xa Hong Kim,"Xa Hong Kim,Xã Hồng Kim",A,ADM3,16.33364,107.23577,hue
+8656087,Xã Hồng Quảng,Xa Hong Quang,"Xa Hong Quang,Xã Hồng Quảng",A,ADM3,16.25354,107.22344,hue
+8656088,Xã A Ngo,Xa A Ngo,"Xa A Ngo,Xã A Ngo",A,ADM3,16.26146,107.24897,hue
+8656089,Xã Sơn Thủy,Xa Son Thuy,"Xa Son Thuy,Xã Sơn Thủy",A,ADM3,16.25112,107.26548,hue
+8656090,Xã Phú Vinh,Xa Phu Vinh,"Xa Phu Vinh,Xã Phú Vinh",A,ADM3,16.23461,107.29651,hue
+8656091,Xã Hồng Hạ,Xa Hong Ha,"Xa Hong Ha,Xã Hồng Hạ",A,ADM3,16.30701,107.30817,hue
+8656092,Xã Hồng Thái,Xa Hong Thai,"Xa Hong Thai,Xã Hồng Thái",A,ADM3,16.18554,107.20298,hue
+8656093,Xã Hồng Thượng,Xa Hong Thuong,"Xa Hong Thuong,Xã Hồng Thượng",A,ADM3,16.18818,107.26394,hue
+8656094,Xã Hương Phong,Xa Huong Phong,"Xa Huong Phong,Xã Hương Phong",A,ADM3,16.18048,107.31873,hue
+8656095,Xã Hương Lâm,Xa Huong Lam,"Xa Huong Lam,Xã Hương Lâm",A,ADM3,16.14637,107.35791,hue
+8656096,Xã Đông Sơn,Xa GJong Son,"Xa Dong Son,Xã Đông Sơn",A,ADM3,16.10456,107.31543,hue
+8656098,Xã A Roằng,Xa A Roang,"Xa A Roang,Xã A Roằng",A,ADM3,16.10456,107.39862,hue
+8656099,Xã Hương Nguyên,Xa Huong Nguyen,"Xa Huong Nguyen,Xã Hương Nguyên",A,ADM3,16.19317,107.45161,hue
+8656100,Thị Trấn A Lưới,Thi Tran A Luoi,"Thi Tran A Luoi,Thị Trấn A Lưới",A,ADM3,16.27996,107.23431,hue
+8656101,Xã Thượng Quảng,Xa Thuong Quang,"Xa Thuong Quang,Xã Thượng Quảng",A,ADM3,16.11162,107.57279,hue
+8656104,Xã Thượng Lộ,Xa Thuong Lo,"Xa Thuong Lo,Xã Thượng Lộ",A,ADM3,16.10046,107.7715,hue
+8656105,Xã Hương Lộc,Xa Huong Loc,"Xa Huong Loc,Xã Hương Lộc",A,ADM3,16.15882,107.79243,hue
+8656106,Xã Hương Phú,Xa Huong Phu,"Xa Huong Phu,Xã Hương Phú",A,ADM3,16.20776,107.73145,hue
+8656107,Xã Hương Sơn,Xa Huong Son,"Xa Huong Son,Xã Hương Sơn",A,ADM3,16.1774,107.64483,hue
+8656108,Xã Hương Hữu,Xa Huong Huu,"Xa Huong Huu,Xã Hương Hữu",A,ADM3,16.12872,107.66289,hue
+8656109,Xã Hương Giang,Xa Huong Giang,"Xa Huong Giang,Xã Hương Giang",A,ADM3,16.14809,107.67022,hue
+8656110,Xã Hương Hoà,Xa Huong Hoa,"Xa Huong Hoa,Xã Hương Hoà",A,ADM3,16.15699,107.69796,hue
+8656111,Thị Trấn Khe Tre,Thi Tran Khe Tre,"Thi Tran Khe Tre,Thị Trấn Khe Tre",A,ADM3,16.17347,107.71863,hue
+8656112,Khe Tre,Khe Tre,Khe Tre,P,PPLA2,16.1691,107.71793,hue
+8656113,Xã Lộc Bổn,Xa Loc Bon,"Xa Loc Bon,Xã Lộc Bổn",A,ADM3,16.32971,107.71261,hue
+8656114,Xã Xuân Lộc,Xa Xuan Loc,"Xa Xuan Loc,Xã Xuân Lộc",A,ADM3,16.26219,107.69979,hue
+8656115,Xã Lộc Sơn,Xa Loc Son,"Xa Loc Son,Xã Lộc Sơn",A,ADM3,16.32709,107.74009,hue
+8656116,Xã Lộc An,Xa Loc An,"Xa Loc An,Xã Lộc An",A,ADM3,16.31296,107.75972,hue
+8656117,Xã Lộc Hòa,Xa Loc Hoa,"Xa Loc Hoa,Xã Lộc Hòa",A,ADM3,16.26664,107.76103,hue
+8656118,Xã Lộc Điền,Xa Loc GJien,"Xa Loc Dien,Xã Lộc Điền",A,ADM3,16.2478,107.82148,da_nang_hoi_an
+8656119,Xã Lộc Trì,Xa Loc Tri,"Xa Loc Tri,Xã Lộc Trì",A,ADM3,16.23733,107.88978,da_nang_hoi_an
+8656120,Thị Trấn Phú Lộc,Thi Tran Phu Loc,"Thi Tran Phu Loc,Thị Trấn Phú Lộc",A,ADM3,16.27056,107.86728,hue
+8656121,Xã Lộc Thủy,Xa Loc Thuy,"Xa Loc Thuy,Xã Lộc Thủy",A,ADM3,16.25172,107.93663,hue
+8656122,Xã Lộc Tiến,Xa Loc Tien,"Xa Loc Tien,Xã Lộc Tiến",A,ADM3,16.25722,107.99001,hue
+8656123,Thị Trấn Lăng Cô,Thi Tran Lang Co,"Thi Tran Lang Co,Thị Trấn Lăng Cô",A,ADM3,16.21351,108.05884,da_nang_hoi_an
+8656124,Xã Lộc Vĩnh,Xa Loc Vinh,"Xa Loc Vinh,Xã Lộc Vĩnh",A,ADM3,16.30301,107.99027,hue
+8656125,Xã Lộc Bình,Xa Loc Binh,"Xa Loc Binh,Xã Lộc Bình",A,ADM3,16.31741,107.92721,hue
+8656126,Xã Vinh Hiền,Xa Vinh Hien,"Xa Vinh Hien,Xã Vinh Hiền",A,ADM3,16.34044,107.9013,hue
+8656127,Xã Vinh Giang,Xa Vinh Giang,"Xa Vinh Giang,Xã Vinh Giang",A,ADM3,16.33782,107.87016,hue
+8656128,Xã Vinh Hưng,Xa Vinh Hung,"Xa Vinh Hung,Xã Vinh Hưng",A,ADM3,16.37629,107.83692,hue
+8656129,Xã Vinh Mỹ,Xa Vinh My,"Xa Vinh My,Xã Vinh Mỹ",A,ADM3,16.39461,107.85236,hue
+8656130,Xã Vinh Hải,Xa Vinh Hai,"Xa Vinh Hai,Xã Vinh Hải",A,ADM3,16.37184,107.88141,hue
+8656131,Xã Vinh Hà,Xa Vinh Ha,"Xa Vinh Ha,Xã Vinh Hà",A,ADM3,16.35823,107.81468,hue
+8656132,Xã Vinh Thái,Xa Vinh Thai,"Xa Vinh Thai,Xã Vinh Thái",A,ADM3,16.39853,107.75893,hue
+8656133,Xã Vinh Phú,Xa Vinh Phu,"Xa Vinh Phu,Xã Vinh Phú",A,ADM3,16.40769,107.78484,hue
+8656134,Xã Vinh An,Xa Vinh An,"Xa Vinh An,Xã Vinh An",A,ADM3,16.41921,107.81389,hue
+8656135,Xã Vinh Thanh,Xa Vinh Thanh,"Xa Vinh Thanh,Xã Vinh Thanh",A,ADM3,16.43125,107.79008,hue
+8656136,Xã Vinh Xuân,Xa Vinh Xuan,"Xa Vinh Xuan,Xã Vinh Xuân",A,ADM3,16.45977,107.77123,hue
+8656137,Xã Phú Lương,Xa Phu Luong,"Xa Phu Luong,Xã Phú Lương",A,ADM3,16.45323,107.69037,hue
+8656138,Xã Phú Xuân,Xa Phu Xuan,"Xa Phu Xuan,Xã Phú Xuân",A,ADM3,16.48961,107.69874,hue
+8656139,Xã Phú Diên,Xa Phu Dien,"Xa Phu Dien,Xã Phú Diên",A,ADM3,16.49484,107.73119,hue
+8656140,Xã Phú Hải,Xa Phu Hai,"Xa Phu Hai,Xã Phú Hải",A,ADM3,16.51865,107.70162,hue
+8656141,Xã Phú Thuận,Xa Phu Thuan,"Xa Phu Thuan,Xã Phú Thuận",A,ADM3,16.53566,107.67859,hue
+8656142,Xã Phú Hồ,Xa Phu Ho,"Xa Phu Ho,Xã Phú Hồ",A,ADM3,16.46658,107.66341,hue
+8656143,Xã Phú Mỹ,Xa Phu My,"Xa Phu My,Xã Phú Mỹ",A,ADM3,16.49589,107.63855,hue
+8656144,Xã Phú An,Xa Phu An,"Xa Phu An,Xã Phú An",A,ADM3,16.51604,107.64091,hue
+8656145,Xã Phú Mậu,Xa Phu Mau,"Xa Phu Mau,Xã Phú Mậu",A,ADM3,16.51421,107.58831,hue
+8656146,Xã Phú Thượng,Xa Phu Thuong,"Xa Phu Thuong,Xã Phú Thượng",A,ADM3,16.49536,107.60322,hue
+8656147,Xã Phú Thanh,Xa Phu Thanh,"Xa Phu Thanh,Xã Phú Thanh",A,ADM3,16.53723,107.62521,hue
+8656148,Thị Trấn Thuận An,Thi Tran Thuan An,"Thi Tran Thuan An,Thị Trấn Thuận An",A,ADM3,16.55843,107.64771,hue
+8656149,Xã Phú Dương,Xa Phu Duong,"Xa Phu Duong,Xã Phú Dương",A,ADM3,16.5108,107.60584,hue
+8656150,Xã Thủy Vân,Xa Thuy Van,"Xa Thuy Van,Xã Thủy Vân",A,ADM3,16.47888,107.62494,hue
+8656151,Xã Thủy Thanh,Xa Thuy Thanh,"Xa Thuy Thanh,Xã Thủy Thanh",A,ADM3,16.46029,107.64038,hue
+8656152,Phường Thủy Dương,Phuong Thuy Duong,"Phuong Thuy Duong,Phường Thủy Dương",A,ADM3,16.43177,107.61762,hue
+8656153,Phường Thủy Châu,Phuong Thuy Chau,"Phuong Thuy Chau,Phường Thủy Châu",A,ADM3,16.40481,107.6587,hue
+8656154,Phường Thủy Phương,Phuong Thuy Phuong,"Phuong Thuy Phuong,Phường Thủy Phương",A,ADM3,16.39853,107.63463,hue
+8656155,Phường Phú Bài,Phuong Phu Bai,"Phuong Phu Bai,Phường Phú Bài",A,ADM3,16.3933,107.67807,hue
+8656156,Phường Thủy Lương,Phuong Thuy Luong,"Phuong Thuy Luong,Phường Thủy Lương",A,ADM3,16.42078,107.69796,hue
+8656157,Xã Thủy Tân,Xa Thuy Tan,"Xa Thuy Tan,Xã Thủy Tân",A,ADM3,16.40089,107.72073,hue
+8656158,Xã Thủy Phù,Xa Thuy Phu,"Xa Thuy Phu,Xã Thủy Phù",A,ADM3,16.3598,107.69534,hue
+8656159,Xã Phú Sơn,Xa Phu Son,"Xa Phu Son,Xã Phú Sơn",A,ADM3,16.33233,107.65504,hue
+8656160,Xã Thủy Bằng,Xa Thuy Bang,"Xa Thuy Bang,Xã Thủy Bằng",A,ADM3,16.39356,107.59328,hue
+8656161,Xã Dương Hòa,Xa Duong Hoa,"Xa Duong Hoa,Xã Dương Hòa",A,ADM3,16.25696,107.57967,hue
+8656162,Xã Bình Thành,Xa Binh Thanh,"Xa Binh Thanh,Xã Bình Thành",A,ADM3,16.31959,107.51625,hue
+8656163,Xã Hương Thọ,Xa Huong Tho,"Xa Huong Tho,Xã Hương Thọ",A,ADM3,16.37252,107.5645,hue
+8656164,Xã Hồng Tiến,Xa Hong Tien,"Xa Hong Tien,Xã Hồng Tiến",A,ADM3,16.35239,107.43988,hue
+8656165,Xã Bình Điền,Xa Binh GJien,"Xa Binh Dien,Xã Bình Điền",A,ADM3,16.30635,107.43795,hue
+8656166,Xã Hương Bình,Xa Huong Binh,"Xa Huong Binh,Xã Hương Bình",A,ADM3,16.39651,107.46442,hue
+8656167,Phường Hương Vân,Phuong Huong Van,"Phuong Huong Van,Phường Hương Vân",A,ADM3,16.44696,107.42582,hue
+8656168,Phường Hương Văn,Phuong Huong Van,"Phuong Huong Van,Phường Hương Văn",A,ADM3,16.50127,107.47931,hue
+8656169,Phường Hương Xuân,Phuong Huong Xuan,"Phuong Huong Xuan,Phường Hương Xuân",A,ADM3,16.48611,107.48813,hue
+8656170,Phường Tứ Hạ,Phuong Tu Ha,"Phuong Tu Ha,Phường Tứ Hạ",A,ADM3,16.52498,107.46745,hue
+8656171,Phường Hương Chữ,Phuong Huong Chu,"Phuong Huong Chu,Phường Hương Chữ",A,ADM3,16.48225,107.50633,hue
+8656172,Phường Hương An,Phuong Huong An,"Phuong Huong An,Phường Hương An",A,ADM3,16.46433,107.51432,hue
+8656173,Xã Hương Toàn,Xa Huong Toan,"Xa Huong Toan,Xã Hương Toàn",A,ADM3,16.51505,107.54492,hue
+8656174,Xã Hương Vinh,Xa Huong Vinh,"Xa Huong Vinh,Xã Hương Vinh",A,ADM3,16.50596,107.56918,hue
+8656175,Phường Hương Hồ,Phuong Huong Ho,"Phuong Huong Ho,Phường Hương Hồ",A,ADM3,16.42518,107.50908,hue
+8656176,Xã Phong Sơn,Xa Phong Son,"Xa Phong Son,Xã Phong Sơn",A,ADM3,16.44778,107.3875,hue
+8656177,Xã Phong Xuân,Xa Phong Xuan,"Xa Phong Xuan,Xã Phong Xuân",A,ADM3,16.43752,107.3131,hue
+8656178,Xã Phong Mỹ,Xa Phong My,"Xa Phong My,Xã Phong Mỹ",A,ADM3,16.507,107.22173,hue
+8656179,Xã Phong An,Xa Phong An,"Xa Phong An,Xã Phong An",A,ADM3,16.53826,107.40705,hue
+8656180,Xã Phong Hiền,Xa Phong Hien,"Xa Phong Hien,Xã Phong Hiền",A,ADM3,16.5752,107.42875,hue
+8656181,Xã Phong Thu,Xa Phong Thu,"Xa Phong Thu,Xã Phong Thu",A,ADM3,16.5907,107.33524,hue
+8656182,Xã Phong Hào,Xa Phong Hao,"Xa Phong Hao,Xã Phong Hào",A,ADM3,16.62712,107.35281,hue
+8656183,Xã Phong Bình,Xa Phong Binh,"Xa Phong Binh,Xã Phong Bình",A,ADM3,16.65941,107.35565,hue
+8656184,Xã Phong Chương,Xa Phong Chuong,"Xa Phong Chuong,Xã Phong Chương",A,ADM3,16.65321,107.39594,hue
+8656185,Xã Điền Hương,Xa GJien Huong,"Xa Dien Huong,Xã Điền Hương",A,ADM3,16.71546,107.37735,hue
+8656186,Xã Điền Môn,Xa GJien Mon,"Xa Dien Mon,Xã Điền Môn",A,ADM3,16.69841,107.40343,hue
+8656187,Xã Điền Lộc,Xa GJien Loc,"Xa Dien Loc,Xã Điền Lộc",A,ADM3,16.67878,107.42797,hue
+8656188,Xã Điền Hòa,Xa GJien Hoa,"Xa Dien Hoa,Xã Điền Hòa",A,ADM3,16.66457,107.452,hue
+8656189,Xã Điền Hải,Xa GJien Hai,"Xa Dien Hai,Xã Điền Hải",A,ADM3,16.64236,107.47808,hue
+8656190,Xã Phong Hải,Xa Phong Hai,"Xa Phong Hai,Xã Phong Hải",A,ADM3,16.66277,107.4848,hue
+8656191,Thị Trấn Phong Điền,Thi Tran Phong GJien,"Thi Tran Phong Dien,Thị Trấn Phong Điền",A,ADM3,16.57184,107.37502,hue
+8656192,Xã Quảng Thái,Xa Quang Thai,"Xa Quang Thai,Xã Quảng Thái",A,ADM3,16.62789,107.42436,hue
+8656193,Xã Quảng Lợi,Xa Quang Loi,"Xa Quang Loi,Xã Quảng Lợi",A,ADM3,16.61395,107.46827,hue
+8656194,Xã Quảng Ngạn,Xa Quang Ngan,"Xa Quang Ngan,Xã Quảng Ngạn",A,ADM3,16.6297,107.50831,hue
+8656195,Xã Quảng Công,Xa Quang Cong,"Xa Quang Cong,Xã Quảng Công",A,ADM3,16.60594,107.54757,hue
+8656196,Xã Quảng An,Xa Quang An,"Xa Quang An,Xã Quảng An",A,ADM3,16.5566,107.56048,hue
+8656197,Xã Quảng Thành,Xa Quang Thanh,"Xa Quang Thanh,Xã Quảng Thành",A,ADM3,16.538,107.57107,hue
+8656198,Xã Quảng Thọ,Xa Quang Tho,"Xa Quang Tho,Xã Quảng Thọ",A,ADM3,16.53697,107.53155,hue
+8656199,Xã Quảng Phú,Xa Quang Phu,"Xa Quang Phu,Xã Quảng Phú",A,ADM3,16.53284,107.49229,hue
+8656200,Xã Quảng Vinh,Xa Quang Vinh,"Xa Quang Vinh,Xã Quảng Vinh",A,ADM3,16.56228,107.48454,hue
+8656201,Xã Quảng Phước,Xa Quang Phuoc,"Xa Quang Phuoc,Xã Quảng Phước",A,ADM3,16.57959,107.5344,hue
+8656202,Thị Trấn Sịa,Thi Tran Sia,"Thi Tran Sia,Thị Trấn Sịa",A,ADM3,16.57546,107.50598,hue
+8656203,Sịa,Sia,"Sia,Sịa",P,PPLA2,16.57452,107.51066,hue
+8656204,Xã Hương Phong,Xa Huong Phong,"Xa Huong Phong,Xã Hương Phong",A,ADM3,16.55789,107.59277,hue
+8656205,Xã Hải Dương,Xa Hai Duong,"Xa Hai Duong,Xã Hải Dương",A,ADM3,16.58088,107.60414,hue
+8656213,Thôn Hai,Thon Hai,"Thon 2,Thon Hai,Thôn 2,Thôn Hai",P,PPL,16.30476,107.21354,hue
+8656216,Phú Thuận,Phu Thuan,"Phu Thuan,Phú Thuận",P,PPL,16.2169,107.28046,hue
+8656217,Pa Rình,Pa Rinh,"Pa Rinh,Pa Rình",P,PPL,16.29975,107.35439,hue
+8656218,A Rom,A Rom,A Rom,P,PPL,16.29372,107.36219,hue
+8656219,Hương Nguyên,Huong Nguyen,"Huong Nguyen,Hương Nguyên",P,PPL,16.23873,107.44103,hue
+8656220,Tà Rã,Ta Ra,"Ta Ra,Tà Rã",P,PPL,16.21843,107.43539,hue
+8656221,A Rú,A Ru,"A Ru,A Rú",P,PPL,16.15942,107.51202,hue
+8656222,Ka Rôn,Ka Ron,"Ka Ron,Ka Rôn",P,PPL,16.10766,107.41633,hue
+8656223,A Roàng Hai,A Roang Hai,"A Roang,A Roang 2,A Roang Hai,A Roàng,A Roàng 2,A Roàng Hai",P,PPL,16.11247,107.39699,hue
+8656225,Ba Lach,Ba Lach,Ba Lach,P,PPL,16.11467,107.34993,hue
+8656226,Ka Nôn,Ka Non,"Ka Non,Ka Nôn",P,PPL,16.13697,107.33886,hue
+8656227,Loa,Loa,Loa,P,PPL,16.12061,107.32541,hue
+8656228,Hương Phú,Huong Phu,"Huong Phu,Hương Phú",P,PPL,16.16174,107.31975,hue
+8656229,Hương Phong,Huong Phong,"Huong Phong,Hương Phong",P,PPL,16.17468,107.31291,hue
+8656230,Ra Đê,Ra GJe,"Ra De,Ra Đê",P,PPL,16.1107,107.63168,hue
+8656232,Tà Rày,Ta Ray,"Ta Ray,Tà Rày",P,PPL,16.11684,107.67964,hue
+8656233,Ba Đướt,Ba GJuot,"Ba Duot,Ba Đướt",P,PPL,16.17382,107.68189,hue
+8656234,Thôn Sáu,Thon Sau,"Thon 6,Thon Sau,Thôn 6,Thôn Sáu",P,PPL,16.18162,107.69168,hue
+8656235,Thôn Ba,Thon Ba,"Thon 3,Thon Ba,Thôn 3,Thôn Ba",P,PPL,16.21022,107.72305,hue
+8656236,Thôn Hai,Thon Hai,"Thon 2,Thon Hai,Thôn 2,Thôn Hai",P,PPL,16.16237,107.72743,hue
+8656237,La Hồ,La Ho,"La Ho,La Hồ",P,PPL,16.15133,107.72464,hue
+8656238,Bãi Gạo,Bai Gao,"Bai Gao,Bãi Gạo",P,PPL,16.2485,107.66902,hue
+8656239,Thôn Ba,Thon Ba,"Thon 3,Thon Ba,Thôn 3,Thôn Ba",P,PPL,16.26288,107.70367,hue
+8656240,Phước Mỹ,Phuoc My,"Phuoc My,Phước Mỹ",P,PPL,16.29959,107.75968,hue
+8656241,Miếu Nha,Mieu Nha,"Mieu Nha,Miếu Nha",P,PPL,16.32632,107.78607,hue
+8656242,Sách Chữ,Sach Chu,"Sach Chu,Sách Chữ",P,PPL,16.24881,107.87531,da_nang_hoi_an
+8656243,Trung An,Trung An,Trung An,P,PPL,16.27333,107.89048,hue
+8656244,Vườn Quốc Gia Bạch Mã,Vuon Quoc Gia Bach Ma,"Vuon Quoc Gia Bach Ma,Vườn Quốc Gia Bạch Mã",L,RESN,16.19704,107.86583,da_nang_hoi_an
+8656245,Thuỷ Cam,Thuy Cam,"Thuy Cam,Thuỷ Cam",P,PPL,16.24391,107.93243,da_nang_hoi_an
+8656246,Hòa An,Hoa An,"Hoa An,Hòa An",P,PPL,16.32345,107.92726,hue
+8656247,Cổ Dù,Co Du,"Co Du,Cổ Dù",P,PPL,16.32574,107.95964,hue
+8656248,Hói Dừa,Hoi Dua,"Hoi Dua,Hói Dừa",P,PPL,16.21542,108.06923,da_nang_hoi_an
+8656249,Lăng Cô,Lang Co,"Lang Co,Lăng Cô",P,PPL,16.23866,108.08041,da_nang_hoi_an
+8656251,Ga Hải Vân Bắc,Ga Hai Van Bac,"Ga Hai Van Bac,Ga Hải Vân Bắc",S,RSTN,16.21163,108.11608,da_nang_hoi_an
+8656252,Hiền An,Hien An,"Hien An,Hiền An",P,PPL,16.35615,107.88872,hue
+8656253,Đơn Chế,GJon Che,"Don Che,Đơn Chế",P,PPL,16.36764,107.85641,hue
+8656254,Dương Mang,Duong Mang,"Duong Mang,Dương Mang",P,PPL,16.39803,107.76588,hue
+8656255,An Bằng,An Bang,"An Bang,An Bằng",P,PPL,16.42448,107.82476,hue
+8656256,Thôn Hai,Thon Hai,"Thon 2,Thon Hai,Thôn 2,Thôn Hai",P,PPL,16.47099,107.75116,hue
+8656257,Đức Thái,GJuc Thai,"Duc Thai,Đức Thái",P,PPL,16.43514,107.75691,hue
+8656258,Viễn Trinh,Vien Trinh,"Vien Trinh,Viễn Trinh",P,PPL,16.45594,107.73738,hue
+8656259,Thôn Bốn,Thon Bon,"Thon 4,Thon Bon,Thôn 4,Thôn Bốn",P,PPL,16.37273,107.71498,hue
+8656260,Đồng Tân,GJong Tan,"Dong Tan,Đồng Tân",P,PPL,16.35248,107.6266,hue
+8656261,Tân Ba,Tan Ba,"Tan Ba,Tân Ba",P,PPL,16.34024,107.6221,hue
+8656262,Thủy Sơn,Thuy Son,"Thuy Son,Thủy Sơn",P,PPL,16.3256,107.66224,hue
+8656263,Dương Hòa,Duong Hoa,"Duong Hoa,Dương Hòa",P,PPL,16.32389,107.61786,hue
+8656264,Đội Một,GJoi Mot,"Doi 1,Doi Mot,Đội 1,Đội Một",P,PPL,16.33929,107.61722,hue
+8656265,Thôn Hai,Thon Hai,"Thon 2,Thon Hai,Thôn 2,Thôn Hai",P,PPL,16.34178,107.43625,hue
+8656266,Bình Điền,Binh GJien,"Binh Dien,Bình Điền",P,PPL,16.35211,107.48926,hue
+8656267,Đội Một,GJoi Mot,"Doi 1,Doi Mot,Đội 1,Đội Một",P,PPL,16.36387,107.53499,hue
+8656268,Đội Chín,GJoi Chin,"Doi 9,Doi Chin,Đội 9,Đội Chín",P,PPL,16.37821,107.4927,hue
+8656269,Đội Bốn,GJoi Bon,"Doi 4,Doi Bon,Đội 4,Đội Bốn",P,PPL,16.41215,107.47144,hue
+8656270,Xước Du,Xuoc Du,"Xuoc Du,Xước Du",P,PPL,16.43436,107.5319,hue
+8656271,Lăng Gia Long,Lang Gia Long,"Lang Gia Long,Lăng Gia Long",S,TMB,16.36169,107.59684,hue
+8656272,Lăng Minh Mạng,Lang Minh Mang,"Lang Minh Mang,Lăng Minh Mạng",S,TMB,16.38772,107.56825,hue
+8656273,Lăng Đồng Khánh,Lang GJong Khanh,"Lang Dong Khanh,Lăng Đồng Khánh",S,TMB,16.43016,107.56995,hue
+8656274,Lăng Tự Đức,Lang Tu GJuc,"Lang Tu Duc,Lăng Tự Đức",S,TMB,16.43256,107.56581,hue
+8656275,Nam Dương,Nam Duong,"Nam Duong,Nam Dương",P,PPL,16.57722,107.46602,hue
+8656276,Đức Nhuân,GJuc Nhuan,"Duc Nhuan,Đức Nhuân",P,PPL,16.59953,107.49285,hue
+8656277,Cương Gián,Cuong Gian,"Cuong Gian,Cương Gián",P,PPL,16.62507,107.53772,hue
+8656278,Mỹ Hòa,My Hoa,"My Hoa,Mỹ Hòa",P,PPL,16.69299,107.44661,hue
+8656279,Thôn Mê,Thon Me,"Thon Me,Thôn Mê",P,PPL,16.61674,107.33458,hue
+8656280,Đức Phú,GJuc Phu,"Duc Phu,Đức Phú",P,PPL,16.60944,107.37359,hue
+8656281,Sơn Tùng,Son Tung,"Son Tung,Sơn Tùng",P,PPL,16.56238,107.45475,hue
+8656282,Mô Nê,Mo Ne,"Mo Ne,Mô Nê",P,PPL,16.55984,107.32074,hue
+8656283,Đồng Lâm,GJong Lam,"Dong Lam,Đồng Lâm",P,PPL,16.54661,107.40956,hue
+8656284,Tư Chánh,Tu Chanh,"Tu Chanh,Tư Chánh",P,PPL,16.50601,107.4144,hue
+8656285,Sơn Quả,Son Qua,"Son Qua,Sơn Quả",P,PPL,16.49016,107.40425,hue
+8656286,Phong Hòa,Phong Hoa,"Phong Hoa,Phong Hòa",P,PPL,16.49072,107.37681,hue
+8656287,Hòa Tây,Hoa Tay,"Hoa Tay,Hòa Tây",P,PPL,16.51588,107.2786,hue
+8656304,Quận Cẩm Lệ,Quan Cam Le,"Quan Cam Le,Quận Cẩm Lệ",A,ADM2,16.0124,108.19949,da_nang_hoi_an
+8656336,Phường Hòa Hiệp Bắc,Phuong Hoa Hiep Bac,"Phuong Hoa Hiep Bac,Phường Hòa Hiệp Bắc",A,ADM3,16.16111,108.11597,da_nang_hoi_an
+8656337,Phường Hòa Hiệp Nam,Phuong Hoa Hiep Nam,"Phuong Hoa Hiep Nam,Phường Hòa Hiệp Nam",A,ADM3,16.10141,108.12884,da_nang_hoi_an
+8656353,Phường Thanh Khê Tây,Phuong Thanh Khe Tay,"Phuong Thanh Khe Tay,Phường Thanh Khê Tây",A,ADM3,16.06899,108.1786,da_nang_hoi_an
+8656354,Phường An Khê,Phuong An Khe,"Phuong An Khe,Phường An Khê",A,ADM3,16.04647,108.18752,da_nang_hoi_an
+8656366,Phường Hòa Khánh Bắc,Phuong Hoa Khanh Bac,"Phuong Hoa Khanh Bac,Phường Hòa Khánh Bắc",A,ADM3,16.07622,108.13599,da_nang_hoi_an
+8656367,Phường Hòa Khánh Nam,Phuong Hoa Khanh Nam,"Phuong Hoa Khanh Nam,Phường Hòa Khánh Nam",A,ADM3,16.05227,108.14635,da_nang_hoi_an
+8656368,Phường Hòa Minh,Phuong Hoa Minh,"Phuong Hoa Minh,Phường Hòa Minh",A,ADM3,16.06353,108.16851,da_nang_hoi_an
+8656374,Phường Hòa Khê,Phuong Hoa Khe,"Phuong Hoa Khe,Phường Hòa Khê",A,ADM3,16.06272,108.19027,da_nang_hoi_an
+8656375,Phường Thanh Khê Đông,Phuong Thanh Khe GJong,"Phuong Thanh Khe Dong,Phường Thanh Khê Đông",A,ADM3,16.068,108.18461,da_nang_hoi_an
+8656376,Thanh Khê,Thanh Khe,"Tankh Khe,Thanh Khe,Thanh Khê,Танх Хе",P,PPLA2,16.0706,108.19102,da_nang_hoi_an
+8656377,Phường Hòa Thuận Tây,Phuong Hoa Thuan Tay,"Phuong Hoa Thuan Tay,Phường Hòa Thuận Tây",A,ADM3,16.04466,108.20023,da_nang_hoi_an
+8656378,Phường Hòa Thuận Đông,Phuong Hoa Thuan GJong,"Phuong Hoa Thuan Dong,Phường Hòa Thuận Đông",A,ADM3,16.05068,108.21791,da_nang_hoi_an
+8656379,Phường Hòa Cường Nam,Phuong Hoa Cuong Nam,"Phuong Hoa Cuong Nam,Phường Hòa Cường Nam",A,ADM3,16.03319,108.22434,da_nang_hoi_an
+8656380,Phường Hòa Cường Bắc,Phuong Hoa Cuong Bac,"Phuong Hoa Cuong Bac,Phường Hòa Cường Bắc",A,ADM3,16.04243,108.22074,da_nang_hoi_an
+8656389,Phường Hòa Xuân,Phuong Hoa Xuan,"Phuong Hoa Xuan,Phường Hòa Xuân",A,ADM3,16.00259,108.22143,da_nang_hoi_an
+8656390,Phường Hòa Thọ Đông,Phuong Hoa Tho GJong,"Phuong Hoa Tho Dong,Phường Hòa Thọ Đông",A,ADM3,16.01166,108.19894,da_nang_hoi_an
+8656391,Phường Hòa Thọ Tây,Phuong Hoa Tho Tay,"Phuong Hoa Tho Tay,Phường Hòa Thọ Tây",A,ADM3,16.00539,108.17654,da_nang_hoi_an
+8656392,Phường Hòa An,Phuong Hoa An,"Phuong Hoa An,Phường Hòa An",A,ADM3,16.04722,108.1774,da_nang_hoi_an
+8656393,Phường Hòa Phát,Phuong Hoa Phat,"Phuong Hoa Phat,Phường Hòa Phát",A,ADM3,16.02866,108.17765,da_nang_hoi_an
+8656395,Cẩm Lệ,Cam Le,"Cam Le,Cẩm Lệ",P,PPLA2,16.01771,108.20381,da_nang_hoi_an
+8656396,Sơn Trà,Son Tra,"Son Tra,Sơn Trà",P,PPLA2,16.06068,108.23256,da_nang_hoi_an
+8656409,Liên Chiểu,Lien Chieu,"Lien Chieu,Liên Chiểu",P,PPLA2,16.07272,108.15815,da_nang_hoi_an
+8656410,Phường Khuê Mỹ,Phuong Khue My,"Phuong Khue My,Phường Khuê Mỹ",A,ADM3,16.02701,108.25001,da_nang_hoi_an
+8656411,Phường Mỹ An,Phuong My An,"Phuong My An,Phường Mỹ An",A,ADM3,16.04606,108.24263,da_nang_hoi_an
+8656412,Ngũ Hành Sơn,Ngu Hanh Son,"Ngu Hanh Son,Ngũ Hành Sơn",P,PPLA2,16.01618,108.25335,da_nang_hoi_an
+8656932,Cầu Nam Ô,Cau Nam O,"Cau Kim Lien,Cau Nam O,Cầu Kim Liên,Cầu Nam Ô",S,BDG,16.12151,108.12274,da_nang_hoi_an
+8657054,Xã Hòa Bắc,Xa Hoa Bac,"Xa Hoa Bac,Xã Hòa Bắc",A,ADM3,16.13398,107.95827,da_nang_hoi_an
+8657055,Xã Hòa Ninh,Xa Hoa Ninh,"Xa Hoa Ninh,Xã Hòa Ninh",A,ADM3,16.04417,108.02556,da_nang_hoi_an
+8657056,Xã Hòa Liên,Xa Hoa Lien,"Xa Hoa Lien,Xã Hòa Liên",A,ADM3,16.09413,108.08158,da_nang_hoi_an
+8657057,Xã Hòa Sơn,Xa Hoa Son,"Xa Hoa Son,Xã Hòa Sơn",A,ADM3,16.04648,108.10931,da_nang_hoi_an
+8657058,Xã Hòa Phú,Xa Hoa Phu,"Xa Hoa Phu,Xã Hòa Phú",A,ADM3,15.9766,108.02729,da_nang_hoi_an
+8657059,Xã Hòa Khương,Xa Hoa Khuong,"Xa Hoa Khuong,Xã Hòa Khương",A,ADM3,15.95725,108.09342,da_nang_hoi_an
+8657060,Xã Hòa Nhơn,Xa Hoa Nhon,"Xa Hoa Nhon,Xã Hòa Nhơn",A,ADM3,16.01443,108.12432,da_nang_hoi_an
+8657061,Xã Hòa Phong,Xa Hoa Phong,"Xa Hoa Phong,Xã Hòa Phong",A,ADM3,15.9867,108.12519,da_nang_hoi_an
+8657062,Xã Hòa Tiến,Xa Hoa Tien,"Xa Hoa Tien,Xã Hòa Tiến",A,ADM3,15.97041,108.17155,da_nang_hoi_an
+8657063,Xã Hòa Châu,Xa Hoa Chau,"Xa Hoa Chau,Xã Hòa Châu",A,ADM3,15.98739,108.19389,da_nang_hoi_an
+8657064,Xã Hòa Phước,Xa Hoa Phuoc,"Xa Hoa Phuoc,Xã Hòa Phước",A,ADM3,15.96398,108.21105,da_nang_hoi_an
+8657065,Phường Xuân Hà,Phuong Xuan Ha,"Phuong Xuan Ha,Phường Xuân Hà",A,ADM3,16.07027,108.19484,da_nang_hoi_an
+8657066,Phường Chính Gián,Phuong Chinh Gian,"Phuong Chinh Gian,Phường Chính Gián",A,ADM3,16.06561,108.19782,da_nang_hoi_an
+8657067,Phường Tam Thuận,Phuong Tam Thuan,"Phuong Tam Thuan,Phường Tam Thuận",A,ADM3,16.07385,108.20725,da_nang_hoi_an
+8657068,Phường Tân Chính,Phuong Tan Chinh,"Phuong Tan Chinh,Phường Tân Chính",A,ADM3,16.06987,108.21033,da_nang_hoi_an
+8657069,Phường Vĩnh Trung,Phuong Vinh Trung,"Phuong Vinh Trung,Phường Vĩnh Trung",A,ADM3,16.06292,108.21291,da_nang_hoi_an
+8657070,Phường Thạc Gián,Phuong Thac Gian,"Phuong Thac Gian,Phường Thạc Gián",A,ADM3,16.06302,108.20665,da_nang_hoi_an
+8657071,Phường Bình Thuận,Phuong Binh Thuan,"Phuong Binh Thuan,Phường Bình Thuận",A,ADM3,16.05518,108.21668,da_nang_hoi_an
+8657072,Phường Bình Hiên,Phuong Binh Hien,"Phuong Binh Hien,Phường Bình Hiên",A,ADM3,16.05895,108.22056,da_nang_hoi_an
+8657073,Phường Nam Dương,Phuong Nam Duong,"Phuong Nam Duong,Phường Nam Dương",A,ADM3,16.06074,108.21599,da_nang_hoi_an
+8657074,Phường Phước Ninh,Phuong Phuoc Ninh,"Phuong Phuoc Ninh,Phường Phước Ninh",A,ADM3,16.06412,108.22125,da_nang_hoi_an
+8657075,Phường Hải Châu Hai,Phuong Hai Chau Hai,"Phuong Hai Chau 2,Phuong Hai Chau Hai,Phường Hải Châu 2,Phường Hải Châu Hai",A,ADM3,16.0661,108.21658,da_nang_hoi_an
+8657076,Phường Hải Châu Một,Phuong Hai Chau Mot,"Phuong Hai Chau 1,Phuong Hai Chau Mot,Phường Hải Châu 1,Phường Hải Châu Một",A,ADM3,16.07037,108.22135,da_nang_hoi_an
+8657077,Phường Thạch Thang,Phuong Thach Thang,"Phuong Thach Thang,Phường Thạch Thang",A,ADM3,16.07643,108.21788,da_nang_hoi_an
+8657078,Phường Thuận Phước,Phuong Thuan Phuoc,"Phuong Thuan Phuoc,Phường Thuận Phước",A,ADM3,16.08219,108.21569,da_nang_hoi_an
+8657079,Phường Thanh Bình,Phuong Thanh Binh,"Phuong Thanh Binh,Phường Thanh Bình",A,ADM3,16.07732,108.21261,da_nang_hoi_an
+8657080,Phường Khuê Trung,Phuong Khue Trung,"Phuong Khue Trung,Phường Khuê Trung",A,ADM3,16.0236,108.21231,da_nang_hoi_an
+8657081,Phường Thọ Quang,Phuong Tho Quang,"Phuong Tho Quang,Phường Thọ Quang",A,ADM3,16.11861,108.27314,da_nang_hoi_an
+8657082,Phường Nại Hiên Đông,Phuong Nai Hien GJong,"Phuong Nai Hien Dong,Phường Nại Hiên Đông",A,ADM3,16.09637,108.2309,da_nang_hoi_an
+8657083,Phường Mân Thái,Phuong Man Thai,"Phuong Man Thai,Phường Mân Thái",A,ADM3,16.08744,108.24423,da_nang_hoi_an
+8657084,Phường An Hải Bắc,Phuong An Hai Bac,"Phuong An Hai Bac,Phường An Hải Bắc",A,ADM3,16.07483,108.23447,da_nang_hoi_an
+8657085,Phường Phước Mỹ,Phuong Phuoc My,"Phuong Phuoc My,Phường Phước Mỹ",A,ADM3,16.06995,108.24459,da_nang_hoi_an
+8657086,Phường An Hải Tây,Phuong An Hai Tay,"Phuong An Hai Tay,Phường An Hải Tây",A,ADM3,16.0602,108.2315,da_nang_hoi_an
+8657087,Phường An Hải Đông,Phuong An Hai GJong,"Phuong An Hai Dong,Phường An Hải Đông",A,ADM3,16.0596,108.23721,da_nang_hoi_an
+8657088,Phường Hòa Hải,Phuong Hoa Hai,"Phuong Hoa Hai,Phường Hòa Hải",A,ADM3,15.98893,108.2641,da_nang_hoi_an
+8657089,Phường Hòa Quý,Phuong Hoa Quy,"Phuong Hoa Quy,Phường Hòa Quý",A,ADM3,15.98822,108.2359,da_nang_hoi_an
+8657090,Khé Khato,Khe Khato,"Khe Khato,Khé Khato",T,MT,16.1118,107.88587,da_nang_hoi_an
+8657091,Nà Sim,Na Sim,"Na Sim,Nà Sim",P,PPL,16.1094,107.9059,da_nang_hoi_an
+8657092,Tà Lang,Ta Lang,"Ta Lang,Tà Lang",P,PPL,16.12947,107.94154,da_nang_hoi_an
+8657093,Khé Xương,Khe Xuong,"Khe Xuong,Khé Xương",T,MT,16.06417,107.97047,da_nang_hoi_an
+8657094,Cầu Sập,Cau Sap,"Cau Sap,Cầu Sập",P,PPL,16.12008,107.98707,da_nang_hoi_an
+8657095,Hòng Chan,Hong Chan,"Hong Chan,Hòng Chan",T,MT,16.19324,107.97363,da_nang_hoi_an
+8657096,Di Tích Bà Nà,Di Tich Ba Na,"Di Tich Ba Na,Di Tích Bà Nà",S,MNMT,15.99698,107.98797,da_nang_hoi_an
+8657097,Mang Chua,Mang Chua,Mang Chua,P,PPL,15.97176,108.03983,da_nang_hoi_an
+8657098,Giao Trì,Giao Tri,"Giao Tri,Giao Trì",P,PPL,15.99195,108.08033,da_nang_hoi_an
+8657099,Đông Bích,GJong Bich,"Dong Bich,Đông Bích",P,PPL,15.97918,108.08846,da_nang_hoi_an
+8657100,Trúc Đông,Truc GJong,"Truc Dong,Trúc Đông",P,PPL,16.01076,108.10796,da_nang_hoi_an
+8657101,Ninh An,Ninh An,Ninh An,P,PPL,16.00614,108.11255,da_nang_hoi_an
+8657102,Phú Sơn,Phu Son,"Phu Son,Phú Sơn",P,PPL,15.93461,108.13886,da_nang_hoi_an
+8657103,Cẩm Hòa,Cam Hoa,"Cam Hoa,Cẩm Hòa",P,PPL,16.00916,108.16903,da_nang_hoi_an
+8657104,Cẩm Hòa,Cam Hoa,"Cam Hoa,Cẩm Hòa",P,PPL,15.9959,108.17083,da_nang_hoi_an
+8657105,Hòa Cường,Hoa Cuong,"Binh Thuan,Bình Thuận,Hoa Cuong,Hòa Cường,Khoa Kuong,Хоа Куонг",P,PPL,16.04314,108.18209,da_nang_hoi_an
+8657106,Phước Tường,Phuoc Tuong,"Phuoc Tuong,Phước Tường",P,PPL,16.03283,108.17761,da_nang_hoi_an
+8657107,Đồng Phước,GJong Phuoc,"Dong Phuoc,Đồng Phước",P,PPL,16.02254,108.19143,da_nang_hoi_an
+8657108,Cầu Đỏ,Cau GJo,"Cau Do,Cầu Đỏ",S,BDG,15.9994,108.19101,da_nang_hoi_an
+8657109,Qua Giang,Qua Giang,Qua Giang,P,PPL,15.96461,108.19439,da_nang_hoi_an
+8657110,Qua Giang,Qua Giang,Qua Giang,P,PPL,15.96191,108.20816,da_nang_hoi_an
+8657111,Nhơn Thọ,Nhon Tho,"Nhon Tho,Nhơn Thọ",P,PPL,15.95603,108.20666,da_nang_hoi_an
+8657112,Liêm Lạc,Liem Lac,"Liem Lac,Liêm Lạc",P,PPL,15.98384,108.21025,da_nang_hoi_an
+8657113,Tùng Lâm,Tung Lam,"Tung Lam,Tùng Lâm",P,PPL,15.99539,108.22331,da_nang_hoi_an
+8657114,Cồn Dâu,Con Dau,"Con Dau,Cồn Dâu",P,PPL,16.01665,108.22628,da_nang_hoi_an
+8657115,Đèo Đại La,GJeo GJai La,"Deo Dai La,Đèo Đại La",T,PASS,16.04186,108.13571,da_nang_hoi_an
+8657116,Hầm Số Ba,Ham So Ba,"Ham So 3,Ham So Ba,Hầm Số 3,Hầm Số Ba",R,TNLRR,16.19994,108.14896,da_nang_hoi_an
+8657117,Hầm Số Hai,Ham So Hai,"Ham So 2,Ham So Hai,Hầm Số 2,Hầm Số Hai",R,TNLRR,16.17258,108.14246,da_nang_hoi_an
+8657118,Hầm Số Một,Ham So Mot,"Ham So 1,Ham So Mot,Hầm Số 1,Hầm Số Một",R,TNLRR,16.14546,108.13306,da_nang_hoi_an
+8657119,Khu Công Nghiệp Thủy Tú,Khu Cong Nghiep Thuy Tu,"Khu Cong Nghiep Thuy Tu,Khu Công Nghiệp Thủy Tú",L,INDS,16.12585,108.11525,da_nang_hoi_an
+8657120,Bãi Tắm Nam Ô,Bai Tam Nam O,"Bai Tam Nam O,Bãi Tắm Nam Ô",T,BCH,16.13558,108.12306,da_nang_hoi_an
+8657121,Khu Công Nghiệp Hòa Khánh,Khu Cong Nghiep Hoa Khanh,"Khu Cong Nghiep Hoa Khanh,Khu Công Nghiệp Hòa Khánh",L,INDS,16.08441,108.13289,da_nang_hoi_an
+8657122,Khánh Sơn,Khanh Son,"Khanh Son,Khánh Sơn",P,PPL,16.05366,108.14612,da_nang_hoi_an
+8657123,Ga Đà Nẵng,Ga GJa Nang,"Ga Da Nang,Ga Đà Nẵng",R,RR,16.07124,108.20932,da_nang_hoi_an
+8657124,Cảng Tiên Sa,Cang Tien Sa,"Cang Tien Sa,Cảng Tiên Sa",L,PRT,16.11996,108.21713,da_nang_hoi_an
+8657125,Bãi Tắm Mỹ Khê,Bai Tam My Khe,"Bai Tam My Khe,Bãi Tắm Mỹ Khê",T,BCH,16.07031,108.2464,da_nang_hoi_an
+8657126,Phước Trường,Phuoc Truong,"Phuoc Truong,Phước Trường",P,PPL,16.08158,108.2444,da_nang_hoi_an
+8657127,Cầu Nguyễn Văn Trỗi,Cau Nguyen Van Troi,"Cau Nguyen Van Troi,Cầu Nguyễn Văn Trỗi",S,BDG,16.05025,108.22902,da_nang_hoi_an
+8657128,Hòa Bình,Hoa Binh,"Hoa Binh,Hòa Bình",P,PPL,16.00943,108.23851,da_nang_hoi_an
+8657129,Thổ Sơn,Tho Son,"Tho Son,Thổ Sơn",P,PPL,16.00316,108.25506,da_nang_hoi_an
+8657130,Bãi Tắm Non Nước,Bai Tam Non Nuoc,"Bai Tam Non Nuoc,Bãi Tắm Non Nước",T,BCH,16.00727,108.26797,da_nang_hoi_an
+8657131,An Trà,An Tra,"An Tra,An Trà",P,PPL,15.99448,108.26612,da_nang_hoi_an
+8657132,Xuân Trà,Xuan Tra,"Xuan Tra,Xuân Trà",P,PPL,15.98971,108.25314,da_nang_hoi_an
+8657133,Khái Tây,Khai Tay,"Khai Tay,Khái Tây",P,PPL,15.98103,108.23681,da_nang_hoi_an
+8657134,Thị An,Thi An,"Thi An,Thị An",P,PPL,15.96735,108.21973,da_nang_hoi_an
+8657135,Sông Bắc,Song Bac,"Song Bac,Sông Bắc",H,STM,16.12192,107.98316,da_nang_hoi_an
+8657136,Hồ Bầu Trầm,Ho Bau Tram,"Ho Bau Tram,Hồ Bầu Trầm",H,LK,16.09204,108.13572,da_nang_hoi_an
+8657137,Hồ Hòa Trung,Ho Hoa Trung,"Ho Hoa Trung,Hồ Hòa Trung",H,LK,16.07868,108.05513,da_nang_hoi_an
+8657138,Vịnh Bãi Nam,Vinh Bai Nam,"Vinh Bai Nam,Vịnh Bãi Nam",H,BAY,16.10107,108.29206,da_nang_hoi_an
+8657139,Vịnh Bãi Bắc,Vinh Bai Bac,"Vinh Bai Bac,Vịnh Bãi Bắc",H,BAY,16.13043,108.30331,da_nang_hoi_an
+8665300,Xã Điện Thắng Bắc,Xa GJien Thang Bac,"Xa Dien Thang Bac,Xã Điện Thắng Bắc",A,ADM3,15.93611,108.23259,da_nang_hoi_an
+8665301,Xã Điện Thắng Trung,Xa GJien Thang Trung,"Xa Dien Thang Trung,Xã Điện Thắng Trung",A,ADM3,15.92573,108.22804,da_nang_hoi_an
+8665302,Xã Điện Thắng Nam,Xa GJien Thang Nam,"Xa Dien Thang Nam,Xã Điện Thắng Nam",A,ADM3,15.91663,108.22121,da_nang_hoi_an
+8665303,Xã Điện Nam Bắc,Xa GJien Nam Bac,"Xa Dien Nam Bac,Xã Điện Nam Bắc",A,ADM3,15.92326,108.26673,da_nang_hoi_an
+8665304,Xã Điện Nam Trung,Xa GJien Nam Trung,"Xa Dien Nam Trung,Xã Điện Nam Trung",A,ADM3,15.90807,108.27148,da_nang_hoi_an
+8665305,Xã Điện Nam Đông,Xa GJien Nam GJong,"Xa Dien Nam Dong,Xã Điện Nam Đông",A,ADM3,15.89262,108.28314,da_nang_hoi_an
+8668494,Xã Kà Dăng,Xa Ka Dang,"Xa Ka Dang,Xã Kà Dăng",A,ADM3,15.88092,107.80157,da_nang_hoi_an
+8668498,Xã A Ting,Xa A Ting,"Xa A Ting,Xã A Ting",A,ADM3,15.99262,107.8296,da_nang_hoi_an
+8668499,Xã Tư,Xa Tu,"Xa Tu,Xã Tư",A,ADM3,16.01646,107.90825,da_nang_hoi_an
+8668500,Xã Ba,Xa Ba,"Xa Ba,Xã Ba",A,ADM3,15.96041,107.90992,da_nang_hoi_an
+8668609,Xã Bình Giang,Xa Binh Giang,"Xa Binh Giang,Xã Bình Giang",A,ADM3,15.78653,108.37006,da_nang_hoi_an
+8668610,Xã Bình Dương,Xa Binh Duong,"Xa Binh Duong,Xã Bình Dương",A,ADM3,15.80188,108.39469,da_nang_hoi_an
+8668611,Xã Bình Minh,Xa Binh Minh,"Xa Binh Minh,Xã Bình Minh",A,ADM3,15.75584,108.43288,da_nang_hoi_an
+8668614,Xã Quế Xuân Một,Xa Que Xuan Mot,"Xa Que Xuan 1,Xa Que Xuan Mot,Xã Quế Xuân 1,Xã Quế Xuân Một",A,ADM3,15.81045,108.28976,da_nang_hoi_an
+8668615,Xã Quế Xuân Hai,Xa Que Xuan Hai,"Xa Que Xuan 2,Xa Que Xuan Hai,Xã Quế Xuân 2,Xã Quế Xuân Hai",A,ADM3,15.77761,108.28904,da_nang_hoi_an
+8668616,Xã Quế Phú,Xa Que Phu,"Xa Que Phu,Xã Quế Phú",A,ADM3,15.78439,108.32581,da_nang_hoi_an
+8668630,Xã Đại Sơn,Xa GJai Son,"Xa Dai Son,Xã Đại Sơn",A,ADM3,15.78903,107.88108,da_nang_hoi_an
+8668631,Xã Đại Hưng,Xa GJai Hung,"Xa Dai Hung,Xã Đại Hưng",A,ADM3,15.87142,107.88638,da_nang_hoi_an
+8668632,Xã Đại Lãnh,Xa GJai Lanh,"Xa Dai Lanh,Xã Đại Lãnh",A,ADM3,15.87558,107.95003,da_nang_hoi_an
+8668633,Xã Đại Hồng,Xa GJai Hong,"Xa Dai Hong,Xã Đại Hồng",A,ADM3,15.81937,107.95508,da_nang_hoi_an
+8668634,Xã Đại Đồng,Xa GJai GJong,"Xa Dai Dong,Xã Đại Đồng",A,ADM3,15.88481,107.99583,da_nang_hoi_an
+8668635,Xã Đại Chánh,Xa GJai Chanh,"Xa Dai Chanh,Xã Đại Chánh",A,ADM3,15.78993,107.99881,da_nang_hoi_an
+8668637,Xã Đại Quang,Xa GJai Quang,"Xa Dai Quang,Xã Đại Quang",A,ADM3,15.88689,108.04491,da_nang_hoi_an
+8668638,Xã Đại Phong,Xa GJai Phong,"Xa Dai Phong,Xã Đại Phong",A,ADM3,15.84108,108.03926,da_nang_hoi_an
+8668639,Xã Đại Tân,Xa GJai Tan,"Xa Dai Tan,Xã Đại Tân",A,ADM3,15.82353,108.04551,da_nang_hoi_an
+8668640,Xã Đại Thắng,Xa GJai Thang,"Xa Dai Thang,Xã Đại Thắng",A,ADM3,15.82264,108.07584,da_nang_hoi_an
+8668641,Xã Đại Minh,Xa GJai Minh,"Xa Dai Minh,Xã Đại Minh",A,ADM3,15.84436,108.07346,da_nang_hoi_an
+8668642,Xã Đại Cường,Xa GJai Cuong,"Xa Dai Cuong,Xã Đại Cường",A,ADM3,15.84138,108.09637,da_nang_hoi_an
+8668643,Xã Đại Hòa,Xa GJai Hoa,"Xa Dai Hoa,Xã Đại Hòa",A,ADM3,15.85595,108.12998,da_nang_hoi_an
+8668644,Xã Đại Nghĩa,Xa GJai Nghia,"Xa Dai Nghia,Xã Đại Nghĩa",A,ADM3,15.90354,108.0812,da_nang_hoi_an
+8668645,Xã Đại Hiệp,Xa GJai Hiep,"Xa Dai Hiep,Xã Đại Hiệp",A,ADM3,15.9199,108.116,da_nang_hoi_an
+8668646,Thị Trấn Ái Nghĩa,Thi Tran Ai Nghia,"Thi Tran Ai Nghia,Thị Trấn Ái Nghĩa",A,ADM3,15.87707,108.12551,da_nang_hoi_an
+8668647,Xã Duy Thu,Xa Duy Thu,"Xa Duy Thu,Xã Duy Thu",A,ADM3,15.77743,108.07049,da_nang_hoi_an
+8668648,Xã Duy Tân,Xa Duy Tan,"Xa Duy Tan,Xã Duy Tân",A,ADM3,15.81134,108.09666,da_nang_hoi_an
+8668649,Xã Duy Phú,Xa Duy Phu,"Xa Duy Phu,Xã Duy Phú",A,ADM3,15.7581,108.10202,da_nang_hoi_an
+8668650,Xã Duy Hòa,Xa Duy Hoa,"Xa Duy Hoa,Xã Duy Hòa",A,ADM3,15.80004,108.13682,da_nang_hoi_an
+8668651,Xã Duy Châu,Xa Duy Chau,"Xa Duy Chau,Xã Duy Châu",A,ADM3,15.82145,108.16567,da_nang_hoi_an
+8668652,Xã Duy Sơn,Xa Duy Son,"Xa Duy Son,Xã Duy Sơn",A,ADM3,15.77178,108.18857,da_nang_hoi_an
+8668653,Xã Duy Trinh,Xa Duy Trinh,"Xa Duy Trinh,Xã Duy Trinh",A,ADM3,15.81253,108.20195,da_nang_hoi_an
+8668654,Xã Duy Trung,Xa Duy Trung,"Xa Duy Trung,Xã Duy Trung",A,ADM3,15.77446,108.25341,da_nang_hoi_an
+8668655,Xã Duy Phước,Xa Duy Phuoc,"Xa Duy Phuoc,Xã Duy Phước",A,ADM3,15.84376,108.30665,da_nang_hoi_an
+8668656,Thị Trấn Nam Phước,Thi Tran Nam Phuoc,"Thi Tran Nam Phuoc,Thị Trấn Nam Phước",A,ADM3,15.83246,108.27364,da_nang_hoi_an
+8668657,Xã Duy Thành,Xa Duy Thanh,"Xa Duy Thanh,Xã Duy Thành",A,ADM3,15.82026,108.33253,da_nang_hoi_an
+8668658,Xã Duy Vinh,Xa Duy Vinh,"Xa Duy Vinh,Xã Duy Vinh",A,ADM3,15.84525,108.33729,da_nang_hoi_an
+8668659,Xã Duy Nghĩa,Xa Duy Nghia,"Xa Duy Nghia,Xã Duy Nghĩa",A,ADM3,15.84346,108.37536,da_nang_hoi_an
+8668660,Xã Duy Hải,Xa Duy Hai,"Xa Duy Hai,Xã Duy Hải",A,ADM3,15.84584,108.40332,da_nang_hoi_an
+8668661,Xã Điện Hồng,Xa GJien Hong,"Xa Dien Hong,Xã Điện Hồng",A,ADM3,15.88233,108.15994,da_nang_hoi_an
+8668662,Xã Điện Tiến,Xa GJien Tien,"Xa Dien Tien,Xã Điện Tiến",A,ADM3,15.92278,108.16422,da_nang_hoi_an
+8668663,Xã Điện Quang,Xa GJien Quang,"Xa Dien Quang,Xã Điện Quang",A,ADM3,15.83689,108.18231,da_nang_hoi_an
+8668664,Xã Điện Thọ,Xa GJien Tho,"Xa Dien Tho,Xã Điện Thọ",A,ADM3,15.87758,108.18231,da_nang_hoi_an
+8668665,Xã Điện Hòa,Xa GJien Hoa,"Xa Dien Hoa,Xã Điện Hòa",A,ADM3,15.92183,108.19539,da_nang_hoi_an
+8668666,Xã Điện Phước,Xa GJien Phuoc,"Xa Dien Phuoc,Xã Điện Phước",A,ADM3,15.87948,108.20348,da_nang_hoi_an
+8668667,Xã Điện Trung,Xa GJien Trung,"Xa Dien Trung,Xã Điện Trung",A,ADM3,15.84736,108.21419,da_nang_hoi_an
+8668668,Xã Điện An,Xa GJien An,"Xa Dien An,Xã Điện An",A,ADM3,15.89447,108.23537,da_nang_hoi_an
+8668669,Xã Điện Minh,Xa GJien Minh,"Xa Dien Minh,Xã Điện Minh",A,ADM3,15.86901,108.2406,da_nang_hoi_an
+8668670,Xã Điện Phong,Xa GJien Phong,"Xa Dien Phong,Xã Điện Phong",A,ADM3,15.85069,108.24274,da_nang_hoi_an
+8668671,Xã Điện Phương,Xa GJien Phuong,"Xa Dien Phuong,Xã Điện Phương",A,ADM3,15.86949,108.28224,da_nang_hoi_an
+8668672,Xã Điện Dương,Xa GJien Duong,"Xa Dien Duong,Xã Điện Dương",A,ADM3,15.92183,108.31127,da_nang_hoi_an
+8668673,Xã Điện Ngọc,Xa GJien Ngoc,"Xa Dien Ngoc,Xã Điện Ngọc",A,ADM3,15.94753,108.26202,da_nang_hoi_an
+8668674,Thị Trấn Vĩnh Điện,Thi Tran Vinh GJien,"Thi Tran Vinh Dien,Thị Trấn Vĩnh Điện",A,ADM3,15.8821,108.26011,da_nang_hoi_an
+8668675,Phường Cẩm An,Phuong Cam An,"Phuong Cam An,Phường Cẩm An",A,ADM3,15.90423,108.34934,da_nang_hoi_an
+8668676,Phường Cửa Đại,Phuong Cua GJai,"Phuong Cua Dai,Phường Cửa Đại",A,ADM3,15.89352,108.37528,da_nang_hoi_an
+8668677,Phường Cẩm Châu,Phuong Cam Chau,"Phuong Cam Chau,Phường Cẩm Châu",A,ADM3,15.889,108.35291,da_nang_hoi_an
+8668678,Xã Cẩm Hà,Xa Cam Ha,"Xa Cam Ha,Xã Cẩm Hà",A,ADM3,15.8959,108.32912,da_nang_hoi_an
+8668679,Xã Cẩm Thanh,Xa Cam Thanh,"Xa Cam Thanh,Xã Cẩm Thanh",A,ADM3,15.87567,108.37219,da_nang_hoi_an
+8668680,Xã Cẩm Kim,Xa Cam Kim,"Xa Cam Kim,Xã Cẩm Kim",A,ADM3,15.86354,108.31556,da_nang_hoi_an
+8668681,Phường Cẩm Nam,Phuong Cam Nam,"Phuong Cam Nam,Phường Cẩm Nam",A,ADM3,15.86306,108.34696,da_nang_hoi_an
+8668682,Phường Minh An,Phuong Minh An,"Phuong Minh An,Phường Minh An",A,ADM3,15.87448,108.32745,da_nang_hoi_an
+8668683,Phường Cẩm Phô,Phuong Cam Pho,"Phuong Cam Pho,Phường Cẩm Phô",A,ADM3,15.87829,108.32246,da_nang_hoi_an
+8668684,Phường Tân An,Phuong Tan An,"Phuong Tan An,Phường Tân An",A,ADM3,15.884,108.32317,da_nang_hoi_an
+8668685,Phường Sơn Phong,Phuong Son Phong,"Phuong Son Phong,Phường Sơn Phong",A,ADM3,15.87829,108.33983,da_nang_hoi_an
+8668686,Xã Tân Hiệp,Xa Tan Hiep,"Xa Tan Hiep,Xã Tân Hiệp",A,ADM3,15.95063,108.52066,da_nang_hoi_an
+8668715,Thôn Hoa,Thon Hoa,"Thon Hoa,Thôn Hoa",P,PPL,15.79504,107.83914,da_nang_hoi_an
+8668743,Nà Hoa,Na Hoa,"Na Hoa,Nà Hoa",P,PPL,16.0164,107.91201,da_nang_hoi_an
+8668744,Thôn Điềm,Thon GJiem,"Thon Diem,Thôn Điềm",P,PPL,16.00855,107.91001,da_nang_hoi_an
+8668745,Sông Vòi,Song Voi,"Song Voi,Sông Vòi",P,PPL,15.96265,107.81261,da_nang_hoi_an
+8668747,Thôn Hiệp,Thon Hiep,"Thon Hiep,Thôn Hiệp",P,PPL,15.88275,107.81306,da_nang_hoi_an
+9036103,Hue University,Hue University,,S,UNIV,16.45843,107.58021,hue
+9036454,Da Nang University,Da Nang University,,S,UNIV,16.0707,108.21926,da_nang_hoi_an
+9886282,Vinh Hung 2,Vinh Hung 2,,S,HTL,15.8793,108.328,da_nang_hoi_an
+9886283,Life Heritage Resort,Life Heritage Resort,,S,HTL,16.06755,108.22087,da_nang_hoi_an
+9886284,RMH Le Belhamy Beach Resort,RMH Le Belhamy Beach Resort,,S,HTL,15.92458,108.32453,da_nang_hoi_an
+9886285,Namhai,Namhai,,S,HTL,15.91468,108.33173,da_nang_hoi_an
+9886286,Victoria Hoi An Beach Resort & S'pa,Victoria Hoi An Beach Resort & S'pa,,S,HTL,15.89561,108.36956,da_nang_hoi_an
+9886287,Palm Garden Beach Resort & Spa,Palm Garden Beach Resort & Spa,,S,HTL,15.90247,108.35866,da_nang_hoi_an
+9886288,Pho Hoi Riverside,Pho Hoi Riverside,,S,HTL,15.87453,108.33409,da_nang_hoi_an
+9886289,Lifestyle Resort,Lifestyle Resort,,S,HTL,16.04051,108.25059,da_nang_hoi_an
+9886290,Grand Mercure Danang,Grand Mercure Danang,,S,HTL,16.05157,108.2149,da_nang_hoi_an
+9886291,Sandy Beach Non Nuoc Resort Da Nang Vietnam,Sandy Beach Non Nuoc Resort Da Nang Vietnam,,S,HTL,16.00307,108.2674,da_nang_hoi_an
+9886292,Crowne Plaza Danang,Crowne Plaza Danang,,S,HTL,16.02725,108.25623,da_nang_hoi_an
+9886293,Intercontinental Danang Resort,Intercontinental Danang Resort,,S,HTL,16.12028,108.30657,da_nang_hoi_an
+9886294,Century Riverside,Century Riverside,,S,HTL,16.47033,107.59806,hue
+9886295,Gold 2 Hotel,Gold 2 Hotel,,S,HTL,16.46674,107.58431,hue
+9886296,Huong Giang Hotel Resort & Spa,Huong Giang Hotel Resort & Spa,,S,HTL,16.4711,107.59352,hue
+9886297,Vedana Lagoon Resort & Spa,Vedana Lagoon Resort & Spa,,S,HTL,16.27318,107.88074,hue
+9886298,Best Western Premier Indochine Palace,Best Western Premier Indochine Palace,,S,HTL,16.46047,107.59827,hue
+9886299,Ana Mandara Hue,Ana Mandara Hue,,S,HTL,16.55986,107.65293,hue
+9886300,Holiday Hotel,Holiday Hotel,,S,HTL,16.46901,107.59493,hue
+9886301,Gerbera Hotel Hue,Gerbera Hotel Hue,,S,HTL,16.46961,107.59301,hue
+9886302,Imperial Hotel Hue,Imperial Hotel Hue,,S,HTL,16.466,107.59181,hue
+9886303,Celadon Palace Hue,Celadon Palace Hue,,S,HTL,16.4634,107.59509,hue
+9965267,Vinpearl Luxury Da Nang,Vinpearl Luxury Da Nang,,S,HTL,16.0124,108.26433,da_nang_hoi_an
+9968625,Boutique Hoi An Resort,Boutique Hoi An Resort,,S,HTL,15.90413,108.3532,da_nang_hoi_an
+9968626,Sunrise Hoi An Beach Resort,Sunrise Hoi An Beach Resort,,S,HTL,15.89062,108.37667,da_nang_hoi_an
+9968627,Sunrise Hoi An Beach Resort Ocean Dlx,Sunrise Hoi An Beach Resort Ocean Dlx,,S,HTL,15.89051,108.37682,da_nang_hoi_an
+9968628,Golden Sand Resort And Spa Formerly Swiss Belhote,Golden Sand Resort And Spa Formerly Swiss Belhote,,S,HTL,15.89778,108.36914,da_nang_hoi_an
+9968629,The Nam Hai,The Nam Hai,,S,HTL,15.92973,108.31832,da_nang_hoi_an
+9968630,Green Heaven Hoi An Resort & Spa,Green Heaven Hoi An Resort & Spa,,S,HTL,15.876,108.324,da_nang_hoi_an
+9968631,Hoi An Ancient House Village R,Hoi An Ancient House Village R,,S,HTL,15.883,108.357,da_nang_hoi_an
+9968632,Phu Thinh Boutique Resort,Phu Thinh Boutique Resort,,S,HTL,15.88,108.341,da_nang_hoi_an
+9968633,Anantara Hoi An Resort,Anantara Hoi An Resort,,S,HTL,15.87706,108.33699,da_nang_hoi_an
+9968635,Ha An Hotel Hoi An,Ha An Hotel Hoi An,,S,HTL,15.87712,108.33418,da_nang_hoi_an
+9968637,Villa Red Bridge Hoi An,Villa Red Bridge Hoi An,,S,HTL,15.87472,108.35288,da_nang_hoi_an
+9968638,Hoi An Chic Hotel Hoi An,Hoi An Chic Hotel Hoi An,,S,HTL,15.8904,108.35196,da_nang_hoi_an
+9968639,Southern Hotel & Villas,Southern Hotel & Villas,,S,HTL,15.88908,108.32905,da_nang_hoi_an
+9968640,Ancient House River,Ancient House River,,S,HTL,15.86975,108.36987,da_nang_hoi_an
+9968643,Hyatt Regency Danang,Hyatt Regency Danang,,S,HTL,16.01313,108.26377,da_nang_hoi_an
+9968645,Pullman Danang Beach Resort,Pullman Danang Beach Resort,,S,HTL,16.04058,108.25012,da_nang_hoi_an
+9968647,Green Plaza Hotel,Green Plaza Hotel,,S,HTL,16.063,108.22378,da_nang_hoi_an
+9968649,Intercontinental Danang Sun Pe,Intercontinental Danang Sun Pe,,S,HTL,16.12,108.307,da_nang_hoi_an
+9968650,Furama Resort Ocean Studio Suite,Furama Resort Ocean Studio Suite,,S,HTL,16.03948,108.25149,da_nang_hoi_an
+9968652,Furama Resort Garden Superior,Furama Resort Garden Superior,,S,HTL,16.03948,108.25149,da_nang_hoi_an
+9968655,Pullman Danang Beach Resort Deluxe,Pullman Danang Beach Resort Deluxe,,S,HTL,16.0406,108.25002,da_nang_hoi_an
+9968656,Furama Resort Lagoon Superior,Furama Resort Lagoon Superior,,S,HTL,16.03948,108.25149,da_nang_hoi_an
+9968657,Premier Village Danang Resort Managed By Accor,Premier Village Danang Resort Managed By Accor,,S,HTL,16.04361,108.24972,da_nang_hoi_an
+9968658,Holiday Beach Danang Hotel & S,Holiday Beach Danang Hotel & S,,S,HTL,16.049,108.249,da_nang_hoi_an
+9968660,Finger Hotel Danang,Finger Hotel Danang,,S,HTL,16.055,108.242,da_nang_hoi_an
+9968661,Intercontinental Danang Sun Peninsula Resort,Intercontinental Danang Sun Peninsula Resort,,S,HTL,16.12028,108.30657,da_nang_hoi_an
+9968663,Novotel Danang Premier Han River,Novotel Danang Premier Han River,,S,HTL,16.07737,108.22366,da_nang_hoi_an
+9968664,Novotel Danang Premier Han Riv,Novotel Danang Premier Han Riv,,S,HTL,16.07722,108.22333,da_nang_hoi_an
+9968665,Fusion Maia Danang Danang,Fusion Maia Danang Danang,,S,HTL,16.03101,108.25502,da_nang_hoi_an
+9968730,My Hanh Hotel Hue,My Hanh Hotel Hue,,S,HTL,16.47267,107.60083,hue
+9972171,Angsana Lang Co Hotel & Resort,Angsana Lang Co Hotel & Resort,,S,HTL,16.33981,107.95455,hue
+9972172,Banyan Tree Lang Co Hotel & Resort,Banyan Tree Lang Co Hotel & Resort,,S,HTL,16.33868,107.9545,hue
+10055361,Intercontinental Danang Sun Peninsula Resort,Intercontinental Danang Sun Peninsula Resort,,S,HTL,16.05222,108.21552,da_nang_hoi_an
+10062610,Hoi An Historic Hotel,Hoi An Historic Hotel,,S,HTL,15.879,108.331,da_nang_hoi_an
+10062611,River Beach Resort & Residence,River Beach Resort & Residence,,S,HTL,15.89696,108.36367,da_nang_hoi_an
+10100770,Thai Binh 2 Hue,Thai Binh 2 Hue,,S,HTL,16.46598,107.59106,hue
+10101887,Trung Duong Beach Da Nang Hotel,Trung Duong Beach Da Nang Hotel,,S,HTL,16.0726,108.24283,da_nang_hoi_an
+10101890,Starlet Hotel,Starlet Hotel,,S,HTL,16.04846,108.24734,da_nang_hoi_an
+10101893,Orange Hotel,Orange Hotel,,S,HTL,16.06517,108.21933,da_nang_hoi_an
+10101894,Danasea Hotel,Danasea Hotel,,S,HTL,16.07374,108.24119,da_nang_hoi_an
+10101895,Chu Hotel Danang,Chu Hotel Danang,,S,HTL,16.04995,108.24798,da_nang_hoi_an
+10101897,Brilliant Hotel,Brilliant Hotel,,S,HTL,16.06679,108.22479,da_nang_hoi_an
+10101914,Hong Thien Hotel,Hong Thien Hotel,,S,HTL,16.46674,107.58431,hue
+10101915,Grassland,Grassland,,S,HTL,15.88807,108.32738,da_nang_hoi_an
+10106149,Green Heaven Hoi An Resort & S,Green Heaven Hoi An Resort & S,,S,HTL,15.876,108.324,da_nang_hoi_an
+10106153,Eldora Hotel,Eldora Hotel,,S,HTL,16.463,107.585,hue
+10106416,Vinh Hung 3 Hotel,Vinh Hung 3 Hotel,,S,HTL,15.88078,108.32616,da_nang_hoi_an
+10106417,Orchid Garden Homestay,Orchid Garden Homestay,,S,HTL,15.88583,108.25694,da_nang_hoi_an
+10106419,Homeland River Homestay,Homeland River Homestay,,S,HTL,15.87367,108.33644,da_nang_hoi_an
+10106421,Botanic Garden Homestay,Botanic Garden Homestay,,S,HTL,15.88419,108.34972,da_nang_hoi_an
+10106423,Ao Lang Villa,Ao Lang Villa,,S,HTL,15.88024,108.32376,da_nang_hoi_an
+10112425,Moonlight Hotel Hue,Moonlight Hotel Hue,,S,HTL,16.46935,107.59441,hue
+10116844,Vian Hotel Danang,Vian Hotel Danang,,S,HTL,16.04374,108.14096,da_nang_hoi_an
+10119728,Trendy Hotel,Trendy Hotel,,S,HTL,16.05314,108.13453,da_nang_hoi_an
+10119729,Sontra Resort & Villas,Sontra Resort & Villas,,S,HTL,16.10534,108.2972,da_nang_hoi_an
+10119730,Hoang Anh Gia Lai Plaza Hotel,Hoang Anh Gia Lai Plaza Hotel,,S,HTL,16.06081,108.21672,da_nang_hoi_an
+10119731,Gold Coast,Gold Coast,,S,HTL,16.03909,108.24461,da_nang_hoi_an
+10119805,Bamboo Village Resort,Bamboo Village Resort,,S,HTL,15.87498,108.33598,da_nang_hoi_an
+10120607,Mondial Hotel Hue,Mondial Hotel Hue,,S,HTL,16.27304,107.3459,hue
+10120608,Gold Hotel Hue,Gold Hotel Hue,,S,HTL,16.27411,107.35591,hue
+10120609,Sea And Sand Hotel,Sea And Sand Hotel,,S,HTL,15.8966,108.36411,da_nang_hoi_an
+10121273,Muong Thanh Hue Hotel,Muong Thanh Hue Hotel,,S,HTL,16.46634,107.6009,hue
+10122799,Bamboo Green Central,Bamboo Green Central,,S,HTL,16.06345,108.21978,da_nang_hoi_an
+10126210,Festival Hue,Festival Hue,,S,HTL,16.46055,107.59169,hue
+10126314,Romance,Romance,,S,HTL,16.46764,107.59587,hue
+10126315,Victory Hotel Hue,Victory Hotel Hue,,S,HTL,16.46672,107.60387,hue
+10126316,Van Loi Hotel,Van Loi Hotel,,S,HTL,15.88375,108.38545,da_nang_hoi_an
+10126317,Agribank Hoi An Beach Resort,Agribank Hoi An Beach Resort,,S,HTL,15.89692,108.3658,da_nang_hoi_an
+10127244,Saigon Tourane,Saigon Tourane,,S,HTL,16.08234,108.22121,da_nang_hoi_an
+10127246,Daesco,Daesco,,S,HTL,16.04132,108.13249,da_nang_hoi_an
+10129194,Grand Royal Hoi An,Grand Royal Hoi An,,S,HTL,15.89026,108.37676,da_nang_hoi_an
+10129221,La Residence Hotel & Spa,La Residence Hotel & Spa,,S,HTL,16.45902,107.5809,hue
+10129223,Park View,Park View,,S,HTL,16.46329,107.58902,hue
+10129341,New Star Hotel,New Star Hotel,,S,HTL,16.46946,107.59551,hue
+10129346,Ngoc Huong,Ngoc Huong,,S,HTL,16.46944,107.59569,hue
+10129351,Camellia Hue,Camellia Hue,,S,HTL,16.4651,107.59464,hue
+10129352,Green,Green,,S,HTL,16.45812,107.57994,hue
+10129361,Riverside Resort,Riverside Resort,,S,HTL,15.8963,108.36325,da_nang_hoi_an
+10176795,Each Resort,Each Resort,,S,HTL,15.88076,108.33079,da_nang_hoi_an
+10228141,La Residence Hue Hotel & Spa - Mgallery Collection,La Residence Hue Hotel & Spa - Mgallery Collection,,S,HTL,16.4584,107.58018,hue
+10228142,Ana Mandara Hue Beach Resort,Ana Mandara Hue Beach Resort,,S,HTL,16.33407,107.39084,hue
+10228756,Victoria Hoi An Beach Resort & Spa,Victoria Hoi An Beach Resort & Spa,,S,HTL,15.89542,108.36969,da_nang_hoi_an
+10228757,Hoi An Lantern Hotel,Hoi An Lantern Hotel,,S,HTL,15.87871,108.33759,da_nang_hoi_an
+10228758,Sea & Sand Hotel,Sea & Sand Hotel,,S,HTL,15.89638,108.36365,da_nang_hoi_an
+10228914,Ancient House River Resort,Ancient House River Resort,,S,HTL,15.87045,108.36811,da_nang_hoi_an
+10230153,Sandy Beach Non Nuoc Resort Danang By Centara,Sandy Beach Non Nuoc Resort Danang By Centara,,S,HTL,15.99683,108.27111,da_nang_hoi_an
+10230154,Vinpearl Premium Da Nang,Vinpearl Premium Da Nang,,S,HTL,16.0124,108.26433,da_nang_hoi_an
+10233316,Grassland Hotel,Grassland Hotel,,S,HTL,15.84581,108.33618,da_nang_hoi_an
+10233317,Bach Dang Hoi An Hotel,Bach Dang Hoi An Hotel,,S,HTL,15.88408,108.32479,da_nang_hoi_an
+10233319,Cua Dai Beach,Cua Dai Beach,,S,HTL,15.89019,108.37652,da_nang_hoi_an
+10233320,Waterside Resort Spa,Waterside Resort Spa,,S,HTL,15.8747,108.3326,da_nang_hoi_an
+10233321,Vinh Hung Emerald Resort,Vinh Hung Emerald Resort,,S,HTL,15.87454,108.32454,da_nang_hoi_an
+10233323,Vinh Hung Riverside Resort & Spa,Vinh Hung Riverside Resort & Spa,,S,HTL,15.87459,108.3264,da_nang_hoi_an
+10233324,The Earth Villa,The Earth Villa,,S,HTL,15.88572,108.34953,da_nang_hoi_an
+10233325,Alma Courtyard Hoi An,Alma Courtyard Hoi An,,S,HTL,15.88472,108.32722,da_nang_hoi_an
+10233326,Mayana Hotel,Mayana Hotel,,S,HTL,16.06794,108.22366,da_nang_hoi_an
+10233327,Bin Star Hotel Da Nang,Bin Star Hotel Da Nang,,S,HTL,16.05546,108.2429,da_nang_hoi_an
+10233328,Phi Yen Hotel,Phi Yen Hotel,,S,HTL,16.07005,108.23568,da_nang_hoi_an
+10233329,Duy Tan 1 Hotel,Duy Tan 1 Hotel,,S,HTL,16.46552,107.59266,hue
+10233330,Duy Tan 2 Hotel,Duy Tan 2 Hotel,,S,HTL,16.46518,107.59551,hue
+10243767,La Residence Hue Hotel and Spa Mgallery Collection,La Residence Hue Hotel and Spa Mgallery Collection,,S,HTL,16.4584,107.58018,hue
+10245419,Sanouva Danang Hotel,Sanouva Danang Hotel,,S,HTL,16.067,108.22,da_nang_hoi_an
+10246656,Waterland Hotel,Waterland Hotel,,S,HTL,16.46922,107.59693,hue
+10246659,Tran Ly Hotel,Tran Ly Hotel,,S,HTL,16.47074,107.59383,hue
+10246671,Sunflower Hotel,Sunflower Hotel,,S,HTL,15.88341,108.34532,da_nang_hoi_an
+10246673,Original Binh Duong 3 Hotel,Original Binh Duong 3 Hotel,,S,HTL,16.46523,107.59296,hue
+10246674,Orchid Hotel,Orchid Hotel,,S,HTL,16.46973,107.59545,hue
+10246675,Lam Bao Long Hotel,Lam Bao Long Hotel,,S,HTL,16.47065,107.59374,hue
+10246676,Hue Sports 1 Hotel,Hue Sports 1 Hotel,,S,HTL,16.46948,107.59411,hue
+10246679,Thien Thanh Boutique Hotel,Thien Thanh Boutique Hotel,,S,HTL,15.88302,108.32417,da_nang_hoi_an
+10246681,Than Thien Friendly Hotel,Than Thien Friendly Hotel,,S,HTL,16.47216,107.5951,hue
+10246682,Thanh Van 2 Hotel,Thanh Van 2 Hotel,,S,HTL,15.8859,108.32635,da_nang_hoi_an
+10246683,Thanh Binh 3 Serene Hotel,Thanh Binh 3 Serene Hotel,,S,HTL,15.88067,108.32593,da_nang_hoi_an
+10246684,River View Hue Hotel,River View Hue Hotel,,S,HTL,16.46855,107.59381,hue
+10246685,Phuong Hoang Phoenix Hotel,Phuong Hoang Phoenix Hotel,,S,HTL,16.47156,107.59447,hue
+10246686,Original Binh Duong 4 Hotel,Original Binh Duong 4 Hotel,,S,HTL,16.46045,107.5892,hue
+10246690,Holiday Diamond Hotel,Holiday Diamond Hotel,,S,HTL,16.47208,107.59533,hue
+10246693,Hai Au Hotel,Hai Au Hotel,,S,HTL,15.87968,108.33636,da_nang_hoi_an
+10246695,Phuoc An Hotel,Phuoc An Hotel,,S,HTL,15.88366,108.3268,da_nang_hoi_an
+10246696,Cam Chau Homestay,Cam Chau Homestay,,S,HTL,15.8784,108.34468,da_nang_hoi_an
+10246703,Long Life Riverside Hotel,Long Life Riverside Hotel,,S,HTL,15.87632,108.3249,da_nang_hoi_an
+10246704,Hanh Dat Hotel,Hanh Dat Hotel,,S,HTL,16.47251,107.60061,hue
+10246706,Hoi An Marina Resort and Spa,Hoi An Marina Resort and Spa,,S,HTL,15.87465,108.32187,da_nang_hoi_an
+10246710,Hoi An Garden Villas,Hoi An Garden Villas,,S,HTL,15.88017,108.33846,da_nang_hoi_an
+10246713,Areca Hotel,Areca Hotel,,S,HTL,16.46088,107.5974,hue
+10246763,Sunsea Hotel,Sunsea Hotel,,S,HTL,16.0564,108.24685,da_nang_hoi_an
+10246768,Zenta Hotel,Zenta Hotel,,S,HTL,16.04915,108.24829,da_nang_hoi_an
+10246773,Tourane Hotel,Tourane Hotel,,S,HTL,16.06178,108.24633,da_nang_hoi_an
+10246774,The Nature Villas and Resort,The Nature Villas and Resort,,S,HTL,16.09497,108.14611,da_nang_hoi_an
+10246775,Sao Minh Star Light Hotel,Sao Minh Star Light Hotel,,S,HTL,16.07834,108.21781,da_nang_hoi_an
+10246776,Quoc Cuong Ii Hotel,Quoc Cuong Ii Hotel,,S,HTL,16.05749,108.21707,da_nang_hoi_an
+10246777,Vn A Thanh Hotel,Vn A Thanh Hotel,,S,HTL,16.0706,108.21534,da_nang_hoi_an
+10246778,Pearl Sea Hotel,Pearl Sea Hotel,,S,HTL,16.07361,108.24261,da_nang_hoi_an
+10246780,Dai A Hotel,Dai A Hotel,,S,HTL,16.06594,108.22242,da_nang_hoi_an
+10246781,Kay Hotel,Kay Hotel,,S,HTL,16.06784,108.22909,da_nang_hoi_an
+10246783,Da Nang Petro Hotel,Da Nang Petro Hotel,,S,HTL,16.07521,108.22216,da_nang_hoi_an
+10246784,Caraven Hotel,Caraven Hotel,,S,HTL,16.07688,108.21606,da_nang_hoi_an
+10246786,Hoa Binh Hotel,Hoa Binh Hotel,,S,HTL,16.07482,108.20493,da_nang_hoi_an
+10246787,Fansipan Hotel Da Nang,Fansipan Hotel Da Nang,,S,HTL,16.04258,108.24818,da_nang_hoi_an
+10246790,Big Home Hotel,Big Home Hotel,,S,HTL,16.07636,108.21575,da_nang_hoi_an
+10247851,Muca Hoi An Boutique Resort and,Muca Hoi An Boutique Resort and,,S,HTL,15.892,108.363,da_nang_hoi_an
+10249082,Hotel Royal Hoi An,Hotel Royal Hoi An,,S,HTL,15.877,108.322,da_nang_hoi_an
+10277009,Sea Phoenix Hotel,Sea Phoenix Hotel,,S,HTL,15.996,108.259,da_nang_hoi_an
+10277010,Fusion Suites Danang Beach,Fusion Suites Danang Beach,,S,HTL,16.05441,108.20217,da_nang_hoi_an
+10277011,Fusion Maia Resort Danang,Fusion Maia Resort Danang,,S,HTL,16.054,108.202,da_nang_hoi_an
+10277240,Hyatt Regency Danang Resort And Spa,Hyatt Regency Danang Resort And Spa,,S,HTL,16.01301,108.26372,da_nang_hoi_an
+10277576,Vinpearl Luxury Danang Resort,Vinpearl Luxury Danang Resort,,S,HTL,16.00778,108.26611,da_nang_hoi_an
+10277582,Tourane Hotel Danang,Tourane Hotel Danang,,S,HTL,16.06172,108.24574,da_nang_hoi_an
+10279023,Danang Riverside Hotel,Danang Riverside Hotel,,S,HTL,16.06226,108.23058,da_nang_hoi_an
+10279082,Holiday Beach Danang Hotel and Spa,Holiday Beach Danang Hotel and Spa,,S,HTL,16.04979,108.2486,da_nang_hoi_an
+10279329,Vinh Hung 2 City Hotel,Vinh Hung 2 City Hotel,,S,HTL,15.88058,108.32665,da_nang_hoi_an
+10279331,Duy Tan I Hotel,Duy Tan I Hotel,,S,HTL,16.46526,107.59216,hue
+10279434,Hoian Chic Hotel,Hoian Chic Hotel,,S,HTL,15.89043,108.35166,da_nang_hoi_an
+10285537,Hue Riverside Boutique Resort,Hue Riverside Boutique Resort,,S,HTL,16.45,107.562,hue
+10289021,Intercontinental Danag Resort,Intercontinental Danag Resort,,S,HTL,16.10808,108.27371,da_nang_hoi_an
+10289022,Fusion Maia Spa Inclusive Resort,Fusion Maia Spa Inclusive Resort,,S,HTL,16.05157,108.24809,da_nang_hoi_an
+10302574,Thanh Lich 2 Hotel,Thanh Lich 2 Hotel,,S,HTL,16.45,107.562,hue
+10302575,Alba Queen Hotel,Alba Queen Hotel,,S,HTL,16.45,107.562,hue
+10302756,Orange Hotel Danang,Orange Hotel Danang,,S,HTL,16.065,108.219,da_nang_hoi_an
+10302767,Muca Hoi An Boutique Resort and Spa,Muca Hoi An Boutique Resort and Spa,,S,HTL,15.892,108.363,da_nang_hoi_an
+10303043,Cherish Hotel,Cherish Hotel,,S,HTL,16.46533,107.59462,hue
+10303214,Mercure Hoi An Royal,Mercure Hoi An Royal,,S,HTL,15.88228,108.34532,da_nang_hoi_an
+10328498,A La Carte Danang Beach,A La Carte Danang Beach,,S,HTL,16.05441,108.20217,da_nang_hoi_an
+10329491,The Ocean Villas,The Ocean Villas,,S,HTL,15.96675,108.28501,da_nang_hoi_an
+10331255,Hue Queen 2,Hue Queen 2,,S,HTL,16.27492,107.3535,hue
+10337886,Vina Hotel,Vina Hotel,,S,HTL,16.45798,107.59229,hue
+10337956,Orient Hotel,Orient Hotel,,S,HTL,16.05769,108.21895,da_nang_hoi_an
+10337994,Valentine,Valentine,,S,HTL,16.28113,107.3554,hue
+10338104,Pacific Hotel Danang,Pacific Hotel Danang,,S,HTL,16.04006,108.13118,da_nang_hoi_an
+10338110,Sun River,Sun River,,S,HTL,16.041,108.13288,da_nang_hoi_an
+10338123,Vinh Trung Plaza,Vinh Trung Plaza,,S,HTL,16.04004,108.12483,da_nang_hoi_an
+10338274,Truong Giang,Truong Giang,,S,HTL,16.28058,107.35414,hue
+10338383,Song Thu,Song Thu,,S,HTL,16.07423,108.22385,da_nang_hoi_an
+10338442,Danang Riverside,Danang Riverside,,S,HTL,16.04069,108.13493,da_nang_hoi_an
+10338470,Midtown Hotel Hue,Midtown Hotel Hue,,S,HTL,16.46826,107.59412,hue
+10340436,Hotel The Nam Hai Resort,Hotel The Nam Hai Resort,,S,HTL,15.91468,108.33173,da_nang_hoi_an
+10340437,Hotel Hoi An Beach Resort,Hotel Hoi An Beach Resort,,S,HTL,15.88076,108.33079,da_nang_hoi_an
+10340438,Hotel Furama Resot,Hotel Furama Resot,,S,HTL,16.04029,108.25168,da_nang_hoi_an
+10340439,Mercure Hue Gerbera,Mercure Hue Gerbera,,S,HTL,16.46634,107.6009,hue
+10340440,Hotel and Resort Ana Mandara,Hotel and Resort Ana Mandara,,S,HTL,16.56052,107.65091,hue
+10340441,Bw Premier Indochine Palace,Bw Premier Indochine Palace,,S,HTL,16.46111,107.59774,hue
+10344586,Meliá Danang,Melia Danang,,S,HTL,15.99976,108.26999,da_nang_hoi_an
+10346594,Phu Hoi,Phu Hoi,,P,PPLX,16.46757,107.5983,hue
+10346595,Phu Nhuan,Phu Nhuan,,P,PPLX,16.46004,107.59486,hue
+11001401,Green Plaza Danang,Green Plaza Danang,,S,HTL,16.06364,108.22369,da_nang_hoi_an
+11001402,Hoi An Green Field Villas,Hoi An Green Field Villas,,S,HTL,15.87923,108.34004,da_nang_hoi_an
+11497251,North Central Coast,North Central Coast,"Bac Trung Bo,Bắc Trung Bộ,North Central Region",L,RGN,16.47129,107.58478,hue
+11790585,Hue Imperial City,Hue Imperial City,,S,MNMT,16.4755,107.57141,hue
+11790587,An Hiên Garden House,An Hien Garden House,,S,HSE,16.45485,107.55177,hue
+11790588,Thien Mu Pagoda,Thien Mu Pagoda,,S,PGDA,16.45242,107.54504,hue
+11790589,Hoi An Market,Hoi An Market,,S,MKT,15.87516,108.3294,da_nang_hoi_an
+11790600,Chùa Cầu,Chua Cau,,S,BDG,15.87713,108.32165,da_nang_hoi_an
+11790693,Tra Que Vegetable Village,Tra Que Vegetable Village,,P,PPLF,15.90223,108.33884,da_nang_hoi_an
+11790694,Ang Bang Beach,Ang Bang Beach,,T,BCH,15.91604,108.33687,da_nang_hoi_an
+11790695,Bay Mau Coconut forest,Bay Mau Coconut forest,,V,GRVC,15.88942,108.37393,da_nang_hoi_an
+11790697,Old House of Tan Ky,Old House of Tan Ky,,S,MNMT,15.87647,108.32552,da_nang_hoi_an
+11790698,Quan Cong Temple,Quan Cong Temple,,S,MSTY,15.87757,108.32921,da_nang_hoi_an
+11790699,Hội Quán Quảng Đông,Hoi Quan Quang GJong,,S,TMPL,15.87715,108.32438,da_nang_hoi_an
+11790701,Museum of Trade Ceramics,Museum of Trade Ceramics,,S,MUS,15.87729,108.32733,da_nang_hoi_an
+11790837,Cantonese Assembly Hall,Cantonese Assembly Hall,,S,MUS,15.87715,108.32656,da_nang_hoi_an
+11790946,Tiger Arena Hổ Quyền,Tiger Arena Ho Quyen,,S,MNMT,16.44861,107.52814,hue
+11790948,Điện Voi Ré,GJien Voi Re,,S,TMPL,16.44842,107.55143,hue
+11791367,Vong Canh Hill,Vong Canh Hill,,T,HLL,16.42707,107.56257,hue
+11791555,Phuoc Kien Assembly Hall,Phuoc Kien Assembly Hall,,S,MUS,15.87752,108.32836,da_nang_hoi_an
+11791565,Từ Hiếu pagoda,Tu Hieu pagoda,,S,PGDA,16.43854,107.57079,hue
+11962238,A Shau,A Shau,,S,AIRQ,16.12061,107.33084,hue
+11962239,A Shau SF Camp,A Shau SF Camp,,S,RUIN,16.121,107.32826,hue
+11993310,Hilton Da Nang,Hilton Da Nang,,S,HTL,16.07296,108.22459,da_nang_hoi_an
+12489739,Đại Nghĩa,GJai Nghia,,P,PPL,15.87901,108.08903,da_nang_hoi_an
+12493834,De Nangh Bay,De Nangh Bay,,H,BAY,16.13595,108.17946,da_nang_hoi_an
+12541419,Hilton Garden Inn Da Nang,Hilton Garden Inn Da Nang,,S,HTL,16.08011,108.24651,da_nang_hoi_an
+13416041,Hậu Trường,Hau Truong,"Hau Truong,Hậu Trường",P,PPL,16.67947,107.26723,hue
+13416074,Thôn Năm,Thon Nam,"Thon 5,Thon Nam,Thôn 5,Thôn Năm",P,PPL,16.29192,107.76766,hue
+13416075,Thôn Một,Thon Mot,"Thon 1,Thon Mot,Thôn 1,Thôn Một",P,PPL,16.38986,107.84525,hue
+13416076,Trung Chính,Trung Chinh,"Trung Chinh,Trung Chính",P,PPL,16.35671,107.83201,hue
+13416077,Thôn Hai,Thon Hai,"Thon 2,Thon Hai,Thôn 2,Thôn Hai",P,PPL,16.42892,107.79541,hue
+13416078,Thuân An,Thuan An,"Thuan An,Thuân An",P,PPL,16.55482,107.65267,hue
+13416079,Dương Phẩm,Duong Pham,"Duong Pham,Dương Phẩm",P,PPL,16.37987,107.5893,hue
+13416102,An Tân,An Tan,"An Tan,An Tân",P,PPL,15.99872,108.11432,da_nang_hoi_an
+13416103,Dương Sơn,Duong Son,"Duong Son,Dương Sơn",P,PPL,15.98359,108.19121,da_nang_hoi_an
+13416169,Phường Thanh Hà,Phuong Thanh Ha,"Phuong Thanh Ha,Phường Thanh Hà",A,ADM3,15.88162,108.30913,da_nang_hoi_an
+13512681,A Ngo,A Ngo,,P,PPL,16.25772,107.2438,hue
+13512682,Đông Sơn,GJong Son,Dong Son,P,PPL,16.11259,107.31998,hue
+13512684,Hồng Hạ,Hong Ha,Hong Ha,P,PPL,16.30055,107.31292,hue
+13512685,Hồng Kim,Hong Kim,Hong Kim,P,PPL,16.33523,107.23719,hue
+13512686,Hồng Thái,Hong Thai,Hong Thai,P,PPL,16.18436,107.20714,hue
+13512687,Hồng Thượng,Hong Thuong,Hong Thuong,P,PPL,16.18567,107.26085,hue
+13512689,Phú Vinh,Phu Vinh,Phu Vinh,P,PPL,16.22798,107.29625,hue
+13512692,Sơn Thủy,Son Thuy,Son Thuy,P,PPL,16.25282,107.27268,hue
+13561126,Tru by Hilton Da Nang City Centre,Tru by Hilton Da Nang City Centre,,S,HTL,16.07129,108.2218,da_nang_hoi_an
+13561888,SBH Gloria Hue,SBH Gloria Hue,,S,HTL,16.44129,107.81039,hue
+13645259,A Ting,A Ting,,P,PPL,15.98626,107.82744,da_nang_hoi_an
+13645260,Ba,Ba,,P,PPL,15.96281,107.90649,da_nang_hoi_an
+13645261,Ka Dăng,Ka Dang,,P,PPL,15.8807,107.80847,da_nang_hoi_an
+13645266,Tư,Tu,,P,PPL,16.01692,107.91044,da_nang_hoi_an

@@ -1,0 +1,28 @@
+{
+ "tham_so": {
+  "alpha": 1.0,
+  "lam": 3.0,
+  "beta": 0.0
+ },
+ "chon_tren": "B (dong xuat hien tu A)",
+ "NDCG5_C": 0.5958,
+ "lgb": {
+  "tham_so": {
+   "num_leaves": 31,
+   "min_child_samples": 50
+  },
+  "NDCG5_C": 0.5988,
+  "dung": false,
+  "dac_trung": [
+   "p_j_i",
+   "p_i_j",
+   "log_c_ij",
+   "cosine_cf",
+   "cos_mo_ta",
+   "log_n_j",
+   "km",
+   "cung_nhom",
+   "gia_ve_j"
+  ]
+ }
+}

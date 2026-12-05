@@ -1,0 +1,58 @@
+﻿cach,tap,MRR,R@1,R@5,nDCG@5,P@1
+rieng: doc,test_tour,0.5811,0.4308,0.7799,,
+rieng: doc,test_ngoai,0.316,0.1726,0.455,,
+rieng: doc,user_test,0.7431,,,0.6974,0.6375
+rieng: max,test_tour,0.6394,0.4843,0.8459,,
+rieng: max,test_ngoai,0.3011,0.1817,0.4201,,
+rieng: max,user_test,0.6599,,,0.6377,0.5125
+rieng: top3,test_tour,0.662,0.5189,0.8679,,
+rieng: top3,test_ngoai,0.3124,0.1953,0.4307,,
+rieng: top3,user_test,0.6869,,,0.6602,0.55
+rieng: tam,test_tour,0.6049,0.4434,0.8145,,
+rieng: tam,test_ngoai,0.3041,0.1726,0.4269,,
+rieng: tam,user_test,0.7011,,,0.6693,0.575
+rieng: tieu_de,test_tour,0.5149,0.3553,0.7201,,
+rieng: tieu_de,test_ngoai,0.2994,0.1718,0.4111,,
+rieng: tieu_de,user_test,0.6743,,,0.6493,0.5375
+rieng: tfidf,test_tour,0.644,0.4937,0.8396,,
+rieng: tfidf,test_ngoai,0.3063,0.2029,0.408,,
+rieng: tfidf,user_test,0.7,,,0.6939,0.5625
+rieng: bm25,test_tour,0.5891,0.4119,0.805,,
+rieng: bm25,test_ngoai,0.2428,0.1514,0.3187,,
+rieng: bm25,user_test,0.7053,,,0.6585,0.6
+doc + tfidf (a user 0.7 / cau 0.7),test_tour,0.6781,0.5314,0.8742,,
+doc + tfidf (a user 0.7 / cau 0.7),test_ngoai,0.3566,0.2233,0.4921,,
+doc + tfidf (a user 0.7 / cau 0.7),user_test,0.8105,,,0.8097,0.7125
+doc + bm25 (a user 0.4 / cau 0.7),test_tour,0.6624,0.5126,0.8648,,
+doc + bm25 (a user 0.4 / cau 0.7),test_ngoai,0.3283,0.1998,0.4466,,
+doc + bm25 (a user 0.4 / cau 0.7),user_test,0.782,,,0.7659,0.7
+max + tfidf (a user 0.8 / cau 0.7),test_tour,0.6992,0.5503,0.8931,,
+max + tfidf (a user 0.8 / cau 0.7),test_ngoai,0.3367,0.2188,0.4497,,
+max + tfidf (a user 0.8 / cau 0.7),user_test,0.7578,,,0.7415,0.6375
+max + bm25 (a user 0.6 / cau 0.8),test_tour,0.6727,0.522,0.8742,,
+max + bm25 (a user 0.6 / cau 0.8),test_ngoai,0.304,0.187,0.4126,,
+max + bm25 (a user 0.6 / cau 0.8),user_test,0.7496,,,0.7402,0.6375
+top3 + tfidf (a user 0.7 / cau 0.7),test_tour,0.6945,0.5472,0.9088,,
+top3 + tfidf (a user 0.7 / cau 0.7),test_ngoai,0.3387,0.2173,0.4587,,
+top3 + tfidf (a user 0.7 / cau 0.7),user_test,0.7603,,,0.7604,0.6375
+top3 + bm25 (a user 0.7 / cau 0.9),test_tour,0.6811,0.544,0.8774,,
+top3 + bm25 (a user 0.7 / cau 0.9),test_ngoai,0.3106,0.19,0.4201,,
+top3 + bm25 (a user 0.7 / cau 0.9),user_test,0.7439,,,0.7356,0.65
+tam + tfidf (a user 0.8 / cau 0.6),test_tour,0.6908,0.5535,0.8742,,
+tam + tfidf (a user 0.8 / cau 0.6),test_ngoai,0.3406,0.2165,0.4618,,
+tam + tfidf (a user 0.8 / cau 0.6),user_test,0.7843,,,0.7711,0.6875
+tam + bm25 (a user 0.8 / cau 0.8),test_tour,0.6698,0.5252,0.8585,,
+tam + bm25 (a user 0.8 / cau 0.8),test_ngoai,0.3148,0.1938,0.4224,,
+tam + bm25 (a user 0.8 / cau 0.8),user_test,0.7761,,,0.7574,0.675
+"doc + tam + bm25 (w user 0.2/0.6, cau 0.4/0.4)",test_tour,0.6728,0.5252,0.8585,,
+"doc + tam + bm25 (w user 0.2/0.6, cau 0.4/0.4)",test_ngoai,0.331,0.2051,0.4421,,
+"doc + tam + bm25 (w user 0.2/0.6, cau 0.4/0.4)",user_test,0.7886,,,0.7595,0.7
+"RRF (doc, tam, max, bm25, tfidf)",test_tour,0.6792,0.5314,0.8742,,
+"RRF (doc, tam, max, bm25, tfidf)",test_ngoai,0.3167,0.1968,0.4232,,
+"RRF (doc, tam, max, bm25, tfidf)",user_test,0.7782,,,0.7658,0.6875
+LambdaMART (hoc tren VAL),test_tour,0.6738,0.5314,0.8679,,
+LambdaMART (hoc tren VAL),test_ngoai,0.3773,0.2347,0.5307,,
+LambdaMART (hoc tren VAL),user_test,0.7168,,,0.6901,0.5875
+LambdaMART (hoc tren VAL + USER DEV),test_tour,0.6661,0.5189,0.8711,,
+LambdaMART (hoc tren VAL + USER DEV),test_ngoai,0.3781,0.2347,0.5269,,
+LambdaMART (hoc tren VAL + USER DEV),user_test,0.7276,,,0.6975,0.6125

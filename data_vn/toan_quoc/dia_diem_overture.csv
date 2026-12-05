@@ -1,0 +1,1347 @@
+﻿ma_dd,ten,vung,so_an_uong_500m,so_an_uong_1000m,so_ca_phe_500m,so_ca_phe_1000m,so_luu_tru_500m,so_luu_tru_1000m,so_tham_quan_500m,so_tham_quan_1000m,ov_id,ov_ten,ov_loai,ov_phan_cap,ov_tin_cay,ov_so_nguon,ov_dia_chi,ov_website,ov_giong_ten
+0,Chùa Linh Ứng Bà Nà,Đà Nẵng,2,11,0,3,1,10,3,12,,,,,,,,,
+1,Bán đảo Sơn Trà,Đà Nẵng,0,1,0,0,0,1,1,3,5fc62f7d-a6e9-4723-9689-96fd5a280bdd,Sơn Trà Mountain,mountain,geographic_entities > land_feature > mountain,0.811,2.0,,,1.0
+2,Phố cổ Hội An,Hội An,268,629,117,277,55,321,35,55,c6c0af2c-f66d-4ded-b18c-80afea48c663,Phố Cổ Hội An,historic_site,cultural_and_historic > historic_site,0.503,2.0,Hoàng Diệu,,1.0
+3,Chùa Cầu (Cầu Nhật Bản),Hội An,328,590,124,226,121,287,33,56,,,,,,,,,
+4,Cầu Vàng (Bà Nà),Đà Nẵng,2,8,1,3,0,9,3,12,89058f81-8fb4-4698-a2d4-e06636354b8a,Golden Bridge,bridge,geographic_entities > built_feature > bridge,0.923,2.0,"Ba Na Hill,Da Nang, 84 Đường Nguyễn Lương Bằng",https://www.tripadvisor.com/Profile/goldenbridgeindanang,1.0
+-1,Sun World Bà Nà Hills,Đà Nẵng,0,9,0,2,0,9,0,9,,,,,,,,,
+-1,Sông Hàn,Đà Nẵng,122,394,51,196,73,266,9,35,c50ccee5-e551-4c62-b971-2aa5d19eb04d,Cầu Sông Hàn,bridge,geographic_entities > built_feature > bridge,0.894,2.0,Lê Duẩn,http://www.hoteldanang.com/phao-hoa-da-nang,1.0
+5,Đại Nội – Kinh thành Huế,Huế,28,226,39,177,3,44,23,49,f271f053-b282-42b2-a3c1-a1dbe7b39207,Kinh thành Huế,museum,arts_and_entertainment > museum,0.87,2.0,,http://www.hueworldheritage.org.vn,1.0
+6,Cầu Rồng,Đà Nẵng,59,663,32,351,29,210,11,52,be1924fb-ea5c-4090-bd7f-64ab6d4ae930,Dragon Bridge,bridge,geographic_entities > built_feature > bridge,0.823,2.0,Cầu Rồng,,1.0
+7,Thế Miếu,Huế,31,174,37,149,8,40,24,52,,,,,,,,,
+8,Sông Hương,Huế,157,518,75,267,112,342,19,59,f7270a4a-204e-476f-8d8c-6613dc94acff,Sông Hương,river,geographic_entities > water_feature > river,0.749,2.0,Sông Hương,,1.0
+9,Chùa Thiên Mụ,Huế,6,13,3,10,0,5,7,10,bec0399f-0c6d-4d96-b080-afd2be0bb511,Chùa Thiên Mụ - TP Huế,historic_site,cultural_and_historic > historic_site,0.833,2.0,Hương Hòa,https://chonthieng.com/dia-diem/chua-thien-mu-huong-hoa-thua-thien-hue/,1.0
+10,Lăng Khải Định,Huế,1,3,1,4,0,2,3,6,,,,,,,,,
+11,Tượng Cá chép hóa rồng,Đà Nẵng,69,514,37,268,51,203,5,48,,,,,,,,,
+12,Rừng Dừa Bảy Mẫu,Hội An,11,26,4,12,22,47,3,8,4cbdf551-988a-43e6-87ea-39f344a7c246,Rừng Dừa Bảy Mẫu,playground,sports_and_recreation > park > playground,0.444,2.0,Trần Nhân Tông,https://tourculaocham.com.vn/,1.0
+13,Cầu sông Hàn (cầu quay),Đà Nẵng,93,593,59,362,37,246,12,50,c50ccee5-e551-4c62-b971-2aa5d19eb04d,Cầu Sông Hàn,bridge,geographic_entities > built_feature > bridge,0.894,2.0,Lê Duẩn,http://www.hoteldanang.com/phao-hoa-da-nang,1.0
+14,Làng đá mỹ nghệ Non Nước,Đà Nẵng,21,42,5,17,5,23,15,21,,,,,,,,,
+15,Đèo Hải Vân,Đà Nẵng,0,0,0,0,0,0,2,2,699afd19-87f3-4631-8e18-79ab8ae4dff6,Đèo Hải Vân,historic_site,cultural_and_historic > historic_site,0.786,2.0,"Đèo Hải Vân, Phú Lộc, Thừa Thiên Huế, Việt Nam",,1.0
+16,Nhà Cổ Tấn Ký,Hội An,328,602,121,237,73,303,36,57,6f6092e5-408f-4e44-804f-e00a325adfbd,Nhà cổ Tấn Ký,historic_site,cultural_and_historic > historic_site,0.954,2.0,101 Đường Nguyễn Thái Học,,1.0
+17,Chợ Hàn,Đà Nẵng,129,565,113,342,48,157,14,50,,,,,,,,,
+18,Vườn Tượng Apec,Đà Nẵng,189,731,80,347,28,161,16,43,8a3c5ffc-5751-463f-b83b-a03f81c2ac22,Công Viên Apec Đà Nẵng,national_park,sports_and_recreation > park > national_park,0.914,2.0,"Bờ sông Hàn, Quận Hải Châu. Phía đông giáp đường Bạch Đằng nối dài, phía tây giáp đường 2 Tháng 9, phía nam giáp đường Bình Minh 4 và phía bắc giáp Vườn tượng APEC.",https://www.facebook.com/apec.park.danang.vn/,1.0
+19,Chùa Linh Ứng Bãi Bụt (Sơn Trà),Đà Nẵng,2,3,3,3,4,6,4,4,68ed4dd4-cddc-4693-8d78-32a65768562b,Tượng Phật Quan Thế Âm,sculpture_statue,arts_and_entertainment > arts_and_crafts_space > sculpture_statue,0.77,2.0,Chùa Linh Ứng,http://ladybuddha.org,1.0
+20,Chợ Đông Ba,Huế,65,384,23,180,9,185,2,51,,,,,,,,,
+21,Sông Thu Bồn,Hội An,94,391,39,193,68,207,8,46,7aef8498-d851-4d2c-af08-b81c20630597,Thu Bon River,river,geographic_entities > water_feature > river,0.839,2.0,,,1.0
+22,Chùa Hải Tạng,Hội An,1,1,2,2,8,10,0,2,,,,,,,,,
+23,Cầu Trần Thị Lý,Đà Nẵng,21,235,9,132,5,60,1,24,a56bc2f6-1670-41a5-90dc-7767bd6d1ff5,Cầu Trần Thị Lý,bridge,geographic_entities > built_feature > bridge,0.775,2.0,,http://dulichdanang.vn/vn/cau-tran-thi-ly-canh-buom-cang-gio-ra-bien-lon.html,1.0
+24,Đầm Lập An,Đà Nẵng,0,0,0,0,0,0,0,0,,,,,,,,,
+25,Vịnh Đà Nẵng,Đà Nẵng,0,0,0,0,0,0,0,0,,,,,,,,,
+26,Chùa Từ Hiếu,Huế,8,30,7,22,10,25,0,5,,,,,,,,,
+27,Lăng Tự Đức,Huế,10,17,9,18,2,9,8,9,a05a7ba0-ff44-4a2d-a667-703de2b34fa3,Lăng Tự Đức - Hoàng Đế Thứ 4 Triều Nguyễn,historic_site,cultural_and_historic > historic_site,0.719,2.0,Đoàn Nhữ Hải - Phường Thuỷ Xuân,,1.0
+28,Biển Cửa Đại,Hội An,28,49,5,10,19,46,4,6,7f82d02d-1454-47f3-b154-315b6fd1bb01,Bãi Biển Cửa Đại,beach,geographic_entities > land_feature > beach,0.808,2.0,Lạc Long Quân,,1.0
+29,Điện Kiến Trung,Huế,45,229,59,188,7,45,14,53,555381c1-9292-41c3-a211-011771ca667f,Điện Kiến Trung,religious_organization,cultural_and_historic > religious_organization,0.428,2.0,,,1.0
+30,Khu Du Lịch Xuân Thiều,Đà Nẵng,26,90,13,71,16,27,2,3,,,,,,,,,
+31,Ngũ Hành Sơn,Đà Nẵng,17,40,4,11,9,24,15,19,c8309b3f-fd0c-4415-a7f0-d47e5b62d8bb,"Di tích danh thắng Ngũ Hành Sơn, 81 Huyền Trân Công Chúa, Đà Nẵng",historic_site,cultural_and_historic > historic_site,0.869,2.0,81 Đường Huyền Trân Công Chúa,http://nguhanhson.org/,1.0
+32,Phá Tam Giang,Huế,0,0,0,0,0,0,0,0,,,,,,,,,
+33,Vịnh Lăng Cô,Đà Nẵng,5,8,1,3,2,10,0,1,,,,,,,,,
+34,Thánh địa Mỹ Sơn,Hội An,0,0,0,0,0,0,3,6,d7ea1cde-c050-4a1d-80a9-faa11cad39a8,Thánh địa Mỹ Sơn,historic_site,cultural_and_historic > historic_site,0.89,2.0,X. Duy Phú,http://en.wikipedia.org/wiki/index.html?curid=1240413,1.0
+35,Cù Lao Chàm,Hội An,0,0,0,0,0,0,0,0,,,,,,,,,
+36,Bãi Biển Thanh Bình,Đà Nẵng,149,483,76,271,28,116,8,29,b90d113b-10b9-4680-8e84-c60f381b217e,Bãi biển Thanh Bình,beach,geographic_entities > land_feature > beach,0.661,2.0,"đường Ông Ích Khiêm, thuộc phường Thanh Bình, quận Hải Châu",,1.0
+37,Nhà Thờ Chính Tòa Đà Nẵng,Đà Nẵng,352,831,180,429,111,232,21,55,,,,,,,,,
+38,Cầu Trường Tiền,Huế,64,454,39,217,17,301,15,66,c75cc368-fb76-4911-b147-69d5fddd6f73,Cầu Trường Tiền - xứ Huế,historic_site,cultural_and_historic > historic_site,0.877,2.0,Cầu Trường Tiền,https://www.diemthamquan.top/,1.0
+39,Động Huyền Không,Đà Nẵng,21,44,7,19,3,23,15,21,,,,,,,,,
+40,Biển An Bàng,Hội An,60,68,7,12,51,108,3,4,52f7cf28-8790-4e13-9cc0-dbaf8d3a7f13,An Bang Beach,beach,geographic_entities > land_feature > beach,0.819,2.0,Đ. Hai Bà Trưng,http://dalatdaytours.com/,1.0
+41,Chợ Tân Hiệp,Hội An,1,1,2,2,7,10,0,2,,,,,,,,,
+42,Vinwonders Nam Hội An,Đà Nẵng,30,150,24,108,4,17,2,6,9427200e-73fe-4507-aece-136ca64fac01,VinWonders Nam Hội An,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.642,2.0,"Đường Võ Chí Công, xã Thăng An",http://www.vinwonders.com/,1.0
+43,Công viên suối khoáng nóng Núi Thần Tài,Đà Nẵng,1,3,0,0,3,3,2,2,d6112286-7c23-49fb-acd4-3a51addd6e0d,Khu Du Lịch Suối Khoáng Nóng Núi Thần Tài,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.794,2.0,"thôn Phú Túc,xã Hoà Phú, Hoà Vang, Đà Nẵng",nuithantai.vn,1.0
+44,Bảo tàng Điêu khắc Chăm,Đà Nẵng,245,813,121,379,37,189,22,50,532dffad-1301-42bf-810b-40749b4025cd,Da Nang Museum of Cham Sculpture,museum,arts_and_entertainment > museum > art_museum,0.988,2.0,02 Đ. 2 Tháng 9,http://www.chammuseum.vn/,1.0
+45,Chợ Đêm Sơn Trà,Đà Nẵng,95,308,45,173,49,166,11,38,a310c792-65d8-4115-9df6-ddf54babd1a8,Chợ đêm Sơn Trà,market,shopping > market > night_market,0.888,2.0,7duong Lý Nam Đế,,1.0
+46,Helio Center,Đà Nẵng,71,329,48,195,15,57,13,38,5685f626-eaa2-42e1-8aea-00c825b51132,Helio Center,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.987,2.0,2 Thang 9 street,https://www.instagram.com/helio.center/,1.0
+47,Đồi Vọng Cảnh,Huế,3,13,5,14,0,7,7,9,b44bd9d3-2457-4bea-8f22-2dedab099540,Vọng cảnh hill,mountain,geographic_entities > land_feature > mountain,0.736,2.0,,,1.0
+48,Thác Đỗ Quyên (Bạch Mã),Huế,0,0,0,0,0,0,1,1,f4041706-ee4c-4878-9d0f-6bea5f14470c,ThÁC ĐỖ QuyÊN,historic_site,cultural_and_historic > historic_site,0.763,2.0,"Bạch Mã, Lộc Trì, Phú Lộc",http://www.dauanvietnam.com/,1.0
+49,Vườn quốc gia Bạch Mã,Đà Nẵng,1,1,0,0,0,0,5,6,e7e08cf2-3991-4afb-adb5-c19781a48b7e,Vườn Quốc Gia Bạch Mã,historic_site,cultural_and_historic > historic_site,0.732,2.0,,,1.0
+50,Bãi biển Mỹ Khê,Đà Nẵng,103,285,18,86,164,436,21,42,6eb596b4-7e24-458a-8b4f-c9514d9a7889,My Khe Beach,beach,geographic_entities > land_feature > beach,0.774,2.0,,,1.0
+51,Biển Thuận An,Huế,8,15,1,5,2,5,4,5,7d4cc7eb-4f9d-4c08-b756-cd3ab8394c5d,Thuận An Beach,beach,geographic_entities > land_feature > beach,0.919,2.0,,https://www.booking.com/hotel/vn/dong-hai-phu-vang.html,1.0
+52,Đầm Cầu Hai,Huế,0,0,0,0,0,0,0,0,,,,,,,,,
+53,Cầu Cửa Đại,Hội An,0,5,0,1,0,5,0,1,334b0c31-c570-410a-af5d-7d885087501c,Cầu Cửa Đại,bridge,geographic_entities > built_feature > bridge,0.401,2.0,Cầu,,1.0
+54,Bãi Chồng,Hội An,0,1,0,2,0,7,1,1,c834fc3f-0c5b-48e7-8507-4e6370124fac,Bãi Chồng,beach,geographic_entities > land_feature > beach,0.636,2.0,,,1.0
+55,Lăng Minh Mạng,Huế,1,2,0,0,0,0,4,4,,,,,,,,,
+56,Đầm Chuồn,Huế,4,4,0,0,0,0,0,0,,,,,,,,,
+57,Cầu Thuận Phước,Đà Nẵng,4,102,1,26,8,41,2,12,,,,,,,,,
+58,Bảo tàng Gốm sứ Mậu dịch,Hội An,319,616,121,255,54,317,38,56,f6bbc0fe-ce6c-4fb6-96ce-9649f6bd238d,Bảo Tàng Gốm Sứ Mậu Dịch,museum,arts_and_entertainment > museum > history_museum,0.726,2.0,80 Đường Trần Phú,http://hoian-tourism.com/what-to-see/museums/the-museum-of-trade-ceramics,1.0
+59,Bảo tàng Nghệ thuật Di sản vô giá,Hội An,148,509,70,234,57,239,21,51,,,,,,,,,
+60,Công viên Hội An,Hội An,155,551,86,257,66,267,19,51,,,,,,,,,
+61,Cầu Câu Lâu,Hội An,0,5,0,1,0,0,0,0,88bac7ac-8fdc-44ff-a0d5-41e833219254,Cầu Câu Lâu cũ,bridge,geographic_entities > built_feature > bridge,0.595,2.0,Cầu,,1.0
+62,Nhà thờ Tin Lành Hội An,Hội An,229,539,85,207,148,266,15,48,,,,,,,,,
+63,Báo Quốc Pagoda,Huế,82,170,54,136,27,64,4,22,,,,,,,,,
+64,Bảo tàng Mỹ thuật Cung đình Huế,Huế,85,238,49,162,20,47,19,59,5b44611f-3653-4675-b067-405ca0c46a7b,Hue Museum of Royal Antiquities,museum,arts_and_entertainment > museum,0.826,2.0,03 Lê Trực,http://baotangcungdinh.vn/,1.0
+65,Chùa Diệu Đế,Huế,67,225,24,120,5,51,8,23,,,,,,,,,
+66,Chùa Quốc Ân,Huế,27,96,13,59,7,26,1,9,,,,,,,,,
+67,Chùa Từ Đàm,Huế,45,204,23,138,12,63,4,14,,,,,,,,,
+68,Công viên nước Hồ Thủy Tiên,Huế,0,2,0,4,0,3,2,5,f77088f8-6728-4de6-a8fc-99805864364d,Hồ Thuỷ Tiên,lake,geographic_entities > water_feature > lake,0.862,2.0,,,1.0
+69,Cầu Chợ Dinh,Huế,9,34,4,15,4,9,0,5,3ca3846f-7437-4ea3-8cf2-af87741728fe,Gầm Cầu Chợ Dinh,bridge,geographic_entities > built_feature > bridge,0.704,2.0,Chi Lăng,,1.0
+70,Cầu Dã Viên,Huế,17,105,19,89,9,41,0,14,,,,,,,,,
+71,Cầu Hữu Trạch,Huế,0,3,0,0,0,0,0,4,,,,,,,,,
+72,Cầu Nguyễn Hoàng,Huế,19,45,11,28,5,26,4,9,,,,,,,,,
+-1,Cầu Phú Xuân,Huế,61,266,28,189,23,141,24,70,0c4b94e0-f8b3-4814-a64a-bbf48c0a054d,Cầu Phú Xuân,bridge,geographic_entities > built_feature > bridge,0.762,2.0,Cầu Phú Xuân,,1.0
+73,Cầu Tuần,Huế,1,3,3,3,1,1,0,2,813078ac-f4fc-4cf5-b650-6dcc656567e3,Cầu Tuần,bridge,geographic_entities > built_feature > bridge,0.582,2.0,Cầu Tuần,,1.0
+74,Cầu ngói Thanh Toàn,Huế,1,1,2,2,0,0,2,3,34b4d7a8-1a64-4680-85aa-58b059720fa7,Cầu ngói Thanh Toàn,bridge,geographic_entities > built_feature > bridge,0.835,2.0,Thanh Thủy Chánh,,1.0
+75,Hòn Chén Temple,Huế,0,1,0,2,0,3,0,2,,,,,,,,,
+76,Lăng Dục Đức,Huế,37,181,20,156,8,40,4,16,df56047a-bfa3-4ad4-b917-48167283a362,Tomb of Dục Đức,historic_site,cultural_and_historic > historic_site,0.758,2.0,"An Lăng, thôn Tây Nhất phường An Cựu, Duy Tân",,1.0
+77,Lăng Gia Long,Huế,0,0,0,0,0,0,0,0,,,,,,,,,
+78,Lăng Kiến Phúc,Huế,14,17,11,19,7,10,3,9,,,,,,,,,
+79,Lăng Thiệu Trị,Huế,1,6,0,2,3,7,2,4,7f2e4748-9d53-469a-a722-70d1a268410b,Tombeau de Thiệu Trị,historic_site,cultural_and_historic > historic_site,0.817,2.0,,,1.0
+80,Nhà hát Sông Hương,Huế,39,150,23,102,15,59,5,36,,,,,,,,,
+81,"Nhà thờ Dòng Chúa Cứu Thế, Huế",Huế,95,437,83,311,22,161,7,27,,,,,,,,,
+82,Nhà thờ chính tòa Phủ Cam,Huế,48,253,50,190,13,76,4,17,,,,,,,,,
+83,Thái Tổ Miếu (hoàng thành Huế),Huế,26,233,15,167,8,54,31,60,,,,,,,,,
+84,Văn miếu Huế,Huế,3,8,1,7,1,3,2,9,bfc7a77c-8238-495f-ba83-b60b8a3d190a,Khu Di Tích Văn Thánh Võ Thành,monument,cultural_and_historic > memorial_site > monument,0.663,2.0,12B,,1.0
+85,Cầu Tiên Sơn,Đà Nẵng,23,115,14,79,9,41,4,14,,,,,,,,,
+86,Thành Điện Hải,Đà Nẵng,182,614,149,370,59,168,18,51,045a93ab-eec0-410b-bd21-c9ed529fed4f,Di Tích Lịch Sử Thành Cổ Điện Hải,monument,cultural_and_historic > memorial_site > monument,0.68,2.0,,,1.0
+87,Bãi Tắm Non Nước,Đà Nẵng,1,27,1,9,4,22,1,16,41d52a3c-c865-41d7-804f-4c254e80ec48,Bãi Tắm Non Nước,beach,geographic_entities > land_feature > beach,0.86,2.0,Non Nước,https://danonnuoc.vn/,1.0
+88,Chùa Linh Ứng Non Nước,Đà Nẵng,17,42,4,16,9,23,15,20,,,,,,,,,
+-1,Bảo tàng Văn hóa Sa Huỳnh,Hội An,334,598,127,229,110,290,36,56,ac34951f-0a9f-4399-b9a0-73fb68adfb04,Sa Huynh Cultural Museum,museum,arts_and_entertainment > museum,0.861,2.0,149 Trần Phú,,1.0
+-1,Bảo tàng Hội An,Hội An,333,648,140,273,68,338,40,55,115d4990-cf7a-4d59-ad81-44db7a5e14e8,Hoi An Museum,museum,arts_and_entertainment > museum,0.982,2.0,10b Trần Hưng Đạo,http://www.hoianmuseum.com/,1.0
+89,Quan Cong Temple,Hội An,142,505,81,235,65,249,12,51,,,,,,,,,
+90,Cầu Nguyễn Văn Trỗi,Đà Nẵng,9,264,5,137,5,65,0,29,,,,,,,,,
+91,Nhà cổ Phùng Hưng,Hội An,328,584,125,223,123,281,30,54,df8896c3-8b7d-44cd-9e03-2d9d9429406f,Phung Hung Ancient House,museum,arts_and_entertainment > museum,0.817,2.0,,http://hoianme.com/,1.0
+92,Nhà cổ Quân Thắng,Hội An,322,620,124,250,64,319,37,56,f8201530-e31a-4ee7-b132-5c6a55ae2b9f,Nhà cổ Quân Thắng,monument,cultural_and_historic > memorial_site > monument,0.849,2.0,"77, Trần Phú",,1.0
+93,Chinese Assembly Hall,Hội An,309,619,120,258,49,310,40,56,237de2bd-bd1c-4195-883d-d21c20a44f27,Hainan Assembly Hall,historic_site,cultural_and_historic > historic_site,0.616,2.0,10 Trần Phú,,1.0
+-1,Văn chỉ Minh Hương,Hội An,321,634,129,274,54,325,41,56,,,,,,,,,
+94,Nhà cổ Đức An,Hội An,344,608,135,238,93,305,38,57,,,,,,,,,
+95,Phúc Kiên Assembly Hall,Hội An,295,617,115,259,42,309,40,56,08e01558-1f93-49f0-b0a8-001297f9d3f4,Phúc Kiên Assembly Hall,museum,arts_and_entertainment > museum > history_museum,0.714,2.0,46 Đường Trần Phú,,1.0
+96,3D Museum Art in Paradise,Đà Nẵng,40,118,16,46,4,39,5,10,c1f79761-6f7e-4379-908e-0f82ec79996c,3D Museum Art in Paradise,museum,arts_and_entertainment > museum > art_museum,0.95,2.0,Lô 10 Trần Nhân Tông,http://artinparadise.com.vn/,1.0
+97,Chợ Đêm An Hội,Hội An,271,571,100,211,90,271,28,54,baf836cd-389a-4cbf-a7bd-22b9f0eaddba,Chợ Đêm An Hội,market,shopping > market > night_market,0.882,2.0,"Nguyễn Hoàng, An Hội",,1.0
+98,Cây Đa Đại Thụ Cay Da Dai Thu,Đà Nẵng,0,0,0,0,0,0,2,2,ed4326a7-5aae-419e-8daa-d9c775d5bea0,Cây Đa Đại Thụ Cay Da Dai Thu,historic_site,cultural_and_historic > historic_site,0.751,2.0,,,1.0
+99,Museum of Traditional Medicine,Hội An,308,610,117,254,44,306,38,56,5752cc19-bdd7-4986-a6ac-2258be8fb5ce,Museum of Traditional Medicine,museum,arts_and_entertainment > museum,0.875,2.0,34 Nguyễn Thái Học,,1.0
+100,Chợ đêm Helio,Đà Nẵng,61,338,42,201,14,59,14,40,0cad3661-3e16-422a-9245-e52e21c24d0b,Helio Night Market,market,shopping > market > night_market,0.961,2.0,Đ. 2 Tháng 9,https://helio.vn/vi/,1.0
+101,Bảo tàng Phật Giáo (Buddhist Museum),Đà Nẵng,2,31,2,18,3,8,2,13,27327737-9747-4ac2-a404-13c06f0dbee7,Bảo tàng Phật Giáo (Buddhist Museum),museum,arts_and_entertainment > museum,0.634,2.0,Sư Vạn Hạnh,,1.0
+102,CSO Gallery Hoi An,Hội An,34,77,22,56,63,166,3,9,cdd4d14d-b9c3-4e5d-8420-7367b16d6e34,CSO Gallery Hoi An,museum,arts_and_entertainment > museum,0.884,2.0,229 Cửa Đại,https://youtu.be/AUaFLhttDD0?si=cJRL9HzkBTqVQJsx,1.0
+103,Chợ đêm Lê Duẩn,Đà Nẵng,169,835,77,465,23,165,5,31,a066ad0e-2a54-4c15-9a87-332b214fea7e,Chợ đêm Lê Duẩn,market,shopping > market > night_market,0.711,2.0,Lê Duẩn,,1.0
+104,Tượng đài Dũng sĩ Điện Ngọc,Hội An,7,14,4,11,2,3,3,3,745e2378-794e-4e4f-ba10-b41480b9097e,Tượng đài Dũng sĩ Điện Ngọc,monument,cultural_and_historic > memorial_site > monument,0.602,2.0,,,1.0
+105,Chợ Hội An,Hội An,270,606,104,254,45,288,38,56,8fa93014-60f3-42a6-89a3-9183c2683b7d,Chợ Hội An,farmers_market,shopping > market > farmers_market,0.925,2.0,Trần Quý Cáp,https://choviet.pro/,1.0
+106,Cầu Lăng Cô,Đà Nẵng,2,6,0,2,0,0,1,2,e4db55c5-5c3f-4bef-bae0-82dce23a0545,Cầu Lăng Cô,bridge,geographic_entities > built_feature > bridge,0.702,2.0,"Quốc Lộ 1A, Lăng Cô",,1.0
+107,Chợ Cồn - Đà Nẵng,Đà Nẵng,162,935,62,483,24,159,5,46,c901c326-35d8-4c98-a27e-801411cd5878,Chợ Cồn - Đà Nẵng,farmers_market,shopping > market > farmers_market,0.904,2.0,290 Đường Trưng Nữ Vương,https://choviet.pro/,1.0
+108,Vọng Hải Đài (Bạch Mã),Đà Nẵng,0,1,0,0,0,1,1,5,3ba5c82f-76e4-4858-b0a9-bcefb142cc2a,Vong Hai Dai Peak,park,sports_and_recreation > park,0.613,2.0,,,1.0
+109,Bảo tàng Mỹ thuật Đà Nẵng,Đà Nẵng,200,922,101,505,38,219,10,45,fb45f700-4e27-436d-a120-029eb5edab11,Danang Fine Arts Museum,museum,arts_and_entertainment > museum > art_museum,0.953,2.0,78 Lê Duẩn,https://dnfam.vn/,1.0
+110,Công Viên Thanh Bình,Đà Nẵng,88,431,61,227,10,88,5,18,61528e8f-4721-4a7f-866f-a9e7ce800363,Công Viên Thanh Bình,park,sports_and_recreation > park,0.788,2.0,"2/4, Ông Ích Khiêm",,1.0
+111,Công Viên Hồ Nghinh,Đà Nẵng,75,255,29,81,141,368,15,44,2e10348e-5250-4177-9d56-84f3956b4ad2,Công Viên Hồ Nghinh,park,sports_and_recreation > park,0.719,2.0,,,1.0
+112,Hải đăng Cửa Đại,Hội An,0,2,0,1,1,4,1,2,861cca2b-df8d-4cad-a3f3-4e43c2263750,Cua Dai Lighthouse,historic_site,cultural_and_historic > historic_site,0.828,2.0,"Cua Dai Beach, Hoi An, Quang Nam",,1.0
+113,Chợ Thanh Bình - Đà Nẵng,Đà Nẵng,145,509,75,258,15,84,6,16,771a9f19-833f-4003-a318-ba13bc2bb7f8,Chợ Thanh Bình - Đà Nẵng,farmers_market,shopping > market > farmers_market,0.782,2.0,KIỆT 74 Ông Ích Khiêm,,1.0
+114,Chợ đêm Hòa Khánh,Đà Nẵng,145,255,63,144,9,18,7,9,1d18307d-ab44-4815-89de-0e841685e006,Chợ đêm Hòa Khánh,market,shopping > market > night_market,0.761,2.0,66 Đường Âu Cơ,,1.0
+115,Đà Nẵng Museum,Đà Nẵng,124,655,96,393,44,216,13,51,c4702364-7b33-4e31-b7ee-6ff8392cca92,Đà Nẵng Museum,museum,arts_and_entertainment > museum > history_museum,0.715,2.0,31 Trần Phú,http://baotangdanang.vn/,1.0
+116,Bãi Biển BÌNH MINH,Hội An,0,7,1,3,1,2,1,3,d2f5c70d-8e21-4ec5-9e85-402c93053f3d,Bãi Biển BÌNH MINH,beach,geographic_entities > land_feature > beach,0.632,2.0,,,1.0
+117,Nhà Trưng bày Hoàng Sa,Đà Nẵng,17,103,8,40,17,40,2,11,80699d26-baa6-475a-9ccd-7070c126b3ef,Nhà Trưng bày Hoàng Sa,museum,arts_and_entertainment > museum,0.945,2.0,284 Đường Dương Đình Nghệ,https://nhatrungbayhoangsa.danang.gov.vn/,1.0
+118,"Chợ hoà Mỹ,quận Liên Chiểu,tp Đà Nẵng",Đà Nẵng,38,145,32,111,17,34,2,9,38aac964-732f-49e3-babf-9112f0dcdff2,"Chợ hoà Mỹ,quận Liên Chiểu,tp Đà Nẵng",farmers_market,shopping > market > farmers_market,0.702,2.0,Tống Duy Tân,,1.0
+119,Museum of Folk Culture,Hội An,319,609,120,243,71,306,35,57,fa96aa83-cbea-48d3-903c-30b0212fce76,Museum of Folk Culture,museum,arts_and_entertainment > museum,0.647,2.0,33 Nguyễn Thái Học,,1.0
+120,Cam Pho Communal House,Hội An,291,553,109,213,149,272,21,48,,,,,,,,,
+121,Trieu Chau Meeting Hall,Hội An,197,575,95,256,53,260,28,53,,,,,,,,,
+122,Minh Huong Communal House,Hội An,248,593,103,265,43,278,35,55,,,,,,,,,
+123,Hoi An Traditional Art Performance House,Hội An,317,606,117,242,74,306,36,57,,,,,,,,,
+124,Bamboo Circus,Hội An,275,577,95,232,58,278,33,54,8ecafd33-2342-4e25-be9a-ccccf8f9de57,Hội An Lune Center for the Performing Arts,theatre_venue,arts_and_entertainment > performing_arts_venue > theatre_venue,0.993,2.0,1A Nguyễn Phúc Chu,https://www.luneproduction.com/,1.0
+125,Hoi An memories show,Hội An,28,174,10,98,39,215,3,14,03025ee8-9945-4997-a58a-520e87a2b4bf,Charm Chill Bar - Hoi An Impression Theme Park,park,sports_and_recreation > park,0.865,2.0,200 Đường Nguyễn Tri Phương,http://hoianimpression.vn/,1.0
+126,Cầu Tam Giang,Huế,0,0,0,0,0,0,0,0,,,,,,,,,
+127,Cồn Dã Viên,Huế,58,207,37,140,9,61,3,12,,,,,,,,,
+128,Chùa Thánh Duyên,Huế,0,2,0,1,0,0,1,1,eff2e726-77a7-4981-ac61-472c771d0bcf,Chùa Thánh Duyên,historic_site,cultural_and_historic > historic_site,0.868,2.0,,,1.0
+129,Bảo tàng Hồ Chí Minh,Huế,56,208,44,159,24,96,9,45,df70bd7d-1890-4823-ae3c-8369aa05e7bc,Bảo tàng Hồ Chí Minh,arts_and_entertainment,arts_and_entertainment,0.97,2.0,7 Đường Lê Lợi,,1.0
+130,Cầu Vĩ Dạ,Huế,147,427,69,205,144,306,8,30,55c24066-484c-4e0e-bc79-6240fd262b8b,Cầu Vĩ Dạ,bridge,geographic_entities > built_feature > bridge,0.829,2.0,Cầu Vĩ Dạ,,1.0
+131,Chợ Thuận Hòa,Huế,63,166,72,158,11,35,19,46,1d92b4fa-3903-4e2e-ae24-d51f29df2da4,Chợ Thuận Hòa,farmers_market,shopping > market > farmers_market,0.735,2.0,Lê Huân,,1.0
+132,Boi Tran Garden,Huế,2,4,3,4,1,4,3,6,99351075-5d5f-49ff-9fde-d015a2b7b173,Boi Tran Garden,art_gallery,arts_and_entertainment > arts_and_crafts_space > art_gallery,0.621,2.0,Bùi Đình Túy,https://boitran.com/,1.0
+133,Le Ba Dang Art Museum,Huế,85,399,60,223,45,228,26,65,0b77845b-9f65-43d8-89a2-1a53172efdb1,Le Ba Dang Art Museum,art_gallery,arts_and_entertainment > arts_and_crafts_space > art_gallery,0.806,2.0,15 Lê Lợi,http://www.essentialvietnamtours.com/hue-city-tour/,1.0
+134,Công Viên 3/2,Huế,166,521,69,265,119,339,20,56,bba5dcbe-9e82-4f08-b47d-b463ed5c01f3,Công Viên 3/2,park,sports_and_recreation > park,0.638,2.0,,,1.0
+135,Trung tâm Nghệ thuật Điềm Phùng Thị,Huế,79,465,70,243,44,317,21,61,f2555d86-3742-4260-b1ee-754ea8bede14,Trung tâm Nghệ thuật Điềm Phùng Thị,art_gallery,arts_and_entertainment > arts_and_crafts_space > art_gallery,0.703,2.0,17 Đường Lê Lợi,,1.0
+136,Duyệt Thị Đường,Huế,35,237,33,182,4,48,27,50,64f87369-0093-4b79-90ad-212ea75609c5,Duyệt Thị Đường,historic_site,cultural_and_historic > historic_site,0.793,2.0,Hue Imperial Citadel,,1.0
+137,Công Viên Thương Bạc,Huế,55,329,26,179,15,169,20,70,d0fe83f7-3735-4815-9220-418626ee7870,Công Viên Thương Bạc,park,sports_and_recreation > park,0.882,2.0,Trần Hưng Đạo,,1.0
+138,Công viên Nguyễn Văn Trỗi,Huế,83,234,55,167,17,41,12,49,47daf555-659a-4df1-a6dc-aaa628bea4cd,Nguyen Van Troi Park,park,sports_and_recreation > park,0.608,2.0,đường Đoàn Thị Điểm,,1.0
+139,Chợ Phú Bình,Huế,11,37,1,22,0,7,1,7,4f0d00d9-72f6-4499-b3e8-7886779a2033,Chợ Phú Bình,farmers_market,shopping > market > farmers_market,0.878,2.0,Đào Duy Anh,,1.0
+140,Nhà trưng bày nông cụ,Huế,1,1,2,2,0,0,2,3,a3c95b90-5adc-45ba-b7a6-256595211f88,Nhà trưng bày nông cụ,museum,arts_and_entertainment > museum,0.692,2.0,,http://www.thanhtoantravel.com/,1.0
+141,Khu Tưởng Niệm Chủ Tịch Hồ Chí Minh,Huế,103,227,74,144,19,46,10,44,bcf9400a-be61-4011-bfad-19e4ea359e71,Khu Tưởng Niệm Chủ Tịch Hồ Chí Minh,historic_site,cultural_and_historic > historic_site,0.847,2.0,158 Đường Mai Thúc Loan,,1.0
+142,Không Gian Văn Hóa Vọng Lục Bộ Huế,Huế,93,235,63,169,13,41,12,47,c547c8af-ef30-4f8c-9363-2f15967f282e,Không Gian Văn Hóa Vọng Lục Bộ Huế,historic_site,cultural_and_historic > historic_site,0.707,2.0,,,1.0
+143,Hổ Quyền,Huế,2,18,0,12,4,11,2,8,c1beaef7-df6d-4b3c-8c7c-ce941adfdc56,Ho Quyen,historic_site,cultural_and_historic > historic_site,0.738,2.0,373 Bùi Thị Xuân,http://www.huecuata.com/,1.0
+144,Tháp Phú Diên,Huế,2,5,0,1,1,1,3,5,,,,,,,,,
+145,Trấn Hải Thành,Huế,9,16,3,8,3,6,3,5,,,,,,,,,
+-1,Bảo tàng Lịch sử Thừa Thiên Huế,Huế,88,229,58,165,16,39,12,47,,,,,,,,,
+146,Chùa Phổ Lại,Huế,0,0,0,0,0,0,0,0,,,,,,,,,
+147,Cầu Thuận An,Huế,2,14,5,15,1,11,0,3,,,,,,,,,
+148,Cầu Tư Hiền,Huế,0,1,0,1,0,2,0,0,,,,,,,,,
+149,Chùa Một Cột,Hà Nội,61,463,38,248,11,83,25,105,,,,,,,,,
+150,Tháp Bà,Nha Trang,99,229,33,100,19,63,8,22,,,,,,,,,
+151,Vịnh Hạ Long,Hạ Long,110,254,36,97,33,59,13,28,8d81b0d7-c096-485c-8780-450533f458bc,Vịnh Hạ Long,historic_site,cultural_and_historic > historic_site,0.868,2.0,,,1.0
+152,Hồ Hoàn Kiếm,Hà Nội,859,1924,336,792,554,883,114,200,b9ff5178-9871-49ef-9900-1e76d1afac1c,Hoan Kiem Lake,lake,geographic_entities > water_feature > lake,0.935,2.0,Đinh Tiên Hoàng,http://dalat-tour.com/,1.0
+153,Chùa Long Sơn,Nha Trang,78,278,30,118,9,40,10,26,ef30eedf-6be8-4fc0-9e47-5689b8ea0314,Long Son Pagoda,historic_site,cultural_and_historic > historic_site,0.772,2.0,"Long Son Pagoda, Phat Hoc, Phương Sơn, Nha Trang, Provincia di Khanh Hoa",http://www.vietnam-guide.com/nha-trang/attractions/long-son-pagoda.htm,1.0
+154,Chùa Linh Phước,Đà Lạt,11,16,8,16,4,11,1,4,675b07cb-e193-4f60-bb02-bb28e6bc816a,Chùa Linh Phước,religious_organization,cultural_and_historic > religious_organization,0.804,2.0,"120 Tự Phước, Trại Mát",http://vi.wikipedia.org/wiki/Ch,1.0
+155,Vịnh Nha Trang,Nha Trang,16,266,11,130,10,151,8,35,fe05c71f-20e0-44e3-9eb5-29acb3ee8f39,Nha Trang Beach,beach,geographic_entities > land_feature > beach,0.909,2.0,"Trần Phú, Nha Trang, Khánh Hòa",,0.86
+156,Chợ Nổi Cái Răng,Cần Thơ,8,40,5,31,1,10,2,5,76458cfd-0b20-4163-bfca-8c9806c5c499,Chợ nổi Cái Răng,historic_site,cultural_and_historic > historic_site,0.904,2.0,"7, Quốc Lộ 1A, Quận Cái Răng",https://vktour.com/,1.0
+157,Bến Ninh Kiều,Cần Thơ,119,322,57,168,86,123,3,13,b7ec4356-5ff9-4d4d-abed-59f4e4cd1925,Chợ Cổ Bến Ninh Kiều,arts_and_entertainment,arts_and_entertainment,0.751,2.0,,,1.0
+158,Chùa Bái Đính,Ninh Bình,1,5,0,2,3,13,2,2,,,,,,,,,
+159,Suối Lê Nin,Cao Bằng,1,3,0,0,0,1,2,5,,,,,,,,,
+160,Văn Miếu Quốc Tử Giám,Hà Nội,272,917,113,422,71,237,50,115,2b16a853-d87c-4acf-8913-d818f1f2d35c,Văn Miếu Quốc Tử Giám,historic_site,cultural_and_historic > historic_site,0.954,2.0,2 P. Văn Miếu,http://www.36phophuong.vn/36pho-com_c2_284_603_10287.html,1.0
+161,Phố Biển Nha Trang,Nha Trang,83,230,56,146,93,217,3,28,45524e05-6ffb-4c18-9270-6e3832d4afbf,Bờ Biển Nha Trang,beach,geographic_entities > land_feature > beach,0.692,2.0,,,0.91
+162,Hồ Xuân Hương,Đà Lạt,50,278,17,175,27,452,5,29,e5fb78fa-54ac-42e5-b845-6e0b8fdca932,Hồ Xuân Hương,lake,geographic_entities > water_feature > lake,0.738,2.0,,,1.0
+163,Quảng Trường Lâm Viên,Đà Lạt,57,327,34,189,50,506,6,33,,,,,,,,,
+164,Đền Ngọc,Hà Nội,12,21,3,4,1,1,0,3,,,,,,,,,
+165,Chùa Trấn Quốc,Hà Nội,88,459,63,230,19,92,24,49,50a0e806-7184-4f80-b4cd-5a08d68cdae6,Tran Quoc pagoda,arts_and_entertainment,arts_and_entertainment,0.758,2.0,Thanh Niên street - Tây Hồ district,,1.0
+166,Chợ Đà Lạt,Đà Lạt,333,882,207,427,484,1156,28,54,4fa1f37f-c42e-436f-b787-f8b64136c048,Dalat Market,market,shopping > market > night_market,0.885,2.0,Nguyen Thi Minh Khai street,http://Dalatfoodtours.com/,0.96
+167,Hồ Tuyền Lâm,Đà Lạt,6,12,2,6,7,11,4,8,f51002c1-d3dc-4378-b49e-c49d5f710eb0,Tuyen Lam LaKe,lake,geographic_entities > water_feature > lake,0.903,2.0,"Phường 4, Tp. Đà Lạt, Lâm Đồng, Việt Nam",,1.0
+168,Thác Bản Giốc,Cao Bằng,0,1,0,0,0,4,1,8,cad23ca9-ee4c-477c-aaa7-1bd692ff05aa,Thác Bản Giốc,historic_site,cultural_and_historic > historic_site,0.758,2.0,91 Đường Kim Đồng,,1.0
+-1,Hồ Gươm,Hà Nội,467,1933,245,837,310,872,81,215,b9ff5178-9871-49ef-9900-1e76d1afac1c,Hoan Kiem Lake,lake,geographic_entities > water_feature > lake,0.935,2.0,Đinh Tiên Hoàng,http://dalat-tour.com/,1.0
+169,Dinh Cậu,Phú Quốc,78,161,25,46,55,111,10,14,42e12632-47b1-41cd-8418-3cf95b8bc663,Dinh Cau Pier,pier,geographic_entities > built_feature > pier,0.594,2.0,"1000 Vo Thi Sau Street, Duong Dong Ward, Phu Quoc District Phu Quoc, Kiến Giang, Vietnam",,1.0
+170,Nhà Thờ Đá Sapa,Sa Pa,194,338,41,72,204,474,20,35,,,,,,,,,
+171,Hòn Thơm,Phú Quốc,1,2,1,1,3,3,9,9,,,,,,,,,
+172,Chợ Đầm,Nha Trang,218,507,87,216,56,147,12,47,,,,,,,,,
+173,Grand World,Phú Quốc,30,44,11,16,36,60,4,10,,,,,,,,,
+174,Nhà Thờ Chánh Tòa,Nha Trang,264,1008,116,484,44,255,15,69,,,,,,,,,
+175,Lăng Bác,Hà Nội,11,543,16,301,6,119,25,97,d39e4ddd-dc21-40a0-947c-0870e918834f,Lăng Bác,historic_site,cultural_and_historic > historic_site,0.889,2.0,Đ. Độc Lập,http://www.bqllang.gov.vn/,1.0
+176,Bãi Sao,Phú Quốc,4,4,0,0,3,4,3,3,,,,,,,,,
+177,Nhà Thờ Mằng Lăng,Phú Yên,0,0,0,1,0,0,0,1,,,,,,,,,
+178,Thung Lũng Mường Hoa,Sa Pa,13,14,5,6,38,74,3,3,7a251a73-f0b2-4573-aa2f-a41c3e784cc9,Thung Lũng Mường Hoa,mountain,geographic_entities > land_feature > mountain,0.925,2.0,"Thung Lũng Mường Hoa, Xã Tả Van",http://www.muonghoatravel.com/,1.0
+179,Vinpearl Land,Nha Trang,0,0,0,0,0,0,0,0,,,,,,,,,
+180,Bãi Cháy,Hạ Long,0,11,0,2,0,9,1,3,31f08bf4-6cbb-466f-9a01-7a1bf427cfb5,Bãi Cháy,beach,geographic_entities > land_feature > beach,0.802,2.0,Bãi Cháy Hạ long,,1.0
+181,Đèo Thung Khe,Mai Châu,2,2,0,0,0,0,2,2,b4bba68b-6431-4d7a-be9c-e79ff574b0e3,đèo Thung Khe,mountain,geographic_entities > land_feature > mountain,0.702,2.0,Quốc Lộ 6,,1.0
+182,Chùa Hoa Yên,Hạ Long,0,0,0,0,0,1,0,1,f812dca0-767d-4732-b2a2-2cfa6492a975,Chùa Hoa Yên,religious_organization,cultural_and_historic > religious_organization,0.867,2.0,Yên Tử,,1.0
+183,Đèo Ô Quy Hồ,Sa Pa,5,5,0,0,0,0,3,4,63c3fa0d-01c9-43b9-8bf7-23dada5ff366,Đèo Ô Quy Hồ,mountain,geographic_entities > land_feature > mountain,0.742,2.0,Quốc Lộ 4D,https://bit.do/KeLo,1.0
+184,Sông Tiền,Mỹ Tho - Bến Tre,18,104,11,48,4,17,4,8,,,,,,,,,
+185,Đồi Cát Bay,Phan Thiết,15,44,5,12,30,76,3,8,73252f0c-e0f7-4378-afba-f7fdc4254ef9,Đồi Cát Bay,parking,travel_and_transportation > parking,0.546,2.0,,,1.0
+186,Đầm Ô Loan,Phú Yên,0,2,0,0,0,3,0,0,,,,,,,,,
+187,Vịnh Vĩnh Hy,Ninh Thuận,0,5,0,2,1,11,0,4,f4e613d7-27c0-43e3-af08-cf0a25eaf399,Bến Tàu Vịnh Vĩnh Hy,pier,geographic_entities > built_feature > pier,0.727,2.0,,,1.0
+188,Sông Hậu,Cần Thơ,138,455,93,313,22,73,1,13,,,,,,,,,
+189,Động Phong Nha,Phong Nha,0,1,0,0,0,1,3,3,07171b79-9278-432f-95ee-bbe3d9d3818c,Phong Nha Cave,historic_site,cultural_and_historic > historic_site,0.603,2.0,Vườn quốc gia,https://phongnhacave.org/,1.0
+-1,Mũi Cà Mau,Cà Mau,10,18,10,19,0,2,0,1,,,,,,,,,
+190,Hồ Tây,Hà Nội,118,504,79,250,25,106,26,49,49a5fc3a-48b7-46cc-b94c-e6bb0b5eae85,Hồ Tây,lake,geographic_entities > water_feature > lake,0.816,2.0,1 Đường Thanh Niên,,1.0
+191,Động Ngườm Ngao,Cao Bằng,0,0,1,1,1,2,1,1,,,,,,,,,
+192,Rừng Tràm Trà Sư,Châu Đốc,2,6,2,10,6,10,0,3,,,,,,,,,
+193,Cao Nguyên Đá Đồng Văn,Hà Giang,0,0,0,0,0,0,1,1,a1197687-5742-43ea-9762-ff62a0cf1810,Cao Nguyên Đá Đồng Văn,mountain,geographic_entities > land_feature > mountain,0.808,2.0,,,1.0
+194,Cầu Thê Húc,Hà Nội,660,1838,303,780,446,870,112,199,94157fb9-0859-40b5-ab01-131031a210cb,The Huc Bridge,bridge,geographic_entities > built_feature > bridge,0.919,2.0,"Đinh Tiên Hoàng, Hoan Kiem, Hanoi",,1.0
+195,Chợ Đêm Nha Trang,Nha Trang,324,844,105,338,277,550,23,55,,,,,,,,,
+196,Thác Datanla,Đà Lạt,4,6,3,8,8,14,3,5,acd2dcf4-72da-41a0-9e91-56e98196b7d5,Thác Datanla,arts_and_entertainment,arts_and_entertainment,0.794,2.0,"Dalat, Binh Chuan",http://vi.wikipedia.org/wiki/Thác_Datanla,1.0
+197,Nhà Thờ Domaine De Marie,Đà Lạt,124,689,60,323,147,726,2,25,,,,,,,,,
+198,Núi Hàm Rồng,Sa Pa,0,1,0,0,0,3,0,0,,,,,,,,,
+199,Tháp Đôi,Quy Nhơn,27,63,11,47,6,22,2,12,,,,,,,,,
+200,Tịnh Xá Ngọc Hòa,Quy Nhơn,144,397,74,222,27,86,12,31,,,,,,,,,
+201,Núi Langbiang,Đà Lạt,0,0,0,0,0,0,2,2,9ba182a1-064a-4286-aef2-3cde8c90ce9a,Đỉnh Langbiang,mountain,geographic_entities > land_feature > mountain,0.767,2.0,,,1.0
+202,Nghĩa Trang Hàng Dương,Côn Đảo,1,43,2,17,1,43,3,15,3720248a-c81c-4dfa-88bf-4ff6760396a9,Nghĩa Trang Hàng Dương,historic_site,cultural_and_historic > historic_site,0.482,2.0,Nguyễn An Ninh,,1.0
+203,Chợ Tình Sapa,Sa Pa,194,281,49,77,270,420,23,38,285dd8b4-442a-418f-9f98-b6a07ee982fc,Chợ Tình SaPa,park,sports_and_recreation > park,0.799,2.0,54 Thị Trấn,http://www.sapafree.com/,1.0
+204,Ninh Chữ,Ninh Thuận,3,19,2,10,5,19,2,7,afb346d8-391d-4da0-8798-09eea2656b34,Ninh chữ,historic_site,cultural_and_historic > historic_site,0.139,2.0,56/26 Trương Vĩnh ký,,1.0
+205,Núi Sam,Châu Đốc,0,19,0,0,0,32,4,8,,,,,,,,,
+206,Tháp Nhạn,Phú Yên,59,145,26,76,4,18,7,10,,,,,,,,,
+207,Cầu Thị Nại,Quy Nhơn,0,0,0,0,0,1,0,0,,,,,,,,,
+208,Bãi Tắm Hoàng Hậu,Quy Nhơn,99,236,35,128,85,197,14,29,b18f5eaa-3ef2-4379-adc7-63104d56fc60,Bãi Tắm Hoàng Hậu,beach,geographic_entities > land_feature > beach,0.72,2.0,Xuân Diệu,,1.0
+209,Bò Sữa Long Thành,TP.HCM,5,8,0,1,1,2,1,1,9c032fab-5839-48f3-ac30-10c62565b564,Bò Sữa Long Thành,farmers_market,shopping > market > farmers_market,0.741,2.0,"0, Quốc Lộ 51",,1.0
+210,Sông Son,Phong Nha,0,0,0,0,0,1,0,0,,,,,,,,,
+211,Vũng Rô,Phú Yên,0,0,0,0,0,0,0,0,,,,,,,,,
+212,Hang Sửng Sốt,Hạ Long,0,0,0,0,0,0,0,0,,,,,,,,,
+213,Đèo Mã Pì Lèng,Hà Giang,8,11,1,3,15,22,2,3,4a7e7df6-876c-480f-a326-d8aea0a46f28,Đèo Mã Pì Lèng,historic_site,cultural_and_historic > historic_site,0.787,2.0,"Mã Pì Lèng, Mèo Vạc, Hà Giang",https://www.youtube.com/watch?v=r8eBOmvlxn0,1.0
+214,Cầu Bãi Cháy,Hạ Long,14,52,9,29,12,35,8,14,cd92f66c-cedf-4dc8-b312-d6baed451c46,Cầu Bãi Cháy,bridge,geographic_entities > built_feature > bridge,0.882,2.0,"Vịnh, Phổ Cửa Lục",http://www.ceks.vn/,1.0
+215,Chùa Tàu,Đà Lạt,7,53,11,66,31,180,3,7,,,,,,,,,
+216,Hang Luồn,Hạ Long,0,0,0,0,0,0,0,0,,,,,,,,,
+217,Cầu Kính Rồng Mây,Sa Pa,1,1,1,1,0,0,0,0,,,,,,,,,
+218,Đồi Chè Cầu Đất,Đà Lạt,1,7,4,16,1,5,0,1,,,,,,,,,
+219,Chùa Vĩnh Tràng,Mỹ Tho - Bến Tre,19,85,7,55,0,13,4,15,3c7c09ee-47db-4c86-a7fb-b921674f0397,Chùa Vĩnh Tràng,religious_organization,cultural_and_historic > religious_organization,0.975,2.0,8 Đường Nguyễn Trung Trực,http://www.dulichmytho.com,1.0
+-1,Cù Lao Thới Sơn,Mỹ Tho - Bến Tre,0,0,0,0,1,1,0,1,,,,,,,,,
+220,Mũi Điện,Phú Yên,87,293,51,168,34,102,3,16,,,,,,,,,
+221,Đèo Đá Trắng,Mai Châu,2,2,0,0,0,0,2,2,32a9ee3d-62d9-4eb5-b6c7-0aa7589e7bba,Đèo Đá Trắng,historic_site,cultural_and_historic > historic_site,0.825,2.0,QL6,https://www.facebook.com/groups/393452276528188,1.0
+-1,Hồ Tây Hồ Trúc Bạch,Hà Nội,14,121,14,65,4,38,5,18,a8fadf26-f132-4fff-9d14-a386a86d89e4,"Hồ Tây, Hồ Trúc Bạch",historic_site,cultural_and_historic > historic_site,0.925,2.0,Hồ Tây,http://VTC2.vn/,0.97
+222,Bãi Đầm Trầu,Côn Đảo,1,1,0,0,0,1,1,2,e1e35810-ad89-4295-8e23-37d3d3fd1906,Bãi Đầm Trầu,beach,geographic_entities > land_feature > beach,0.943,2.0,,http://www.islandseatravel.com/,1.0
+223,Bãi Xép,Phú Yên,0,0,1,1,1,1,2,3,29ea85a0-99ec-4111-b73e-8e38f567de85,Bãi Xép,beach,geographic_entities > land_feature > beach,0.848,2.0,,http://www.vietstarresort.com/gioi-thieu.html,1.0
+224,Nhà Thờ Tắc Sậy,Cà Mau,0,0,0,0,0,0,0,0,,,,,,,,,
+225,Chợ Đêm Đà Lạt,Đà Lạt,308,875,180,409,475,1144,26,53,,,,,,,,,
+226,Thác Dải Yếm,Mộc Châu,0,0,0,0,0,2,2,2,961f1415-384c-4dd5-8288-b98a6f4458f2,Thác Dải Yếm,waterfall,geographic_entities > water_feature > waterfall,0.635,2.0,QL43,http://combotravel.vn/,1.0
+227,Phong Nha Kẻ Bàng,Phong Nha,18,24,5,6,40,63,5,5,1a5707a3-4a1d-41b9-b6f0-f26674442367,Phong Nha Kẻ Bàng,historic_site,cultural_and_historic > historic_site,0.741,2.0,Phong Nha,http://phongnhatourism.com.vn/,1.0
+228,Ghềnh Đá Đĩa,Phú Yên,0,0,0,0,0,0,0,0,,,,,,,,,
+229,Bãi Nhát,Côn Đảo,0,0,0,0,0,0,0,0,01066f8f-39a0-4ae3-b208-23441e629020,Bãi Nhát,historic_site,cultural_and_historic > historic_site,0.361,2.0,,,1.0
+230,Vân Sơn Tự,Côn Đảo,1,4,0,1,0,16,0,3,,,,,,,,,
+231,Côn Sơn,Côn Đảo,0,1,0,0,0,2,1,1,d48aedaf-6364-46cb-9e22-105520d75cc4,Côn Sơn,historic_site,cultural_and_historic > historic_site,0.814,2.0,,,1.0
+232,Chợ Đêm Phú Quốc,Phú Quốc,107,226,34,60,83,166,11,21,c8cf067c-e874-4df7-a554-de3333953e39,Chợ Đêm Phú Quốc,market,shopping > market > night_market,0.769,2.0,ĐƯỜNG Bạch Đằng,https://www.youtube.com/watch?v=UkXC1j5iOrQ&list=PLim4tqLOwgxcOZsc7e-cB-lFimh4-jkkE,1.0
+-1,Động Thiên Đường,Phong Nha,0,0,0,0,0,0,0,0,,,,,,,,,
+233,Vinpearl Safari Phú Quốc,Phú Quốc,8,8,1,1,8,8,5,5,7f366ccc-8bf9-4afe-80b8-960990631bbc,Vinpearl Safari Phú Quốc,zoo,arts_and_entertainment > animal_attraction > zoo,0.983,2.0,Bãi Dài,https://vinwonders.com/vi/,1.0
+234,Chùa Dơi,Cần Thơ,2,13,0,4,0,5,0,1,,,,,,,,,
+235,Pác Bó,Cao Bằng,2,3,0,0,1,1,3,5,1446b3b9-eb60-476b-93dd-0601c318d388,Pác Bó,historic_site,cultural_and_historic > historic_site,0.709,2.0,,,1.0
+236,Khu Du Lịch Ghềnh Ráng,Quy Nhơn,35,78,18,49,46,115,4,9,,,,,,,,,
+237,Hòn Gà Chọi,Hạ Long,0,0,0,0,0,0,0,0,,,,,,,,,
+238,Chợ Đồng Xuân,Hà Nội,690,1766,227,675,271,803,37,138,0566541a-f609-4576-add3-36c2fc6dcd3f,Chợ Đêm Đồng Xuân,market,shopping > market > night_market,0.899,2.0,14 Phố Đồng Xuân,,0.87
+239,Chùa Đồng,Hạ Long,0,0,0,0,0,1,1,1,,,,,,,,,
+240,Vườn Nho,TP.HCM,96,456,56,265,8,40,7,45,,,,,,,,,
+241,Viện Hải Dương Học,Nha Trang,248,687,59,247,321,532,24,53,3c289314-e5f4-4367-a595-3ed90d0dae3a,Viện hải dương học,historic_site,cultural_and_historic > historic_site,0.355,2.0,Trần Phú,,1.0
+242,Chợ Bến Thành,TP.HCM,494,1826,167,722,260,843,37,173,dc3fd3b5-d080-4081-bb7a-f3b9c453790b,Cửa Tây Chợ Bến Thành,market,shopping > market > night_market,0.757,2.0,23 Phan Chu Trinh,,1.0
+243,Đông Nam,Ninh Bình,66,314,21,143,15,39,14,38,4e2c1a1e-58c1-40b1-b349-b800ffd08cbf,Đông Nam,historic_site,cultural_and_historic > historic_site,0.542,2.0,,,1.0
+244,Bảo Tàng Côn Đảo,Côn Đảo,25,54,8,32,20,62,11,21,e63a5f6d-efd3-469c-9249-4a03b551de69,Bảo tàng Côn Đảo,museum,arts_and_entertainment > museum > history_museum > civilization_museum,0.768,2.0,2 Đường Nguyễn Huệ,,1.0
+245,Cầu Rạch Miễu,Mỹ Tho - Bến Tre,1,1,1,1,1,1,0,1,,,,,,,,,
+246,Sông Tiền,Cần Thơ,63,145,39,100,12,23,4,11,,,,,,,,,
+247,Hồ Lắk,Tây Nguyên,0,5,0,1,0,2,1,2,d6c33444-b395-41a9-b36c-4c0c80b3129c,Lak Lake,lake,geographic_entities > water_feature > lake,0.897,2.0,,,1.0
+248,Thác Dray Nur,Tây Nguyên,1,2,1,1,0,1,3,3,,,,,,,,,
+249,Công Viên Phù Đổng,Nha Trang,50,182,10,43,154,376,14,35,,,,,,,,,
+250,Thiền Viện Trúc Lâm,Cần Thơ,0,0,0,0,0,0,1,2,264a3317-90ef-474f-b6e1-9cba789a44e7,Thiền Viện Trúc Lâm,historic_site,cultural_and_historic > historic_site,0.632,2.0," TL 923, Mỹ Khánh, Phong Điền, Mỹ Khánh Phong Điền",,1.0
+251,Bàu Trúc,Ninh Thuận,20,116,14,89,8,35,4,21,975dc797-05fa-49a6-9732-c06b60344c74,Bàu Trúc,beach,geographic_entities > land_feature > beach,0.533,2.0,Đường 21 Tháng 8,,1.0
+252,Chùa Hộ Quốc,Phú Quốc,0,0,0,0,0,0,0,0,,,,,,,,,
+253,Đền Quán Thánh,Hà Nội,100,476,51,260,8,107,17,71,386333b8-def9-400a-a485-fff738500e8c,Đền Quán Thánh,religious_organization,cultural_and_historic > religious_organization,0.861,2.0,192 Đường Đê La Thành,,1.0
+-1,Chợ Côn Đảo,Côn Đảo,52,66,25,33,58,76,15,22,,,,,,,,,
+254,Chợ Cốc Lếu,Sa Pa,77,213,23,61,19,60,2,11,,,,,,,,,
+255,Nam Cát Tiên,Cát Tiên,2,3,0,2,3,15,2,5,62946ea9-0c89-42be-86e2-4db6eed2fb61,Nam Cát Tiên,mountain,geographic_entities > land_feature > mountain,0.716,2.0,,www.namcattien.vn/,1.0
+256,Làng Hoa Vạn Thành,Đà Lạt,313,854,159,430,469,1076,25,49,,,,,,,,,
+257,Đảo Bình Ba,Nha Trang,10,11,0,1,15,17,0,0,,,,,,,,,
+258,Hòn Miễu,Nha Trang,0,1,0,0,0,5,0,1,,,,,,,,,
+259,Hòn Một,Nha Trang,0,0,0,0,0,0,0,0,,,,,,,,,
+260,Thung Lũng Tình Yêu,Đà Lạt,15,36,7,22,21,62,5,7,2abc4a5b-6668-4341-b6df-68fc163094ad,Thung lũng Tình yêu,historic_site,cultural_and_historic > historic_site,0.69,2.0,7 Đường Mai Anh Đào,https://tickettymm.ttchospitality.vn/,1.0
+261,Tháp Chàm,Ninh Thuận,4,13,2,10,1,3,1,1,12e0cedf-baf8-4ed2-9dc2-9ab3eff7412b,Tháp Chàm,historic_site,cultural_and_historic > historic_site,0.606,2.0,,,1.0
+262,Thác Tiên Sa,Sa Pa,9,131,16,48,28,236,7,27,a44d8dd8-691d-4365-b20c-4586a63bc680,Thác Tiên Sa,waterfall,geographic_entities > water_feature > waterfall,0.645,2.0,Cát Cát,,1.0
+263,Cu Chi Tunnels,TP.HCM,476,1681,225,701,244,759,37,149,2cd20522-8709-462c-aee0-53650ede0438,Cu Chi tunnels,historic_site,cultural_and_historic > historic_site,0.69,2.0,Tay Ninh,,1.0
+264,La Vang,Huế,0,1,1,2,0,0,0,0,,,,,,,,,
+265,Thất Sơn,Châu Đốc,0,0,0,0,0,0,0,0,,,,,,,,,
+266,Chợ Đêm Dinh Cậu,Phú Quốc,105,197,32,55,77,157,10,20,8417793b-8ecb-4546-b80d-d85679ac3175,Chợ đêm Dinh Cậu,market,shopping > market > night_market,0.813,2.0,Võ Thị Sáu,,1.0
+267,Cồn Phụng,Mỹ Tho - Bến Tre,0,0,0,0,0,0,0,0,,,,,,,,,
+268,Hang Múa,Ninh Bình,84,286,32,78,17,60,9,16,,,,,,,,,
+-1,Khu Du Lịch Tràng An,Ninh Bình,42,173,7,36,6,34,0,3,,,,,,,,,
+269,Di Tích Lịch Sử Nhà Tù Phú Quốc,Phú Quốc,8,11,1,5,5,7,2,4,,,,,,,,,
+270,Cà Ná,Ninh Thuận,0,0,0,0,0,0,0,0,,,,,,,,,
+271,Làng Cà Phê Trung Nguyên,Tây Nguyên,87,184,61,147,16,39,2,6,,,,,,,,,
+272,Bảo Tàng Thế Giới Cà Phê,Tây Nguyên,82,407,39,266,7,62,4,15,241b16e2-71b4-4b3a-b3ff-54bf293610a5,Bảo tàng Thế giới Cà phê,museum,arts_and_entertainment > museum,0.994,2.0,Nguyễn Đình Chiểu,https://baotangthegioicaphe.com/,1.0
+273,Dốc Lết,Nha Trang,3,3,0,0,9,13,3,4,d90d9a45-1400-4432-a909-905c4d593693,Dốc Lết,beach,geographic_entities > land_feature > beach,0.946,2.0,"Hà Huy Tập, Phường Ninh Hải, Ninh Hòa",http://www.facebook.com/DocLet,1.0
+274,Ba Ngòi,Nha Trang,0,0,0,1,0,0,1,1,d1f9872a-a809-4f0b-aac5-4b5b31088937,Ba Ngòi,historic_site,cultural_and_historic > historic_site,0.78,2.0,,,1.0
+275,Đồi Mộng Mơ,Đà Lạt,111,212,61,129,131,272,2,14,,,,,,,,,
+276,Dinh Độc Lập,TP.HCM,232,1577,126,674,98,586,41,174,968301ec-834d-467b-8f05-3198a575b292,Independence Palace,museum,arts_and_entertainment > museum,0.925,2.0,108 Đ. Nguyễn Du,,1.0
+277,Sunset Sanato,Phú Quốc,0,3,0,1,4,11,1,2,ccc7c35a-d5ae-4ab5-b0ff-a8cb1ed47004,Sunset Sanato,beach,geographic_entities > land_feature > beach,0.836,2.0,"Sunset Sanato, Group 3, Duong Bao hamlet, commune",,1.0
+278,Mũi Né Phan Thiết,Phan Thiết,36,75,4,13,14,73,1,7,,,,,,,,,
+279,Miếu Bà Chúa Xứ,TP.HCM,44,185,19,104,2,13,4,25,c479190f-5d4c-47c5-856b-0ef7fd9d24d8,Miếu Bà Chúa Xứ,religious_organization,cultural_and_historic > religious_organization,0.736,2.0,6,,1.0
+280,Thung Lũng Mai Châu,Mai Châu,4,15,1,8,34,56,3,3,,,,,,,,,
+281,Núi Yên Tử,Hạ Long,0,0,0,0,0,1,1,1,c1a69c1f-3660-4599-8ffa-0c0c8b939771,Yên Tử Mountain,mountain,geographic_entities > land_feature > mountain,0.693,2.0,Thuong Yen Cong,https://zalo.me/yentutunglam,1.0
+282,Làng Chài Hàm Ninh,Phú Quốc,13,17,1,3,3,7,1,2,,,,,,,,,
+283,Vũng Chùa Đảo Yến,Phong Nha,0,0,0,0,0,0,1,1,8e9d2cdb-6037-4aac-877f-b8404be08501,Vũng Chùa - Đảo Yến,historic_site,cultural_and_historic > historic_site,0.83,2.0,"Vũng Chùa - Đảo Yến thuộc thôn Thọ Sơn, huyện Quảng Trạch, tỉnh Quảng Bình",https://www.facebook.com/VungChuaDaoYenQB01,0.94
+284,Quần Thể Danh Thắng Tràng An,Ninh Bình,2,4,1,1,1,4,2,2,264fd7ee-d121-4057-a8b4-09e7512ac92d,Quần Thể Danh Thắng Tràng An,historic_site,cultural_and_historic > historic_site,0.785,2.0,đường Tràng An,,1.0
+285,Tượng Đài Mẹ Suốt,Phong Nha,29,95,19,41,10,32,7,13,628b08dd-432d-49b4-8030-960c683dc1c9,Tượng đài Mẹ Suốt,monument,cultural_and_historic > memorial_site > monument,0.878,2.0,2 Quách Xuân Kỳ,https://www.facebook.com/tuongdaiMeSuot/,1.0
+286,Chùa Ông Núi,Quy Nhơn,0,4,0,6,0,4,0,1,cd9ebddf-770d-4b1e-b4a1-6f0c3c53960b,Chùa Ông Núi,religious_organization,cultural_and_historic > religious_organization,0.763,2.0,Cát Tiến Phù Cát,,1.0
+287,Bảo Tàng Quảng Ninh,Hạ Long,48,190,28,102,20,51,4,12,bd078edf-ad58-4f6c-9016-adf65c90e5eb,Bảo Tàng Quảng Ninh,museum,arts_and_entertainment > museum,0.905,2.0,3 Đường Trần Quốc Nghiễn,https://zalo.me/s/868766387773152883/?utm_source=zalo-qr,1.0
+288,Thung Lũng Mận Nà Ka,Mộc Châu,10,20,1,4,8,25,2,5,d1f52ce2-f761-436d-a348-7ab549507a5f,Thung Lũng Mận Nà Ka,mountain,geographic_entities > land_feature > mountain,0.713,2.0,,,1.0
+289,Thác Pongour,Đà Lạt,130,559,53,305,175,887,12,43,af3dc2a5-ec93-4c2c-ae9e-863a08b660b1,Thác Pongour,historic_site,cultural_and_historic > historic_site,0.766,2.0,"Thôn Tân Nghĩa, Đức Trọng, Lâm Đồng",http://bit.ly/ThacPongour,1.0
+290,Chùa Một Mái,Hạ Long,0,0,0,0,1,1,0,1,,,,,,,,,
+291,Đèo Khau Phạ,Tây Bắc,0,0,1,1,0,2,2,2,3c850477-2855-4190-8266-cd1f1ae9de42,Đèo Khau Phạ,historic_site,cultural_and_historic > historic_site,0.823,2.0,Mù Cang Chải,,1.0
+292,Chùa Sắc Tứ Khải Đoan,Tây Nguyên,168,416,91,289,14,59,3,20,,,,,,,,,
+293,Chùa Khmer,Cần Thơ,0,0,0,0,0,0,0,0,,,,,,,,,
+294,Thạch Động,Hà Tiên,0,1,0,0,0,0,3,3,42c261dc-e93c-4f40-952d-f46e98236f78,Thạch Động,mountain,geographic_entities > land_feature > mountain,0.769,2.0,Ấp Thạch Động,,1.0
+295,Làng Du Lịch Mỹ Khánh,Cần Thơ,46,137,37,113,14,42,3,9,f1dc1f8e-54e0-4dd7-ad05-2cb36e3857c9,Làng Du Lịch Mỹ Khánh,historic_site,cultural_and_historic > historic_site,0.561,2.0,84 Hẻm 86 Đường Cách Mạng Tháng 8,,1.0
+296,Cầu Cần Thơ,Cần Thơ,19,87,8,48,11,42,3,15,184e9f99-8c66-4103-9034-7175c5700c53,Cầu Cần Thơ,bridge,geographic_entities > built_feature > bridge,0.795,2.0,,,1.0
+297,Phố Cổ Hoa Lư,Ninh Bình,62,328,16,79,24,91,7,13,d795254f-cd18-4afb-984d-6b69b0a22eae,Phố Cổ Hoa Lư,music_venue,arts_and_entertainment > performing_arts_venue > music_venue,0.925,2.0,01 Trần Hưng Đạo,,1.0
+298,Hòn Mây Rút,Phú Quốc,0,0,0,0,0,0,2,2,dce676de-593e-4528-b997-127b1e136bfe,Hòn Mây Rút Ngoài,historic_site,cultural_and_historic > historic_site,0.797,2.0,,,1.0
+299,Nhà Sàn Bác Hồ,Hà Nội,41,410,37,236,12,68,24,88,02137624-601f-487a-b95b-dfada3d0ef07,Nhà Sàn Bác Hồ,historic_site,cultural_and_historic > historic_site,0.881,2.0,Đ. Hoàng Hoa Thám/1 Đội Cấn,,1.0
+300,Chùa Đất Sét,Cần Thơ,0,0,0,0,1,3,0,0,,,,,,,,,
+301,Chùa Thanh Lương,Phú Yên,0,0,0,0,0,0,0,0,,,,,,,,,
+302,Nhà Thờ Đức Bà,TP.HCM,443,1605,156,593,94,458,57,149,,,,,,,,,
+303,Long Sơn,Vũng Tàu,3,4,2,2,1,1,1,2,,,,,,,,,
+304,Cồn Sơn,Cần Thơ,2,6,0,4,1,2,0,0,,,,,,,,,
+305,Chùa Tam Chúc,Ninh Bình,0,8,0,0,1,1,0,0,,,,,,,,,
+306,Núi Bà Đen,Tây Ninh,0,1,0,2,0,2,2,8,dcd1ec51-47b7-40fc-8ee6-2de682b0fc37,Black Virgin Mountain,mountain,geographic_entities > land_feature > mountain,0.82,2.0,Tây Ninh,,1.0
+307,Chợ Đêm Sapa,Sa Pa,105,204,16,39,117,231,6,18,2993876d-6406-432f-9e67-ec6c857ec360,Chợ đêm sapa,market,shopping > market > night_market,0.923,2.0,"Sapa, 119 Phố Minh Khai",http://sapaMart.vn/,1.0
+308,Tòa Thánh Tây Ninh,Tây Ninh,12,42,10,40,5,11,1,2,5f50abcf-295d-45c7-a02d-3b6350b77cb1,Tòa Thánh Tây Ninh,religious_organization,cultural_and_historic > religious_organization,0.609,2.0,Tây Ninh,,1.0
+-1,Khu Du Lịch Sinh Thái Tràng An,Ninh Bình,0,4,0,0,10,20,0,3,,,,,,,,,
+-1,Tràng An Ninh Bình,Ninh Bình,1,4,0,0,3,10,2,4,,,,,,,,,
+309,Hòn Mun,Nha Trang,0,0,0,0,0,0,1,1,,,,,,,,,
+310,Chùa Bà,Tây Ninh,0,1,0,0,0,0,3,4,,,,,,,,,
+311,Đỉnh Núi Fansipan,Sa Pa,154,318,25,64,164,411,13,30,078f1384-a855-42d4-9b9a-aa7922169845,Đỉnh Núi Fansipan,historic_site,cultural_and_historic > historic_site,0.471,2.0,,,1.0
+312,Chùa Tây An,Châu Đốc,9,15,1,4,35,38,3,7,,,,,,,,,
+313,Vinwonders Nha Trang,Nha Trang,7,10,4,5,1,5,4,8,bd4e6c21-6e31-4134-bd34-455f988090d2,VinWonders Nha Trang,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.964,2.0,Đảo Hòn Tre,https://www.vinwonders.com/vinwonders-nha-trang/,1.0
+314,Cồn Thới Sơn,Mỹ Tho - Bến Tre,1,1,1,1,1,1,0,1,,,,,,,,,
+315,Chùa Thiên Hưng,Quy Nhơn,1,4,1,10,2,5,0,0,f7e0d017-9490-4074-96e2-90039a9d0d72,Chùa Thiên Hưng,religious_organization,cultural_and_historic > religious_organization,0.968,2.0,P. Nhơn Hưng - Tx An Nhơn,http://thienhungmucdong.com/,1.0
+316,Chùa Gò,Tây Ninh,133,533,45,219,11,41,8,23,2d0fe9d9-c2fa-4683-9ba8-d26ecaccb81e,Chùa Gò,religious_organization,cultural_and_historic > religious_organization,0.797,2.0,,,1.0
+317,Núi Tà Cú,Phan Thiết,0,0,0,1,0,0,1,2,17332ea0-955e-4212-ab4e-2b559b7eafa0,Núi Tà Cú,historic_site,cultural_and_historic > historic_site,0.797,2.0,,http://www.tacutourist.com/,1.0
+318,Cù Lao,Mỹ Tho - Bến Tre,0,0,0,0,0,0,0,1,,,,,,,,,
+319,Đá Nhảy,Phong Nha,0,5,0,2,0,0,2,3,,,,,,,,,
+320,Hòn Gầm Ghì,Phú Quốc,0,0,0,0,0,0,2,2,,,,,,,,,
+321,Khu Du Lịch Mỹ Khánh,Cần Thơ,3,5,2,2,1,2,3,4,,,,,,,,,
+322,Đảo Điệp Sơn,Phú Yên,0,0,0,0,0,0,0,0,,,,,,,,,
+323,Hồ Cốc,TP.HCM,464,1306,173,555,71,288,42,121,,,,,,,,,
+324,Đảo Bình Hưng,Ninh Thuận,0,0,0,0,0,0,0,0,,,,,,,,,
+325,Nhà Thờ Con Gà,Đà Lạt,163,621,57,337,235,949,11,42,,,,,,,,,
+326,Đầm Thị Nại,Quy Nhơn,0,26,0,8,1,35,0,4,,,,,,,,,
+327,Núi Hoàng Liên Sơn,Sa Pa,130,245,45,74,205,379,19,37,7b5f2cf4-4abf-4e4c-bcbc-4a14a11b2bf3,Núi Hoàng Liên Sơn,mountain,geographic_entities > land_feature > mountain,0.812,2.0,,,1.0
+328,Hòn Móng Tay,Phú Quốc,0,0,0,0,0,0,0,1,,,,,,,,,
+329,Sông Hồng,Hà Nội,128,766,53,332,43,345,9,111,9aac9dfb-cf91-46db-83d9-256767b783eb,Sông Hương,arts_and_entertainment,arts_and_entertainment,0.802,2.0,"Sông Hồng, 8 Đường Trường Chinh",,0.95
+330,Địa Trung Hải Phú Quốc,Phú Quốc,15,32,3,18,42,51,9,10,ad422d21-e1ed-4ac8-882f-c672d0663970,"Địa Trung Hải, Phú Quốc",historic_site,cultural_and_historic > historic_site,0.869,2.0,An Thới,https://www.facebook.com/groups/paradiseland.phuquoc,0.98
+331,Buôn Jun,Tây Nguyên,1,5,0,2,0,4,1,1,e268df09-eaea-4511-bbad-29107d180991,Buôn Jun,historic_site,cultural_and_historic > historic_site,0.836,2.0,Jut Rd,,1.0
+332,Làng Chài Mũi Né,Phan Thiết,16,42,7,15,14,33,4,6,,,,,,,,,
+333,Chùa Linh Phong,Quy Nhơn,1,5,2,6,4,6,1,1,,,,,,,,,
+334,Bikini Beach,Phan Thiết,12,16,3,6,14,26,4,6,4057bcf2-8593-4466-9a81-dce9a48f283c,Bikini Beach,park,sports_and_recreation > park,0.292,2.0,"NovaWorld, Lạc Long Quân",,1.0
+335,Suối Hoa Lan,Nha Trang,255,614,114,269,83,197,18,60,41e6376e-6d8c-4eee-9d7f-903bd1065cfe,Suối Hoa Lan,mountain,geographic_entities > land_feature > mountain,0.512,2.0,,,1.0
+336,Lào Cai Sapa,Sa Pa,113,247,17,51,135,295,7,23,8ff830aa-f5f8-4118-bea8-e65bc7b65587,Lào Cai - Sapa,historic_site,cultural_and_historic > historic_site,0.774,2.0,,,0.92
+337,Cồn Lân,Mỹ Tho - Bến Tre,3,4,0,2,1,4,0,0,832faa44-cd7c-4bd3-b883-98a528770579,Cồn Lân,river,geographic_entities > water_feature > river,0.705,2.0,Cồn Lân,,1.0
+338,Cầu Kính Tình Yêu,Mộc Châu,0,0,0,0,1,3,1,2,ad88a361-2297-4988-a278-0ce3bc462944,Cầu Kính Tình Yêu,bridge,geographic_entities > built_feature > bridge,0.443,2.0,Unnamed,,1.0
+339,Thiền Viện Trúc Lâm,Hà Nội,3,42,2,9,0,6,2,5,,,,,,,,,
+340,Hòn Rỏi,Phú Quốc,0,0,0,0,0,0,0,2,,,,,,,,,
+341,Hòn Dừa,Phú Quốc,0,0,0,0,1,1,1,1,,,,,,,,,
+342,Làng Gốm,TP.HCM,126,519,85,281,50,103,11,34,,,,,,,,,
+344,Cầu Rạch Miễu,Cần Thơ,1,4,0,1,0,0,0,0,d365fdf7-4c97-4c7a-8457-e46be4d6321f,Cầu Rạch Miễu,bridge,geographic_entities > built_feature > bridge,0.795,2.0,An Thái Đông - CB - TG,,1.0
+345,Bãi Nồm,Nha Trang,6,11,0,1,15,16,0,0,3cf555a6-7e12-4021-bb5f-46e0c704cb33,Bãi Nồm,beach,geographic_entities > land_feature > beach,0.455,2.0,,,1.0
+346,Notre Dame,TP.HCM,58,230,37,130,13,28,9,29,,,,,,,,,
+347,Hồ Bơi,TP.HCM,58,380,46,164,8,33,9,80,,,,,,,,,
+348,War Remnants Museum,TP.HCM,231,1142,126,606,37,389,40,152,d24d67f4-961b-4489-b09d-9349b4539f8c,War Remnants Museum,museum,arts_and_entertainment > museum > history_museum > community_museum,0.958,2.0,28 Võ Văn Tần,http://www.baotangchungtichchientranh.vn,1.0
+349,Phố Sơn,Hà Nội,132,647,47,273,12,86,14,94,,,,,,,,,
+350,Đèo Cao Bắc,Cao Bằng,0,0,0,0,0,0,1,1,a4246de3-3332-47f7-ae2c-528432a71d9e,Đèo Cao Bắc,beach,geographic_entities > land_feature > beach,0.79,2.0,,http://en.wikipedia.org/wiki/index.html?curid=3085042,1.0
+351,Quảng Trường Quy Nhơn,Quy Nhơn,8,48,6,36,2,13,2,11,,,,,,,,,
+352,Khu Du Lịch Con Sẻ Tre,Nha Trang,20,126,1,51,104,225,8,22,,,,,,,,,
+353,Nhà Thờ Tam Tòa,Phong Nha,78,186,30,79,31,72,9,16,,,,,,,,,
+354,Công Viên Thống Nhất,Hà Nội,169,1099,137,495,33,168,17,96,fa59f532-62bf-499a-8781-c8ceace74431,Công Viên Thống Nhất,historic_site,cultural_and_historic > historic_site,0.827,2.0,lê duẩn,https://diadiem.co/ha-noi/cong-vien-thong-nhat-l64173.html,1.0
+355,Dragon Park,Hạ Long,39,126,21,35,72,187,10,25,2548bc30-3db4-4057-8c54-09d0fd1c7c4f,Dragon Park,park,sports_and_recreation > park,0.889,2.0,"Đường Hạ Long, phường Bãi Cháy",https://halongcomplex.sunworld.vn/,1.0
+356,Bờ Kè Hàm Tiến,Phan Thiết,47,79,4,15,26,78,2,11,8ca96529-2a2f-4e1d-841c-5701a1230244,Bờ Kè Hàm Tiến,beach,geographic_entities > land_feature > beach,0.809,2.0,183 Đường Nguyễn Đình Chiểu,,1.0
+357,Hòn Tre,Nha Trang,0,0,0,0,0,1,0,0,,,,,,,,,
+358,Miếu Bà Chúa Xứ,Cần Thơ,39,106,12,45,1,2,0,4,640a3636-abdb-4f4e-8a0a-26bf9da016ec,Miếu Bà Chúa Xứ,religious_organization,cultural_and_historic > religious_organization,0.497,2.0,Ông Phủ,,1.0
+359,Tòa Thánh Cao Đài,Tây Ninh,11,34,11,37,6,11,1,2,d60be55e-d150-4ff5-8560-839d15cd9ddb,Tòa Thánh Cao Đài,religious_organization,cultural_and_historic > religious_organization,0.787,2.0,Thị trấn Hòa Thành,http://www.caodai.com.vn/,1.0
+360,Vinwonders Phú Quốc,Phú Quốc,60,292,12,80,43,154,7,20,508b5b65-6cd5-4e16-a9fc-ee53fe586f0e,VinWonders Phú Quốc,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.704,2.0,"Bãi Dài, Gành Dầu",,1.0
+361,Hòn Tằm,Nha Trang,0,0,0,0,2,5,0,0,,,,,,,,,
+362,Suối Tiên,TP.HCM,401,1722,149,656,151,765,29,148,,,,,,,,,
+363,Bãi Đá Ông Địa,Phan Thiết,37,69,7,14,51,87,6,9,e1513a31-6884-4962-87bc-21eeb50969cf,Bãi Đá Ông Địa,beach,geographic_entities > land_feature > beach,0.748,2.0,"Nguyễn Đình Chiểu, Phường Hàm Tiến, Thành phố Phan Thiết, Bình Thuận",,1.0
+364,Vịnh Cam Ranh,Nha Trang,13,44,2,29,3,8,3,5,,,,,,,,,
+365,Mũi Gành Dầu,Phú Quốc,51,145,7,35,37,152,2,10,b0741749-c6c7-4361-8d3a-360ca9dbe9be,Mũi Gành Dầu,beach,geographic_entities > land_feature > beach,0.649,2.0,Thị xã Gành Dầu,,1.0
+366,Vườn Nho Ninh Thuận,Ninh Thuận,58,116,37,81,10,22,5,11,,,,,,,,,
+367,Đỉnh Fansipan,Sa Pa,207,326,47,75,253,461,23,36,ef1452b4-9779-4f39-851f-faca64e49cf5,Đỉnh Fansipan,mountain,geographic_entities > land_feature > mountain,0.696,2.0,,,1.0
+368,Phố Đi Bộ Nguyễn Huệ,TP.HCM,753,1549,250,585,194,486,61,155,d7db376a-b4fa-424a-9080-5645204ef3ff,Phố đi bộ Nguyễn Huệ,historic_site,cultural_and_historic > historic_site,0.481,2.0,Nguyễn Huệ,,1.0
+-1,Vườn Quốc Gia Hoàng Liên,Sa Pa,4,76,5,33,21,165,3,22,96e4e1c3-8dc1-4e46-b600-4fd56c859758,Vườn Quốc Gia Hoàng Liên,national_park,sports_and_recreation > park > national_park,0.873,2.0,,http://vqghl.laocai.gov.vn/,1.0
+369,Đèo Cả,Phú Yên,0,0,0,0,0,0,0,2,,,,,,,,,
+370,Vịnh Vân Phong,Phú Yên,0,0,0,0,0,0,0,0,,,,,,,,,
+371,Thác Bảy Tầng,Đà Lạt,0,0,0,0,0,0,1,1,92f1f0b5-cef8-40c0-bfd7-f9c07240b4ef,Pongour Waterfall,waterfall,geographic_entities > water_feature > waterfall,0.919,2.0,Tân Hội Lâm Đồng,http://dalatdaytours.com/news/pongour-waterfall-2,1.0
+372,Hồ Đankia,Đà Lạt,0,0,0,0,0,0,0,0,,,,,,,,,
+373,Núi Đá Bia,Phú Yên,0,0,0,0,0,0,0,0,,,,,,,,,
+374,Miếu Bà Chúa Xứ Núi Sam,Châu Đốc,10,15,1,4,33,38,3,7,,,,,,,,,
+375,Sông Đồng Nai,Cát Tiên,14,54,8,34,0,2,1,1,4a4d6ae1-f1fc-44e0-a4dc-70934f9cacaa,Sông Đồng Nai,river,geographic_entities > water_feature > river,0.78,2.0,,,1.0
+376,Đền Thượng,Hà Nội,8,10,4,8,1,2,3,7,,,,,,,,,
+377,Bãi Môn,Phú Yên,0,1,0,0,1,1,1,2,9fe2baa5-259b-479d-acd4-80e82b2613f8,Bãi môn,beach,geographic_entities > land_feature > beach,0.855,2.0,,,1.0
+378,Mekong River,Mỹ Tho - Bến Tre,1,4,0,0,0,1,0,0,,,,,,,,,
+379,Tuần Châu Hạ Long,Hạ Long,2,11,0,1,9,41,3,10,8b737080-0cda-4cb4-912d-21c30040e879,Đảo Tuần Châu,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.902,2.0,"Đảo Tuần Châu, Tuần Châu, Tp. Hạ Long, Quảng Ninh, Việt Nam",,1.0
+380,Thiền Viện Trúc Lâm Chánh Giác,Mỹ Tho - Bến Tre,30,114,14,55,5,13,0,0,,,,,,,,,
+381,Làng Chài Xưa,Phan Thiết,6,10,3,8,3,24,1,2,,,,,,,,,
+382,Fansipan Nóc Nhà Đông Dương,Sa Pa,58,255,13,70,99,363,9,33,3e8423e5-4e73-4873-95c8-864c0ce5b991,FANSIPAN - Nóc Nhà Đông Dương,historic_site,cultural_and_historic > historic_site,0.558,2.0,,http://vietnam-travel.info/,0.96
+383,Hồ Kỳ Lân,Ninh Bình,56,215,19,54,39,64,8,10,0fb8e815-bd1a-4079-88bb-3a2a3c4eb0e0,Hồ Kỳ Lân,lake,geographic_entities > water_feature > lake,0.365,2.0,,,1.0
+384,Cảng Sa Kỳ,Lý Sơn,0,3,2,4,2,2,1,3,,,,,,,,,
+385,Cầu Mỹ Thuận,Cần Thơ,1,1,0,2,0,0,0,1,dc2566dc-1894-452c-9530-24d50c0a9db8,Cầu Mỹ Thuận,bridge,geographic_entities > built_feature > bridge,0.68,2.0,2 Cầu Mỹ Thuận,http://www.kemmy.vn/,1.0
+386,Vườn Dâu Tây,Đà Lạt,29,100,24,94,80,343,1,5,9be75a01-1552-4a71-893d-9b343856b535,Vườn Dâu Tuấn,arts_and_entertainment,arts_and_entertainment,0.963,2.0,82 Đường An Bình,,0.88
+387,Thiền Viện Trúc Lâm Yên Tử,Hạ Long,0,1,0,0,3,3,4,4,7dc5b5db-7edc-4820-936c-7f9ce98af82d,Thiền Viện Trúc Lâm Yên Tử,historic_site,cultural_and_historic > historic_site,0.71,2.0,Uông Bí,,1.0
+389,Rạp Xiếc Trung Ương,Hà Nội,124,675,42,193,7,52,14,45,d29e6cfd-f33c-49cc-8384-7eecfbf88fc5,Rạp xiếc Trung ương,amusement_attraction,arts_and_entertainment > amusement_attraction > circus_venue,0.783,2.0,69 Phố Thanh Nhàn,http://xiectrunguong.com/,1.0
+390,Chợ Bắc Hà,Sa Pa,10,16,10,12,11,20,3,7,7a4724d7-ee5a-4410-9636-f7a1fe0ff1ce,Chợ Bắc Hà,fairgrounds,arts_and_entertainment > festival_venue > fairgrounds,0.947,2.0,"CHỢ BẮC HÀ, thị trấn Bắc Hà",,1.0
+391,Dinh Hoàng A Tưởng,Sa Pa,6,16,2,12,5,24,4,7,86b8a9d2-4faa-4f91-8913-fb8e1470ed4b,Dinh Hoàng A Tưởng,historic_site,cultural_and_historic > historic_site,0.919,2.0,257 Đường Ngọc Uyển,https://zaitri.com/dinh-hoang-tuong-o-bac-ha-969.html,1.0
+392,Vườn Hoa,TP.HCM,150,533,43,176,16,65,15,42,,,,,,,,,
+393,Tháp Trầm Hương,Nha Trang,222,819,80,315,208,531,21,60,360f0627-2957-44d9-89a5-af4805cc3f68,Tháp Trầm Hương,monument,cultural_and_historic > memorial_site > monument,0.779,2.0,Trần Phú,,1.0
+394,Chùa Ông,Cần Thơ,46,167,31,96,5,21,4,11,b182046d-4e9d-4d4f-b745-ca72e39e4b61,Chùa Ông,religious_organization,cultural_and_historic > religious_organization,0.771,2.0,22 Đường Nguyễn Chí Thanh,,1.0
+395,Tượng Phật Thích Ca Mâu Ni,Mỹ Tho - Bến Tre,53,195,33,96,14,27,18,65,,,,,,,,,
+396,King S Garden,Nha Trang,5,10,1,5,0,8,6,10,11084758-e43f-41a6-9dda-b82fd7b066c4,King’s Garden,zoo,arts_and_entertainment > animal_attraction > zoo,0.765,2.0,,,0.92
+397,Thiên Trù,Ninh Bình,0,2,0,0,0,0,0,0,,,,,,,,,
+-1,Chùa Phật Tích Trúc Lâm Bản Giốc,Cao Bằng,1,2,0,0,1,4,5,12,,,,,,,,,
+398,Núi Nhạn,Phú Yên,0,1,1,2,0,0,1,1,e6bbe298-9fe4-454c-9db2-fda3cbc5d243,Núi nhạn,mountain,geographic_entities > land_feature > mountain,0.714,2.0,Tháp Nhạn,,1.0
+399,Cây Cô Đơn,Hà Nội,24,105,15,53,2,23,6,21,2145d080-1075-44ca-905f-564ae31b5604,Cây Cô Đơn,historic_site,cultural_and_historic > historic_site,0.473,2.0,,,1.0
+400,Cổng Trời Ô Quy Hồ,Sa Pa,0,0,0,0,1,1,3,3,da6d4dbc-3ca2-4aa9-a0c6-c6659a982e45,Cổng Trời Ô Quy Hồ,mountain,geographic_entities > land_feature > mountain,0.619,2.0,,,1.0
+401,Chùa Bích Động,Ninh Bình,1,4,1,1,6,14,1,4,a85d5602-3533-4228-bf41-aefb83181168,Bich Dong Pagoda,historic_site,cultural_and_historic > historic_site,0.8,2.0,Ngu Nhac Son Mountains ,,1.0
+402,Chùa Ba Vàng,Hạ Long,9,77,2,32,0,6,3,4,9c5c6477-23ca-4bb6-bf7e-3754843c3c2a,Chùa Ba Vàng,historic_site,cultural_and_historic > historic_site,0.889,2.0,Phường Quang Trung - Thành phố Uông Bí - Tỉnh Quảng Ninh,https://chuabavang.com/,1.0
+403,Sông Ngô Đồng,Ninh Bình,39,48,9,16,95,138,3,5,be0423bb-1a83-43d8-ac82-66503ca12d01,Sông Ngô Đồng,river,geographic_entities > water_feature > river,0.688,2.0,Ninh Hải,,1.0
+404,Thành Công,TP.HCM,190,661,125,371,14,58,12,35,,,,,,,,,
+405,Vườn Trái Cây Mỹ Khánh,Cần Thơ,1,5,0,2,0,4,1,4,3147e263-7ce2-4357-b9ce-0d68b9a44733,Vườn Trái Cây Mỹ Khánh,historic_site,cultural_and_historic > historic_site,0.609,2.0,,,1.0
+406,Chợ Châu Đốc,Châu Đốc,59,118,33,70,15,30,2,7,,,,,,,,,
+407,Đền Hùng,Hà Nội,7,18,3,5,4,6,1,1,2ecaca54-c6bd-49ac-a777-12ebea4ccf42,Đền Hùng,historic_site,cultural_and_historic > historic_site,0.803,2.0,"Thôn Cổ Tích, xã Hi Cương, TP Việt Trì",http://www.denhung.org.vn/,1.0
+408,Thích Ca Phật Đài,Vũng Tàu,9,42,4,13,2,11,1,2,b1ecd432-0aaf-4e79-ac62-8e1c0a9be8ca,Thích Ca Phật Đài,religious_organization,cultural_and_historic > religious_organization,0.814,2.0,"50, Đường Trần Phú",,1.0
+409,Tượng Đài Bác Hồ,Mai Châu,5,28,1,13,1,6,2,4,ac3e92e6-5503-463d-8b9b-2098844355b5,Tượng đài Bác Hồ,monument,cultural_and_historic > memorial_site > monument,0.789,2.0,Đường vào đập thủy điện,,1.0
+410,Thiền Viện Trúc Lâm Đà Lạt,Đà Lạt,10,14,6,9,6,14,6,8,204707ef-ed87-40ef-9b79-1414f96896a0,Truc Lam Temple,historic_site,cultural_and_historic > historic_site,0.696,2.0,"60 Hoa Cam Tu Cau, 3 Ward, Da Lat City",,1.0
+411,Typhoon Water Park,Hạ Long,17,69,3,13,60,160,11,22,b015ab43-9769-45c8-bb73-b7aa1b9a0394,Typhoon Water Park,park,sports_and_recreation > park > water_park,0.71,2.0,"Đường Hạ Long, phường Bãi Cháy",https://typhoonpark.com/,1.0
+412,Nhà Cổ Bình Thủy,Cần Thơ,8,27,5,23,1,4,1,5,,,,,,,,,
+413,Chùa Từ Vân,Nha Trang,295,967,172,459,33,146,9,46,,,,,,,,,
+414,Tiểu Chủng Viện Làng Sông,Quy Nhơn,0,0,0,0,0,0,0,0,6e94c9ba-5cc0-4d5c-874b-e40c667f709d,Tiểu Chủng viện Làng Sông,religious_organization,cultural_and_historic > religious_organization,0.898,2.0,Phước Thuận,http://phuot.tv,1.0
+415,Khu Du Lịch Suối Tranh,Phú Quốc,0,2,0,2,0,0,0,0,,,,,,,,,
+416,Núi Hàm Ninh,Phú Quốc,0,1,0,0,0,0,0,0,,,,,,,,,
+-1,Chùa Mã Tộc,Cần Thơ,104,352,67,199,55,138,7,19,,,,,,,,,
+417,Long Hải,Vũng Tàu,0,0,0,1,0,0,0,0,,,,,,,,,
+418,Chùa Giải Oan,Hạ Long,2,2,1,1,0,2,2,3,,,,,,,,,
+-1,Chùa Vĩnh Tràng,TP.HCM,144,378,60,165,21,70,27,95,,,,,,,,,
+-1,Khu Du Lịch Núi Cấm,Châu Đốc,0,0,0,2,2,5,0,2,,,,,,,,,
+419,Chùa Chén Kiểu,Cần Thơ,1,1,0,0,0,0,0,0,,,,,,,,,
+420,Chợ Đêm Tuy Hòa,Phú Yên,74,190,39,100,57,121,2,9,,,,,,,,,
+421,Núi Chúa,Ninh Thuận,0,0,0,0,0,0,0,0,,,,,,,,,
+-1,Chùa Linh Sơn Trường Thọ,Phan Thiết,0,1,1,1,0,0,2,2,,,,,,,,,
+422,Vườn Quốc Gia Nam Cát Tiên,Cát Tiên,0,0,0,0,0,0,0,0,,,,,,,,,
+423,Thác Cát Cát,Sa Pa,1,7,2,17,5,27,2,9,,,,,,,,,
+424,Chùa Khải Đoan,Tây Nguyên,4,20,0,12,0,0,1,3,,,,,,,,,
+425,Chợ Đêm Cà Mau,Cà Mau,51,240,24,114,16,39,4,10,7df3620e-fd16-407a-b925-a0cb9d3cff2d,Chợ đêm cà mau,market,shopping > market > night_market,0.74,2.0,,,1.0
+426,Tượng Phật Di Lặc,Tây Ninh,57,229,38,114,6,22,3,24,,,,,,,,,
+427,Đền Đôi Cô,Hà Nội,2,2,1,3,0,0,2,5,,,,,,,,,
+428,Hoàng Thành Thăng Long,Hà Nội,143,1093,93,527,26,455,37,144,,,,,,,,,
+429,Đồi Cát Quang Phú,Phong Nha,1,1,0,0,2,2,0,0,0601c3ef-6b0e-4ecf-932b-0d183b32afe6,Đồi Cát Quảng Bình,music_venue,arts_and_entertainment > performing_arts_venue > music_venue,0.825,2.0,Nhân Trạch,https://www.facebook.com/DoiCatQuangBinh,0.86
+-1,Thác Bản Dốc,Cao Bằng,1,2,0,0,1,4,11,12,e638194f-420e-4a6a-a23b-f5fca55b06a2,Thac Ban Doc,waterfall,geographic_entities > water_feature > waterfall,0.798,2.0,,,1.0
+430,Đèo Prenn,Đà Lạt,51,176,44,142,156,424,3,6,,,,,,,,,
+-1,Chùa Long Sơn,TP.HCM,58,183,40,119,13,29,5,21,,,,,,,,,
+431,Thác Dray Sap,Tây Nguyên,121,477,81,313,24,82,4,19,f7e0cb84-fb90-41b9-a53f-ff323089dd67,Thác Dray Sap,historic_site,cultural_and_historic > historic_site,0.583,2.0,,khudulichdraysap.com,1.0
+432,Hoa Lư Ninh Bình,Ninh Bình,35,104,7,25,14,53,3,8,13399e78-c589-4d2d-add9-3bb948ce0f12,Hoa Lư - Ninh Bình,historic_site,cultural_and_historic > historic_site,0.596,2.0,Tràng An,https://www.facebook.com/groups/hoaluninhbinh/,0.94
+433,Nhà Hát Lớn Hà Nội,Hà Nội,220,884,124,452,58,238,41,111,8bf2cc99-96e2-445e-a442-a2e1ca837127,Hanoi Opera House,music_venue,arts_and_entertainment > performing_arts_venue > music_venue > opera_and_ballet,0.99,2.0,1 Tràng Tiền,http://www.hanoioperahouse.org.vn/,1.0
+434,Bãi Trứng,Quy Nhơn,139,392,77,179,65,153,23,44,5a7340c7-f496-4010-94db-01bad46ff5da,Bãi Trứng,beach,geographic_entities > land_feature > beach,0.448,2.0,3 Đường Cao Thắng,,1.0
+435,Hồ Suối Chiếu,Hà Nội,89,603,35,253,10,109,19,73,,,,,,,,,
+436,Tượng Phật Ngọc,Đà Nẵng,6,14,5,12,0,1,1,2,,,,,,,,,
+437,Tượng Đài Nguyễn Sinh Sắc Nguyễn Tất Thành,Quy Nhơn,105,300,69,192,80,148,14,40,d81d1e16-dbbd-447a-9559-9a632ed715f9,Tượng đài Nguyễn Sinh Sắc - Nguyễn Tất Thành,monument,cultural_and_historic > memorial_site > monument,0.635,2.0,"Quảng Trường Quy Nhơn, 342 Đường Diên Hồng",,0.98
+438,Chợ Phiên Bắc Hà,Sa Pa,0,1,0,0,4,10,0,0,,,,,,,,,
+439,Nhà Của Pao,Hà Giang,0,0,1,1,0,0,3,3,8e55edb2-4ba2-42eb-9de4-fc027bb0e4d6,Nhà của Pao,historic_site,cultural_and_historic > historic_site,0.858,2.0,"Nhà của Pao, thôn Lũng Cẩm, xã Sủng Là, huyện Đồng Văn",https://www.facebook.com/groups/hagiang.dulich,1.0
+440,Sun World Hon Thom Nature Park,Phú Quốc,1,2,0,1,0,1,2,10,2976dc42-d616-4e03-9ada-8e3fb4fd245f,Sun World Hon Thom Nature Park,beach,geographic_entities > land_feature > beach,0.761,2.0,,,1.0
+441,Chùa Âng,Mỹ Tho - Bến Tre,0,5,1,7,0,5,1,2,,,,,,,,,
+442,Sun World Ha Long Park,Hạ Long,26,137,22,59,10,61,7,22,d891422b-b734-4817-b19e-8679e521d589,Sun World Ha Long Park,park,sports_and_recreation > park,0.742,2.0,,,1.0
+443,Chùa Vạn Linh,TP.HCM,126,402,65,197,9,40,6,29,,,,,,,,,
+444,Chùa Đục,Lý Sơn,0,3,0,0,0,4,1,1,,,,,,,,,
+445,Bạch Dinh,Vũng Tàu,29,177,29,111,28,79,12,31,9cb5b607-bd6b-49ed-9c47-41f613fa6d5b,Bạch Dinh,museum,arts_and_entertainment > museum > history_museum,0.736,2.0,4 Đường Trần Phú,http://tinquantam.blogspot.com/,1.0
+446,Núi Tao Phùng,Vũng Tàu,38,133,16,48,228,674,26,56,24d56c4f-5bd7-4a85-a07d-3c9796a6931a,Núi Tao Phùng,mountain,geographic_entities > land_feature > mountain,0.638,2.0,"Hạ Long, P2",,1.0
+447,Trùng Sơn Cổ Tự,Ninh Thuận,3,14,5,17,1,22,2,9,,,,,,,,,
+448,Hỏa Lò Prison,Hà Nội,375,1523,185,794,146,562,36,204,,,,,,,,,
+449,Đình Thần Thắng Tam,Vũng Tàu,142,373,38,115,184,664,15,57,e9b8df40-d2a6-47dd-a900-5c67a862980f,Đình Thần Thắng Tam,religious_organization,cultural_and_historic > religious_organization,0.899,2.0,79 Đường Hoàng Hoa Thám,,1.0
+450,Thiền Viện Vạn Hạnh,Đà Lạt,54,153,37,91,109,247,3,10,,,,,,,,,
+451,Thiên Cấm Sơn,Châu Đốc,2,2,1,1,2,3,3,4,90f14b2e-abd8-400e-ae1c-1d1c8dd5bc47,Thiên Cấm Sơn,historic_site,cultural_and_historic > historic_site,0.603,2.0,"xã An Hảo, huyện Tịnh Biên, tỉnh An Giang",,1.0
+452,Thành Cổ Quảng Trị,Huế,18,51,22,37,1,4,4,6,,,,,,,,,
+453,Kênh Vĩnh Tế,Châu Đốc,0,0,0,0,0,0,0,0,665f0031-1844-44b2-b639-8c93f66b0404,Kênh Vĩnh Tế,river,geographic_entities > water_feature > river,0.77,2.0,,,1.0
+454,Chùa Bà,Mỹ Tho - Bến Tre,35,79,13,33,0,8,1,9,,,,,,,,,
+455,Đền Mẫu,Sa Pa,14,73,9,18,17,37,8,9,,,,,,,,,
+456,Red River Delta,Hà Nội,266,1097,80,377,49,334,13,50,3efcb6e2-c174-4262-8709-67f74595d5ca,Red River Delta,river,geographic_entities > water_feature > river,0.61,2.0,34 Ngõ 195 Hồng Hà,,1.0
+457,Đình Thần Nguyễn Trung Trực,Phú Quốc,15,19,1,4,8,12,5,5,79084af0-11ce-4b5f-8009-809c108b2fae,Đền thờ Nguyễn Trung Trực,historic_site,cultural_and_historic > historic_site,0.751,2.0,mũi,,0.88
+458,Vườn Hồng,Hà Nội,221,769,72,322,25,105,18,91,,,,,,,,,
+459,Hòn Giao,Nha Trang,1,2,4,9,0,0,1,3,bc8695dd-bc28-40a3-9fc6-469ac3b99e4b,Hòn Giao,historic_site,cultural_and_historic > historic_site,0.56,2.0,"xã Sơn Thái, đường Hoa và Biển",,1.0
+460,Mango Beach,Phan Thiết,8,22,4,9,30,49,7,10,c9f4b79a-546d-4506-8e2f-87790124e22e,Mango Beach,beach,geographic_entities > land_feature > beach,0.96,2.0,72A Huỳnh Thúc Kháng,,1.0
+461,Bến Phà Cô Bắc,Cần Thơ,4,14,4,12,1,3,1,5,,,,,,,,,
+-1,Chùa Thiên Mụ,TP.HCM,0,1,0,2,0,1,0,0,,,,,,,,,
+462,Nhà Tù Sơn La,Tây Bắc,42,96,18,36,6,18,6,11,cb6364f5-4577-4463-aef7-2547fa474de1,Nhà tù Sơn La,historic_site,cultural_and_historic > historic_site,0.698,2.0,Đồi Khau Cả,,1.0
+463,Chùa Hang,Lý Sơn,1,1,0,0,0,0,0,0,,,,,,,,,
+464,Thác Voi,Đà Lạt,7,9,12,21,2,3,4,4,e1f9be0e-7784-424d-aae9-2247e85c80ba,Elephant Waterfalls,waterfall,geographic_entities > water_feature > waterfall,0.762,2.0,,,1.0
+465,Đảo Bé,Lý Sơn,0,0,0,0,0,5,0,1,,,,,,,,,
+466,Đảo Ti Tốp,Hạ Long,0,0,0,0,0,0,0,0,,,,,,,,,
+467,Vườn Quốc Gia Côn Đảo,Côn Đảo,42,65,15,32,42,76,6,23,2da50e8b-a9a1-4290-83b9-e82997eb910d,Vườn Quốc Gia Côn Đảo,park,sports_and_recreation > park,0.45,2.0,29 Võ Thị Sáu,,1.0
+468,Đập Tam Giang,Phú Yên,0,1,1,1,0,0,1,1,886e45d0-b031-4c17-8c68-89e5146dd036,Đập tam giang,historic_site,cultural_and_historic > historic_site,0.801,2.0,,http://baophuyen.com.vn/94/13776/di-qua-tam-giang.html,1.0
+469,Khu Du Lịch Bãi Dài,Nha Trang,6,7,0,0,0,12,7,9,bc1cc60c-cce1-4c81-8693-aa83edbb720b,Khu Du Lịch Bãi Dài,beach,geographic_entities > land_feature > beach,0.581,2.0,"Khu du lịch Bãi Dài, Nguyễn Tất Thành",,1.0
+470,Vườn Quốc Gia Cát Bà,Cát Bà,0,1,0,0,0,0,0,0,,,,,,,,,
+471,Cầu Đà Rằng,Phú Yên,0,0,0,2,0,0,0,0,09d91f2d-3d5d-4836-af71-5c9af0724d8d,Cầu Đà Rằng,bridge,geographic_entities > built_feature > bridge,0.719,2.0,Cầu Đà Rằng,,1.0
+-1,Thạch Bi Sơn,Phú Yên,0,0,0,0,0,0,0,0,,,,,,,,,
+472,Hòn Hèo,Nha Trang,0,0,0,0,0,0,0,0,,,,,,,,,
+473,Thành Cổ Đồng Hới,Phong Nha,49,100,30,48,20,31,7,13,,,,,,,,,
+474,Làng Nổi Tân Lập,Mỹ Tho - Bến Tre,1,4,1,1,0,0,0,0,87a04f20-6d07-4161-9487-a8aaa1c878ea,Làng Nổi Tân Lập,river,geographic_entities > water_feature > river,0.613,2.0,"Mộc Hoá, Long An",,1.0
+475,Bãi Kỳ Co,Quy Nhơn,1,1,0,0,2,2,3,3,,,,,,,,,
+476,Miếu Hoàng Tử Cải,Côn Đảo,0,1,0,0,1,1,1,2,1f494a1b-56f0-4478-af56-cf8abc2d0f12,Miếu Hoàng Tử Cải,historic_site,cultural_and_historic > historic_site,0.834,2.0,,,1.0
+477,Công Viên Hòa Bình,Hà Nội,25,121,13,55,4,14,7,44,c883fe55-d370-401e-9337-1c2ca6dfa065,Công Viên Hòa Bình,park,sports_and_recreation > park,0.627,2.0,"Khu chung cư Học viện Kỹ thuật Quân sự, Phạm Văn Đồng, phường Xuân Đỉnh, Bắc Từ Liêm",,1.0
+478,Kcn Thăng Long,Hà Nội,5,29,1,8,1,2,1,3,b9012d30-7e45-446e-9e9b-a4572a3ac9d7,KCN Thăng Long,monument,cultural_and_historic > memorial_site > monument,0.534,2.0,Đường Số 2,,1.0
+479,Chùa Linh Ứng,TP.HCM,49,277,25,159,5,22,1,18,,,,,,,,,
+480,Hồ Trị An,Cát Tiên,0,1,0,0,0,0,1,2,e444e564-ecd8-478f-903a-f33b249c9976,Hồ Trị An,lake,geographic_entities > water_feature > lake,0.734,2.0,3 Đường Hồ Xuân Hương,,1.0
+481,An Thới Phú Quốc,Phú Quốc,23,40,9,14,9,17,4,5,95f8a4f8-3f6d-48e4-b20d-c81cbe6b2d61,An Thới - Phú Quốc,island,geographic_entities > land_feature > island,0.709,2.0,,,0.94
+482,An Chấn,Phú Yên,0,1,1,2,0,0,1,1,ac227edf-1f73-4ca7-bc01-8b98b4c0738e,An Chấn,historic_site,cultural_and_historic > historic_site,0.758,2.0,,,1.0
+483,Lang Co Beach,Đà Nẵng,0,1,0,0,0,0,0,0,,,,,,,,,
+484,Sông Chày Hang Tối,Phong Nha,1,2,0,0,0,0,2,2,bf089af5-e2bd-404f-9efe-b74f03b8ac84,Sông Chày - Hang Tối,historic_site,cultural_and_historic > historic_site,0.815,2.0,QL15,https://www.facebook.com/SongChayHangToiQB/,0.95
+485,Dốc Mộng Cầm,Quy Nhơn,30,79,17,50,42,113,5,10,47d593e5-18b6-4478-9e41-6751ed51f752,Dốc Mộng Cầm,historic_site,cultural_and_historic > historic_site,0.451,2.0,,,1.0
+486,Đền Trình,Hà Nội,1,2,0,0,0,0,0,0,,,,,,,,,
+487,Cột Cờ Hà Nội,Hà Nội,330,1313,174,700,84,445,36,142,,,,,,,,,
+488,Núi Phụng Hoàng,Đà Lạt,10,14,6,9,6,15,5,9,,,,,,,,,
+489,Thiền Viện Trúc Lâm Giác Tâm,Hạ Long,0,0,0,0,0,0,0,0,,,,,,,,,
+490,Sông Đà,Mai Châu,0,0,0,0,0,1,0,0,2e45962e-de42-4222-942e-e2dc31e35b45,Sông Đà,river,geographic_entities > water_feature > river,0.724,2.0,,,1.0
+491,Nhà Lớn,Vũng Tàu,7,12,1,3,0,0,2,3,a620d37f-aad2-49f7-a8b0-8c708317b18d,Nhà lớn,historic_site,cultural_and_historic > historic_site,0.28,2.0,Long sơn ,,1.0
+492,Thác Prenn,Đà Lạt,3,3,0,1,3,5,3,5,,,,,,,,,
+493,Phật Thích Ca,TP.HCM,12,45,6,27,1,4,1,11,48a35140-fb3d-4ae2-a731-e6910e3b1cd6,Phật Thích Ca,religious_organization,cultural_and_historic > religious_organization,0.549,2.0,Thành Phố Hồ Chí Minh,https://phatthichca.com/,1.0
+494,Mộc Châu Sơn La,Mộc Châu,8,20,3,4,12,26,4,5,2763597d-3db9-4480-bdd2-fdff3dab5ef1,"Mộc Châu, Sơn La",historic_site,cultural_and_historic > historic_site,0.602,2.0,"Huyện Mộc Châu, tỉnh Sơn La",,0.97
+495,Lăng Ông Nam Hải,Nha Trang,207,480,94,204,62,168,14,48,,,,,,,,,
+496,Khu Tưởng Niệm Chiến Sĩ Gạc Ma,Nha Trang,0,1,0,2,2,11,2,2,67a28890-41df-4f41-9a70-d24e970cf058,Khu Tưởng Niệm Chiến Sĩ Gạc Ma,monument,cultural_and_historic > memorial_site > monument,0.559,2.0,"Vòng xoay cầu Mới, Bãi Dài",,1.0
+-1,Bến Tràng An,Ninh Bình,2,4,1,1,1,4,2,3,e2b0e39f-a6fc-4a60-b28c-17c719ff7d88,Trang An,parking,travel_and_transportation > parking,0.17,2.0,Tràng An,,1.0
+497,Nhà Thờ Song Vĩnh,Vũng Tàu,2,14,3,10,2,7,1,3,,,,,,,,,
+498,Núi Sam,TP.HCM,268,997,156,619,32,160,28,99,3da5ae8e-59f8-40d2-881a-cca66db849c4,Núi Sam,historic_site,cultural_and_historic > historic_site,0.498,2.0,,,1.0
+499,Miếu Bà Chúa Xứ,Mỹ Tho - Bến Tre,0,1,0,1,0,0,0,0,,,,,,,,,
+500,Vườn Chim Thung Nham,Ninh Bình,2,3,0,0,1,2,0,0,a01a71af-eb90-4507-b156-6e4f16af8e42,Vườn Chim Thung Nham,nature_reserve,geographic_entities > land_feature > nature_reserve,0.698,2.0,Thung Nham,,1.0
+501,Rừng Lá Phong,Đà Lạt,391,959,196,468,507,1176,24,50,386c3081-6dff-4e5a-8dd5-7db466ad51e5,Rừng Lá Phong,historic_site,cultural_and_historic > historic_site,0.464,2.0,,,1.0
+502,Hồ Xuân Hương,TP.HCM,331,1272,140,661,43,338,29,138,0cfeda1f-1f5c-46a3-99e3-8d6d5723b01a,Clb HỒ XuÂN HƯƠNg,stadium_arena,arts_and_entertainment > stadium_arena,0.404,2.0,Số 2 hồ xuân hương,,1.0
+503,Cam Hải Đông,Nha Trang,0,1,0,0,1,1,1,1,8fce1322-b84a-483f-82f9-81016b94cd92,Cam Hải Đông,historic_site,cultural_and_historic > historic_site,0.787,2.0,,,1.0
+504,Địa Đạo Củ Chi,TP.HCM,572,1627,221,633,369,784,29,133,0b7ddd3c-ee25-40ff-919b-d3b9a961e9fb,Địa đạo Củ Chi,historic_site,cultural_and_historic > historic_site,0.434,2.0,"Ấp Phú Hiệp, Xã Phú Mỹ Hưng, Huyện Củ Chi",,1.0
+505,Điện Gió Ninh Thuận,Ninh Thuận,6,9,3,3,4,5,8,8,bc7bad08-74c4-4cfa-866c-ce431a3780f5,Điện gió Ninh Thuận,historic_site,cultural_and_historic > historic_site,0.588,2.0,"Gò Thao, Tân Hải, Ninh Hải, Ninh Thuận",https://s.shopee.vn/qODOoau3d,1.0
+-1,Cat Ba Island,Cát Bà,0,0,0,0,0,0,0,0,439ace89-f07b-4e6c-b3ad-073d867867c7,Cat Ba Island,historic_site,cultural_and_historic > historic_site,0.462,2.0,,http://dalat-toour.com/,1.0
+506,Chùa Bửu Lâm,TP.HCM,100,441,50,233,7,37,7,25,,,,,,,,,
+507,Chùa Pháp Bảo,TP.HCM,141,428,46,196,11,34,6,26,,,,,,,,,
+-1,Chùa Hương,TP.HCM,164,555,112,334,31,69,20,68,,,,,,,,,
+-1,Phong Nha Ke Bang National Park,Phong Nha,1,5,0,0,0,7,0,0,566a87b1-db98-4a4d-a316-a6c84e24b74e,Phong Nha Ke Bang National Park,historic_site,cultural_and_historic > historic_site,0.487,2.0,,,1.0
+508,Nha Trang Xinh Đẹp,Nha Trang,26,134,13,66,4,15,2,15,637e46e8-ef43-491f-a8a7-4a4618751850,Nha Trang Xinh Đẹp,monument,cultural_and_historic > memorial_site > monument,0.372,2.0,,https://www.alohousenhatrang.com/,1.0
+509,Tà Xùa,Mộc Châu,4,9,3,5,17,25,1,1,bd3baa3e-ef57-4ca2-b2e0-61643d0cb60f,Tà Xùa,historic_site,cultural_and_historic > historic_site,0.632,2.0,"Xã Háng Đồng, huyện Bắc Yên, tỉnh Sơn La, Việt Nam",http://www.phuot.vn/,1.0
+510,Hang Câu,Lý Sơn,8,10,2,2,11,11,2,2,20ad6002-f07a-4085-aa41-424bbc7b6ba2,Hang Câu,historic_site,cultural_and_historic > historic_site,0.596,2.0,Ly Son,,1.0
+511,Chùa Bảo Lâm,Phú Yên,1,4,3,3,0,0,0,1,,,,,,,,,
+512,Chùa Tam Thanh,Hà Nội,0,0,0,0,0,0,1,4,,,,,,,,,
+513,Nam Kỳ Lục Tỉnh,Mỹ Tho - Bến Tre,0,2,0,2,0,0,0,0,d65ff9fe-220a-4d95-bb5a-a7f498988ab2,Nam KỲ LỤC TỈNh,historic_site,cultural_and_historic > historic_site,0.304,2.0,"Mỹ Yên, Bến Lức, Long An",,1.0
+514,Cù Lao Xanh,Quy Nhơn,0,1,0,0,0,1,1,3,,,,,,,,,
+515,Hòn Khô,Quy Nhơn,1,1,0,0,0,1,2,2,,,,,,,,,
+516,Vườn Cơ Hạ,Huế,61,243,49,187,9,49,25,46,e0048cf6-6278-4139-b884-e448234c532d,Vườn Cơ Hạ,garden,geographic_entities > built_feature > garden > botanical_garden,0.598,2.0,,,1.0
+517,Bản Thuôn,Cao Bằng,0,0,0,0,0,0,0,0,,,,,,,,,
+518,Cầu Ca,Hà Nội,1,1,3,3,0,0,0,0,56819e88-1b08-491f-a1a9-9e9e00f594c8,Cầu Ca,bridge,geographic_entities > built_feature > bridge,0.404,2.0,ĐT287,,1.0
+519,Niết Bàn Tịnh Xá,Vũng Tàu,7,52,5,46,14,200,4,19,,,,,,,,,
+520,Bãi Vòng,Phú Quốc,0,0,0,0,0,0,0,0,,,,,,,,,
+521,Cánh Đồng Hoa,TP.HCM,103,443,50,244,7,36,8,38,,,,,,,,,
+522,Cồn Lân,Cần Thơ,0,0,0,0,0,0,0,0,,,,,,,,,
+523,Bãi Đá Trứng,Quy Nhơn,4,44,4,22,12,48,3,6,ef2dd775-f503-450e-9398-d7ec3d33099e,Bãi Đá Trứng,beach,geographic_entities > land_feature > beach,0.737,2.0,,,1.0
+524,Đồi Cát Trắng,Phan Thiết,0,2,0,0,0,0,2,5,40a073ba-aca1-41c7-9b7d-c2df663140df,Đồi cát Trắng,historic_site,cultural_and_historic > historic_site,0.818,2.0,"thôn Hồng Lâm, xã Hoà Thắng, huyện Bắc Bình",http://www.muinecenter.com/,1.0
+525,Bãi Dâu,Vũng Tàu,12,26,7,17,42,57,2,7,928410c3-96da-497b-b3e9-a07998101269,Bai Dau,beach,geographic_entities > land_feature > beach,0.407,2.0,,,1.0
+526,Đảo Khỉ,Cát Bà,4,31,1,5,5,74,0,4,,,,,,,,,
+527,Tháp Tam Thắng,Vũng Tàu,45,166,12,47,276,621,30,65,e910e0bb-670b-4bc3-b19f-d369cf8bdd80,Tháp Tam Thắng,historic_site,cultural_and_historic > historic_site,0.763,2.0,"THÁP TAM THẮNG, Bãi Sau, Vũng Tàu",https://www.facebook.com/groups/phuongvungtau.hcm,1.0
+528,Phật Giáo Việt Nam,Hà Nội,355,1358,174,724,102,486,37,151,ec92febc-61ba-4a0c-a37d-22b3611584b5,Phật giáo Việt Nam,religious_organization,cultural_and_historic > religious_organization,0.71,2.0,"73 Phố Quán Sứ, Phường Trần Hưng Đạo, Quận Hoàn Kiếm, Hà Nội, Việt Nam",http://phatgiao.org.vn/,1.0
+529,Chùa Linh Ẩn,Đà Lạt,6,9,9,21,2,3,4,4,,,,,,,,,
+530,Phù Dung Cổ Tự,Hà Tiên,31,73,15,35,14,70,5,9,6abdb3be-3b10-4189-a638-18c954f3301f,Phù Dung Cổ Tự,historic_site,cultural_and_historic > historic_site,0.6,2.0,,,1.0
+531,Thác Yang Bay,Nha Trang,1,1,0,0,0,0,0,1,,,,,,,,,
+532,Động Hương Tích,Hà Nội,0,2,0,0,0,0,0,0,,,,,,,,,
+533,Km0 Hà Giang,Hà Giang,79,165,38,62,40,76,13,16,bdce8d1e-b7c2-4fcb-a58e-1c8703e88820,Km0 Hà Giang,historic_site,cultural_and_historic > historic_site,0.824,2.0,"KM0 HÀ GIANG, QL2, đường Nguyễn Trãi",https://www.facebook.com/groups/hagiang.dulich,1.0
+534,Mộ Thầy,Phan Thiết,0,0,0,0,0,0,0,0,,,,,,,,,
+535,Đền Bảo Hà,Tây Bắc,2,4,0,0,0,1,3,4,fb7ffdcf-a0bb-438c-ac85-4d08654b53ba,Đền Bảo Hà,religious_organization,cultural_and_historic > religious_organization,0.376,2.0,Bảo Hà,,1.0
+536,Đền Hạ,Hà Nội,2,3,2,3,0,0,1,1,,,,,,,,,
+537,Làng Chài Nhơn Lý,Quy Nhơn,2,22,0,2,4,13,0,4,,,,,,,,,
+538,Phố Điện Biên Phủ,Hà Nội,62,943,46,459,16,319,29,123,,,,,,,,,
+539,Hòn Bảy Cạnh,Côn Đảo,0,0,0,0,0,0,0,0,,,,,,,,,
+540,Làng Gốm Bát Tràng,Hà Nội,18,105,4,27,1,10,1,10,,,,,,,,,
+541,Vườn Cây,Hà Nội,320,987,125,391,51,155,23,102,,,,,,,,,
+542,Hồ Trên Mây,Đà Lạt,10,14,4,6,6,13,7,7,,,,,,,,,
+543,Làng Việt,Nha Trang,114,251,70,148,116,215,11,31,,,,,,,,,
+544,Hồ Thủy Liêm,Châu Đốc,0,0,1,2,2,3,2,2,35290b52-3f7f-458f-84df-53b18a4babb2,Hồ Thủy Liêm,lake,geographic_entities > water_feature > lake,0.698,2.0,,,1.0
+545,Núi Minh Đạm,Vũng Tàu,0,0,0,0,0,0,1,1,5e43375a-5ab3-4153-b6f3-4f8621e2edb9,Núi Minh Đạm,historic_site,cultural_and_historic > historic_site,0.806,2.0,Núi Minh Đạm,,1.0
+546,Chùa Phật Ngọc Xá Lợi,Cần Thơ,0,4,0,3,0,1,0,1,,,,,,,,,
+547,Đèo Mã Phục,Cao Bằng,0,0,0,1,0,0,1,1,9dbe3240-e140-4ca0-9a8a-aa89701c1b2e,Đèo Mã Phục,historic_site,cultural_and_historic > historic_site,0.683,2.0,"Đèo Mã Phục, Huyện Trà Lĩnh",https://www.facebook.com/groups/caobang.dulich,1.0
+548,Cánh Đồng Sen,TP.HCM,5,19,2,12,0,2,1,1,,,,,,,,,
+-1,West Lake,Hà Nội,2,95,4,68,0,22,5,12,79a912ed-315d-4287-82b0-3181e09797cf,West Lake,lake,geographic_entities > water_feature > lake,0.611,2.0,Hồ Tây,,1.0
+-1,Làng Sen,Hà Nội,192,626,87,232,13,76,46,134,,,,,,,,,
+549,Wat Pătum Wôngsa Som Rông,Cần Thơ,1,1,0,4,0,0,0,1,,,,,,,,,
+550,Sông Nước Miền Tây,TP.HCM,33,256,23,123,9,37,10,25,,,,,,,,,
+551,Bản Cát Cát Sapa,Sa Pa,199,319,45,79,263,459,23,37,,,,,,,,,
+552,Quảng Trường Hồ Chí Minh,Phong Nha,48,168,16,85,12,48,5,21,534cbe73-d67e-42ca-bde9-4cf1bddebc6f,Quảng trường Hồ Chí Minh,public_plaza,community_and_government > public_facility > public_plaza,0.816,2.0,"đường Hùng Vương, phường Đồng Hải, thành phố Đồng Hới",https://www.facebook.com/QuangTruongHCMDHQB,1.0
+553,Thác Cam Ly,Đà Lạt,14,167,25,108,64,280,1,6,,,,,,,,,
+554,Hồ Than Thở,Đà Lạt,5,40,4,43,6,81,8,16,3b790c98-b911-44c5-8655-2a23bbdd311d,Hồ Than Thở Đà Lạt,lake,geographic_entities > water_feature > lake,0.582,2.0,"Hồ Xuân Hương, P9",,1.0
+555,Hòn Ngang,Hà Tiên,0,0,0,0,0,0,0,0,,,,,,,,,
+556,Hải Đăng,Vũng Tàu,40,153,22,82,5,32,7,14,aab49c16-9e5d-4da3-a1d6-00fa61221d43,Hải Đăng,historic_site,cultural_and_historic > historic_site,0.411,2.0,Đường Trần Cao Vân,,1.0
+557,Đảo Bé An Bình,Lý Sơn,2,6,1,4,7,16,0,1,,,,,,,,,
+558,Rừng Hoa Đà Lạt,Đà Lạt,0,15,3,11,15,42,1,6,,,,,,,,,
+559,Hanna Beach,Phan Thiết,9,28,5,10,35,48,8,10,b398120a-b53c-4b87-b96d-b89f8b203197,Hanna Beach,zoo,arts_and_entertainment > animal_attraction > zoo,0.902,2.0,68 Huỳnh Thúc Kháng,,1.0
+560,Cổ Thạch,Ninh Thuận,1,1,3,3,13,13,8,8,7e18f894-a806-46c5-9185-337e228590c9,Cổ Thạch,historic_site,cultural_and_historic > historic_site,0.401,2.0,,,1.0
+561,Suối Mơ,Cát Tiên,7,40,9,47,2,4,0,0,,,,,,,,,
+562,Cầu Tô Châu,Hà Tiên,19,62,16,42,36,74,1,6,e2be3d0c-bdb6-4994-94ff-d7be34568801,Cầu Tô Châu,bridge,geographic_entities > built_feature > bridge,0.871,2.0,Nguyễn Phúc Chu,,1.0
+563,Chợ Đồng Hới,Phong Nha,25,89,12,49,12,18,1,5,,,,,,,,,
+-1,Bản Cát Cát Lào Cai,Sa Pa,1,2,0,0,2,6,2,5,,,,,,,,,
+564,Bình An,TP.HCM,392,1417,152,558,194,632,22,117,,,,,,,,,
+565,Đền Trần,Ninh Bình,52,275,19,118,12,34,11,31,,,,,,,,,
+566,Vinpearl Land Phú Quốc,Phú Quốc,4,31,0,4,4,29,5,12,43dc47e5-dc18-42cd-b3b1-210913f6027e,Vinpearl Land Phú Quốc,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.542,2.0,"Long Beach, Ganh Dau",,1.0
+567,Đền Đô,Hà Nội,10,78,11,63,0,3,1,6,,,,,,,,,
+568,Bãi Biển Kỳ Co,Quy Nhơn,31,87,20,60,42,132,5,12,44ae1c5e-c847-4c0e-953e-fc3900ac4dee,Bãi biển Kỳ Co,beach,geographic_entities > land_feature > beach,0.791,2.0,,,1.0
+569,Bãi Sau,Vũng Tàu,22,105,13,44,190,597,17,51,5498fdca-4709-451e-87f0-8de698079777,Bãi Sau Vũng Tàu,beach,geographic_entities > land_feature > beach,0.733,2.0,Thùy Vân,http://www.limousinevungtau.com/,0.94
+570,Đèo Khau Phạ,Hà Nội,622,1805,210,719,229,804,27,146,,,,,,,,,
+571,Đền Bến Dược,TP.HCM,0,7,0,0,0,0,2,3,67f75bd3-559a-4e47-a342-941c6ed95dfb,Đền Bến Dược,historic_site,cultural_and_historic > historic_site,0.549,2.0,,,1.0
+572,Suối Khoáng Nóng Trạm Tấu,Hà Nội,1,1,0,1,1,1,0,0,,,,,,,,,
+573,Circus Land,Phan Thiết,11,15,4,6,11,25,6,6,1bb7e229-273c-430e-a8bc-8b235e29452a,Circus Land,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.778,2.0,194 Lạc Long Quân,https://novadreams.com.vn/san-pham/circus-land,1.0
+574,Quảng Trường Hùng Vương,Mỹ Tho - Bến Tre,29,56,7,26,6,10,3,7,,,,,,,,,
+575,Chợ Đêm Hà Tiên,Hà Tiên,33,72,20,46,45,79,1,9,1010877f-4ee2-4355-adc7-2a490e0bcfe3,Chợ Đêm Hà Tiên,market,shopping > market > night_market,0.698,2.0,,,1.0
+576,Cột Cờ Lũng Pô,Sa Pa,0,0,0,0,0,0,1,1,f1a0723a-b498-4d16-84a4-1f7869baea74,Cột cờ Lũng Pô,historic_site,cultural_and_historic > historic_site,0.889,2.0,,,1.0
+577,Sông Nước Miền Tây,Mỹ Tho - Bến Tre,7,10,5,12,0,0,2,3,53bd64c5-d2e2-4e0b-8f82-526497d0ad47,Sông Nước Miền Tây,historic_site,cultural_and_historic > historic_site,0.862,2.0,"8HVJ+95J, Nguyễn Văn Côn, TT. Vĩnh Bình, Gò Công Tây, Tiền Giang",https://www.youtube.com/@SongNuocMienTayGC,1.0
+578,Chùa Bửu Quang,TP.HCM,101,332,47,177,5,19,9,38,,,,,,,,,
+579,Chùa Tây An Cổ Tự,Châu Đốc,0,1,0,0,0,0,0,0,,,,,,,,,
+580,Hanoi Museum,Hà Nội,42,283,11,104,12,64,17,57,84db8493-c750-4992-bf7b-4efefe223f1b,Hanoi Museum,museum,arts_and_entertainment > museum > art_museum,0.98,2.0,Phạm Hùng,http://baotanghanoi.com.vn/,1.0
+581,Động Phong Nha Kẻ Bàng,Phong Nha,0,0,0,0,0,0,3,3,,,,,,,,,
+582,Chợ Hải Sản,Hà Nội,167,448,75,195,12,34,10,27,,,,,,,,,
+583,Chùa Thiên Hưng,TP.HCM,275,1010,122,517,38,134,17,60,,,,,,,,,
+584,Vườn Cam,Hà Nội,203,713,39,231,13,48,13,54,,,,,,,,,
+585,Làng Rừng,Cà Mau,64,133,44,108,3,10,0,3,,,,,,,,,
+586,Mũi Nghinh Phong,Vũng Tàu,0,25,9,22,4,99,3,16,,,,,,,,,
+587,Tuy Hòa Phú Yên,Phú Yên,52,176,35,106,10,22,8,15,195f330a-87e6-4c17-9acd-fccd21f868d4,Tuy Hòa  Phú Yên,historic_site,cultural_and_historic > historic_site,0.793,2.0,87A Đường Lê Trung Kiên,http://chophuyen.vn/,1.0
+588,Chợ Phiên,Ninh Bình,11,57,3,19,0,5,1,7,,,,,,,,,
+589,Nhà Thờ Đá Phát Diệm,Ninh Bình,12,26,10,16,2,3,2,4,d465a24e-f648-4af5-9c62-3eb5de21969f,Nhà thờ đá Phát Diệm,historic_site,cultural_and_historic > historic_site,0.788,2.0,Tt. Phát Diệm,http://fine18.vn,1.0
+590,Mắt Thần Núi,Cao Bằng,0,0,0,0,0,0,1,1,46423454-0a32-479f-9487-5eaff61f4d10,Mắt Thần Núi,historic_site,cultural_and_historic > historic_site,0.643,2.0,"Xã Cao Chương, huyện Trùng Khánh, Tỉnh Cao Bằng",http://dsvh.gov.vn/mat-than-nui-tinh-cao-bang-3378,1.0
+591,Vịnh Phan Thiết,Phan Thiết,0,0,0,0,0,0,0,0,,,,,,,,,
+592,Chợ Tình,Hà Nội,243,945,91,382,37,156,26,81,,,,,,,,,
+593,Biển Nhật Lệ,Phong Nha,4,31,0,5,8,28,1,3,65302dc3-110b-4396-9e69-42a10f53d5c3,Biển Nhật Lệ,beach,geographic_entities > land_feature > beach,0.76,2.0,Biển Nhật Lệ - Đồng Hới - Quảng Bình,https://www.facebook.com/BienNhatLeDH,1.0
+594,Chợ Cán Cấu,Sa Pa,1,1,0,0,0,0,0,0,,,,,,,,,
+595,Chợ Nổi Cái Bè,Mỹ Tho - Bến Tre,9,25,4,11,0,2,0,2,,,,,,,,,
+596,Chùa Bà Thiên Hậu,TP.HCM,275,891,97,309,41,103,23,72,,,,,,,,,
+597,Bản Tả Van Sapa,Sa Pa,8,13,5,6,35,74,2,3,,,,,,,,,
+598,Dinh Thầy Thím,Phan Thiết,14,63,18,45,7,16,3,3,7d58c073-b269-4f28-9862-2191c42340f0,Dinh Thầy Thím,historic_site,cultural_and_historic > historic_site,0.157,2.0,,,1.0
+599,Khu Du Lịch Madagui,TP.HCM,650,1304,187,474,176,355,55,143,,,,,,,,,
+600,Nhà Lưu Niệm Bác Hồ,Hà Nội,11,36,1,19,0,3,2,9,b3c3af40-44b7-4c66-a211-667a7db54cbb,Nhà Lưu Niệm Bác Hồ,historic_site,cultural_and_historic > historic_site,0.536,2.0,"Số 6 Ngõ, 319 Đường An Dương Vương",,1.0
+601,Chùa Bánh Xèo,Mỹ Tho - Bến Tre,2,43,2,39,0,4,0,6,,,,,,,,,
+602,Hòn Nưa,Phú Yên,0,0,0,0,0,0,0,0,,,,,,,,,
+603,Suối Thanh Long,Hà Tiên,0,1,0,0,0,1,0,0,,,,,,,,,
+604,Rừng Ngập Mặn Cần Giờ,Vũng Tàu,0,1,0,0,0,0,0,0,,,,,,,,,
+605,Bến Nghé Quận 1,TP.HCM,745,1452,232,541,185,435,65,144,,,,,,,,,
+606,Vườn Hoa Đà Lạt,Đà Lạt,117,210,63,127,111,291,3,15,5f95ec5b-3885-48df-9f13-18c6cc4aef62,Vườn Hoa Đà Lạt,agricultural_service,services_and_business > agricultural_service,0.209,2.0,10 Đường Phạm Hồng Thái,,1.0
+343,Hạ Long Bay,Hạ Long,53,125,9,28,64,200,9,29,a73e7e48-d317-4a81-8941-6bb4827c5779,Hạ Long Bay,historic_site,cultural_and_historic > historic_site,0.687,2.0,Hạ Long Bay,,1.0
+607,Tu Viện Bát Nhã,Vũng Tàu,2,7,0,6,0,0,0,2,19b63676-0989-4309-98fd-e1448270b06e,Tu Viện Bát Nhã,religious_organization,cultural_and_historic > religious_organization,0.839,2.0,"Khu phố Vạn Hạnh, phường Phú Mỹ, Thành phố Hồ Chí Minh",https://www.facebook.com/thichchontot2011?mibextid=LQQJ4d,1.0
+608,Hồ Tà Đùng,Đà Lạt,0,1,0,0,8,10,3,3,bdfca99c-11ff-4895-8752-71d9c1197c96,Hồ Tà Đùng,historic_site,cultural_and_historic > historic_site,0.826,2.0,Đắk Nông,,1.0
+609,Chánh Điện,TP.HCM,10,29,4,16,0,1,1,4,,,,,,,,,
+-1,Khu Du Lịch Thác Bạc,Sa Pa,5,5,0,0,0,0,4,6,635f6892-d0a4-449b-ae7e-f13eba92f274,Khu Du Lịch Thác Bạc,historic_site,cultural_and_historic > historic_site,0.54,2.0,Cầu Thác Bạc,,1.0
+610,Đồi Cỏ Hồng,Đà Lạt,0,2,0,1,0,2,0,1,,,,,,,,,
+611,Cầu Tàu 914,Côn Đảo,8,68,13,29,15,91,7,21,438ac21f-00f4-40f6-bdc5-8e94dabee015,Cầu Tàu 914,bridge,geographic_entities > built_feature > bridge,0.745,2.0,,,1.0
+-1,Ho Chi Minh City Saigon,TP.HCM,591,1676,227,668,465,857,36,126,893ae4da-c0ef-4ad2-bb0c-0a5d68db17f6,Ho Chi Minh City - Saigon,museum,arts_and_entertainment > museum > history_museum,0.499,2.0,Ho Chi Minh,,0.96
+612,Khu Du Lịch Kỳ Co,Quy Nhơn,2,32,0,3,1,21,2,5,,,,,,,,,
+613,Chợ Buôn Ma Thuột,Tây Nguyên,158,456,110,306,30,67,14,23,26ae00a0-d54d-4ba5-91b7-7412ff1e523d,Chợ Buôn Ma Thuột,historic_site,cultural_and_historic > historic_site,0.723,2.0,66 Đường Quang Trung,,1.0
+614,Bạch Đằng Giang,Hạ Long,0,0,0,0,0,0,4,5,9598745e-e67c-4112-8b2f-cd7fa10b669d,Bạch Đằng Giang,animal_attraction,arts_and_entertainment > animal_attraction > wildlife_sanctuary,0.591,2.0,,,1.0
+-1,Vườn Dâu Đà Lạt,Đà Lạt,89,310,47,139,65,368,5,20,,,,,,,,,
+615,Đồi Vọng Cảnh,Đà Lạt,13,24,8,17,30,71,4,7,50c3b888-286f-4df2-a725-95524dcd3d4f,Đồi Vọng Cảnh,mountain,geographic_entities > land_feature > mountain,0.828,2.0,KDL Thung Lung Tinh Yeu,,1.0
+616,Động Trung Trang,Cát Bà,0,0,0,0,1,1,0,1,,,,,,,,,
+617,Vịnh Bái Tử Long,Hạ Long,0,0,0,0,0,0,0,0,,,,,,,,,
+-1,Đảo Cù Lao Xanh,Quy Nhơn,0,0,0,0,0,1,0,0,,,,,,,,,
+618,Bến Phà Gót,Cát Bà,0,0,0,0,0,0,0,0,,,,,,,,,
+619,Khu Du Lịch Sinh Thái Hầm Hô,Quy Nhơn,0,1,0,0,0,0,1,1,,,,,,,,,
+620,Chợ Tịnh Biên,Châu Đốc,7,13,6,7,1,2,0,1,,,,,,,,,
+621,Sông Nhật Lệ,Phong Nha,73,180,27,74,37,76,8,14,daced08b-d784-4fbb-a5c9-b85d8bfc9ac7,Sông Nhật Lệ,historic_site,cultural_and_historic > historic_site,0.576,2.0,62 Nguyễn Du,,1.0
+622,Đồi Mimosa,Đà Lạt,20,124,19,109,64,264,4,12,,,,,,,,,
+623,Đèo Ngang,Phong Nha,0,0,0,0,0,0,2,2,db460064-a5b6-4db2-aece-c5e8d189cb25,Đèo Ngang,historic_site,cultural_and_historic > historic_site,0.82,2.0,,http://24h.com/,1.0
+624,Hòn Thị,Nha Trang,0,0,0,0,0,0,0,0,,,,,,,,,
+625,Tháp Văn Xương,Hà Nội,65,234,19,74,4,29,13,32,,,,,,,,,
+626,Đồi Cát Bay Mũi Né,Phan Thiết,1,11,1,3,6,14,5,5,68810e0e-f502-45ba-b019-4692a41cd71c,Đồi cát bay Mũi Né,beach,geographic_entities > land_feature > beach,0.685,2.0,Đường Tỉnh 716,http://www.muinecenter.com/,1.0
+627,Sông Vàm Cỏ Đông,Mỹ Tho - Bến Tre,2,4,0,1,0,0,0,1,eae1542c-c8fe-4cda-8a41-28d79a107d81,Sông Vàm Cỏ Đông,river,geographic_entities > water_feature > river,0.779,2.0,,,1.0
+-1,Đảo Bình Hưng,TP.HCM,235,1149,177,667,49,184,24,85,,,,,,,,,
+629,Đảo Bình Lập,Ninh Thuận,1,2,0,0,2,3,0,0,,,,,,,,,
+630,Wonderland Water Park,Phan Thiết,0,1,1,1,3,7,1,2,3788dd36-2957-4b31-980f-5892ce82636b,Wonderland Water Park,park,sports_and_recreation > park > water_park,0.632,2.0,"Lạc Long Quân, Xã Tiến Thành",https://novadreams.com.vn/san-pham/wonderland-water-park,1.0
+631,Vườn Quốc Gia Núi Chúa,Ninh Thuận,4,12,3,8,9,27,2,3,c5544ba9-f4e5-477a-91af-9a237cef275c,Vườn quốc gia Núi Chúa,mountain,geographic_entities > land_feature > mountain,0.561,2.0,,,1.0
+632,Tháp Bánh Ít,Quy Nhơn,1,3,0,1,0,0,0,0,,,,,,,,,
+633,Động Am Tiên,Ninh Bình,1,12,0,0,0,4,2,4,,,,,,,,,
+635,Hang Pắc Bó,Cao Bằng,2,3,0,0,1,1,3,5,,,,,,,,,
+636,Đền Sóc,Hà Nội,0,0,0,0,0,0,0,2,b0c198e5-07c5-4454-839c-2da989ca188a,Đền Sóc,religious_organization,cultural_and_historic > religious_organization,0.848,2.0,,https://vrplus.info/vrcenter/socson,1.0
+637,Bãi Bà Bóng,Ninh Thuận,1,1,0,0,0,0,0,1,,,,,,,,,
+638,Chùa Bái Đính Tràng An,Ninh Bình,376,984,139,403,34,122,28,71,,,,,,,,,
+639,Việt Phủ Thành Chương,Hà Nội,0,0,0,0,0,0,2,2,a9d02174-770a-42d3-83e8-d287310cde95,Việt Phủ Thành Chương,museum,arts_and_entertainment > museum > art_museum > modern_art_museum,0.677,2.0,"Dốc Dây Diều, Đập Kèo Cả, Hiền Ninh, Sóc Sơn, Hà Nội, Việt Nam",http://vietphuthanhchuong.com/,1.0
+640,Phố Biển,Phan Thiết,24,85,14,38,32,52,3,12,,,,,,,,,
+641,Phố Thị,Hà Nội,306,805,93,307,51,138,21,78,,,,,,,,,
+642,Long Điền Sơn,Tây Ninh,0,1,0,2,0,0,5,7,d647ac6e-4a77-4317-bd17-870095f65643,Long Điền Sơn,historic_site,cultural_and_historic > historic_site,0.702,2.0,,http://gmail.com/,1.0
+643,Khu Du Lịch Sinh Thái,Tây Nguyên,12,77,5,60,3,11,1,4,,,,,,,,,
+644,Chợ Đêm Đồng Xuân,Hà Nội,895,1817,286,724,436,882,83,162,0566541a-f609-4576-add3-36c2fc6dcd3f,Chợ Đêm Đồng Xuân,market,shopping > market > night_market,0.899,2.0,14 Phố Đồng Xuân,,1.0
+645,Bãi Xếp,Hội An,2,3,2,3,4,6,2,4,dfb4a8ba-84b6-4c81-80f6-fa3c3487415a,Bãi Xếp,beach,geographic_entities > land_feature > beach,0.541,2.0,Hoàng Sa,,1.0
+646,Núi Sau,Mai Châu,0,0,0,0,0,0,0,0,,,,,,,,,
+647,Nhà Thờ Đá Tam Đảo,Hà Nội,54,60,21,30,131,161,9,10,,,,,,,,,
+648,Chùa Hang Hòn Phụ Tử,Hà Tiên,0,0,0,0,0,1,0,0,,,,,,,,,
+649,Chợ Bình Tây,TP.HCM,135,481,49,141,6,33,14,34,,,,,,,,,
+650,Sông Hồng,Ninh Bình,37,170,9,37,5,9,2,10,,,,,,,,,
+651,Bãi Sao Phú Quốc,Phú Quốc,68,145,11,38,45,152,2,11,,,,,,,,,
+652,Chợ Sa Pa,Sa Pa,175,271,49,75,234,408,20,38,,,,,,,,,
+653,Trại Phú Tường,Côn Đảo,17,53,7,28,15,62,8,19,d726a101-4efb-48e9-ac66-34dd0db62279,Trại Phú Tường,historic_site,cultural_and_historic > historic_site,0.759,2.0,"đảo Côn Sơn,Bà Rịa Vũng Tàu",,1.0
+654,Sông Bạch Đằng,Hạ Long,0,3,0,1,0,1,0,1,9a47b45a-594e-47b7-83d9-b1fc4f6c4f1e,Sông Bạch Đằng,river,geographic_entities > water_feature > river,0.745,2.0,,,1.0
+655,Phật Pháp,Hà Nội,139,733,50,226,5,55,11,50,0dab425a-1d4f-4e51-9c16-2ed0a5346436,Phật Pháp,historic_site,cultural_and_historic > historic_site,0.339,2.0,  Phố Thanh Nhàn ,,1.0
+656,Núi Bà,Quy Nhơn,0,0,0,0,0,0,0,0,,,,,,,,,
+657,Thành Công,Hà Nội,489,1329,204,656,137,535,41,147,,,,,,,,,
+658,Hoa Lu Tam Coc,Ninh Bình,43,48,9,15,98,138,3,6,37d44030-d145-4eb4-b549-3c579593e65f,Hoa Lu Tam Coc,river,geographic_entities > water_feature > river,0.658,2.0,,,1.0
+659,Khu Chứng Tích Sơn Mỹ,Lý Sơn,4,10,6,10,1,2,3,4,3593a694-ea8d-40b2-b9db-9c30e64db674,Sơn Mỹ Memorial,monument,cultural_and_historic > memorial_site > monument,0.752,2.0,,,1.0
+660,Chùa Một Cột,TP.HCM,87,292,72,201,8,23,7,32,,,,,,,,,
+661,Đền Độc Cước,Ninh Bình,0,2,0,1,0,0,0,0,,,,,,,,,
+662,Phố Hoa Đà Lạt,Đà Lạt,35,129,18,77,57,206,3,9,,,,,,,,,
+663,Cầu Tân Vũ Lạch Huyện,Cát Bà,0,0,0,0,0,0,0,0,,,,,,,,,
+664,Sống Lưng Khủng Long,Mộc Châu,0,0,0,0,0,0,1,1,87e5bfce-f0f7-434e-a6a3-b66a2a182e39,Sống Lưng Khủng Long,mountain,geographic_entities > land_feature > mountain,0.659,2.0,,,1.0
+665,Đảo Đầu Bê,Cát Bà,0,0,0,0,0,0,0,0,,,,,,,,,
+666,Đà Lạt Thành Phố Ngàn Hoa,Đà Lạt,5,10,0,8,4,14,0,2,601635c9-b3b7-4d25-8335-2e230b5715cc,Đà Lạt - Thành Phố Ngàn Hoa,historic_site,cultural_and_historic > historic_site,0.382,2.0,Trần Quốc Toản,http://sotsoat.com/,0.96
+667,Phố Tạ Hiện,Hà Nội,845,1713,291,683,467,828,91,163,975cf9de-2625-4d55-88f9-6221975a30f4,Phố Tạ Hiện,historic_site,cultural_and_historic > historic_site,0.715,2.0,,https://36pho.com/pho-ta-hien,1.0
+668,Xứ Nẫu,Quy Nhơn,116,438,78,259,52,177,11,53,9a7b2fbd-485b-4061-bedc-7d76096a5996,Xứ Nẫu,historic_site,cultural_and_historic > historic_site,0.75,2.0,Nguyễn Tất Thành Nối Dài,http://www.dacsanxunau.vn/,1.0
+669,Suối Mơ,TP.HCM,1,3,1,3,1,2,0,2,,,,,,,,,
+670,Vườn Hoa,Hà Nội,69,143,17,50,1,5,9,37,f45c77fa-9560-4779-8949-2c6f92d1abc3,Vườn Hoa,park,sports_and_recreation > park,0.256,2.0,đường vào thư viện và các khu KTX B & C,,1.0
+671,Núi Mắt Thần,Cao Bằng,0,0,0,0,0,1,1,1,2894205d-41dd-4d82-85ed-8eef45a7adde,Núi Mắt Thần,historic_site,cultural_and_historic > historic_site,0.845,2.0,"xã Cao Chương, huyện Trùng Khánh",https://www.facebook.com/nuimatthan.vn,1.0
+672,Grand World Phú Quốc Thành Phố Không Ngủ,Phú Quốc,24,43,10,16,37,59,4,6,e1fbaff7-b0c6-42c4-bc12-0080677c4f8b,Grand World Phú Quốc - Thành Phố Không Ngủ,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.817,2.0,"Gành Dầu, Phú Quốc, Kiên Giqng",http://www.vietthienphu.com.vn/,0.98
+673,Phủ Lý Hà Nam,Ninh Bình,58,197,28,65,9,11,8,14,475aba47-f137-464e-987d-893e2c4cc9fb,Tp Phủ Lý Hà Nam ,historic_site,cultural_and_historic > historic_site,0.493,2.0,Thành phố Phủ Lý ,,1.0
+674,Biệt Điện Trần Lệ Xuân,Đà Lạt,72,501,48,240,112,563,4,17,37205c7a-e280-4235-a0fa-f5dc64327ea1,Biệt điện Trần Lệ Xuân,historic_site,cultural_and_historic > historic_site,0.677,2.0,2 Đường Yết Kiêu,,1.0
+675,Du Thuyền Ambassador,Hạ Long,111,283,39,98,25,62,12,28,b7de9f3a-edd6-4c1b-a8a9-4865c46a19e3,Du Thuyền Ambassador,historic_site,cultural_and_historic > historic_site,0.41,2.0,,,1.0
+676,Cuc Phuong National Park,Ninh Bình,0,0,0,0,0,0,0,0,070a0671-810b-435d-b269-38459d6932fd,Cuc Phuong National Park,forest,geographic_entities > land_feature > forest,0.719,2.0,,http://www.cucphuongtourism.com/,1.0
+677,Bảo Tàng Đắk Lắk,Tây Nguyên,62,320,40,236,13,68,9,24,e2378e04-899b-4569-a7df-0495efbbf1d2,BẢO TÀNg ĐẮK LẮK,museum,arts_and_entertainment > museum,0.914,2.0,2 Đường Y Ngông,http://daklakmuseum.vn/,1.0
+678,Phố Đi Bộ Kim Đồng,Cao Bằng,75,120,47,66,42,65,10,13,f62194f3-c4ca-4019-b729-c4a30d03854c,Phố Đi Bộ Kim Đồng,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.696,2.0,032 Kim Đồng,,1.0
+679,Đền Cô Chín,Hà Nội,135,437,44,186,6,34,6,29,,,,,,,,,
+680,Thác Yangbay,Nha Trang,130,470,49,229,12,66,13,39,,,,,,,,,
+681,Chùa Phật Quang,Mai Châu,6,75,0,24,2,16,2,5,,,,,,,,,
+682,Cầu Ngắm Biển Hồ Tràm,Vũng Tàu,1,3,1,1,2,10,1,1,,,,,,,,,
+683,Đền Trình,Ninh Bình,0,1,0,0,0,3,1,2,,,,,,,,,
+684,Hòn Bà,Côn Đảo,0,0,0,0,0,0,0,0,,,,,,,,,
+685,Đền Vua Hùng,Mỹ Tho - Bến Tre,6,27,4,26,4,8,7,13,,,,,,,,,
+686,Sùng Hưng Cổ Tự,Phú Quốc,114,209,35,64,84,172,11,23,,,,,,,,,
+688,Đàn Nam Giao,Huế,27,92,15,54,12,38,4,7,c3410fc9-c3e7-4afd-b740-fd6251331098,Đàn Nam Giao,historic_site,cultural_and_historic > historic_site,0.751,2.0,383 Đường Điện Biên Phủ,http://www.huecuata.com,1.0
+689,Làng Chài Nhơn Hải,Quy Nhơn,5,9,0,0,8,9,0,1,,,,,,,,,
+690,Cầu Quang Trung,Cần Thơ,33,319,20,171,8,93,2,16,,,,,,,,,
+691,Âm Linh Tự,Lý Sơn,10,10,2,2,10,11,2,2,,,,,,,,,
+692,Tam Bảo,TP.HCM,47,122,44,108,2,16,2,10,b904d560-acca-433a-bb8c-e4b6334197ed,Tam Bảo,religious_organization,cultural_and_historic > religious_organization,0.345,2.0,15 Đường 102,,1.0
+693,Bảo Tàng Dân Tộc Đắk Lắk,Tây Nguyên,76,371,53,265,18,69,10,24,4cada659-14f5-4e13-981a-b4ee15923de4,Bảo Tàng Dân Tộc Đắk Lắk,museum,arts_and_entertainment > museum > history_museum,0.789,2.0,4 Đường Lê Duẩn,,1.0
+694,Suối Cá Thần Cẩm Lương,Mai Châu,1,2,0,0,0,0,1,1,320bb75b-11ec-4418-af8a-9962ea2d5037,Suối cá Thần Cẩm Lương - Thanh Hóa,river,geographic_entities > water_feature > river,0.89,2.0,"Suối Cá Thần Cẩm Lương, xã Cẩm Tú",https://suoicathancamluong.blogspot.com/,1.0
+695,Vinh Nghiem Pagoda,TP.HCM,243,924,137,589,19,135,22,83,,,,,,,,,
+696,Tranh Cát Phi Long,Phan Thiết,12,52,6,35,19,59,3,6,8744889a-0e51-46c0-9a35-7fd15e4c4c01,Tranh Cát Phi Long,art_gallery,arts_and_entertainment > arts_and_crafts_space > art_gallery,0.976,2.0,23 Nguyễn Phúc Chu,http://tranhcatphilong.vn/,1.0
+697,Đài Trang,TP.HCM,61,322,26,153,8,35,8,26,,,,,,,,,
+698,Cung Diên Thọ,Huế,51,193,58,163,10,43,21,49,080ca6e4-d455-43d7-9df2-5f11f76af68c,Cung Diên Thọ,historic_site,cultural_and_historic > historic_site > palace,0.867,2.0,75 Đường Lê Huân,http://hueworldheritage.org.vn,1.0
+699,Biển Cà Ná,Ninh Thuận,9,9,3,4,4,4,2,2,1ce5736c-68b9-4644-b923-25283d906de0,Biển Cà Ná,beach,geographic_entities > land_feature > beach,0.706,2.0,Ninh Thuận,,1.0
+700,Làng Cổ Đường Lâm,Hà Nội,218,660,105,297,35,121,27,115,0f801927-4503-48a5-9eba-33c1bff49274,Làng Cổ Đường Lâm,historic_site,cultural_and_historic > historic_site,0.585,2.0,,,1.0
+701,Hang Rái Vĩnh Hy,Ninh Thuận,0,0,0,0,0,0,1,1,68060001-c504-4d21-8faf-d967c64ba3e1,Hang Rái - Vĩnh Hy,beach,geographic_entities > land_feature > beach,0.713,2.0,Hang Rái,https://letsflytravel.vn/tour-hang-rai-vinh-hy/,0.94
+702,Chợ Long Hoa,Tây Ninh,40,141,27,89,5,15,4,11,,,,,,,,,
+703,Đảo Hải Tặc,Hà Tiên,3,31,7,29,5,54,0,3,,,,,,,,,
+704,Khu Du Lịch Lang Biang,Đà Lạt,3,10,1,6,0,0,4,5,93a30ff5-bfd8-4c74-87c0-11ec47a1f60d,Khu Du Lịch Lang Biang,historic_site,cultural_and_historic > historic_site,0.927,2.0,305 Langbiang,https://dalattourist.com.vn/,1.0
+705,Làng Chăm Đa Phước,Châu Đốc,1,4,0,5,0,2,0,0,,,,,,,,,
+706,Công Viên Suối Mơ,TP.HCM,89,322,35,148,17,51,14,57,75be30a0-b81c-4b0a-add1-76a4a6ae4f65,Công viên Suối Mơ,historic_site,cultural_and_historic > historic_site,0.724,2.0,13E Đường Số 9,http://suoimopark.com/,1.0
+707,Vườn Hoa Thành Phố Đà Lạt,Đà Lạt,192,763,141,378,300,1076,29,53,91291a6e-1f88-47bb-8b37-3734def43bf1,Vườn Hoa Thành Phố Đà Lạt,park,sports_and_recreation > park,0.726,2.0,,http://dulichdalat.pro/Kham-Pha-Da-Lat/Vuon-Hoa-Thanh-Pho.html,1.0
+-1,Nam Du,Phú Quốc,0,0,0,0,1,1,1,1,1efc6014-2b69-4f95-853c-cd0080a9ddcc,Nam Du,historic_site,cultural_and_historic > historic_site,0.796,2.0,,,1.0
+708,Động Người Xưa,Ninh Bình,144,322,30,83,28,76,2,21,,,,,,,,,
+709,Hang Tiên,Phong Nha,0,0,0,0,0,0,1,1,dccbd989-357a-4655-b84b-cb480225e6a0,Hang Tiên,historic_site,cultural_and_historic > historic_site,0.624,2.0,xã Cao Quảng,https://www.facebook.com/HangTienQB/,1.0
+710,Hồ Dầu Tiếng,Tây Ninh,0,0,0,0,0,0,1,2,998299f6-0750-41b2-ba43-d4bf8975b0fb,Hồ Dầu Tiếng,lake,geographic_entities > water_feature > lake,0.683,2.0,Dương Minh Châu,,1.0
+711,Đền Thờ Tây Sơn Tam Kiệt,Quy Nhơn,0,0,1,2,0,1,2,2,ff8bd2ae-1070-4055-8269-a1097497125d,Đền Thờ Tây Sơn Tam Kiệt,historic_site,cultural_and_historic > historic_site,0.811,2.0,,,1.0
+712,Khu Du Lịch Tam Chúc,Ninh Bình,0,0,0,0,0,0,0,0,,,,,,,,,
+713,Đảo San Hô,Nha Trang,0,0,0,0,0,0,2,2,efe9e1a3-807b-4f73-a124-c65e17ea035b,Đảo San Hô,beach,geographic_entities > land_feature > beach,0.824,2.0,,,1.0
+714,Đền Hùng Cần Thơ,Cần Thơ,3,8,3,11,0,2,1,2,cbd470a8-aaed-4077-8ce0-fd88a7a81747,ĐỀN HÙNg CẦN ThƠ,historic_site,cultural_and_historic > historic_site,0.498,2.0,"Đường Võ Văn Kiệt, Cần Thơ, Việt Nam",,1.0
+-1,Ứng Lăng,Huế,1,3,1,4,0,2,3,6,,,,,,,,,
+715,Cầu Mống,TP.HCM,306,1342,157,492,72,390,28,122,dd655cd7-6a56-4136-96b6-615e3ecd21a0,Cầu Mống,bridge,geographic_entities > built_feature > bridge,0.771,2.0,Cầu Mống,http://www.vietthienphu.com.vn/,1.0
+716,Thiền Viện Đông Lai,Châu Đốc,0,0,1,1,1,1,0,0,7864239b-60a2-49db-bf91-ce626cbe9929,Thiền Viện Đông Lai,religious_organization,cultural_and_historic > religious_organization,0.907,2.0,Quốc Lộ 91,,1.0
+717,Chùa Bửu Lâm,Mỹ Tho - Bến Tre,33,138,20,91,2,18,4,16,,,,,,,,,
+718,Du Lịch Phan Thiết Mũi Né,Phan Thiết,16,35,7,15,14,31,4,6,88fe279f-bd7e-46ce-9ab9-bddc7e0bd99e,Du lịch Phan Thiết Mũi Né,historic_site,cultural_and_historic > historic_site,0.902,2.0,Đường Huỳnh Thúc Kháng,http://www.seagull.vn/,1.0
+-1,Cầu Ninh Chữ,Ninh Thuận,1,8,0,3,0,16,1,4,,,,,,,,,
+719,Thành Nhà Hồ,Ninh Bình,0,0,0,0,0,0,0,1,,,,,,,,,
+720,Phố Hiến,Ninh Bình,55,113,19,36,2,10,5,15,70585d15-e035-4d6f-b8bb-0badff1621a4,PHỐ HIẾN,historic_site,cultural_and_historic > historic_site,0.888,2.0,Phố Hiến Hưng Yên,https://vi.wikipedia.org/wiki/Phố_Hiến,1.0
+-1,Khu Du Lịch Hang Múa,Ninh Bình,1,4,0,0,5,30,2,4,,,,,,,,,
+721,Bảo Tàng Văn Hóa Dân Tộc Khmer,Mỹ Tho - Bến Tre,0,8,2,12,0,7,1,2,e810c0a9-67e5-4a97-893e-f173fa2bccf6,Bảo Tàng Văn Hóa Dân Tộc Khmer,museum,arts_and_entertainment > museum > art_museum,0.412,2.0,Nguyễn Du,,1.0
+722,Bé Thảo,TP.HCM,106,373,53,189,7,40,7,30,5d3bf93a-74b2-4494-abb0-3c941890b1d2,Bé Thảo,farmers_market,shopping > market > farmers_market,0.625,2.0,121/23 Đường Lạc Long Quân,,1.0
+723,Chợ Cần Thơ,Cần Thơ,139,357,76,201,89,132,8,19,,,,,,,,,
+724,Cầu Xóm Bóng,Nha Trang,63,225,16,85,9,61,5,19,9b646a7f-53e6-4abe-9e6e-b58f5a674b7d,Cầu Xóm Bóng,bridge,geographic_entities > built_feature > bridge,0.902,2.0,Xóm Bóng,,1.0
+-1,Đền Ông Hoàng Bảy,Tây Bắc,4,6,0,1,2,2,2,5,,,,,,,,,
+725,Tháp Pô Klong Garai,Ninh Thuận,1,9,2,6,0,1,2,3,da3db70a-37b4-4302-be36-badeb2dd595e,Tháp Pô Klong Garai,historic_site,cultural_and_historic > historic_site,0.57,2.0,Bác Ái,,1.0
+726,Lâm Viên Núi Cấm,Châu Đốc,1,3,0,0,0,1,1,1,fb4985f7-a9ff-4a48-aa9a-1c8a7ad9f5dd,Lâm Viên Núi Cấm,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.692,2.0,"Ấp An Hòa, xã An Hảo,Thị xã Tịnh Biên, Tỉnh An Giang",https://captreonuicam.vn/,1.0
+727,Bãi Biển Mỹ Khê,Lý Sơn,13,22,2,13,6,8,4,6,f6636373-dcdf-4faf-93cf-4708d1dd94d3,Bãi biển Mỹ Khê,beach,geographic_entities > land_feature > beach,0.851,2.0,"Sơn Tịnh, Quãng Ngãi",https://www.facebook.com/groups/vnplaces/,1.0
+728,Dinh Cô Long Hải,TP.HCM,487,1571,139,614,307,825,33,123,d38f9296-498f-458b-b3c0-3c6dfa301315,Dinh Cô - Long Hải,arts_and_entertainment,arts_and_entertainment,0.493,2.0,,,0.94
+729,Chùa Tà Pạ,Châu Đốc,2,8,2,8,0,0,2,4,,,,,,,,,
+730,Làng Hoa Sa Đéc,Cần Thơ,41,101,13,48,6,14,6,7,,,,,,,,,
+731,Chùa Phước Hải,Vũng Tàu,0,0,0,0,0,0,0,0,,,,,,,,,
+732,Khu Du Lịch Hồ Mây,Vũng Tàu,0,85,1,55,2,78,2,22,,,,,,,,,
+733,Biển Nhơn Lý,Quy Nhơn,112,462,105,281,29,155,15,44,eb5ddc7d-9bd1-4b3d-989a-1604694f8cc1,Biển Nhơn Lý,beach,geographic_entities > land_feature > beach,0.678,2.0,,,1.0
+734,Hùng Long Tự,Phú Quốc,0,4,0,1,2,6,0,1,b18608cf-9bf3-4ed2-8463-b35a88a83f71,Hùng Long Tự,religious_organization,cultural_and_historic > religious_organization,0.696,2.0,,,1.0
+735,Long Bien Bridge,Hà Nội,303,1344,68,468,53,552,14,98,c1c15228-c2c6-4b12-95ad-2e17dcf3db89,Long Bien Bridge,historic_site,cultural_and_historic > historic_site,0.931,2.0,,http://longbien-bridge.com,1.0
+736,Bến Tàu Phan Thiết,Phan Thiết,88,211,26,82,14,52,13,20,,,,,,,,,
+737,Tượng Phật Quan Thế Âm Bồ Tát,Tây Ninh,1,1,0,4,0,2,0,1,,,,,,,,,
+-1,Sở Thú,TP.HCM,162,527,67,256,12,53,8,32,753ded74-84ec-47d1-9505-0786e35e328a,Sở Thú,zoo,arts_and_entertainment > animal_attraction > zoo,0.332,2.0,64 Đường Lê Quang Định,,1.0
+738,Bến Bạch Đằng,TP.HCM,371,1146,129,394,120,263,41,117,8032fdae-2206-4ec4-b74c-cefd23ff8dc0,Bến Bạch Đằng,historic_site,cultural_and_historic > historic_site,0.478,2.0,2 Tôn Đức Thắng,,1.0
+739,Vườn Quốc Gia Hoàng Liên Sơn,Sa Pa,1,1,3,3,0,1,5,5,,,,,,,,,
+740,Novadreams Royal Garden,Đà Lạt,3,7,9,13,6,7,3,3,39d41a38-6d4e-4e2d-b479-7d95af1c37cf,NovaDreams Royal Garden,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.741,2.0,"Thôn Trường Thọ, phường Xuân Trường, Lâm Đồng",https://novadreams.com.vn/san-pham/novadreams-royal-garden,1.0
+741,Chùa Tây Thiên,Hà Nội,0,3,0,0,0,1,1,3,,,,,,,,,
+742,Chùa Thiên Trúc,Hạ Long,0,8,0,3,0,0,0,0,,,,,,,,,
+743,Thiền Viện Thường Chiếu,Vũng Tàu,7,21,6,17,0,0,0,1,,,,,,,,,
+-1,Chùa Yên Tử,Hạ Long,0,0,0,0,0,0,0,0,,,,,,,,,
+744,Bãi Cà Tiên,Ninh Thuận,0,0,0,0,0,0,0,1,,,,,,,,,
+745,Bãi Biển Phạm Văn Đồng,Đà Nẵng,94,344,24,131,118,431,10,38,f8767e6d-c531-49b9-83a5-e7ed8bce2389,Bãi Biển Phạm Văn Đồng,beach,geographic_entities > land_feature > beach,0.653,2.0,,http://www.ceks.vn/,1.0
+746,Ttc World Tà Cú,Phan Thiết,1,1,1,1,0,0,1,2,3b49cf88-b3e6-4273-bc19-420a8a7d7a5f,TTC World - Tà Cú,historic_site,cultural_and_historic > historic_site,0.777,2.0,17 Đường Nguyễn Văn Linh,https://ttchospitality.vn/ttc-world,0.94
+747,Sam Mountain,Châu Đốc,0,16,0,0,0,21,5,8,4b36fab8-200e-48e7-8896-f6ebeec8cc0f,Sam Mountain,mountain,geographic_entities > land_feature > mountain,0.587,2.0,,,1.0
+748,Rừng Sác,TP.HCM,0,0,0,0,0,0,0,0,,,,,,,,,
+-1,Khu Du Lịch Núi Bà Đen,Tây Ninh,1,1,2,2,0,0,2,7,91247cd1-5cff-4bee-b395-0f1e3e6d5b0b,Khu Du Lịch Núi Bà Đen,mountain,geographic_entities > land_feature > mountain,0.597,2.0,Ninh Son Thi Xa Tay Ninh ,,1.0
+749,Cát Cò 2,Cát Bà,60,87,6,10,122,168,8,11,cb8e11ee-dfdd-4cec-8786-2f6c1b0e94ce,Cát Cò 2,beach,geographic_entities > land_feature > beach,0.726,2.0,,,1.0
+750,Di Tích Trường Dục Thanh,Phan Thiết,62,182,21,75,7,44,7,21,,,,,,,,,
+751,Thác Giang Điền,TP.HCM,488,1440,213,622,80,437,42,138,333bcd82-ef70-4b91-ad47-eb21b24ff745,Thác Giang Điền.,arts_and_entertainment,arts_and_entertainment,0.715,2.0,,http://giangdien.com.vn/trang-chu/,1.0
+753,Thiền Viện Thiên Hưng,Quy Nhơn,77,267,35,153,60,204,13,33,,,,,,,,,
+754,Thành Công,Nha Trang,110,273,58,158,118,209,17,31,,,,,,,,,
+755,Đảo Nam Du,Phú Quốc,0,0,0,0,2,9,1,2,011573cb-1558-496d-ae63-a1ffaccf4bc0,Đảo Nam Du,historic_site,cultural_and_historic > historic_site,0.824,2.0,"Xã An Sơn, Huyện Kiên Hải, Tỉnh Kiên Giang",https://toptravels.vn/du-lich-dao-nam-du/,1.0
+756,Vườn Hồng,Đà Lạt,28,87,22,97,84,310,1,5,,,,,,,,,
+757,Mekong River,Cần Thơ,0,1,0,0,0,2,0,0,488b9e7a-58c9-40be-ad39-be8f97bbb295,Mekong River,river,geographic_entities > water_feature > river,0.709,2.0,,,1.0
+758,Đèo Đại Ninh,Phan Thiết,0,0,0,0,0,0,1,1,918d9da3-83ff-4841-a1de-08d7a832e515,Đèo Đại Ninh,historic_site,cultural_and_historic > historic_site,0.723,2.0,,,1.0
+759,Bãi Biển Dốc Lết,Nha Trang,6,13,2,17,0,3,0,1,,,,,,,,,
+760,Làng Rau Trà Quế,Hội An,14,19,4,4,17,46,0,1,d7d26d52-bea0-4dd8-b3d4-a3c9b303d0fc,Làng rau Trà Quế,arts_and_entertainment,arts_and_entertainment,0.647,2.0,Hai Bà Trưng,,1.0
+762,Điện Kính Thiên,Hà Nội,67,1200,38,539,18,373,15,109,,,,,,,,,
+763,Hồ Trúc Bạch,Hà Nội,192,557,110,271,25,117,26,58,,,,,,,,,
+764,Công Viên Địa Chất Non Nước Cao Bằng,Cao Bằng,72,127,35,69,29,63,7,13,,,,,,,,,
+765,Hòn Thơm Phú Quốc,Phú Quốc,60,152,20,39,71,147,6,10,74f197e6-0ea8-44d3-be78-a63961d7bfac,Hòn Thơm - Phú Quốc,historic_site,cultural_and_historic > historic_site,0.722,2.0,,,0.94
+766,Triệu Tổ Miếu,Huế,46,245,29,170,8,48,26,51,,,,,,,,,
+-1,Bản Lác Mai Châu Hòa Bình,Mai Châu,4,11,1,4,28,59,2,3,6919e137-c094-43cd-8732-0b828cb1863c,"Bản Lác, Mai Châu, Hòa Bình",historic_site,cultural_and_historic > historic_site,0.855,2.0,"Bản Lác, Mai Châu",http://banlacmaichau.com/,0.96
+767,Pu Luong Nature Reserve,Mai Châu,3,5,1,1,6,18,1,2,470a12ca-fe0d-43b1-baeb-26dd71ab2fcf,Pu Luong Nature Reserve,animal_attraction,arts_and_entertainment > animal_attraction > wildlife_sanctuary,0.725,2.0,15C,,1.0
+768,Hồ Văn,Hà Nội,209,917,82,379,51,188,39,110,d166587a-d077-452e-ae91-416c3155a941,Hồ Giám,lake,geographic_entities > water_feature > lake,0.613,2.0,,,1.0
+769,Đại Nam Văn Hiến,TP.HCM,535,1764,223,709,451,827,36,132,b7deacbb-27d3-4f4a-917b-53de5e38f858,Đại Nam Văn Hiến,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.555,2.0,,,1.0
+770,Tam Coc Bich Dong,Ninh Bình,44,48,9,15,101,137,3,5,0c015c07-b864-44a5-be3f-cfd7825700e7,Tam Coc - Bich Dong,historic_site,cultural_and_historic > historic_site,0.844,2.0,Đội 2 văn lâm,http://www.ninhbinhhappytour.com/,0.94
+771,Bãi Biển Vũng Tàu,Vũng Tàu,40,149,8,44,251,612,24,65,ebeb682b-e923-461d-b281-0543af144f25,Bãi Biển Vũng Tàu,beach,geographic_entities > land_feature > beach,0.78,2.0,"Vung Tau, 0650",,1.0
+-1,Công Viên Hoa Đà Lạt,Đà Lạt,24,131,12,77,17,196,6,12,c29b9a71-e3f4-417a-8f2f-8b333e903492,Công Viên Hoa Đà Lạt,park,sports_and_recreation > park,0.751,2.0,,,1.0
+772,Miếu Bà Chúa Xứ Bàu Mướp,Châu Đốc,6,12,0,8,0,2,1,1,8d8bbe26-cb89-4ce8-be76-66d0017b97f7,Miếu Bà Chúa Xứ Bàu Mướp,historic_site,cultural_and_historic > historic_site,0.618,2.0,Đường Thoại Ngọc Hầu,,1.0
+773,Chùa Thiền Lâm,TP.HCM,102,324,47,181,7,22,9,31,,,,,,,,,
+774,Hồ Bán Nguyệt,TP.HCM,91,216,26,95,6,28,17,63,acd0e083-8d71-4a61-bb4d-45debc6b2156,Hồ bán nguyệt,lake,geographic_entities > water_feature > lake,0.368,2.0,,,1.0
+775,Cá Sấu Hoa Cà,TP.HCM,10,77,5,47,2,8,2,12,5e85cd6c-9c81-4760-9234-920c11e3d47a,Cá Sấu Hoa Cà,zoo,arts_and_entertainment > animal_attraction > zoo,0.815,2.0,Đ. Nguyễn Thị Sáu 130/19 tổ 7 Khu phố 1,,1.0
+776,Đầm Sen,TP.HCM,93,315,37,151,6,26,12,40,,,,,,,,,
+777,Tu Viện Phước Hải,Vũng Tàu,0,5,0,5,2,5,0,0,f030e0ef-2315-4719-bbe6-22f19566a78b,Tu Viện Phước Hải,religious_organization,cultural_and_historic > religious_organization,0.769,2.0,,,1.0
+778,Bảo Tàng Lâm Đồng,Đà Lạt,55,228,36,158,94,350,7,18,920315d8-2dad-481a-810b-2d48d51d696f,Bảo Tàng Lâm Đồng,museum,arts_and_entertainment > museum,0.973,2.0,04 Hùng Vương,https://3d.baotanglamdong.com.vn/,1.0
+779,Mai Châu Hòa Bình,Mai Châu,7,11,2,4,36,59,3,3,60e6f0e5-830f-4910-9dd1-b56580b33073,"Mai Châu, Hòa Bình",historic_site,cultural_and_historic > historic_site,0.682,2.0,Bản Lác,,0.97
+780,Chợ Đêm Quy Nhơn,Quy Nhơn,147,330,104,220,89,143,22,40,6fb50071-d02f-48ee-95f1-d744f7659160,Chợ đêm Quy Nhơn,market,shopping > market > night_market,0.901,2.0,72 Đường Lê Duẩn,http://www.quynhonland.vn/,1.0
+781,Hầm Vang Đà Lạt,Đà Lạt,2,6,2,8,2,6,1,2,81910879-c3c9-4960-b90e-e63a3a7efb24,Hầm Vang  Đà Lạt,historic_site,cultural_and_historic > historic_site,0.918,2.0,"Điểm công nghiệp Phát Chi, phường Xuân Trường - Đà Lạt",http://hamvangdalat.vn/,1.0
+782,Valley Of Love,Đà Lạt,16,27,8,20,28,71,5,7,9884163b-e906-42cb-8e63-2eb275b823e8,Valley Of Love,historic_site,cultural_and_historic > historic_site,0.439,2.0,3-5-7 Đường Mai Anh Đào,,1.0
+783,Vườn Quốc Gia Cúc Phương,Ninh Bình,19,26,4,13,2,3,2,2,50bed452-fe07-4ea1-bb68-c4d4c114fae7,Vườn Quốc gia Cúc Phương,national_park,sports_and_recreation > park > national_park,0.542,2.0,Nho Quan,http://fi.wikipedia.org/wiki/C%FAc_Ph%B0%A1ngin_kansallispuisto,1.0
+784,Vườn Tiêu Khu Tượng,Phú Quốc,0,0,0,0,0,1,0,0,,,,,,,,,
+-1,Xuan Huong Lake,Đà Lạt,84,602,54,324,139,953,19,46,e5fb78fa-54ac-42e5-b845-6e0b8fdca932,Hồ Xuân Hương,lake,geographic_entities > water_feature > lake,0.738,2.0,,,1.0
+785,Chùa Di Đà,TP.HCM,167,655,86,339,23,105,13,46,,,,,,,,,
+786,Bãi Biển Quy Nhơn,Quy Nhơn,58,248,37,164,48,125,10,33,f59ad93d-ddf4-4f2f-9be5-a9ce37c88d32,Bãi biển Quy Nhơn,beach,geographic_entities > land_feature > beach,0.743,2.0,,http://quynhonland.vn/,1.0
+787,Tịnh Xá Ngọc Chơn,TP.HCM,83,499,38,309,12,49,8,40,,,,,,,,,
+788,Cầu Đi Bộ Cần Thơ,Cần Thơ,54,319,42,164,35,138,3,20,1bcc53fc-ec90-47a1-ad7a-222ac95f62e6,Cầu đi bộ Cần Thơ,bridge,geographic_entities > built_feature > bridge,0.868,2.0,Ninh Kiều ,https://azcoach.vn/,1.0
+-1,Bản Văn,Mai Châu,0,5,0,1,2,6,0,1,,,,,,,,,
+789,Hòn Đá Lửa,Hà Tiên,0,0,0,0,0,0,0,0,,,,,,,,,
+790,Hang Tám Cô,Phong Nha,0,0,0,0,0,0,0,0,,,,,,,,,
+791,Làng Cafe,Hà Nội,89,176,42,90,10,38,19,55,,,,,,,,,
+792,Sông Đà,TP.HCM,169,377,106,238,65,119,14,55,63af5459-a3b2-49dd-899d-7f57078378f9,Sông Đà,river,geographic_entities > water_feature > river,0.564,2.0,60 Đường Yên Thế,,1.0
+793,Viện Sinh Học Đà Lạt,Đà Lạt,1,23,4,28,6,61,1,6,3f8f1518-5d8b-4304-bb58-49c560f7f31b,Viện Sinh Học Đà Lạt,museum,arts_and_entertainment > museum > science_museum,0.891,2.0,,,1.0
+794,Vườn Nho Phan Rang,Ninh Thuận,0,6,0,1,1,2,0,1,,,,,,,,,
+-1,Chợ Mai Châu,Mai Châu,10,16,4,6,3,10,2,2,,,,,,,,,
+795,Núi Tà Pạ,Châu Đốc,11,17,7,16,0,3,2,3,0eafe96e-69a7-4e83-b49d-8c845dd9de6d,Núi  Tà pạ,mountain,geographic_entities > land_feature > mountain,0.714,2.0,,,1.0
+796,Army Museum,Hà Nội,642,2049,304,877,379,931,91,225,ee73ca4c-68db-45b1-9d84-1e15d4f2d2fe,Army museum,museum,arts_and_entertainment > museum,0.63,2.0,,,1.0
+797,Phố Trà,Mỹ Tho - Bến Tre,33,88,40,84,0,3,1,2,,,,,,,,,
+798,Chùa Từ Vân,TP.HCM,283,974,160,580,45,157,12,72,,,,,,,,,
+799,Chùa Pháp Bảo,Mỹ Tho - Bến Tre,0,0,1,1,0,0,0,1,,,,,,,,,
+800,Vườn Quýt Hồng Lai Vung,Cần Thơ,3,4,0,0,0,0,0,0,,,,,,,,,
+801,Hồ Tà Pạ,Châu Đốc,2,3,0,4,0,1,2,2,6b7b2a5c-14a6-4825-b9df-c582a97b337f,Hồ Tà Pạ,lake,geographic_entities > water_feature > lake,0.822,2.0,An Giang,,1.0
+802,Hồ Tràm Beach,Vũng Tàu,0,3,0,2,2,11,1,1,8135832e-3de3-4269-8e14-6c35351d153d,Hồ Tràm Beach,beach,geographic_entities > land_feature > beach,0.949,2.0,"Mặt tiền biển Hồ Tràm, xã Phước Thuận, huyện Xuyên Mộc, tỉnh Bà Rịa - Vũng Tàu",https://vungtauland.vn/,1.0
+803,Công Viên Nước Hòn Thơm Phú Quốc,Phú Quốc,2,2,1,1,1,3,8,11,71b0123a-0af1-46f0-b4f3-b042f36d7a31,Công viên nước Hòn Thơm - Phú Quốc,historic_site,cultural_and_historic > historic_site,0.896,2.0,đảo Hòn Thơm,,0.97
+804,Bình Quý,Hội An,0,0,0,0,0,0,1,1,626feceb-a759-459e-a94b-37e4958633cf,Bình Quý,historic_site,cultural_and_historic > historic_site,0.782,2.0,cầu kênh,,1.0
+805,Hòn Mấu,Phú Quốc,0,0,0,0,0,0,0,0,,,,,,,,,
+806,Mỹ Tho Tiền Giang,Mỹ Tho - Bến Tre,8,33,4,9,0,4,2,5,66e78e45-056c-492d-a34f-e255731ff8c4,"Mỹ Tho, Tiền Giang",historic_site,cultural_and_historic > historic_site,0.76,2.0,Phường 8,http://tiengiang.gov.vn/,0.97
+807,Chùa Mía,Hà Nội,5,10,6,8,1,3,3,4,,,,,,,,,
+808,Chợ Bà Rịa,Vũng Tàu,72,204,29,111,10,23,3,11,,,,,,,,,
+809,Hòn Bà,Vũng Tàu,0,20,0,21,1,137,0,16,,,,,,,,,
+810,Bãi Thùy Vân,Vũng Tàu,21,78,3,19,70,187,17,45,,,,,,,,,
+811,Khu Du Lịch Biển Đông,Vũng Tàu,42,148,13,46,138,236,24,54,,,,,,,,,
+812,Chùa Vĩnh Nghiêm,Hà Nội,1,16,1,6,1,3,0,2,11893b8c-d61b-4af5-ba56-989d7f64e5a2,Chùa Vĩnh Nghiêm,religious_organization,cultural_and_historic > religious_organization,0.528,2.0,,,1.0
+813,Trùng Khánh Cao Bằng,Cao Bằng,7,9,5,5,2,5,1,1,105d58d1-7b64-43f1-a30e-62cc670111ce,"Trùng Khánh, Cao Bằng",historic_site,cultural_and_historic > historic_site,0.9,2.0,Huyện Trùng Khánh,https://www.facebook.com/groups/caobang.review/,0.98
+814,Happy Beach,Nha Trang,134,755,62,303,118,467,15,61,a8b7589d-5781-43f0-8a08-dc1fe848478e,Happy Beach,beach,geographic_entities > land_feature > beach,0.977,2.0,40 Đường Trần Phú,http://bonmuapark.com/happy-beach-nha-trang,1.0
+815,Phước Hải,TP.HCM,65,565,60,331,19,57,17,46,,,,,,,,,
+816,Làng Vũ Đại,Hà Nội,0,6,0,2,0,0,0,0,,,,,,,,,
+817,Chùa Phước Hải,TP.HCM,232,1118,95,498,44,190,23,102,a3ad9d3e-85bc-41d9-9a38-f9d5d368fdfc,Chùa Phước Hải,religious_organization,cultural_and_historic > religious_organization,0.929,2.0,165/17 3-2,,1.0
+818,Thành Nam,Cát Tiên,41,89,21,44,3,5,7,20,,,,,,,,,
+819,Vàm Nao,Châu Đốc,0,0,0,0,0,0,0,0,81905601-dfa8-4534-9830-cdc585b54050,Vàm Nao,river,geographic_entities > water_feature > river,0.74,2.0,,,1.0
+820,Sông Dinh,Vũng Tàu,36,145,26,64,3,14,3,10,64f9c641-7698-42cd-b511-5b4a305bc2ec,Bờ kè sông Dinh,park,sports_and_recreation > park,0.464,2.0,,,1.0
+821,Đền Vua Lê,Ninh Bình,64,187,28,63,6,22,14,43,,,,,,,,,
+822,Núi Đá Dựng,Hà Tiên,0,0,0,0,0,0,1,1,2812d5b2-4215-44ad-a95c-c8d6bace968a,Núi Đá Dựng,mountain,geographic_entities > land_feature > mountain,0.764,2.0,,,1.0
+823,Tượng Phật Bà Quan Âm,Đà Lạt,25,188,32,130,101,356,3,6,,,,,,,,,
+824,Chợ Phan Thiết,Phan Thiết,50,206,21,90,14,51,4,19,,,,,,,,,
+825,Trại Giam Phú Hải,Côn Đảo,40,70,22,33,42,86,16,22,7101e0fd-221e-4b21-a5be-ef6d1c16e3de,Trại giam Phú Hải,historic_site,cultural_and_historic > historic_site,0.771,2.0,,,1.0
+826,Cầu Sài Gòn,TP.HCM,303,1007,188,568,61,182,17,86,cb4497d1-5224-4763-8be4-07a393c24e70,Cầu Sài Gòn,historic_site,cultural_and_historic > historic_site,0.763,2.0,1 Đường Điện Biên Phủ,http://isuzu-truck.vn/,1.0
+-1,Cầu Nhơn Hội,Quy Nhơn,123,372,57,188,71,133,21,41,cad78d1a-9566-4cab-9b9f-f35269a029de,Cầu Nhơn Hội,historic_site,cultural_and_historic > historic_site,0.563,2.0,,,1.0
+827,Núi Đá Voi,Tây Nguyên,0,0,0,0,0,0,2,2,3eacfe71-3211-460b-ab8f-91be71473d42,Núi Đá Voi,historic_site,cultural_and_historic > historic_site,0.837,2.0,Thôn 2 xã Yang Reh,http://nuivoicha.com/,1.0
+828,Quần Đảo Hải Tặc,Hà Tiên,0,0,1,1,1,1,1,1,26538640-a318-493d-9cb8-9ce875cb885d,Quần đảo hải tặc,historic_site,cultural_and_historic > historic_site,0.689,2.0,,www.dulichhatien.vn,1.0
+829,Đại Bảo Tháp Kinh Luân,Đà Lạt,0,0,0,0,0,0,0,0,,,,,,,,,
+830,Núi Đông,Ninh Bình,0,0,0,0,0,0,0,0,,,,,,,,,
+831,Thiền Viện Chơn Không,Vũng Tàu,22,174,6,85,9,74,1,25,0fad1146-ed36-4d3a-8831-c70761e304c9,Thiền Viện Chơn Không,religious_organization,cultural_and_historic > religious_organization,0.798,2.0,Thiền Viện Chơn Không Vũng Tàu Bà Rịa – Vũng Tàu,https://chonthieng.com/dia-diem/thien-vien-chon-khong-vung-tau-ba-ria-vung-tau/,1.0
+832,Chùa Địa Tạng,TP.HCM,37,127,16,55,3,6,2,5,,,,,,,,,
+833,Trần Khánh Dư,Hà Nội,128,594,78,334,48,143,19,77,e1cffe6d-346a-4677-b20c-2f7be6f1b62e,Trần khánh dư,parking,travel_and_transportation > parking,0.219,2.0,"Bãi Đỗ Xe Buýt, 15C Đ. Trần Khánh Dư",,1.0
+834,Tea Bobla Waterfall,Đà Lạt,1,3,5,9,0,0,1,2,8f15241f-fcb7-4635-8162-ef33bb8cc54e,Tea Bobla Waterfall,historic_site,cultural_and_historic > historic_site,0.919,2.0,263 Quốc Lộ 20,http://teabobla.com/,1.0
+835,Chùa Thiên Ân,TP.HCM,43,147,24,105,11,23,12,35,,,,,,,,,
+836,Đại Đạo Tam Kỳ Phổ Độ,Tây Ninh,470,1501,148,590,283,776,32,129,,,,,,,,,
+-1,Hồ Gươm,Hạ Long,1,8,1,6,0,0,0,1,,,,,,,,,
+837,Chùa Phước Kiển,Cần Thơ,0,0,0,0,0,0,0,0,,,,,,,,,
+838,Vịnh Đầm Tre,Côn Đảo,0,0,0,0,0,0,0,0,,,,,,,,,
+-1,Rừng Sác Cần Giờ,TP.HCM,7,14,4,5,0,0,2,2,,,,,,,,,
+839,Sông Hàm Luông,TP.HCM,2,51,6,38,2,9,5,22,561d4dd4-4ca8-4082-a7b0-13e1142b7ad2,Sông Hàm Luông,river,geographic_entities > water_feature > river,0.706,2.0,,,1.0
+840,Bãi Đất Đỏ,Phú Quốc,2,17,0,12,2,23,1,4,55071f89-c378-4744-848b-c918e877d836,Bãi Đất Đỏ,historic_site,cultural_and_historic > historic_site,0.877,2.0,BÃI ĐẤT ĐỎ,https://www.facebook.com/groups/paradiseland.phuquoc,1.0
+841,Hòn Đầm Dương,Hà Tiên,0,0,0,0,0,0,0,0,,,,,,,,,
+842,Hòn Đầm Giếng,Hà Tiên,0,0,0,0,0,0,0,0,,,,,,,,,
+843,Viện Bảo Tàng,Tây Nguyên,99,399,78,287,25,79,13,24,d9cdf1c2-c463-45a6-abfc-0ee1efc29ec9,Viện Bảo Tàng,museum,arts_and_entertainment > museum > science_museum,0.839,2.0,12 Lê Duẩn,,1.0
+844,Công Viên Địa Chất Đồng Văn,Hà Giang,1,1,0,0,0,0,1,1,,,,,,,,,
+845,Vườn Quốc Gia Ba Vì,Hà Nội,190,849,63,362,22,131,20,97,1c2cc0af-be2c-46c0-b125-51f91d051c93,Vườn Quốc Gia Ba Vì,national_park,sports_and_recreation > park > national_park,0.727,2.0,,http://vuonquocgiabavi.com.vn/,1.0
+847,Bảo Tàng Alexandre Yersin,Nha Trang,172,471,72,225,69,189,21,54,,,,,,,,,
+848,A Di Đà Phật,Mỹ Tho - Bến Tre,62,167,33,104,5,10,4,8,33d8fbb3-3c35-465e-8676-43811a27e2b4,A Di ĐÀ PhẬT,religious_organization,cultural_and_historic > religious_organization,0.436,2.0,TỊNH ĐỘ TÂY PHƯƠNG ,,1.0
+849,Chùa Phật Ân,Mỹ Tho - Bến Tre,92,276,61,170,10,31,8,23,,,,,,,,,
+850,Chùa Vạn Phước,Mỹ Tho - Bến Tre,0,1,0,0,0,0,0,0,,,,,,,,,
+851,Chùa Viên Minh,Mỹ Tho - Bến Tre,0,0,0,0,0,0,0,0,,,,,,,,,
+-1,Chùa Phổ Minh,Ninh Bình,11,101,5,19,0,8,1,4,,,,,,,,,
+852,Vương Cung Thánh Đường Phú Nhai,Ninh Bình,0,1,0,0,0,0,0,1,,,,,,,,,
+853,Vườn Sen Đá,Đà Lạt,113,203,57,129,135,287,6,15,,,,,,,,,
+854,Vườn Bí Ngô Khổng Lồ,Đà Lạt,8,57,11,50,27,122,7,16,,,,,,,,,
+855,Hồ Tịnh Tâm,Huế,50,196,42,164,13,36,6,31,fbfce654-501e-4444-806a-8dc96a731b1b,Hồ Tịnh Tâm,lake,geographic_entities > water_feature > lake,0.664,2.0,,,1.0
+856,Asia Park Đà Nẵng,Đà Nẵng,76,382,49,216,16,62,16,40,b9b4a3c0-5754-4164-89fd-b2385ad41a6f,Asia Park - Đà Nẵng,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.826,2.0,1 Đường Phan Đăng Lưu,http://asia-park.vn/,0.94
+857,Bảo Tàng Ninh Thuận,Ninh Thuận,28,213,18,135,5,44,5,15,7b40c65e-bbc4-42f1-b923-c780ac5b4863,Bảo Tàng Ninh Thuận,historic_site,cultural_and_historic > historic_site,0.709,2.0,,,1.0
+858,Côn Sơn Kiếp Bạc,Hà Nội,1,2,0,0,0,2,1,1,d442fbbc-dc88-42fa-9180-d1625206df79,Côn Sơn - Kiếp Bạc,historic_site,cultural_and_historic > historic_site,0.526,2.0,Côn Sơn,http://consonkiepbac.org.vn/,0.94
+859,Chùa Phước Bảo,Mỹ Tho - Bến Tre,3,7,2,3,0,0,1,1,,,,,,,,,
+860,Đảo Yến Hòn Nội,Nha Trang,0,0,0,0,0,0,0,0,,,,,,,,,
+861,Chư Yang Sin,Tây Nguyên,0,0,0,0,0,0,0,0,,,,,,,,,
+862,Bãi Biển Mũi Né Phan Thiết,Phan Thiết,13,26,5,6,24,53,3,7,,,,,,,,,
+863,Kiến An Cung,Cần Thơ,48,116,22,60,6,16,7,7,0114b304-fe46-4eb4-9d16-6b9986baf418,Kiến An Cung,historic_site,cultural_and_historic > historic_site,0.428,2.0,,,1.0
+864,Đền Bà Chúa,Hà Nội,13,38,1,15,3,5,4,6,,,,,,,,,
+865,Chợ Trung Tâm,Hà Nội,43,114,15,49,6,11,3,12,,,,,,,,,
+866,Đặc Sản Miền Tây,TP.HCM,133,494,40,182,14,53,8,45,5995189e-663e-4bda-b1e1-be0629300ada,Đặc Sản Miền Tây,farmers_market,shopping > market > farmers_market,0.652,2.0,183F/31/15 Đường Tôn Thất Thuyết,,1.0
+867,Robinson Beach,Nha Trang,0,0,0,0,1,1,3,3,8a3cc975-45ea-424c-827e-b9c546855e57,Robinson Beach,beach,geographic_entities > land_feature > beach,0.719,2.0,Hon Tre,,1.0
+-1,Vườn Quốc Gia Bidoup Núi Bà,Đà Lạt,70,261,44,152,75,427,5,16,,,,,,,,,
+868,Linh Sơn Cổ Tự,TP.HCM,6,13,4,15,0,1,1,2,,,,,,,,,
+869,Đình Bình Thủy,Cần Thơ,12,27,9,19,1,5,1,6,d243c001-b060-40d3-a057-a0c2b04adab1,Đình Bình Thủy,religious_organization,cultural_and_historic > religious_organization,0.83,2.0,Lê Hồng Phong,,1.0
+870,Bản Lướt,Mộc Châu,0,0,0,0,2,4,1,1,4d5381ce-4754-4658-b547-a532599010af,Bản Lướt,historic_site,cultural_and_historic > historic_site,0.639,2.0,"Bản Lướt, Xã Ngọc Chiến, Mường La",,1.0
+871,Miếu Ngũ Hành,Vũng Tàu,7,23,3,12,1,6,4,8,,,,,,,,,
+872,Chợ Quê,TP.HCM,37,265,21,170,1,37,0,15,,,,,,,,,
+-1,Bến Ninh Kiều Cầu Cần Thơ,Cần Thơ,98,291,60,165,72,115,3,12,,,,,,,,,
+873,Bến Xe Miền Tây,TP.HCM,34,263,24,126,9,39,10,28,61c9b4bf-9d59-4a16-9056-b36ab40c9aee,Bến Xe Miền Tây,parking,travel_and_transportation > parking,0.829,2.0,395 Đ. Kinh Dương Vương,https://bxmt.com.vn/vi/tin-tuc-su-kien.html,1.0
+874,Đông Phong,Hà Nội,277,972,140,457,21,84,19,86,0d49cd43-c81b-446e-ae93-49e2e26392a8,Đông Phong,cultural_center,cultural_and_historic > cultural_center,0.749,2.0,2 Đường La Thành,https://dongphongvn.blogspot.com/,1.0
+875,Linh Sơn Cổ Tự,Vũng Tàu,3,4,1,2,0,0,1,1,,,,,,,,,
+876,Bãi Biển Cổ Thạch,Ninh Thuận,1,1,3,3,12,13,7,8,0497c5e6-8af3-446f-b7d8-29b4602770d5,Bãi Biển Cổ Thạch,historic_site,cultural_and_historic > historic_site,0.769,2.0,,,1.0
+877,Đức Mẹ Núi Cúi,Cát Tiên,0,0,0,0,0,1,1,1,,,,,,,,,
+878,Chùa Khánh Lâm,Hà Nội,0,4,2,2,1,1,0,3,,,,,,,,,
+879,Đèo An Khê,Quy Nhơn,0,0,0,0,0,0,1,1,29a879dd-5ce4-4705-abb3-41df67cad8fd,Đèo An Khê,mountain,geographic_entities > land_feature > mountain,0.788,2.0,,,1.0
+880,Bến Tàu,Côn Đảo,20,67,15,29,37,90,9,21,5b6795da-a8f7-4cd4-812f-26103419ff7a,Bến Tàu,pier,geographic_entities > built_feature > pier,0.535,2.0,,,1.0
+881,Cát Hải Hải Phòng,Cát Bà,1,1,0,0,0,0,1,1,8f76a3fb-644a-40d6-a309-59c425bcc040,Cát Hải Hải Phòng,historic_site,cultural_and_historic > historic_site,0.652,2.0,Cát Hải Hải Phòng,https://khanganvn.com/,1.0
+882,Tượng Chúa Kitô Vua,Vũng Tàu,7,48,10,30,20,250,5,25,,,,,,,,,
+883,Bảo Tàng Cội Nguồn,Phú Quốc,50,119,16,27,63,144,4,9,df58731d-dca9-4df0-85ef-32f71ae64f77,Bảo Tàng Cội Nguồn,museum,arts_and_entertainment > museum,0.976,2.0,"149, Trần Hưng Đạo",http://www.coinguonphuquoc.com,1.0
+884,Đèo Cù Hin,Nha Trang,0,0,0,0,0,4,2,4,c24266c1-5dd0-4b60-9ab0-b73f73440390,Đèo Cù Hin,historic_site,cultural_and_historic > historic_site,0.912,2.0,"Nguyễn Tất Thành, Cam Lâm, Khánh Hòa",https://www.youtube.com/c/LoticaVlog,1.0
+885,Trung Tâm Hành Hương,Châu Đốc,6,9,4,11,2,3,0,2,b0068976-b1ba-45c4-81d1-43ad3dc840ee,Trung Tâm Hành Hương,religious_organization,cultural_and_historic > religious_organization,0.541,2.0,Bình Trung,,1.0
+-1,Chợ Tuy Hòa,Phú Yên,100,268,41,142,15,40,1,12,,,,,,,,,
+886,Động Cô Tiên,Huế,0,0,0,0,0,0,0,0,,,,,,,,,
+887,Đài Truyền Hình Tp Hcm,TP.HCM,221,1230,145,584,57,245,32,127,,,,,,,,,
+888,Khu Du Lịch Bàu Trắng,Phan Thiết,1,2,0,0,0,0,3,5,,,,,,,,,
+889,Núi Chúa Bà Nà,Đà Nẵng,7,22,8,11,2,5,2,9,34c3a00c-d6b2-45a2-9c4c-6f26e01f0a4a,Núi Chúa Bà Nà,mountain,geographic_entities > land_feature > mountain,0.72,2.0,,,1.0
+890,Khu Đô Thị Pháp Vân Tứ Hiệp,Hà Nội,42,106,13,27,6,10,13,41,ef1855cd-570e-4acb-ac52-7c28d553cc3e,Khu Đô Thị Pháp Vân - Tứ Hiệp,historic_site,cultural_and_historic > historic_site,0.645,2.0,Hoàng Mai,http://www.hud.com.vn/,0.96
+891,Hoàng Mai Hà Nội,Hà Nội,11,101,1,38,1,9,3,20,f522dcc0-568b-48e1-9e90-f0129b68b513,"Hoàng Mai, Hà Nội",historic_site,cultural_and_historic > historic_site,0.646,2.0,Hoangmai,http://hoangmai.hanoi.gov.vn/,0.97
+892,Hà Nội Hà Nội,Hà Nội,754,1632,253,616,362,799,76,156,0887ae40-5dce-4c52-869e-3c86933994c7,Hà Nội Hà Nội,historic_site,cultural_and_historic > historic_site,0.382,2.0,,,1.0
+893,Tây Côn Lĩnh,Hà Giang,0,0,0,0,0,0,0,0,,,,,,,,,
+894,Chùa Tam Chúc Hà Nam,Hà Nội,0,0,0,0,0,0,1,1,381b43ae-bc7b-45de-9b15-f07e00b07760,Chùa Tam Chúc - Hà Nam,historic_site,cultural_and_historic > historic_site,0.666,2.0,"Ba Sao, huyện Kim Bảng",,0.95
+895,Núi Trường Lệ,Ninh Bình,3,37,1,7,1,29,0,8,,,,,,,,,
+896,Vườn Châu Âu,Hà Nội,106,425,33,169,12,42,22,79,,,,,,,,,
+-1,Chùa Linh Phước Đà Lạt,Đà Lạt,214,794,149,382,376,1109,27,53,b32bd2c5-a643-4f77-84ba-7cf2b0c008a9,Chùa Linh Phước - Đà Lạt,historic_site,cultural_and_historic > historic_site,0.643,2.0,Đường Nguyễn Thái Học,,0.96
+897,Hòn Bờ Đập,Phú Quốc,0,0,0,0,0,0,0,0,,,,,,,,,
+898,Bãi Nam,Phú Quốc,2,3,2,4,12,21,0,0,,,,,,,,,
+899,Hòn Ông,Phú Quốc,0,0,0,0,0,0,0,0,,,,,,,,,
+900,Chùa Non Nước,Hà Nội,2,2,1,2,0,1,1,2,3dee5c34-34d6-4bd4-82f6-b75e61facebf,Chùa Non Nước,religious_organization,cultural_and_historic > religious_organization,0.523,2.0,,,1.0
+901,Cù Lao An Bình,Mỹ Tho - Bến Tre,0,2,0,1,0,0,0,0,,,,,,,,,
+902,Bãi Đá Bảy Màu,Ninh Thuận,1,2,3,3,12,13,7,8,7ecf00f9-60a0-4f7e-926a-31bb5b55f13e,Bãi Đá Bảy Màu,beach,geographic_entities > land_feature > beach,0.889,2.0,Khu du Lịch Cổ Thạch,,1.0
+903,Hoàng Su Phì Hà Giang,Hà Giang,6,7,2,2,6,6,2,2,b37a183c-e5d1-4d75-89db-ad3c1c9621d8,"Hoàng Su Phì, Hà Giang",historic_site,cultural_and_historic > historic_site,0.855,2.0,huyện Hoàng Su Phì,https://www.facebook.com/groups/hagiang.dulich,0.98
+904,Chợ Cái Dăm,Hạ Long,145,264,56,76,104,173,11,26,,,,,,,,,
+905,Bến Phà Cái Viềng,Cát Bà,0,0,0,0,0,0,0,0,,,,,,,,,
+906,Núi Xuân Vân,Quy Nhơn,2,8,1,3,0,2,1,1,,,,,,,,,
+907,Du Lịch Cần Giờ,Vũng Tàu,3,17,3,13,3,6,2,4,92e25607-96a9-49d3-b6c9-d45cdcf45b26,Du Lịch Cần Giờ,beach,geographic_entities > land_feature > beach,0.755,2.0,"Thị Trấn Cần Thạnh, Huyện Cần Giờ",,1.0
+908,Khu Du Lịch Suối Tiên,Phan Thiết,2,11,0,5,0,27,1,6,fe7089eb-fd65-4188-af3c-b83f9976c442,Khu Du Lịch Suối Tiên,arts_and_entertainment,arts_and_entertainment,0.714,2.0,Mũi Né,,1.0
+909,Hang Lùng Khúy,Hà Giang,0,0,0,0,0,0,0,0,,,,,,,,,
+910,Langfarm Center Nông Trại Cổ Tích,Đà Lạt,295,755,117,405,269,993,10,30,c7047b81-0861-4203-91b0-6334fe456eae,Langfarm Center - Nông Trại Cổ Tích,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.568,2.0,1 Đường Hoàng Diệu,https://langfarmcenter.com/,0.97
+911,Địa Tạng Phi Lai Tự,Ninh Bình,0,0,0,0,0,0,1,1,,,,,,,,,
+912,Đàn Kính Thiên,Ninh Bình,0,0,0,0,0,1,1,1,f5116b87-b871-47e6-9dad-cc916c34d62f,Đàn Kính Thiên,historic_site,cultural_and_historic > historic_site,0.584,2.0,"Xã Gia Sinh, Huyện Gia Viễn",,1.0
+913,Cam Ranh Bay,Nha Trang,2,9,0,0,5,8,1,1,34fa5d19-a108-4f58-9457-9108fa6c0943,Cam Ranh Bay,historic_site,cultural_and_historic > historic_site,0.931,2.0,Nguyen Tat Thanh,https://en.m.wikipedia.org/wiki/Cam_Ranh,1.0
+914,Thiền Viện Trúc Lâm Chân Nguyên,Vũng Tàu,0,1,0,0,4,12,3,4,639e513d-9a10-418a-9df4-a95551ab129d,Thiền Viện Trúc Lâm Chân Nguyên,religious_organization,cultural_and_historic > religious_organization,0.885,2.0,Chân Núi Kỳ Vân,,1.0
+915,Chợ Nổi Miền Tây,Cần Thơ,13,62,19,67,6,13,1,6,92b6896c-20e0-4967-b3b1-d83906d5509f,Chợ Nổi Miền Tây,fairgrounds,arts_and_entertainment > festival_venue > fairgrounds,0.429,2.0,Miền Tây,http://trianthayco5ptn.vn/,1.0
+916,Cầu Cổ Chiên,Mỹ Tho - Bến Tre,13,74,7,35,3,12,1,5,,,,,,,,,
+917,Chùa Lò Gạch,Mỹ Tho - Bến Tre,0,0,0,0,0,0,0,2,,,,,,,,,
+918,Bảo Tàng Dừa Sáp Trà Vinh,Cần Thơ,0,0,0,0,0,0,1,1,3d611856-5bea-4572-a4bf-cb9613d73cd6,Bảo Tàng Dừa Sáp Trà Vinh,museum,arts_and_entertainment > museum,0.699,2.0,"221 Ấp 2, Xã Tam Ngãi, Tỉnh Vĩnh Long ",https://baotangduasap.com/,1.0
+919,Hòn Bịp,Phú Yên,0,0,0,0,0,0,0,0,,,,,,,,,
+920,Bãi Khem,Phú Quốc,59,198,9,60,29,84,2,9,2e1e4d0d-3d54-4e44-9261-7bf22239f20e,Bãi Khem,beach,geographic_entities > land_feature > beach,0.538,2.0,Thị trấn An Thới,,1.0
+921,Đền Bắc Hà,Sa Pa,9,16,10,11,13,22,2,7,26e0fffd-1472-435f-a668-a293e1763681,Đền Bắc Hà,historic_site,cultural_and_historic > historic_site,0.807,2.0,"Đền Bắc Hà, TT Bắc Hà",https://www.facebook.com/groups/laocai.dulich,1.0
+922,Hòn Trọc,Côn Đảo,0,0,0,0,0,0,0,0,,,,,,,,,
+923,Hòn Tre Lớn,Côn Đảo,0,0,0,0,0,0,0,0,,,,,,,,,
+924,Vườn Quốc Gia U Minh Hạ,Cà Mau,0,0,0,0,0,0,1,1,d5ee9897-2457-4976-a5e4-4d4a5310f8b1,Vườn quốc gia U Minh Hạ,national_park,sports_and_recreation > park > national_park,0.918,2.0,"Ấp Vồ Dơi, xã Đá Bạc, tỉnh Cà Mau",http://vuonqgumh.camau.gov.vn/wps/portal/,1.0
+925,Thung Lũng Tình Yêu,Hà Nội,223,1121,134,510,14,100,27,78,af9cd12d-fdc0-47e8-9179-b2a96f148bfc,Thung Lũng Tình Yêu,historic_site,cultural_and_historic > historic_site,0.579,2.0,78 Ngõ 180 Nguyễn Lương Bằng,http://combotravel.vn/,1.0
+926,Bãi Biển Hải Tiến,Ninh Bình,25,40,1,4,52,68,4,5,737b82f6-9996-4de3-83f8-7a0b63fc268b,Bãi Biển Hải Tiến,beach,geographic_entities > land_feature > beach,0.759,2.0,Xã Hoằng Tiến Và Hoằng Hải,http://haitienbeach.com/,1.0
+927,Chùa Bửu Quang,Phan Thiết,3,12,0,7,1,1,0,1,,,,,,,,,
+928,Chùa Linh Quy Pháp Ấn,Cát Tiên,0,0,3,4,0,0,0,0,,,,,,,,,
+929,Núi Cô Tô,Châu Đốc,0,1,0,0,0,0,0,0,912409b2-0582-433d-9b45-7bfab3532e05,Núi Cô Tô,mountain,geographic_entities > land_feature > mountain,0.421,2.0,Thị xã Cô Tôhuyện Tri Tôn ,,1.0
+930,Suối Cá Thần,Ninh Bình,10,14,7,9,4,5,1,1,4c33bef3-6bdd-48dd-a6b2-1af4a06a8bf4,Suối Cá Thần,historic_site,cultural_and_historic > historic_site,0.734,2.0,,,1.0
+931,Bãi Sao Biển,Phú Quốc,1,2,0,0,0,0,2,2,cfaa4075-d2cf-44ea-a294-3230f4c96492,Bãi Sao Biển,beach,geographic_entities > land_feature > beach,0.775,2.0,"Ấp Rạch Vẹm, Xã Gạch Dầu",,1.0
+932,Cam Cao Phong,Hà Nội,138,553,60,240,18,58,25,111,2611cb68-182e-4b47-be49-5ed295b71792,Cam Cao Phong,agricultural_service,services_and_business > agricultural_service,0.646,2.0,Khu 2 Thị trấn Cao Phong,http://nhavuoncamcaophong.com/,1.0
+933,Khu Du Lịch Mũi Nai,Hà Tiên,1,4,0,1,3,7,2,5,2c7d32b1-108f-4bd2-98b2-244a511eb41c,Khu Du lịch Mũi Nai,historic_site,cultural_and_historic > historic_site,0.759,2.0,,www.dulichhatien.vn,1.0
+934,Đầm Sen,Hà Nội,0,0,1,2,0,0,0,3,,,,,,,,,
+935,Đồi Cừu Vũng Tàu,Vũng Tàu,0,0,1,1,0,0,0,0,,,,,,,,,
+936,Vinwonders Vũ Yên,Hạ Long,0,0,0,0,0,0,0,1,3a2961cf-41fe-4fa7-8706-333410825229,VinWonders Vũ Yên,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.404,2.0,Đảo,,1.0
+937,Làng Hành Hương Yên Tử,Hạ Long,2,5,1,1,2,2,1,3,073894df-c63c-4c9a-899c-32236d564967,Làng Hành Hương Yên Tử,music_venue,arts_and_entertainment > performing_arts_venue > music_venue,0.806,2.0,,,1.0
+938,Suối Tre,Cát Tiên,0,4,3,4,1,1,0,1,57d3d9e1-0968-4a27-90e6-0ef1416904aa,Đập Suối Tre,nature_reserve,geographic_entities > land_feature > nature_reserve,0.556,2.0,,,1.0
+939,Khu Du Lịch Sinh Thái Thác Giang Điền,TP.HCM,1,1,0,0,1,1,0,2,,,,,,,,,
+941,Phố Biển,Vũng Tàu,228,532,92,213,44,178,8,35,,,,,,,,,
+-1,Động Thiên Đường,TP.HCM,256,1244,114,448,22,189,17,104,,,,,,,,,
+942,Đồi Cát Mũi Né,Phan Thiết,91,331,45,168,33,121,12,33,,,,,,,,,
+943,Chiềng Khoa,Mộc Châu,0,0,0,0,0,1,1,1,90170758-4408-4db2-8e99-0456c1ece0c9,Chiềng Khoa,historic_site,cultural_and_historic > historic_site,0.786,2.0,Chieng Khoa,,1.0
+944,Bảo Tàng Dân Tộc Học,Hà Nội,127,694,73,308,13,75,17,71,,,,,,,,,
+945,Rừng Núi Tây Bắc,Hà Nội,155,374,78,186,12,50,35,92,,,,,,,,,
+946,Sa Pa Lào Cai,Sa Pa,19,94,11,24,17,40,7,10,f5740d79-be35-493e-ab43-8b3abf1d791d,"Sa Pa, Lào Cai",historic_site,cultural_and_historic > historic_site,0.732,2.0,"Sapa, 37 Đường Nguyễn Huệ",https://www.facebook.com/sapa.laocai.24,0.96
+-1,Cầu Long Biên,Hà Nội,1,255,0,81,0,44,0,17,f94033d6-e426-4a7f-a6cf-833ffcf3d515,Long Bien Bridge,bridge,geographic_entities > built_feature > bridge,0.82,2.0,Cầu Long Biên,,1.0
+947,Cao Dai Temple,TP.HCM,524,1750,221,705,453,823,43,142,cb429e4a-587f-4475-8d7f-70abebd067f6,Cao Dai Temple,religious_organization,cultural_and_historic > religious_organization,0.709,2.0,189 Ð Nguyen Trung Truc,,1.0
+948,Chùa Ngọc Hoàng,TP.HCM,326,1134,215,678,63,189,19,95,,,,,,,,,
+949,Sơn Trạch,Phong Nha,11,24,5,6,25,54,3,5,6619c243-4132-442d-bc73-710ce21fc300,Sơn Trạch,historic_site,cultural_and_historic > historic_site,0.758,2.0,,,1.0
+950,Vietnamese Women S Museum,Hà Nội,287,1524,166,780,59,561,58,181,ebe226c4-ab54-4d5f-9c36-1acfd8788c3a,Vietnamese Women's Museum,museum,arts_and_entertainment > museum,0.985,2.0,36 Lý Thường Kiệt,https://www.wilque.vn/vn/product/bao-tang-phu-nu-viet-nam-p136,0.96
+952,Chùa Lộc Thọ,Nha Trang,45,134,19,71,9,16,2,9,cfc874ef-aff2-4440-b425-0f3c31150302,Chùa Lộc Thọ,religious_organization,cultural_and_historic > religious_organization,0.832,2.0,Thôn Ngọc Hội,,1.0
+953,Hương Sen,TP.HCM,5,36,6,31,0,4,4,29,6daaee42-de53-4a99-94b0-56acc21d24b1,Hương Sen,historic_site,cultural_and_historic > historic_site,0.621,2.0,,,1.0
+954,Tran Phu Bridge,Nha Trang,138,765,69,335,110,386,24,63,047f8e4a-be96-4f87-b92e-4ee875758807,Tran Phu Bridge,historic_site,cultural_and_historic > historic_site,0.565,2.0,Đường Trần Phú,,1.0
+955,Thien Duong Cave,Phong Nha,0,0,0,0,0,0,2,2,d4792927-c045-4a64-839e-774ce446dc79,Thien Duong Cave,historic_site,cultural_and_historic > historic_site,0.816,2.0,,,1.0
+956,Phố Phan Đình Phùng,Hà Nội,273,989,138,419,70,281,8,84,,,,,,,,,
+957,Hòn Một,Hà Tiên,0,0,0,0,0,0,0,0,,,,,,,,,
+958,Hòn Đụng,Hà Tiên,0,0,0,0,0,0,0,0,,,,,,,,,
+959,Dinh Thống Đốc Nam Kỳ,TP.HCM,526,1771,198,686,144,581,64,164,89f4fc75-c7a4-40fd-8377-476dd911a2c2,Museum of Ho Chi Minh City,museum,arts_and_entertainment > museum > history_museum,0.987,2.0,65 Lý Tự Trọng,https://hcmc-museum.edu.vn/,1.0
+961,Phương Đông,Ninh Bình,87,305,44,99,8,20,13,53,ddc98ab3-bd56-4b6c-ab6a-c252922ae17d,Phương Đông,historic_site,cultural_and_historic > historic_site,0.597,2.0,1 Đường Pháp Vân,,1.0
+962,Đền Thờ Vua Hùng,Mỹ Tho - Bến Tre,114,990,89,459,34,205,37,103,,,,,,,,,
+963,Mt Fansipan,Sa Pa,1,1,3,3,0,1,5,5,c1c6e9c0-e7bb-4493-adef-d754e01e0463,Mt. Fansipan,mountain,geographic_entities > land_feature > mountain,0.735,2.0,,,0.96
+964,Chùa Ông,Mỹ Tho - Bến Tre,50,228,43,138,12,28,5,19,90257ac9-ca1b-4604-b5dc-b7127b0259e8,Chùa Ông,religious_organization,cultural_and_historic > religious_organization,0.916,2.0,Đường Trưng Trắc,,1.0
+965,Công Viên Ba Tơ,Lý Sơn,16,89,7,53,8,19,1,5,b4c7c251-217d-4679-b41f-eb89950de9d1,Công viên Ba Tơ,park,sports_and_recreation > park,0.431,2.0,1 Đ.Tôn Đức Thắng,,1.0
+966,Đồng Tháp Mười,Mỹ Tho - Bến Tre,3,9,5,12,0,1,1,4,7d690099-1651-4c1f-bc99-5fba8a29b6ed,Đồng Tháp Mười,historic_site,cultural_and_historic > historic_site,0.557,2.0,,,1.0
+967,Chùa Phổ Đức,Mỹ Tho - Bến Tre,68,238,24,109,3,14,2,8,,,,,,,,,
+968,Công Viên Nước Vũng Tàu,Vũng Tàu,90,316,53,154,24,48,10,25,222701a8-0e72-4482-88c1-b330921cff05,Công Viên Nước Vũng Tàu,park,sports_and_recreation > park > water_park,0.896,2.0,36 Nguyễn Thái Học,,1.0
+969,Cát Lở,Vũng Tàu,1,19,0,12,1,6,1,1,,,,,,,,,
+970,Viet Hai Village,Cát Bà,44,143,7,41,6,28,4,12,999d1837-d91a-4808-b9e1-33036bf14dfb,Viet Hai Village,historic_site,cultural_and_historic > historic_site,0.525,2.0,Đường Cát Bi,,1.0
+971,Trung Trang Cave,Cát Bà,0,0,0,0,1,2,0,2,,,,,,,,,
+972,St Joseph S Cathedral,Hà Nội,482,2039,238,927,292,931,66,228,,,,,,,,,
+973,Phở Hà Nội,Hà Nội,193,725,78,271,23,117,25,81,5f200f5a-9704-4ec8-8726-4feeb771518e,Phở Hà Nội,historic_site,cultural_and_historic > historic_site,0.617,2.0,181 Phố Trần Quốc Vượng,,1.0
+974,Bến Cảng Bãi Vòng,Phú Quốc,14,19,0,3,2,7,1,2,ad3b1a99-831b-42f9-8473-7cabcc3b0fb8,Bến Cảng Bãi Vòng,parking,travel_and_transportation > parking,0.61,2.0,,,1.0
+975,Khu Du Lịch Sinh Thái,Cần Thơ,1,6,2,9,0,0,0,1,,,,,,,,,
+976,Bãi Biển Đồ Sơn,Hạ Long,14,21,0,1,10,29,3,6,7d1b3194-f031-4a69-9303-951097412c94,Bãi biển Đồ Sơn,beach,geographic_entities > land_feature > beach,0.771,2.0,,,1.0
+977,Chùa Thiên Khánh,Mỹ Tho - Bến Tre,16,94,9,50,2,8,1,3,,,,,,,,,
+978,Thành Nghệ An,Khác,53,264,22,82,4,20,7,34,,,,,,,,,
+979,Chợ Phú Quý,TP.HCM,2,4,2,2,0,1,3,3,,,,,,,,,
+980,Đảo Quan Lạn,Hạ Long,0,1,0,0,0,0,1,1,f1e37f77-b660-4619-b148-78759d29cf7c,Đảo Quan Lạn,historic_site,cultural_and_historic > historic_site,0.633,2.0,Quan Lạn,,1.0
+981,Hang Quân Y,Cát Bà,0,0,0,0,0,0,1,1,1e828272-149d-4f3a-ac56-c2bbd5bc60f9,Hang Quân Y,mountain,geographic_entities > land_feature > mountain,0.766,2.0,Cát Bà,,1.0
+-1,Sông Hương,Hà Nội,170,698,99,364,54,179,29,86,9aac9dfb-cf91-46db-83d9-256767b783eb,Sông Hương,arts_and_entertainment,arts_and_entertainment,0.802,2.0,"Sông Hồng, 8 Đường Trường Chinh",,1.0
+982,Di Tích Nhà Tù Phú Quốc,Phú Quốc,4,4,0,0,3,3,3,3,df02330e-c111-4eae-b49d-1b5e43c94354,Di Tích Nhà Tù Phú Quốc,historic_site,cultural_and_historic > historic_site,0.419,2.0,Đường Nguyễn Văn Cừ,,1.0
+983,Sông Nước Miền Tây,Hà Nội,268,1466,169,726,65,561,65,191,f5a6d9f9-329e-4725-be0a-d82034b91b39,Sông Nước Miền Tây,river,geographic_entities > water_feature > river,0.526,2.0,52 Phố Tràng Tiền,,1.0
+984,Cánh Đồng Tà Pạ,Châu Đốc,5,15,5,12,0,1,2,3,f160edea-0877-44cc-84a6-622dc30ebdd7,Cánh Đồng Tà Pạ,historic_site,cultural_and_historic > historic_site,0.495,2.0,Tà Pạ,,1.0
+985,Cat Ba National Park,Cát Bà,42,107,5,11,111,172,5,7,12b5756b-2f5a-474b-8c67-e5968ba759c9,Cat Ba National Park,national_park,sports_and_recreation > park > national_park,0.772,2.0,"Cat Ba Island, Cat Ba District, Hai Phong City",http://de.wikipedia.org/wiki/index.html?curid=3794708,1.0
+986,Thiền Viện Trúc Lâm Bạch Mã,Huế,0,0,0,0,0,0,0,0,89c94b21-07b3-4b0c-8db5-f7e9fd8227e8,Thiền Viện Trúc Lâm Bạch Mã,religious_organization,cultural_and_historic > religious_organization,0.604,2.0,Bạch Mã,http://truclambachma.net/,1.0
+987,Sapa Mù Sương,Sa Pa,151,281,39,75,189,419,19,38,600d3b33-6d8a-420b-9856-a898cf3077c9,Sapa Mù Sương,mountain,geographic_entities > land_feature > mountain,0.78,2.0,,,1.0
+988,Động Tam Cốc,Ninh Bình,4,4,1,1,9,17,2,4,,,,,,,,,
+989,Thiền Viện Thường Chiếu,TP.HCM,1,10,1,9,1,3,1,3,0abd3737-a928-472e-bcb4-ebace1ea11ff,Thiền Viện Thường Chiếu,religious_organization,cultural_and_historic > religious_organization,0.743,2.0,Phước Thái_Long Thành_Đồng Nai,http://www.thuongchieu.net/,1.0
+990,Chùa Niết Bàn,TP.HCM,270,1177,86,453,75,479,32,120,,,,,,,,,
+991,Huu Tiep Lake,Hà Nội,147,465,78,246,28,96,21,76,7fe45134-cfc8-43ab-8d5d-01a71421b9db,Hồ Hữu Tiệp,lake,geographic_entities > water_feature > lake,0.692,2.0,,,1.0
+992,Cột Cờ Mai Châu,Mai Châu,0,3,1,1,0,1,1,1,b7f27376-4bdf-425e-8782-c85316ebc94d,Cột Cờ Mai Châu,arts_and_entertainment,arts_and_entertainment,0.767,2.0,6,,1.0
+993,Bản Hồ,Sa Pa,0,0,0,0,0,0,1,1,80629ba4-83a8-49ff-870b-9938cd7c47c0,Bản Hồ,historic_site,cultural_and_historic > historic_site,0.79,2.0,,,1.0
+-1,Tháp Bạc,Quy Nhơn,1,4,1,1,0,0,0,1,,,,,,,,,
+994,Núi Ông,Quy Nhơn,0,0,0,0,0,0,0,0,,,,,,,,,
+995,Hòn Đước,Hà Tiên,0,0,0,0,0,0,0,0,,,,,,,,,
+996,Hòn Đốc,Hà Tiên,0,0,1,1,1,1,1,1,,,,,,,,,
+997,Hòn Tre Vinh,Hà Tiên,0,0,0,0,0,0,0,0,,,,,,,,,
+998,Phù Cát Bình Định,Quy Nhơn,6,15,7,26,1,2,3,4,d51c1015-acc3-47df-95cb-32b67b2a9149,Phù Cát - Bình Định,monument,cultural_and_historic > memorial_site > monument,0.562,2.0,    ,,0.94
+999,Biển Hồ Cốc,Vũng Tàu,0,0,0,0,5,6,6,6,dc5c1d9c-d618-41da-85fa-e4de801c481c,Biển Hồ cốc,beach,geographic_entities > land_feature > beach,0.606,2.0,,,1.0
+1000,Trảng Bàng Tây Ninh,Tây Ninh,38,67,25,50,1,6,5,6,a4ee2330-bc79-481c-b70a-3424f53e598e,Trảng Bàng - Tây Ninh,historic_site,cultural_and_historic > historic_site,0.713,2.0,Thị xã Trảng Bàng,https://vi.wikipedia.org/wiki/Tr%E1%BA%A3ng_B%C3%A0ng,0.95
+1001,Vườn Cò Bằng Lăng,Cần Thơ,239,536,141,347,81,161,13,24,,,,,,,,,
+1003,Diamond Plaza,TP.HCM,318,1583,165,680,48,415,47,162,,,,,,,,,
+1004,Làng Tí Hon,TP.HCM,349,1318,166,670,64,276,32,154,,,,,,,,,
+1005,Khu Du Lịch The Bcr,TP.HCM,0,1,0,1,0,2,1,2,b9314cd9-350e-4ed6-9819-aea92c0eb0cf,Khu Du Lịch The BCR,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.91,2.0,150 Đường Tam Đa,,1.0
+1006,Hòn Tài Lớn,Côn Đảo,0,0,0,0,0,0,0,0,,,,,,,,,
+1007,Chùa Nam Sơn,Đà Nẵng,12,61,12,39,3,7,0,2,,,,,,,,,
+1008,Chùa Quán Thế Âm,TP.HCM,163,599,74,360,19,96,12,44,,,,,,,,,
+-1,Thành Thái,TP.HCM,211,1034,134,518,41,160,26,104,,,,,,,,,
+1009,Chùa Linh Phong,Đà Lạt,9,24,14,41,30,111,0,3,,,,,,,,,
+1010,Đảo Gò Găng,Vũng Tàu,0,0,0,0,1,1,0,0,0f32eb14-5f4c-40c7-a53c-63acdd210e6b,Đảo Gò Găng,resort,lodging > resort,0.963,2.0,Đảo Gò Găng,http://vungtautour.com.vn/,1.0
+1011,Red River Vietnam,Hà Nội,42,270,19,106,12,62,8,54,05d25050-21f5-4214-9e9c-6343b4f5b975,Red River (Vietnam),river,geographic_entities > water_feature > river,0.784,2.0,,,0.94
+1012,Chùa Từ Quang,TP.HCM,112,491,55,319,12,47,9,34,,,,,,,,,
+1013,Eo Gió Beach,Quy Nhơn,2,31,1,4,3,19,2,8,eaea8196-5dee-4373-8132-36ead65b068d,Eo Gió Beach,beach,geographic_entities > land_feature > beach,0.803,2.0,"thôn Lý Lương, xã Nhơn Lý",http://hoangthaoquynhon.com/,1.0
+1014,Nguyễn Thiên Thuật,TP.HCM,397,1176,145,477,61,204,41,100,df6c8cad-edfa-4963-ba10-8e9153da89ce,Chung Cư Nguyễn Thiện Thuật,historic_site,cultural_and_historic > historic_site,0.836,2.0,Lô F1 Hẻm 251 Nguyễn Thiện Thuật,http://canhogiarenhatrang.blogspot.com/,1.0
+1015,Bản Nhùng,Hà Giang,0,0,0,0,0,0,1,1,1dd49f2c-c250-4d02-b86c-1afde577c17c,Bản Nhùng,historic_site,cultural_and_historic > historic_site,0.725,2.0,,,1.0
+1016,Chùa Thiện Quang,Phan Thiết,1,2,0,0,3,5,0,0,,,,,,,,,
+1017,Chùa Di Đà,Cát Tiên,0,0,0,0,0,0,0,0,,,,,,,,,
+1018,Làng Sen,Khác,4,4,4,6,0,0,4,4,,,,,,,,,
+1019,White Sand Dunes,Phan Thiết,15,39,6,10,35,65,3,6,15bed343-bac1-4e47-996e-57c9d2d9c4c9,White Sand Dunes,historic_site,cultural_and_historic > historic_site,0.633,2.0,,,1.0
+1020,Cầu Bạch Đằng,Hạ Long,0,0,0,0,0,0,0,0,c2227a72-91f8-4245-949d-a9b4b087b4da,Cầu Bạch Đằng,bridge,geographic_entities > built_feature > bridge,0.576,2.0,,,1.0
+1022,Đền Cô Tiên,Ninh Bình,8,11,0,1,0,1,4,4,3e8bfbfe-6647-41a2-a87e-1dbab4d20f5b,Đền Cô Tiên,beach,geographic_entities > land_feature > beach,0.788,2.0,,namcuong.villas,1.0
+1023,Biển Bảo Ninh,Phong Nha,6,25,1,2,7,20,2,5,00b5f739-dd36-49d7-b251-62b0c76130f4,Biển Bảo Ninh,beach,geographic_entities > land_feature > beach,0.736,2.0,tp Đồng Hới,https://www.facebook.com/BienBaoNinh,1.0
+1024,Vinwonders Cửa Hội,Khác,10,15,0,1,3,4,0,1,4bdb58c1-3a4f-4e43-be21-f99c8a2c82c3,VinWonders Cửa Hội,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.498,2.0,"Bãi biển Cửa Lò, Đ, Bình Minh",https://vinwonders.com/vi/vinwonders-cua-hoi/,1.0
+1025,Bai Dinh Pagoda,Ninh Bình,2,7,0,2,4,14,2,2,10370c7a-c198-44eb-8030-cc82bd04d8ae,Bai Dinh Pagoda,religious_organization,cultural_and_historic > religious_organization,0.854,2.0,"Gia Sinh, Gia Viễn, Ninh Bình, Việt Nam",http://chuabaidinhninhbinh.vn/,1.0
+-1,Bái Đính Temple,Ninh Bình,2,7,0,2,2,16,1,2,,,,,,,,,
+1026,Hang Sơn Đoòng,Phong Nha,15,24,5,6,32,56,3,5,6f6300e5-de6f-46cd-a306-ac8a4f8f5909,Hang Sơn Đoòng,historic_site,cultural_and_historic > historic_site,0.414,2.0," Quảng Bình, Vietnam",,1.0
+1027,Bãi Biển Sầm Sơn,Ninh Bình,29,92,10,27,80,179,12,24,9914f10b-ae55-49ec-b74a-15c397a21a08,Sầm Sơn Beach,beach,geographic_entities > land_feature > beach,0.937,2.0,35 Đường Nguyễn Trãi,https://samsonthanhhoa.com/,1.0
+1028,Núi Tản Viên,Hà Nội,0,0,0,0,0,0,2,5,bfad9ff9-e518-490a-a370-1f4a4076e691,Dãy núi Ba Vì,mountain,geographic_entities > land_feature > mountain,0.707,2.0,Tản Lĩnh Ba Vì Hà Tây,,1.0
+1029,Coco Beach Camp,Phan Thiết,0,0,0,0,0,3,1,1,7b84e066-90f4-430c-b3ed-fced775379e0,Coco Beach Camp,beach,geographic_entities > land_feature > beach,0.738,2.0,"Lagi, Bình Thuận",,1.0
+1030,Cầu Tàu Tình Yêu,Đà Nẵng,65,387,29,192,39,159,4,43,64e0554f-8793-4f84-912a-4cf1d4bf1d9f,Cầu Tàu Tình Yêu,arts_and_entertainment,arts_and_entertainment,0.266,2.0,"Trần Hưng Đạo, An Hải Tây, Sơn Trà",,1.0
+1031,Vườn Quốc Gia U Minh Thượng,Cà Mau,0,0,0,0,1,1,0,0,,,,,,,,,
+1032,Chùa Bồ Đề Đạo Tràng,TP.HCM,6,16,3,14,1,3,1,4,,,,,,,,,
+-1,Con Dao National Park,Côn Đảo,0,0,0,0,0,0,0,0,,,,,,,,,
+1033,Dong Van Karst Plateau Geopark,Hà Giang,7,11,2,4,13,14,2,3,7a1fad65-d84b-4041-a35e-cb8995f5f67a,Dong van Karst Plateau Geopark,historic_site,cultural_and_historic > historic_site,0.535,2.0,Đường Trần Hưng Đạo,,1.0
+1034,Bai Tu Long National Park,Hạ Long,0,0,0,0,0,0,0,0,,,,,,,,,
+1035,Bãi Biển Tuy Hòa,Phú Yên,20,43,9,20,7,32,1,6,16c288ae-2165-4609-84f1-15a6ddfa5c3c,Bãi Biển Tuy Hòa,beach,geographic_entities > land_feature > beach,0.628,2.0,1 Đường Độc Lập,,1.0
+1036,Quảng Trường Hồ Chí Minh,Khác,73,287,59,173,6,31,10,26,ef2f7a53-55d6-4d36-b905-9e2beca08092,Quảng Trường Hồ Chí Minh,park,sports_and_recreation > park,0.966,2.0,"Hồ Tùng Mậu, Trường Thi",http://www.baotanghochiminh.vn,1.0
+1037,Paradise Cave,Phong Nha,2,2,0,0,0,0,1,1,a4fdc554-63d6-4e1b-b9f8-31bbcacaa00e,Paradise cave,national_park,sports_and_recreation > park > national_park,0.547,2.0,"Son Trach, Bo Trach, Quang Binh",http://www.tripadvisor.com/Attraction_Review-g659924-d3169590-Reviews-Paradise_Cave-Dong_Hoi_Quang_Binh_Province.html,1.0
+1038,Tượng Đài Lý Thái Tổ,Hà Nội,314,1619,156,737,111,742,69,203,c9705d49-9973-465e-b1f1-619db65cb080,Tượng Vua Lý Thái Tổ,historic_site,cultural_and_historic > historic_site,0.73,2.0,12 P. Lê Lai,,0.9
+1039,Làng Du Lịch Ông Đề,Cần Thơ,4,7,1,4,0,4,0,4,3d47b7d9-05bd-4fbc-95f4-7416ed186d0e,Làng Du Lịch Ông Đề,arts_and_entertainment,arts_and_entertainment,0.826,2.0,Đường Nguyễn Văn Cừ,,1.0
+1040,Chùa Bửu Long,TP.HCM,2,3,0,1,0,0,0,3,,,,,,,,,
+1041,Đan Viện Thiên An,Huế,0,9,0,7,2,6,2,7,a4f054f1-da48-4fa7-be7a-e8fe17ecde0c,Đan viện Thiên An,religious_organization,cultural_and_historic > religious_organization,0.581,2.0,Thủy Bằng-Tx. Hương Thủy,,1.0
+1042,Bản Khoang,Sa Pa,0,0,0,0,0,0,1,1,9a2ab829-04f8-48a2-b95a-94478f17fd00,Bản Khoang,historic_site,cultural_and_historic > historic_site,0.739,2.0,,,1.0
+1043,Ky Quan San,Sa Pa,0,0,0,0,0,0,0,0,,,,,,,,,
+1044,Chùa Vạn Đức,Đà Lạt,3,7,5,10,0,2,0,0,,,,,,,,,
+1045,Đồ Bàn,Quy Nhơn,0,1,0,0,0,0,2,2,,,,,,,,,
+1046,Chùa Thích Ca,TP.HCM,199,848,129,525,25,122,21,64,0219af00-0e77-47cd-81d4-5a3a515d4c2c,Chùa Thích Ca,religious_organization,cultural_and_historic > religious_organization,0.816,2.0,386/81 Hẻm 386 Lê Văn Sỹ,,1.0
+1047,Nông Sản,TP.HCM,9,49,10,27,0,7,0,1,f4546685-e48d-46e0-89cd-349c0e88db83,Nông Sản,farmers_market,shopping > market > farmers_market,0.632,2.0,34 Bùi Văn Bình,,1.0
+1048,Cổ Loa,Hà Nội,3,6,0,1,1,1,2,6,57b5596d-3cfd-4804-a158-c6683cc1b0de,Co Loa Citadel,historic_site,cultural_and_historic > historic_site,0.861,2.0,Cổ Loa,http://thanhcoloa.vn/index.php?lang=vi,1.0
+1049,Hòn Yến,Phú Yên,0,0,0,0,0,0,0,0,,,,,,,,,
+1050,Hoa Lư Ancient Capital,Ninh Bình,8,28,2,5,3,12,0,1,,,,,,,,,
+1051,Vinpearl Land,Phan Thiết,22,40,7,8,23,71,2,5,b7bd8b76-d8c0-4706-97b3-01e2185287b3,Vinpearl land,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.603,2.0,Остров Vinperl Land,,1.0
+1052,Lăng Lê Văn Duyệt,TP.HCM,324,1222,212,702,60,203,23,105,,,,,,,,,
+1053,Thảo Cầm Viên Sài Gòn,TP.HCM,140,1068,118,493,42,200,32,106,b32e2e4a-a922-46e0-be62-98c845cdc983,Saigon Zoo and Botanical Garden,zoo,arts_and_entertainment > animal_attraction > zoo,0.956,2.0,2 Nguyễn Bỉnh Khiêm,http://vi.wikipedia.org/wiki/index.html?curid=60587,1.0
+1054,Bình Kiến,Phú Yên,0,1,1,4,0,0,1,1,ad09a9c4-d03f-4af1-8c25-698edd47ffb4,Bình Kiến,historic_site,cultural_and_historic > historic_site,0.78,2.0,,,1.0
+1055,Thủ Dầu Một Bình Dương,Cát Tiên,1,2,0,0,1,1,1,1,648af82a-996f-4b8c-8753-fd23811ec778,Thủ Dầu Một Bình Dương,historic_site,cultural_and_historic > historic_site,0.505,2.0,Thủ Dầu Một,,1.0
+1056,Bãi Biển Đà Nẵng,Đà Nẵng,85,281,27,81,144,428,23,40,8383fded-7391-4458-a557-2d7ce20e90b8,Bãi biển Đà Nẵng,beach,geographic_entities > land_feature > beach,0.791,2.0,phạm văn đồng,,1.0
+1057,Cầu Gỗ Ông Cọp,Phú Yên,1,1,0,0,0,0,0,0,6a1cf626-ca43-4f9a-96af-7bca0f231e51,CẦU GỖ ÔNg CọP,bridge,geographic_entities > built_feature > bridge,0.822,2.0,An Ninh Tây,,1.0
+1058,Chùa Bàu Sen,Vũng Tàu,19,32,3,6,13,31,3,6,8d593c2a-5217-4fb9-b189-e56f277a1aaa,Chùa Bàu Sen,beach,geographic_entities > land_feature > beach,0.83,2.0,TT Long Hải,,1.0
+1059,Tịnh Xá Ngọc Hải,Vũng Tàu,1,10,2,3,7,29,1,5,,,,,,,,,
+1060,Chùa Bửu Sơn,Cần Thơ,2,6,1,2,0,1,0,0,,,,,,,,,
+1061,Đầm Cùng,Cà Mau,0,0,0,0,0,0,0,0,f8e1f565-6ac5-439f-814a-71b16a633eb3,Đầm Cùng,bridge,geographic_entities > built_feature > bridge,0.604,2.0,"Đầm Cùng, xã Hàm Rồng",,1.0
+1062,Đồi Cát Quảng Bình,Phong Nha,0,0,0,1,0,0,0,0,0601c3ef-6b0e-4ecf-932b-0d183b32afe6,Đồi Cát Quảng Bình,music_venue,arts_and_entertainment > performing_arts_venue > music_venue,0.825,2.0,Nhân Trạch,https://www.facebook.com/DoiCatQuangBinh,1.0
+1063,Chùa Đại Giác,TP.HCM,159,655,128,406,49,117,27,68,,,,,,,,,
+1064,Van Long Wetland Nature Reserve,Ninh Bình,0,0,0,0,0,0,0,0,,,,,,,,,
+1065,Chợ Xóm Lưới,Vũng Tàu,116,413,38,160,65,243,13,36,,,,,,,,,
+1066,Cố Viên Lầu,Ninh Bình,36,50,8,12,83,135,3,6,d2e1d99f-2cc0-4bc8-908f-7e08ad7ebb43,Cố Viên Lầu,historic_site,cultural_and_historic > historic_site,0.791,2.0,Tam Coc Rd,http://www.langvietco.com/,1.0
+1067,Đền Bà Chúa Thác Bờ,Hà Nội,195,871,79,288,25,89,30,82,76c1c04e-ecd7-4f33-879b-9d6a156431e3,Đền Bà Chúa Thác Bờ,religious_organization,cultural_and_historic > religious_organization,0.782,2.0,"Thung Nai, Cao Phong",https://hanoisuntravel.com/cam-nang-du-lich/review-den-ba-chua-thac-bo-502.html,1.0
+1068,Kim Ngân,TP.HCM,34,86,24,43,3,7,9,24,5678df8c-6ff5-4790-bd0d-9f93cd8f51ee,Kim Ngân,park,sports_and_recreation > park,0.541,2.0,"Số 45 Đường R, Lakeview City, An Phú, Quận 2",http://thoxaytaivuong.vn/,1.0
+1069,Chùa Kim Liên,Hà Nội,214,798,86,331,21,77,20,71,,,,,,,,,
+1070,Dinh Bảo Đại Ii,Đà Lạt,72,232,42,139,67,338,3,15,01cfebf8-3352-498d-a8c2-9f13eae00ee6,Dinh Bảo Đại II,museum,arts_and_entertainment > museum,0.313,2.0,,,1.0
+1071,Lăng Ngô Quyền,Hà Nội,0,1,0,0,0,0,1,1,cb6634af-8139-43ea-9ec2-2777972e4435,Lăng Ngô Quyền,historic_site,cultural_and_historic > historic_site,0.724,2.0,"Đường Lâm, Sơn Tây",,1.0
+1072,Thác Đambri,Cát Tiên,0,0,0,0,1,1,3,3,,,,,,,,,
+1073,Nha Trang Thành Phố Biển,Nha Trang,122,447,56,208,55,189,17,50,2dc9a1ef-2f5e-45ed-aaa0-9b9147ded898,Nha Trang Thành Phố Biển,beach,geographic_entities > land_feature > beach,0.636,2.0,12 Đường Trần Phú,http://3consoi.vn/,1.0
+1074,Vũng Tàu Thành Phố Biển,Vũng Tàu,113,422,71,180,54,152,16,39,b8befd13-404d-4ba0-a5fa-7875ad746c88,Vũng Tàu - Thành Phố Biển,historic_site,cultural_and_historic > historic_site,0.443,2.0,,,0.96
+1075,Bãi Biển Lagi,Phan Thiết,2,4,1,1,12,17,6,7,ea6ac99f-0a46-4f31-92b9-e3a2d9ab0c59,Bãi Biển Lagi,beach,geographic_entities > land_feature > beach,0.751,2.0,,,1.0
+1076,Núi Tô,Hà Tiên,0,1,0,1,0,0,1,1,b98af152-64c0-400a-90c2-1f4f1d765dc6,Núi Tô,mountain,geographic_entities > land_feature > mountain,0.773,2.0,,,1.0
+1077,Hòn Lao,Phan Thiết,0,0,0,0,0,0,0,0,,,,,,,,,
+1078,Tháp Dương Long,Quy Nhơn,0,2,0,2,0,1,0,0,,,,,,,,,
+1079,Khu Du Lịch Tam Chúc Ba Sao,Hà Nội,130,787,54,283,16,120,19,74,,,,,,,,,
+1080,Núi Sam Châu Đốc An Giang,Châu Đốc,0,17,0,0,0,29,5,8,e5e114cc-fd91-4717-a970-7b599eedb430,"Núi Sam, Châu Đốc, An Giang",mountain,geographic_entities > land_feature > mountain,0.714,2.0,,,0.96
+1081,Đền Và,Hà Nội,0,0,0,0,0,0,0,0,3b21d978-d60b-4b16-8f08-711c37be593a,Đền Và,religious_organization,cultural_and_historic > religious_organization,0.435,2.0,Thôn Vân Gia,,1.0
+1082,Luna Coffee,Hà Nội,125,391,43,180,25,71,23,80,db5c35a7-2d48-45bb-84ca-72f09ae80e4f,Luna Coffee,historic_site,cultural_and_historic > historic_site,0.575,2.0,46 Đường Mỹ Đình,,1.0
+1083,Cầu Hữu Nghị,Cần Thơ,14,90,17,68,1,8,0,11,6502ce66-001a-4692-8c33-dc1d3a5dbabd,Cầu Hữu Nghị,bridge,geographic_entities > built_feature > bridge,0.813,2.0,,,1.0
+1084,Lưu Xá,Hà Nội,5,17,1,4,0,0,0,0,7a1b8a4d-a3c3-48f5-8eb1-96e80814f1f6,Lưu Xá,religious_organization,cultural_and_historic > religious_organization,0.498,2.0,254/1 Đường Cách Mạng Tháng 8,,1.0
+1085,Đỉnh Pha Luông,Mộc Châu,0,0,0,0,0,0,1,1,5a0a7e52-0c32-40d5-b377-3ad7c16da106,Đỉnh Pha Luông,mountain,geographic_entities > land_feature > mountain,0.792,2.0,,http://chungtadidau.com/,1.0
+1086,Đền Thờ Mẫu,Ninh Bình,1,3,0,1,1,2,0,0,02bcb521-8c3b-4bf5-a687-5803eda75cf3,Đền Thờ Mẫu,religious_organization,cultural_and_historic > religious_organization,0.526,2.0,,,1.0
+1087,Công Viên Vĩnh Tràng,Mỹ Tho - Bến Tre,20,92,7,64,1,14,3,15,d757ada4-a99d-42c7-b95c-27c343cd8970,Công Viên Vĩnh Tràng,park,sports_and_recreation > park,0.684,2.0,ĐƯỜNG Nguyễn Trung Trực,,1.0
+1088,Bãi Biển Cửa Lò,Khác,37,80,14,17,62,106,5,7,f49d8c46-1b42-4963-98c0-e8e1fcd066fa,Bãi biển Cửa Lò,beach,geographic_entities > land_feature > beach,0.774,2.0,228 Đường Bình Minh,http://hanoitours.vn/,1.0
+1089,Du Lịch Biển Cửa Lò,Khác,57,304,35,145,6,29,3,24,aabef07b-3ce9-4ce8-a5e5-50ac6b78f79d,Du Lịch Biển Cửa Lò,beach,geographic_entities > land_feature > beach,0.471,2.0,1 Đường Hồ Tùng Mậu,,1.0
+1090,Hòn Một,Phú Quốc,0,0,0,0,0,0,0,0,,,,,,,,,
+1091,Thành Cổ Xương Giang,Hà Nội,6,37,0,12,1,3,2,10,e5ccfcaa-9c96-4cbe-bfd9-4d5d6dcdc32c,Thành cổ Xương Giang,historic_site,cultural_and_historic > historic_site,0.721,2.0,Giáp Hải,,1.0
+-1,Hồ Gươm Hà Nội,Hà Nội,131,648,52,240,21,91,13,74,455dd2a8-07d1-4b49-9a41-6dcb0727e792,"Hồ Gươm,Hà Nội",lake,geographic_entities > water_feature > lake,0.621,2.0,,,0.93
+1092,Vườn Nhà,TP.HCM,431,1325,159,535,210,654,25,123,,,,,,,,,
+1093,Cầu Tình Yêu,Hạ Long,0,1,0,0,0,0,0,1,ae90ad48-c2f7-4d54-b145-21e9d2b01ffa,Cầu Tình Yêu,bridge,geographic_entities > built_feature > bridge,0.05,2.0,Lê Lợi,,1.0
+1094,Cam Ranh Khánh Hoà,Nha Trang,9,11,4,4,1,4,2,3,e43cef48-2c2c-417b-b9cf-bc31538e41e2,Cam Ranh - Khánh Hoà,historic_site,cultural_and_historic > historic_site,0.868,2.0,Thành Phố Cam Ranh,https://www.facebook.com/camranh.khanhhoa.vn,0.95
+1095,Sun Moon,Hà Nội,488,1184,183,529,63,158,22,82,615cddf6-a671-4f81-bb08-7bfdcc7f76f3,Sun & Moon,art_gallery,arts_and_entertainment > arts_and_crafts_space > art_gallery,0.333,2.0,274 P. Bà Triệu,,0.89
+1096,Bãi Tắm Mũi Nai,Châu Đốc,4,4,1,1,6,8,4,5,ee7e750d-162d-41df-a400-1afa84ab666f,Bãi tắm Mũi Nai,beach,geographic_entities > land_feature > beach,0.814,2.0,Đường,,1.0
+1097,Núi Ba Vì,Hà Nội,6,21,3,5,1,2,4,6,a71a9d17-7ed8-447a-839c-5c07a610c6cc,Núi Ba Vì,historic_site,cultural_and_historic > historic_site,0.526,2.0,Huyện Ba Vì,http://bavitour.com/,1.0
+1098,Vườn Mận,Cần Thơ,85,202,40,113,41,98,4,16,,,,,,,,,
+1099,Chùa Hải Đức,Nha Trang,27,197,11,80,5,20,3,19,17e75ec3-e167-42f4-aca0-52c3965b3ab9,Chùa Hải Đức,religious_organization,cultural_and_historic > religious_organization,0.718,2.0,42 Hải Đức,,1.0
+1100,Đảo Bích Đầm,Nha Trang,0,0,0,0,1,1,2,3,45943c21-3e4f-442d-a671-a6d636f233a4,Đảo Bích Đầm,historic_site,cultural_and_historic > historic_site,0.793,2.0,Đảo Hòn Tre ,http://wavetravel.vn/,1.0
+1101,Hòn Lớn,Nha Trang,0,0,0,0,0,0,0,0,,,,,,,,,
+1102,Nhà Thờ Cha Tam,TP.HCM,107,563,33,175,4,47,13,38,,,,,,,,,
+1103,Đèo Phượng Hoàng,Nha Trang,0,0,0,0,0,0,1,1,cc429116-908c-4091-b55e-e2f9ca116ff8,Đèo Phượng Hoàng,mountain,geographic_entities > land_feature > mountain,0.748,2.0,,,1.0
+1104,Thác Bobla,Cát Tiên,0,1,3,5,0,0,1,1,a6fe83b5-28c7-4cf4-bf78-49ea907f742c,KDL Thác Bobla,historic_site,cultural_and_historic > historic_site,0.647,2.0,20,,1.0
+1105,Thánh Thất Cao Đài,TP.HCM,48,144,27,84,2,8,7,36,4c46ad7a-fd10-4861-a349-9268f6e6892b,Thánh Thất Cao Đài,religious_organization,cultural_and_historic > religious_organization,0.614,2.0,Đường Số 5,,1.0
+1106,Chùa Vân Sơn,TP.HCM,32,146,26,69,5,15,4,12,,,,,,,,,
+1107,Dinh Bà Phú Quốc,Phú Quốc,5,11,0,1,6,22,5,5,451fb65f-31e6-4a21-9dff-0807248cbc52,Dinh Bà Phú Quốc,beach,geographic_entities > land_feature > beach,0.896,2.0,Ấp Ông Lang,,1.0
+1109,Làng Đá Cổ Khuổi Ky,Cao Bằng,0,1,1,1,3,4,2,2,49ed7ceb-fd50-4ff8-bc8c-4868bbc984e7,Làng đá cổ Khuổi ky,historic_site,cultural_and_historic > historic_site,0.85,2.0,,,1.0
+1110,Tuyệt Tình Cốc,Hạ Long,0,0,0,0,0,0,1,1,c70201d5-f4aa-49d7-a94b-8b468334b396,Tuyệt Tình Cốc,historic_site,cultural_and_historic > historic_site,0.44,2.0,,,1.0
+1111,Nhà Mồ Ba Chúc,Châu Đốc,0,2,1,3,0,0,1,2,5bc36d15-ef74-4fb7-a23a-211433abc46f,Nhà Mồ Ba Chúc,historic_site,cultural_and_historic > historic_site,0.608,2.0,Tỉnh Lộ 955B,,1.0
+1112,Hòn Chùa,Phú Yên,0,0,0,0,0,0,0,0,,,,,,,,,
+1113,Chùa Tam Bửu,TP.HCM,23,98,13,48,1,10,1,19,,,,,,,,,
+1115,Làng Cù Lần,Đà Lạt,72,162,31,92,60,193,3,12,efaad3d8-c36f-4f0a-a74a-7745f1d16394,Làng Cù Lần,historic_site,cultural_and_historic > historic_site,0.618,2.0,"P. Lang Biang, Đà Lạt, Tỉnh Lâm Đồng",https://www.youtube.com/@langculan.official,1.0
+1116,Phố Hoa,TP.HCM,462,1546,212,685,156,697,37,146,,,,,,,,,
+1117,Bãi Biển Tuần Châu,Hạ Long,7,14,0,1,18,54,5,9,c45d65e7-78aa-4312-b42f-53fbe4d95ddc,Bãi Biển Tuần Châu,beach,geographic_entities > land_feature > beach,0.798,2.0,,,1.0
+-1,Gành Đá Đĩa Phú Yên,Phú Yên,1,1,0,0,0,0,1,2,d9fb7437-c93a-45ae-ab55-605415d85f6c,Gành Đá Đĩa - Phú Yên,historic_site,cultural_and_historic > historic_site,0.555,2.0,"xã Tuy An Đông, tỉnh Đắk Lắk, Việt Nam",,0.95
+1118,Nhà Vọng Cảnh,Đà Nẵng,0,0,0,0,0,0,3,3,ad07111f-723e-4d0d-8d2b-23b6c2d93e0c,Nhà Vọng Cảnh,historic_site,cultural_and_historic > historic_site,0.864,2.0,Nhà Vọng Cảnh,,1.0
+1119,Dinh Bảo Đại 1,Đà Lạt,29,142,17,102,44,197,5,11,437d9409-c3b9-4c7b-afa9-5db54ff3cdc2,Dinh Bảo Đại 1,museum,arts_and_entertainment > museum,0.533,2.0,,,1.0
+1120,Cầu Pá Uôn,Tây Bắc,0,0,0,0,0,0,0,0,,,,,,,,,
+1121,Đền Dinh Cô,Vũng Tàu,12,28,1,5,18,30,4,4,,,,,,,,,
+1122,Khách Sạn Hà Nội,Hà Nội,57,331,28,148,22,83,13,73,c9978aff-da32-4daa-93c0-da5c088a5533,KhÁCh SẠN HÀ NỘI,historic_site,cultural_and_historic > historic_site,0.64,2.0,30 Đường Trung Yên 3,,1.0
+1123,Chợ An Đông,TP.HCM,249,987,75,337,30,116,23,73,,,,,,,,,
+1124,Sun World Sầm Sơn,Ninh Bình,5,12,0,6,1,3,1,2,f8279666-1b1a-480c-b917-8351829fe4bf,Sun World Sầm Sơn,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.539,2.0,Phường Quảng Tiến ,,1.0
+1125,Bảo Tàng Bình Định,Quy Nhơn,132,356,67,173,76,152,17,40,84e69a57-3405-4911-b23a-5842ae3540a0,Bảo tàng Bình Định,museum,arts_and_entertainment > museum,0.898,2.0,26 Đường Nguyễn Huệ,http://baotangbinhdinh.vn,1.0
+1128,Bảo Tàng Vũ Khí,Vũng Tàu,59,274,29,127,58,184,15,32,86d3a7c6-e27f-481b-9d40-ad53fc55005a,Bảo Tàng Vũ Khí,museum,arts_and_entertainment > museum > history_museum,0.639,2.0,98 Tran Hung Dao,clj.com.vn,1.0
+-1,Hà Nội Phố,Hà Nội,415,1722,198,744,216,829,69,199,dbb278ea-b687-4c26-9136-cafdfdc4c2c6,Hà Nội Phố,historic_site,cultural_and_historic > historic_site,0.365,2.0,,https://www.facebook.com/hanoi.colorful/,1.0
+1129,Liên Hoa,TP.HCM,45,267,22,163,2,16,3,29,61de1ea3-8a9f-4081-9907-c271739b0cfa,Liên Hoa,religious_organization,cultural_and_historic > religious_organization,0.52,2.0,Đường Bùi Minh Trực,,1.0
+1130,Phố Hàng Mã,Hà Nội,821,1774,258,704,349,853,66,153,b97c0698-958a-42d3-95c1-a1447cd5f05b,Phố Hàng Mã,historic_site,cultural_and_historic > historic_site,0.655,2.0,P. Hàng Mã,http://www.36phophuong.vn/36-pho-facebook_c2_540__10287.html,1.0
+1131,Chùa Pháp Hội,Phan Thiết,20,54,13,41,3,12,3,3,,,,,,,,,
+1133,Cao Lương,Hạ Long,0,0,0,0,0,0,0,0,,,,,,,,,
+1134,Chùa Huyền Trang,TP.HCM,43,257,28,137,9,33,4,16,1485a469-438b-4659-bf3b-fa30cbd9ab51,Chùa Huyền Trang,religious_organization,cultural_and_historic > religious_organization,0.961,2.0,974 Đường Quang Trung,http://www.chuahuyentrang.com/,1.0
+1135,Hồ Gươm Hồ Hoàn Kiếm,Ninh Bình,447,1304,211,641,74,221,22,114,0b10ea90-8b91-446c-85f7-3dcc78555fff,Ho Hoan Kiem,lake,geographic_entities > water_feature > lake,0.35,2.0,,,1.0
+-1,Núi Bà Tây Ninh,Tây Ninh,1,1,4,7,0,1,1,1,1d3ab345-2e9a-40cd-a289-5f2109d40a5a,Núi Bà Tây Ninh,historic_site,cultural_and_historic > historic_site,0.518,2.0,"Núi Bà Đen, khu phố Ninh Phú, phường Ninh Sơn, thành phố Tây Ninh, tỉnh Tây Ninh",http://www.reviewvn.one/,1.0
+1136,Lam Kinh,Ninh Bình,0,0,0,0,0,0,0,0,,,,,,,,,
+1137,Sài Gòn Ngày Nay,TP.HCM,181,557,102,362,17,59,5,28,95aeddea-7211-4f52-bbf8-16f2415a4b4b,Sài Gòn Ngày Nay,monument,cultural_and_historic > memorial_site > monument,0.46,2.0,17/8 Hẻm 17 Gò Dầu,http://www.saigonngaynay.net/,1.0
+1138,Phú Yên Vùng Đất Hoa Vàng Cỏ Xanh,Phú Yên,84,195,37,117,7,26,8,16,f62c5454-f3bb-4b32-8157-1e8c10daebaa,"Phú Yên - Vùng đất ""Hoa vàng cỏ xanh""",historic_site,cultural_and_historic > historic_site,0.898,2.0,74 Đường Trần Hưng Đạo,,0.94
+1139,Hòn Bờ Đập,Hà Tiên,0,0,0,0,0,0,0,0,,,,,,,,,
+1140,Thác Tình Yêu,Sa Pa,0,1,0,0,0,1,2,4,cf3f9b36-e3f8-4296-81cc-35c5a4581aca,Thác Tình Yêu,waterfall,geographic_entities > water_feature > waterfall,0.725,2.0,Quốc Lộ 4D,www.lovewaterfall.com,1.0
+1141,Làng Tre Việt,Nha Trang,439,996,155,436,293,547,14,58,,,,,,,,,
+1142,Tà Năng Phan Dũng,Đà Lạt,0,0,0,0,0,0,1,1,c5a232ed-171c-4307-9983-d53be4bf1d9c,Tà Năng - Phan Dũng,historic_site,cultural_and_historic > historic_site,0.659,2.0,"xã Tà Năng, huyện Đức Trọng, tỉnh Lâm Đồng - xã miền núi Phan Dũng, huyện Tuy Phong, Bình Thuận.",http://j.mp/trekkingTaNangPhanDung,0.94
+1143,Vườn Ánh Sáng Lumiere,Đà Lạt,18,46,13,26,32,104,3,8,3cf00cb7-9915-4d6d-bce8-fd5b573169aa,Vườn Ánh Sáng Lumiere,fairgrounds,arts_and_entertainment > festival_venue > fairgrounds,0.995,2.0,"222B Đường Mai Anh Đào, Phường 8",https://www.vuonanhsang.com/,1.0
+1144,Chùa Tây Tạng,TP.HCM,93,401,34,174,10,39,3,33,1c0fab52-4409-4325-8cf0-3fd33f586cf1,Chùa Tây Tạng,religious_organization,cultural_and_historic > religious_organization,0.943,2.0,46B Thích Quảng Đức,https://vi.wikipedia.org/wiki/Chùa_Tây_Tạng,1.0
+1145,Thanh Vân Đắc Độ,Sa Pa,0,0,0,0,0,0,1,1,30200ff7-c30b-4354-a7fc-94dc82d9c221,Thanh Vân Đắc Độ,historic_site,cultural_and_historic > historic_site,0.842,2.0,2800m,,1.0
+1146,Quốc Lộ 50,TP.HCM,6,14,6,9,1,2,3,4,f37ca2a1-c4bb-4f0c-a0f7-874d669c1b67,Quốc Lộ 50,parking,travel_and_transportation > parking,0.548,2.0,,,1.0
+1147,Chùa Giác Lâm,TP.HCM,205,605,61,245,29,83,15,57,,,,,,,,,
+1148,Thành Sài Gòn,TP.HCM,246,1232,159,599,65,252,33,127,,,,,,,,,
+1149,Chùa Linh Phước,TP.HCM,116,321,26,117,10,27,8,41,af41693c-3992-4b47-8d04-8ef16aba3fc5,Chùa Linh Phước,religious_organization,cultural_and_historic > religious_organization,0.7,2.0,139 Đường Dạ Nam,chualinhphuoc.com,1.0
+1150,Chùa Ấn Quang,TP.HCM,307,1087,105,420,10,155,12,71,a6d6971a-e258-43a5-b4c9-e1a69ec9fe1b,Chùa Viên Quang,park,sports_and_recreation > park,0.679,2.0,288 Đường Nguyễn Duy Dương,,0.86
+1152,Làng Cổ Đường Lâm Sơn Tây,Hà Nội,4,10,4,7,3,4,3,4,c49635e5-92c3-4d1b-869e-2833abef2860,"Làng Cổ Đường Lâm, Sơn Tây",historic_site,cultural_and_historic > historic_site,0.724,2.0,Huyện Sơn Tây ,http://www.NgoiSaoPhuongDong.com,0.98
+1153,Thành Cổ Sơn Tây,Hà Nội,43,98,16,46,1,6,11,14,39a21495-d76b-4d12-8849-41c45d45d6d7,Thành Cổ Sơn Tây,historic_site,cultural_and_historic > historic_site,0.721,2.0,26 Phạm Văn Đồng,,1.0
+1154,Chùa Bồ Đề,Vũng Tàu,11,40,18,38,13,41,7,20,,,,,,,,,
+1156,Tượng Đài Chiến Thắng Núi Bà,Quy Nhơn,0,2,0,2,1,6,1,1,247f6a9f-dd8c-4679-a2ff-82e1e318c75a,Tượng đài Chiến thắng Núi Bà,monument,cultural_and_historic > memorial_site > monument,0.675,2.0,thôn,,1.0
+1157,Bánh Xe Bầu Trời Sky Wheel,Nha Trang,1,9,2,5,1,8,5,10,43e53d13-815a-4cf8-b81a-9b8f6318275c,Bánh Xe Bầu Trời - Sky Wheel,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.788,2.0,,,0.96
+1158,Chùa Long Khánh,Quy Nhơn,190,464,90,248,39,154,11,54,,,,,,,,,
+1159,Nhà Thờ Cam Ly,Đà Lạt,28,239,32,137,81,351,2,10,,,,,,,,,
+1160,Vườn Quốc Gia Yok Đôn,Tây Nguyên,0,0,0,0,0,0,2,3,cbbe1f65-b26c-4eca-9ccc-b45aa7a739df,Vườn quốc gia Yok Đôn,park,sports_and_recreation > park,0.704,2.0,Tỉnh Lộ 681,http://yokdonnationalpark.vn/,1.0
+1161,Vườn Hoa Bích Câu,Đà Lạt,17,162,11,91,16,220,4,13,,,,,,,,,
+1162,Đại Nam,Đà Nẵng,43,156,29,90,11,55,6,21,d7dedefc-d61f-477f-a6d7-35b3e4ca2102,ĐẠI NAM,historic_site,cultural_and_historic > historic_site,0.335,2.0,606 Đường 2 Tháng 9,,1.0
+-1,Thung Lũng Mận Nà Ka Mộc Châu,Mộc Châu,0,0,1,1,0,0,1,1,59524ecc-bec3-48a4-af38-e9417482a478,"Thung lũng mận Nà Ka, Mộc Châu",historic_site,cultural_and_historic > historic_site,0.747,2.0,"THUNG LŨNG MẬN NÀ KA, MỘC CHÂU",,0.98
+1163,Lý Hòa,Phong Nha,8,9,1,2,0,0,2,2,6a225e8d-4265-44af-8511-30d75a74be80,Lý Hòa,historic_site,cultural_and_historic > historic_site,0.747,2.0,Lý Hòa,https://www.facebook.com/LyHoaQB,1.0
+1164,Trúc Lâm Tịnh Viện,Nha Trang,0,8,1,3,0,5,4,10,d6e8ee56-6412-4cc9-9c09-54b720be09e5,Trúc Lâm Tịnh Viện,historic_site,cultural_and_historic > historic_site,0.761,2.0,,,1.0
+1165,Vạn Thủy Tú,Cát Tiên,68,164,13,60,11,41,6,17,,,,,,,,,
+1166,Đền Sòng,Hà Nội,175,851,75,347,38,166,25,110,a6457689-2011-47ef-add2-0498adb653d2,Đền sòng,historic_site,cultural_and_historic > historic_site,0.57,2.0,Tôn Đức Thắng,,1.0
+1167,Chợ Tây Lộc,Huế,48,130,23,124,6,23,4,16,,,,,,,,,
+1168,Chợ An Cựu,Huế,99,394,53,223,24,87,4,18,,,,,,,,,
+1169,Chè Thái Nguyên,Hà Nội,713,1589,240,596,351,775,78,158,9f3eb14d-b1cc-4c13-b201-33c2eee4aa5d,Chè Thái Nguyên,farmers_market,shopping > market > farmers_market,0.736,2.0,32 B Nguyễn Hữu Huân (cửa nhà đi ngõ Phất Lộc Hà Nội Hanoi City,,1.0
+-1,Biển Hải Tiến,Ninh Bình,23,41,1,4,47,67,4,4,737b82f6-9996-4de3-83f8-7a0b63fc268b,Bãi Biển Hải Tiến,beach,geographic_entities > land_feature > beach,0.759,2.0,Xã Hoằng Tiến Và Hoằng Hải,http://haitienbeach.com/,1.0
+1170,Thiền Viện Trúc Lâm Tây Thiên,Hà Nội,24,115,15,46,5,17,2,12,773edd7b-d901-4864-af31-425cc4babc40,Thiền Viện Trúc Lâm Tây Thiên,historic_site,cultural_and_historic > historic_site,0.553,2.0,vĩnh phúc,,1.0
+1171,Cầu Mây,Hà Nội,0,0,0,0,0,0,0,0,dae8dbed-47a8-4f4a-bb7c-503b1a5f4b0b,Cầu Mây,bridge,geographic_entities > built_feature > bridge,0.689,2.0,ĐT389,,1.0
+1172,Chùa Phật Quang,TP.HCM,152,824,73,324,19,104,21,62,,,,,,,,,
+1173,The Florest Hoa Trong Rừng,Đà Lạt,1,1,4,10,0,0,0,0,b36dc57b-0d30-483c-afe4-d88171534b19,The Florest - Hoa trong rừng,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.434,2.0,Tà Nung,https://theflorest.com.vn/,0.96
+1174,Quản Bạ Hà Giang,Hà Giang,13,14,5,6,4,5,1,3,6829d7be-bf4a-44ee-9c26-cd05da96feef,"Quản Bạ, Hà Giang",historic_site,cultural_and_historic > historic_site,0.877,2.0,huyện Quản Bạ,https://www.facebook.com/groups/hagiang.dulich,0.97
+1175,Đảo Rều,Hạ Long,0,29,0,3,5,60,1,6,,,,,,,,,
+1176,Chùa Đồng Yên Tử,Hạ Long,66,202,25,82,1,18,3,9,3c0d1ada-d4d3-4134-a5f7-df923b21ab01,Chùa Đồng Yên Tử,music_venue,arts_and_entertainment > performing_arts_venue > music_venue,0.62,2.0,,,1.0
+1177,Chùa Linh Tiên,TP.HCM,82,223,31,133,3,13,4,17,c391d67c-c5c4-42af-98d6-741dbac2ab95,Chùa Linh Hiển,religious_organization,cultural_and_historic > religious_organization,0.587,2.0,15 Đường Dương Văn Cam,,0.93
+1178,Cầu Nhật Lệ,Phong Nha,8,145,2,49,7,57,4,18,911a160f-a2c7-491d-83dd-5d39133c99f0,Cầu Nhật Lệ 1,historic_site,cultural_and_historic > historic_site,0.842,2.0,QL9E,https://www.facebook.com/CauNhatLe1DHQB,1.0
+1179,Bãi Ông Lang,Phú Quốc,4,13,0,1,8,23,5,5,ea1d328f-7b87-4fc2-bc7c-6001549bea0d,Bãi ông Lang,beach,geographic_entities > land_feature > beach,0.94,2.0,"Bãi biển Ông Lang, xã Cửa Dương, Phú Quốc",https://youtu.be/yEP2T7aOyNY,1.0
+1180,Hòn Sam,Nha Trang,0,0,0,0,0,0,0,0,,,,,,,,,
+1181,Hòn Nội,Nha Trang,4,14,3,8,15,36,5,13,cd889b6b-8589-4334-ab40-d31a6eebac0c,Hòn Nội,beach,geographic_entities > land_feature > beach,0.576,2.0,Huyện Cam Lâm,,1.0
+1182,Chùa Vạn Phật,TP.HCM,229,752,72,253,35,84,16,65,,,,,,,,,
+1183,Cầu Thủ Thiêm,TP.HCM,28,239,14,112,3,44,10,75,390a4f66-5617-4dac-a99d-64e03e13272a,Thủ Thiêm Bridge,bridge,geographic_entities > built_feature > bridge,0.828,2.0,Nguyễn Cơ Thạch,,1.0
+1185,Hồ Pá Khoang,Khác,0,0,0,0,0,1,0,0,,,,,,,,,
+1186,Mường Phăng,Khác,0,0,0,0,0,0,2,2,12fb048e-0150-4a1d-9606-7d1e47625156,Mường Phăng,historic_site,cultural_and_historic > historic_site,0.812,2.0,,,1.0
+1187,Vinpearl Resort,Hà Nội,9,16,4,11,1,16,4,19,836d2fae-543d-4051-bab5-d33b3be8c0fb,Vinpearl Resort,amusement_park,arts_and_entertainment > amusement_attraction > amusement_park,0.544,2.0,,,1.0
+1188,Bảo Tàng Bà Rịa Vũng Tàu,Vũng Tàu,34,232,33,125,36,96,12,29,3b220ff3-2dc3-45f1-bd8b-c03356e5d981,Bảo tàng Bà Rịa Vũng Tàu,museum,arts_and_entertainment > museum,0.913,2.0,4 Đường Trần Phú,https://thuvienbaotangvungtau.gamanjsc.com/,1.0
+1189,Hương Biển,TP.HCM,210,769,71,273,34,115,17,56,c7fbda79-dc80-42b2-874a-3f8f37bc6de0,Hương Biển,cultural_center,cultural_and_historic > cultural_center,0.623,2.0,709 Đường Nguyễn Án,,1.0
+1190,Biển Tình,Hội An,1,3,3,3,1,1,1,1,68ac1598-5d04-4dbd-a236-447d5d89be4e,Biển Tình,beach,geographic_entities > land_feature > beach,0.525,2.0,,,1.0
+1191,Sun World Ba Den Mountain,Tây Ninh,3,6,2,3,0,0,2,3,a9e67548-91da-42fa-ac12-e999223b47a2,Sun World Ba Den Mountain,mountain,geographic_entities > land_feature > mountain,0.699,2.0,"Núi Bà Đen, Khu Phố Ninh Phú, Phường Bình Minh, Tỉnh Tây Ninh, Việt Nam",https://sunworld.vn/ba-den,1.0
+1192,Đầm Nại,Ninh Thuận,0,0,0,0,0,0,0,0,,,,,,,,,
+1193,Chùa Gò Kén Thiền Lâm Cổ Tự,Tây Ninh,0,1,0,1,0,0,0,0,3e5f9cc8-d6e1-42e8-b92a-a2c69cece538,Chùa Gò Kén - Thiền Lâm Cổ Tự,religious_organization,cultural_and_historic > religious_organization,0.641,2.0, Chùa Gò Kén,,0.96
+1194,Wine Castle,Phan Thiết,3,5,0,0,4,24,2,3,fe0e912c-5132-4443-b35d-8f074e723b42,Wine Castle,historic_site,cultural_and_historic > historic_site,0.842,2.0,,http://www.sealinkscity.com/en/Rang-Dong-Castle.html,1.0
+1195,Hòn Thơm Một,Hà Tiên,0,0,0,0,0,0,0,0,,,,,,,,,
+1196,Cù Lao Giêng,Châu Đốc,0,0,0,0,0,0,0,0,,,,,,,,,
+1197,Cảng Sài Gòn,TP.HCM,0,15,0,9,0,3,2,7,f9becb1f-6331-4101-95e7-fe93a5621b6b,Cảng Sài Gòn,historic_site,cultural_and_historic > historic_site,0.809,2.0,,http://saigonport.vn/,1.0
+1198,Hòn Bà,Đà Lạt,0,0,0,0,0,0,0,0,,,,,,,,,
+1199,Chùa Long Sơn,Cần Thơ,0,0,0,0,0,0,0,0,72991081-525e-4c13-85c0-cb9f0e450731,Chùa Long Sơn,religious_organization,cultural_and_historic > religious_organization,0.715,2.0,,,1.0
+1200,Quảng Trường Hùng Vương,Hà Nội,51,110,33,47,4,9,5,10,92193873-5fde-4671-b79c-0246d646a49a,Quảng trường Hùng Vương,public_plaza,community_and_government > public_facility > public_plaza,0.657,2.0,,,1.0
+1201,Bảo Tàng Trà Long Đỉnh,Đà Lạt,1,5,0,6,0,6,1,2,6af732d0-5091-44f5-8c5c-08060e3cfde4,Bảo Tàng Trà Long Đỉnh,museum,arts_and_entertainment > museum,0.804,2.0,QL20,https://baotangtra.com.vn/,1.0
+1202,Chợ Cần Thạnh,Vũng Tàu,4,9,2,3,0,1,7,7,75392de6-616d-4f95-868b-72c0e6f9501b,Chợ Cần Thạnh,park,sports_and_recreation > park,0.676,2.0,,,1.0
+1203,Lăng Ông Thuỷ Tướng,Vũng Tàu,4,10,2,4,0,1,5,8,ac51fbf5-cf87-4993-a4ff-96b6051ae914,Lăng Ông Thuỷ Tướng,beach,geographic_entities > land_feature > beach,0.863,2.0,Chợ Cần Giờ,,1.0
+1204,Văn Miếu Trấn Biên,TP.HCM,25,74,15,61,4,5,3,10,,,,,,,,,
+1205,Đền Sơn Hải,Hà Nội,120,749,39,312,30,351,5,110,,,,,,,,,
+1207,Bảo Tàng Không Gian Văn Hóa Mường,Mai Châu,0,0,0,0,2,2,1,1,cbf88fc2-85e0-4aef-9216-ba9d5fdb7d80,Bảo tàng Không gian Văn hóa Mường,museum,arts_and_entertainment > museum,0.947,2.0,202 Tây Tiến,http://muong.vn/,1.0
+1208,Sầm Sơn Thanh Hóa,Ninh Bình,36,104,11,30,105,212,13,23,bcaca223-9722-4da8-bd4d-c4dd7991eb47,"Sầm Sơn, Thanh Hóa",historic_site,cultural_and_historic > historic_site,0.731,2.0,,http://dulichsamson.info/,0.97
+1209,Cửa Lò Nghệ An,Hà Nội,149,779,82,363,20,195,14,84,718d51fc-73eb-499c-b9a3-c28e9ca06582,"Cửa Lò, Nghệ An",beach,geographic_entities > land_feature > beach,0.596,2.0,,https://vi.wikipedia.org/wiki/C%E1%BB%ADa_L%C3%B2,0.97
+1210,Flc Sầm Sơn Beach Golf Resort,Ninh Bình,32,49,4,7,57,91,4,7,59a98c17-49c4-4390-8cfa-0f6428672529,FLC Sầm Sơn Beach & Golf Resort,beach,geographic_entities > land_feature > beach,0.875,2.0,"FLC Samson Beach & Golf Resort Đường Hồ Xuân Hương, xã Quảng Cư, huyện Sầm Sơn, 450000 Thanh Hóa, Vietnam",http://flcsamson.com.vn/,0.97
+1211,Chùa Minh Đức,TP.HCM,59,179,25,101,5,11,9,36,,,,,,,,,
+1212,Cầu Phú Mỹ,TP.HCM,56,218,24,127,12,35,15,53,19a0fc87-eea7-4190-882d-60166af4b457,Gầm Cầu Phú Mỹ,bridge,geographic_entities > built_feature > bridge,0.749,2.0,Quận 7,,1.0
+1213,Cầu Ánh Sao,TP.HCM,76,226,21,93,5,32,13,59,9f5488d0-8fcb-4f20-98de-0d4e52d137c3,Cầu Ánh Sao,bridge,geographic_entities > built_feature > bridge,0.843,2.0,"Tôn Dật Tiên, Phú Mỹ Hưng",,1.0
+1216,Chùa Phật Tích,Hà Nội,4,10,1,5,0,0,0,0,,,,,,,,,
+1217,Chùa Côn Sơn,Hà Nội,0,1,0,0,0,2,1,1,,,,,,,,,
+1218,Tháp Phổ Minh,Ninh Bình,3,9,0,1,1,1,0,1,ed3797ab-1180-430b-85c0-a4d4904469fa,Chùa Phổ Minh,religious_organization,cultural_and_historic > religious_organization,0.838,2.0,,,1.0
+1219,Bản Mù,Mộc Châu,0,0,0,0,0,0,1,1,80f62ca9-2627-4b10-8855-30ff146af412,Bản Mù,historic_site,cultural_and_historic > historic_site,0.814,2.0,Xã Bản Mù,,1.0
+1220,Chùa Bích Nam,Quy Nhơn,1,2,0,1,0,1,0,0,01073e68-5607-47c1-9baf-9149d3590fa6,Chùa Bích Nam,religious_organization,cultural_and_historic > religious_organization,0.735,2.0,"Quảng Nghiệp, Phước Hưng, Tuy Phước, Bình Định",,1.0
+1221,An Nhơn Bình Định,Quy Nhơn,28,57,17,44,2,4,2,7,e0e6f880-9381-4837-bdd8-c15f4f2bb51f,An Nhơn Bình Định,historic_site,cultural_and_historic > historic_site,0.546,2.0,,,1.0
+1222,Tây Sơn Bình Định,Quy Nhơn,32,186,22,105,48,180,7,19,98acc71c-eb37-46f8-88f3-9b435cbfc891,"Tây Sơn, Bình Định",historic_site,cultural_and_historic > historic_site,0.589,2.0,"Tây Sơn, Bình Định",,0.97
+1223,Cảng Bến Đầm,Vũng Tàu,1,15,0,10,1,6,1,2,8dee0f0d-3456-449d-b2ad-65de949f653a,Cảng Bến Đầm,historic_site,cultural_and_historic > historic_site,0.647,2.0,"BQL Cảng Bến Đầm Côn Đảo Vũng Tàu, 33D Hẻm 1007 Đường 30 Tháng 4",,1.0
+1224,Nâm Nung,Tây Nguyên,0,0,0,0,0,0,0,0,,,,,,,,,
+1225,Thác Gia Long,Tây Nguyên,0,0,0,0,0,0,0,0,,,,,,,,,
+1226,Hồ Con Rùa,TP.HCM,294,1195,144,637,48,273,33,149,daedadac-03ec-4bdc-8772-67d327a9b381,Hồ Con Rùa,lake,geographic_entities > water_feature > lake,0.823,2.0,6 Đường Phạm Ngọc Thạch,http://vi.wikipedia.org/wiki/Hồ_Con_Rùa,1.0
+1227,Chùa Giải Oan,Ninh Bình,0,2,0,0,0,0,0,1,,,,,,,,,
+1228,Gành Dầu Phú Quốc,Phú Quốc,10,19,1,4,5,13,4,6,cbb6477b-1b04-4fc8-aa0c-f871d1271c43,"Gành Dầu, Phú Quốc",historic_site,cultural_and_historic > historic_site,0.845,2.0,GÀNH DẦU,https://www.facebook.com/groups/phuquoc.online.vn,0.97
+1229,Suối Moọc Sông Chày Hang Tối,Phong Nha,17,27,11,19,5,6,3,4,242244df-d4bd-43ba-989f-00ea9f3726b6,Suối Moọc - Sông Chày - Hang Tối,historic_site,cultural_and_historic > historic_site,0.496,2.0,1A,,0.93
+1230,Chùa Keo Thái Bình,Ninh Bình,0,0,0,0,0,0,0,1,d0f34d50-8c61-41e7-b53d-cf7c745467a4,Chùa Keo Thái Bình,religious_organization,cultural_and_historic > religious_organization,0.869,2.0,"Xã Duy Nhất, Huyện Vũ Thư, Tỉnh Thái Bình",http://chuakeo.com.vn/,1.0
+1231,Bãi Tắm An Hải,Côn Đảo,21,59,9,28,37,80,5,18,76da8c0d-227f-4ff2-8b81-ff4b18cf9b0c,Bãi Tắm an Hải,beach,geographic_entities > land_feature > beach,0.726,2.0,,,1.0
+-1,Hồ Tây,TP.HCM,192,673,160,363,26,103,30,101,,,,,,,,,
+1232,Đồi Chè Ô Long Sapa,Sa Pa,0,0,0,0,0,0,1,1,5aff59b7-723f-47b2-857a-460079366246,Đồi Chè Ô Long Sapa,historic_site,cultural_and_historic > historic_site,0.848,2.0,Phường Ô Quy Hồ ,https://chupanhsapa.com/,1.0
+1233,Chợ Tình,TP.HCM,261,1218,133,632,38,454,39,136,,,,,,,,,
+1234,Thạch Sơn Thần,Hà Giang,49,127,16,52,30,58,6,16,28a256b2-9fc9-4a57-b66f-5b546009d446,Thạch Sơn Thần,mountain,geographic_entities > land_feature > mountain,0.522,2.0,"Quyết Tiến, Quản Bạ, Hà Giang",https://www.youtube.com/watch?v=_fRGXHLowCE,1.0
+1235,Hồ Thiền Quang,Hà Nội,264,1153,177,568,48,196,22,98,29ad17e4-f4c1-49c0-9f85-4d701dabb09c,Phố Thiền Quang,historic_site,cultural_and_historic > historic_site,0.743,2.0,,,1.0
+1236,Hồ Bảy Mẫu,Hà Nội,106,942,48,409,12,119,14,70,c2a3dc68-3141-4f0a-b982-6cd84db8590c,Hồ Ba Mẫu,lake,geographic_entities > water_feature > lake,0.796,2.0,"Công Viên Thống Nhất, 299 Đường Lê Duẩn",,0.95
+1237,Vườn bách thảo Hà Nội,Hà Nội,67,359,30,195,15,59,16,71,,,,,,,,,
+1238,Cầu Ông Lãnh,TP.HCM,302,1274,89,502,91,577,31,115,,,,,,,,,
+1239,Ngã sáu Cộng Hòa,TP.HCM,277,1279,106,527,51,262,41,92,,,,,,,,,
+1240,Cầu Điện Biên Phủ,TP.HCM,242,937,139,532,45,155,14,81,3fefb920-ea69-4c9f-a7bd-bdadee9c23a6,Cầu Điện Biên Phủ,bridge,geographic_entities > built_feature > bridge,0.82,2.0,,,1.0
+1241,Cầu Kiệu,TP.HCM,261,1180,188,693,48,185,28,100,c1b9393f-3948-46f1-8ad9-f3ccddb2bb3f,Cầu Kiệu,bridge,geographic_entities > built_feature > bridge,0.83,2.0,Q1,,1.0
+1242,Cầu Ba Son,TP.HCM,45,691,21,221,18,192,13,89,74c4ed99-339d-4a45-9c7b-8246bb3c62cb,Cầu Ba Son,bridge,geographic_entities > built_feature > bridge,0.908,2.0,Tôn Đức Thắng,https://yensaothuduc.com/,1.0
+1243,Đền Bạch Mã,Hà Nội,896,1746,296,687,452,850,80,158,a4e3401e-4d9a-4977-bed2-ea1037c62cd0,Đền Bạch Mã,religious_organization,cultural_and_historic > religious_organization,0.902,2.0,76 Phố Hàng Buồm,,1.0
+1244,Việt Nam Quốc Tự,TP.HCM,288,1036,111,445,73,178,16,86,868781f3-c698-4fed-9b12-d17e19b98f59,Việt Nam Quốc Tự,religious_organization,cultural_and_historic > religious_organization,0.746,2.0,246 Đường 3 Tháng 2,,1.0
+1245,Hội thánh Tin Lành Thành phố Hà Nội,Hà Nội,676,1968,325,823,393,902,63,223,,,,,,,,,
+1246,Nhà thờ chính tòa Mỹ Tho,Mỹ Tho - Bến Tre,84,273,54,163,6,28,7,21,,,,,,,,,
+1247,Công viên 30/4,TP.HCM,243,1709,147,704,69,529,49,174,,,,,,,,,
+1248,Công viên Chi Lăng,TP.HCM,647,1576,213,593,163,468,62,152,514f0303-9463-4aa8-aa28-e2276e4fe56e,Cong Vien Chi Lang,park,sports_and_recreation > park,0.74,2.0,"Dong Khoi, Dist 1",,1.0
+1249,Công viên Hoàng Văn Thụ,TP.HCM,168,647,82,337,41,160,17,58,cbc3d7e8-207c-472e-94db-e3adfe84ac95,Công Viên Hoàng Văn Thụ,park,sports_and_recreation > park,0.713,2.0,Quận Tân Bình,http://saigon24h.vn/,1.0
+1250,Công viên Tao Đàn,TP.HCM,337,1581,172,692,238,732,39,155,,,,,,,,,
+1251,Công viên Lê Văn Tám,TP.HCM,353,1272,226,734,64,228,29,119,3c16a5cf-cd8e-47f9-b042-c8af001f191b,Công Viên Lê Văn Tám,park,sports_and_recreation > park,0.773,2.0,64 Đường Võ Thị Sáu,http://hotelonline.vn/,1.0
+1253,Chợ Dân Sinh,TP.HCM,399,1687,143,639,199,780,40,124,,,,,,,,,
+1254,Chợ Kim Biên,TP.HCM,121,500,37,164,7,43,13,38,3cd09119-44a0-49d9-98d4-4e62ef4370df,Chợ Kim Biên Sài gòn,farmers_market,shopping > market > farmers_market,0.798,2.0,37 Đường Vạn Tượng,https://moma.vn/,1.0
+1255,Chợ Thiếc,TP.HCM,152,619,53,265,24,68,15,57,,,,,,,,,
+1256,Chợ Tân Định,TP.HCM,328,1270,215,729,62,204,34,106,,,,,,,,,
+1257,Chợ Thái Bình,TP.HCM,454,1644,179,645,257,710,25,129,,,,,,,,,
+1258,Bãi Trước (Vũng Tàu),Vũng Tàu,86,386,55,164,55,151,17,35,a25eaaa6-fdd3-486f-b297-b57e1e7a074c,Bãi Trước Vũng Tàu,park,sports_and_recreation > park,0.913,2.0,6 Đường Hạ Long,http://hivungtau.com/,0.95
+1259,Cầu Quay,Mỹ Tho - Bến Tre,63,203,34,138,15,27,6,22,,,,,,,,,
+1260,Cầu Bùi Hữu Nghĩa,TP.HCM,306,1120,155,614,42,193,16,76,9c4f91af-8075-4662-ab16-40dbb4c7ff73,Cầu Bùi Hữu Nghĩa,bridge,geographic_entities > built_feature > bridge,0.864,2.0,"Cầu Bùi Hữu Nghĩa, Hồ Chí Minh",,1.0
+1261,Cầu Kênh Tẻ,TP.HCM,130,493,52,174,13,50,12,50,780c2101-daef-4cd5-b828-3e1482a3091e,Cầu Kênh Tẻ Quận 4,bridge,geographic_entities > built_feature > bridge,0.74,2.0,Phường 3 Quận 4,,1.0
+1262,Cầu vượt Daewoo,Hà Nội,268,875,112,350,47,148,25,87,,,,,,,,,
+1264,Cầu Calmette,TP.HCM,299,1475,145,527,110,533,33,115,46747ca9-5bd1-4467-b130-205564c8e71a,Cầu Calmette,bridge,geographic_entities > built_feature > bridge,0.825,2.0,302 Võ Văn Kiệt,,1.0
+1266,Cầu vượt Lăng Cha Cả,TP.HCM,190,684,93,326,63,149,12,52,,,,,,,,,
+1268,Nhà thờ Tân Định,TP.HCM,315,1209,193,731,58,209,35,116,,,,,,,,,
+1269,Đền Bà Ấn (Thành phố Hồ Chí Minh),TP.HCM,434,1856,178,771,324,836,39,163,,,,,,,,,
+1270,Nhà thờ Thánh Jeanne d'Arc,TP.HCM,201,934,98,312,33,115,14,71,,,,,,,,,
+1271,Thánh thất Sài Gòn,TP.HCM,179,691,88,250,23,95,19,66,ae4cb4fa-e98e-4ee3-af61-9c9a24d4efbc,Thánh Thất Saigon,historic_site,cultural_and_historic > historic_site,0.569,2.0,,,0.97
+1272,Bảo tàng Mỹ thuật Việt Nam,Hà Nội,191,835,103,390,39,224,46,124,ff3fac60-8e8c-4eeb-b378-f911b5215007,Bảo tàng Mỹ thuật Việt Nam,museum,arts_and_entertainment > museum,0.92,2.0,"66, Nguyễn Thái Học",http://vnfam.vn/,1.0
+-1,Thành Bát Quái,TP.HCM,442,1512,167,631,79,391,45,159,,,,,,,,,
+1273,Đền thờ Trần Hưng Đạo (Thành phố Hồ Chí Minh),TP.HCM,344,1295,193,731,47,231,19,105,,,,,,,,,
+1274,Phủ Chủ tịch,Hà Nội,42,425,18,237,5,66,24,84,00e93127-1dbc-462a-b425-a8b762565da3,Phủ Chủ Tịch,historic_site,cultural_and_historic > historic_site > palace,0.95,2.0,Hùng Vương,,1.0
+1275,Nhà thờ Cửa Bắc,Hà Nội,253,818,127,362,61,207,8,80,,,,,,,,,
+1276,Bảo tàng Cách mạng Việt Nam,Hà Nội,199,771,112,389,53,246,36,105,,,,,,,,,
+1277,Hội quán Quỳnh Phủ,TP.HCM,194,625,81,239,37,84,13,51,,,,,,,,,
+1278,Đình Phú Thạnh,TP.HCM,328,1300,137,647,34,323,28,134,f208a3a1-9fad-4df0-bef8-976b36b653a7,Đình Phú Thạnh,religious_organization,cultural_and_historic > religious_organization,0.821,2.0,,,1.0
+1279,Nhà Đấu xảo Hà Nội,Hà Nội,294,1251,169,645,70,369,35,117,,,,,,,,,
+1280,Đình Xuân Hòa,TP.HCM,252,951,131,606,32,153,26,104,,,,,,,,,
+1281,Đền Subramaniam Swamy,TP.HCM,617,1719,219,670,200,672,54,167,,,,,,,,,
+1282,Bắc Bộ phủ,Hà Nội,245,1386,133,682,71,617,62,192,,,,,,,,,
+1283,Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ,TP.HCM,182,716,95,380,33,169,18,68,e258eb6f-f82a-47bc-8f3e-87c6217adc12,Bảo tàng Lực lượng Vũ trang Miền Đông Nam Bộ,museum,arts_and_entertainment > museum > history_museum,0.713,2.0,"247, Hoàng Văn Thụ",,1.0
+1284,Đền Sri Thenday Yutthapani,TP.HCM,701,1616,241,599,162,561,54,158,,,,,,,,,
+1286,Hội quán Ôn Lăng,TP.HCM,204,599,62,215,25,81,14,55,,,,,,,,,
+1287,Đền Voi Phục,Hà Nội,162,805,58,289,24,129,22,76,,,,,,,,,
+1288,Chùa Hòe Nhai,Hà Nội,422,1196,146,438,99,369,15,60,,,,,,,,,
+1290,Ocean Park Ha Long,Hạ Long,67,125,24,34,122,195,11,23,,,,,,,,,
+1291,Dragon's Run,Hạ Long,58,125,15,31,77,196,12,23,,,,,,,,,
+1292,"Vietnam War Memorial, Hanoi",Hà Nội,21,977,20,491,7,308,21,118,,,,,,,,,
+1293,F5E Fighter Aircraft Monument,TP.HCM,197,1458,125,653,58,469,36,174,,,,,,,,,
+1294,Île des Merveilles,Hạ Long,0,0,0,0,0,0,0,0,,,,,,,,,
+1295,Île des Trois Sommets,Cát Bà,0,0,0,0,0,0,0,0,,,,,,,,,
+1296,Hòn Vạy Trong,Hạ Long,0,0,0,0,0,0,0,0,,,,,,,,,
+1297,Cú Lao Tân Nong,Mỹ Tho - Bến Tre,19,119,9,93,7,25,3,11,,,,,,,,,
+1298,Ô Quan Chưởng,Hà Nội,591,1630,178,607,243,753,36,138,,,,,,,,,
+1299,Bitexco Financial Tower,TP.HCM,499,1435,197,521,93,453,39,142,,,,,,,,,
+1300,Đường Bùi Viện,TP.HCM,551,1582,208,631,368,852,35,124,,,,,,,,,

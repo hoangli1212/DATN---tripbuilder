@@ -1,0 +1,286 @@
+[
+ {
+  "buoc": "Bước 0 – Cấu hình",
+  "giay": 0.0,
+  "tham_so": {
+   "python": "3.12.6",
+   "lightgbm": "4.7.0",
+   "scikit_learn": "1.9.1",
+   "mo_hinh": "LightGBM LGBMRanker (LambdaMART, objective = lambdarank)",
+   "luoi_sieu_tham_so": {
+    "num_leaves": [
+     7,
+     15,
+     31
+    ],
+    "learning_rate": [
+     0.05,
+     0.1
+    ],
+    "min_child_samples": [
+     20,
+     50,
+     100
+    ]
+   },
+   "tham_so_co_dinh": {
+    "objective": "lambdarank",
+    "n_estimators": 1500,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "verbose": -1
+   },
+   "dung_som": "50 vòng không tăng NDCG@10 trên B",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "chia_tap": "A = train, B = chọn tham số + dừng sớm, C = báo cáo một lần (cột tap của bộ dữ liệu, chia theo nhóm)",
+   "dac_trung": [
+    "pho_bien",
+    "chuyen",
+    "chuyen_dem",
+    "cung_chuyen",
+    "gio_khop",
+    "o_lai",
+    "mua_khop",
+    "kc_km",
+    "kc_hang",
+    "loai_ty_le",
+    "cung_loai",
+    "da_ghe_truoc",
+    "cos_noi_dung",
+    "cos_max",
+    "the_khop",
+    "thoi_gian_uoc",
+    "so_xac_nhan",
+    "dv_an_uong",
+    "dv_tham_quan",
+    "co_wiki",
+    "nguon_that",
+    "vi_tri"
+   ],
+   "dac_trung_phien": [
+    "cung_chuyen",
+    "loai_ty_le",
+    "da_ghe_truoc",
+    "cos_noi_dung",
+    "cos_max",
+    "the_khop"
+   ],
+   "dac_trung_noi_dung": [
+    "cos_noi_dung",
+    "cos_max",
+    "the_khop",
+    "loai_ty_le",
+    "cung_loai"
+   ],
+   "md5_du_lieu": {
+    "dia_diem_day_du.csv": "a026b87f5bda",
+    "luot_ghe.csv": "00312344a2a3",
+    "hanh_trinh.csv": "f5ffe23112bb",
+    "luot_ghe_gio_tour.csv": "4f603439b06b",
+    "tai_lieu_dia_diem.jsonl": "04597660516e",
+    "wikipedia_dia_diem.jsonl": "9c7723577210"
+   }
+  },
+  "ket_qua": {}
+ },
+ {
+  "buoc": "Bước 1 – Nạp dữ liệu",
+  "giay": 8.6,
+  "tham_so": {
+   "thu_muc": "D:\\DoAnTotNghiep\\tripbuilder\\data_vn\\toan_quoc"
+  },
+  "ket_qua": {
+   "so_dia_diem": 1301,
+   "so_vung": 34,
+   "so_luot_ghe": 30193,
+   "so_hanh_trinh": 13122,
+   "hanh_trinh_theo_nguon": {
+    "tour": 9476,
+    "yfcc": 2992,
+    "commons": 654
+   },
+   "hanh_trinh_ge2_diem_theo_tap": {
+    "A": 4401,
+    "B": 1424,
+    "C": 1425
+   },
+   "so_nhom_theo_tap": {
+    "A": 1271,
+    "B": 417,
+    "C": 428
+   },
+   "luot_tour_co_gio_that": 3877
+  }
+ },
+ {
+  "buoc": "Bước 2 – Ma trận nội dung và khoảng cách",
+  "giay": 1.2,
+  "tham_so": {
+   "noi_dung": "TF-IDF (ngram 1-2, min_df 2, max_df 0,5, sublinear_tf) trên tên + nhóm + thẻ + tài liệu tour (câu tập A) + Wikipedia (800 ký tự / bài)",
+   "khoang_cach": "haversine (km)",
+   "the": "12 xác suất thẻ (xu_ly/lam_giau_dia_diem.py)"
+  },
+  "ket_qua": {
+   "cosine_tb_ngoai_duong_cheo": 0.0406,
+   "cosine_p95": 0.1077,
+   "so_vung": 34,
+   "ung_vien_lon_nhat_mot_vung": 160
+  }
+ },
+ {
+  "buoc": "Bước 3 – Tạo mẫu",
+  "giay": 24.1,
+  "tham_so": {
+   "moi_mau": "1 lần dự đoán = biết k điểm đã ghé, xếp hạng mọi điểm cùng vùng chưa ghé; nhãn 1 = điểm ghé tiếp theo",
+   "thong_ke_mau_A": "out-of-fold 5 phần theo nhóm trong A (seed 42)",
+   "thong_ke_mau_B_C": "tính trên toàn bộ A"
+  },
+  "ket_qua": {
+   "so_lan_du_doan": {
+    "A": 9112,
+    "B": 2927,
+    "C": 2994
+   },
+   "so_dong": {
+    "A": 584847,
+    "B": 200260,
+    "C": 206673
+   },
+   "A_theo_phan_out_of_fold": {
+    "phan_0": 2254,
+    "phan_1": 1661,
+    "phan_2": 1925,
+    "phan_3": 1612,
+    "phan_4": 1660
+   },
+   "ung_vien_moi_lan": {
+    "trung_binh": 64.2,
+    "nho_nhat": 4,
+    "lon_nhat": 160
+   },
+   "C_theo_nguon": {
+    "tour": 2538,
+    "yfcc": 395,
+    "commons": 61
+   }
+  }
+ },
+ {
+  "buoc": "Bước 4 – Chọn siêu tham số trên B (lưới, seed 0)",
+  "giay": 126.8,
+  "tham_so": {
+   "luoi": {
+    "num_leaves": [
+     7,
+     15,
+     31
+    ],
+    "learning_rate": [
+     0.05,
+     0.1
+    ],
+    "min_child_samples": [
+     20,
+     50,
+     100
+    ]
+   },
+   "tieu_chi": "NDCG@10 trên B (không chạm C)"
+  },
+  "ket_qua": {
+   "so_cau_hinh": 18,
+   "cau_hinh_chon": {
+    "num_leaves": 7,
+    "learning_rate": 0.05,
+    "min_child_samples": 50
+   },
+   "NDCG10_B_tot_nhat": 0.6421,
+   "NDCG10_B_kem_nhat": 0.6335,
+   "chenh_lech": 0.0086
+  }
+ },
+ {
+  "buoc": "Bước 5 – Train cuối với tham số đã chọn (học trên A, dừng sớm trên B)",
+  "giay": 87.3,
+  "tham_so": {
+   "tham_so": {
+    "num_leaves": 7,
+    "learning_rate": 0.05,
+    "min_child_samples": 50
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "bien_the": [
+    "LightGBM day du",
+    "LightGBM khong thich nghi phien",
+    "LightGBM khong noi dung",
+    "LightGBM chi hanh vi tap the"
+   ]
+  },
+  "ket_qua": {
+   "so_cay_mo_hinh_day_du": [
+    507,
+    404,
+    285
+   ],
+   "mo_hinh_luu": "D:\\DoAnTotNghiep\\tripbuilder\\models\\lgbm_hanh_vi_toan_quoc.txt"
+  }
+ },
+ {
+  "buoc": "Bước 6 – Đánh giá MỘT LẦN trên C",
+  "giay": 0.9,
+  "tham_so": {
+   "chi_so": [
+    "Hit@1",
+    "Hit@5",
+    "Hit@10",
+    "MRR",
+    "NDCG@10"
+   ],
+   "nhom": [
+    "tat ca",
+    "nguon: tour",
+    "nguon: yfcc",
+    "nguon: commons",
+    "k = 1",
+    "k = 2",
+    "k >= 3",
+    "theo vùng"
+   ]
+  },
+  "ket_qua": {
+   "NDCG10_C_day_du": "0.651 ± 0.003",
+   "NDCG10_C_Markov": "0.582",
+   "vung_LightGBM_hon_Markov": "26/32"
+  }
+ },
+ {
+  "buoc": "Bước 7 – Bản cho ứng dụng (train lại trên A + B + C)",
+  "giay": 34.4,
+  "tham_so": {
+   "so_cay": "404 (trung vị số cây dừng sớm của 3 seed)",
+   "tham_so": {
+    "num_leaves": 7,
+    "learning_rate": 0.05,
+    "min_child_samples": 50
+   },
+   "thong_ke": "out-of-fold 5 phần theo nhóm trên toàn bộ dữ liệu",
+   "ghi_chu": "KHÔNG đánh giá được vì đã dùng cả C; con số báo cáo là của bước 6"
+  },
+  "ket_qua": {
+   "so_lan_du_doan_train": 15033,
+   "giay_train": 12.9,
+   "mo_hinh": "D:\\DoAnTotNghiep\\tripbuilder\\models\\lgbm_hanh_vi_toan_quoc_app.txt",
+   "cau_hinh": "D:\\DoAnTotNghiep\\tripbuilder\\models\\lgbm_hanh_vi_toan_quoc_cau_hinh.json"
+  }
+ }
+]

@@ -1,0 +1,92 @@
+{
+ "vung": "phu_quoc",
+ "nguon": {
+  "safari": {
+   "url": "https://vinpearl.com/vi/moi-nhat-gia-ve-vinpearl-safari-phu-quoc-va-uu-dai-hap-dan",
+   "ngay": "2026-01-07",
+   "ten": "Vinpearl: Vinpearl Safari 850.000 đ người lớn, 650.000 đ trẻ em (điều chỉnh từ 07/01/2026)"
+  },
+  "bs_1": {
+   "url": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/ve-cap-treo-hon-thom-30-4-2026-gia-bao-nhieu-17408",
+   "ngay": "2026-04",
+   "ten": "Sun Paradise Land 04/2026: cáp treo Hòn Thơm người lớn 850.000 đ, trẻ em 700.000 đ"
+  },
+  "bs_2": {
+   "url": "https://vinpearl.com/vi/vuon-quoc-gia-phu-quoc",
+   "ngay": "",
+   "ten": "Vinpearl: vào Vườn quốc gia Phú Quốc miễn phí"
+  },
+  "bs_3": {
+   "url": "https://mia.vn/cam-nang-du-lich/bai-bien-sunset-sanato-21449",
+   "ngay": "",
+   "ten": "MIA.vn: Sunset Sanato 100.000 đ/lượt (từ 1,3 m), người có hộ khẩu Kiên Giang miễn phí"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Vinpearl Safari Phú Quốc",
+   "kl": "giu",
+   "gia": 850000,
+   "tre": 650000,
+   "n": "safari"
+  },
+  {
+   "ten": "Dinh Cậu",
+   "kl": "cong_cong",
+   "ghi": "đền thờ, không bán vé"
+  },
+  {
+   "ten": "Làng Chài Hàm Ninh",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Hòn Dừa",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Gầm Ghì",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Mây Rút",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Móng Tay",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Một",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Rỏi",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Thơm",
+   "kl": "giu",
+   "gia": 850000,
+   "tre": 700000,
+   "ghi": "vé cáp treo khứ hồi",
+   "n": "bs_1"
+  },
+  {
+   "ten": "Vườn quốc gia Phú Quốc",
+   "kl": "mien_phi",
+   "n": "bs_2"
+  },
+  {
+   "ten": "Sunset Sanato",
+   "kl": "doi",
+   "gia": 100000,
+   "n": "bs_3"
+  }
+ ]
+}

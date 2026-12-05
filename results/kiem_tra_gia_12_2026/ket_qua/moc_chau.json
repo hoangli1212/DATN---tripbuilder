@@ -1,0 +1,23 @@
+{
+ "vung": "moc_chau",
+ "nguon": {
+  "bs_0": {
+   "url": "https://mia.vn/cam-nang-du-lich/mach-ban-nhung-kinh-nghiem-di-thac-dai-yem-moc-chau-chi-tiet-4038",
+   "ngay": "",
+   "ten": "MIA.vn / Mytour: vé tham quan thác Dải Yếm 50.000 đ/người"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Thác Dải Yếm",
+   "kl": "doi",
+   "gia": 50000,
+   "ghi": "cầu kính 100.000 đ tính riêng",
+   "n": "bs_0"
+  },
+  {
+   "ten": "Vườn quốc gia Xuân Sơn",
+   "kl": "chua_thay_phi"
+  }
+ ]
+}

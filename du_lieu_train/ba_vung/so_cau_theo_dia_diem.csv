@@ -1,0 +1,177 @@
+﻿ma,loai,ten,vung,nhom,test,train,val,tong
+64,dia_diem,Nhà thờ Tin Lành Hội An,da_nang_hoi_an,"Đền, chùa & nhà thờ",0,0,0,0
+99,dia_diem,Văn chỉ Minh Hương,da_nang_hoi_an,"Đền, chùa & nhà thờ",0,0,0,0
+104,dia_diem,Cây Đa Đại Thụ Cay Da Dai Thu,da_nang_hoi_an,Di tích lịch sử,0,0,0,0
+107,dia_diem,Bảo tàng Phật Giáo (Buddhist Museum),da_nang_hoi_an,Bảo tàng & nghệ thuật,0,0,0,0
+116,dia_diem,Công Viên Thanh Bình,da_nang_hoi_an,"Công viên, hồ & cảnh quan",0,0,0,0
+117,dia_diem,Công Viên Hồ Nghinh,da_nang_hoi_an,"Công viên, hồ & cảnh quan",0,0,0,0
+119,dia_diem,Chợ Thanh Bình - Đà Nẵng,da_nang_hoi_an,Chợ & mua sắm,0,0,0,0
+124,dia_diem,"Chợ hoà Mỹ,quận Liên Chiểu,tp Đà Nẵng",da_nang_hoi_an,Chợ & mua sắm,0,0,0,0
+136,dia_diem,Cầu Vĩ Dạ,hue,"Quảng trường, phố & công trình",0,0,0,0
+137,dia_diem,Chợ Thuận Hòa,hue,Chợ & mua sắm,0,0,0,0
+138,dia_diem,Boi Tran Garden,hue,Bảo tàng & nghệ thuật,0,0,0,0
+145,dia_diem,Chợ Phú Bình,hue,Chợ & mua sắm,0,0,0,0
+147,dia_diem,Khu Tưởng Niệm Chủ Tịch Hồ Chí Minh,hue,Di tích lịch sử,0,0,0,0
+148,dia_diem,Không Gian Văn Hóa Vọng Lục Bộ Huế,hue,Di tích lịch sử,0,0,0,0
+118,dia_diem,Hải đăng Cửa Đại,da_nang_hoi_an,Di tích lịch sử,0,1,0,1
+141,dia_diem,Trung tâm Nghệ thuật Điềm Phùng Thị,hue,Bảo tàng & nghệ thuật,1,0,0,1
+144,dia_diem,Công viên Nguyễn Văn Trỗi,hue,"Công viên, hồ & cảnh quan",0,1,0,1
+146,dia_diem,Nhà trưng bày nông cụ,hue,Bảo tàng & nghệ thuật,1,0,0,1
+112,dia_diem,Cầu Lăng Cô,da_nang_hoi_an,"Quảng trường, phố & công trình",0,2,0,2
+43,dia_diem,Chợ Tân Hiệp,da_nang_hoi_an,Chợ & mua sắm,2,1,1,4
+71,dia_diem,Cầu Chợ Dinh,hue,"Quảng trường, phố & công trình",0,4,0,4
+139,dia_diem,Le Ba Dang Art Museum,hue,Bảo tàng & nghệ thuật,0,4,0,4
+56,dia_diem,Bãi Chồng,da_nang_hoi_an,Thiên nhiên,1,4,0,5
+58,dia_diem,Đầm Chuồn,hue,Thiên nhiên,1,4,0,5
+121,dia_diem,Đà Nẵng Museum,da_nang_hoi_an,Bảo tàng & nghệ thuật,2,2,1,5
+155,dia_diem,Cầu Tư Hiền,hue,"Quảng trường, phố & công trình",0,5,0,5
+74,dia_diem,Cầu Nguyễn Hoàng,hue,"Quảng trường, phố & công trình",2,4,0,6
+132,dia_diem,Cầu Tam Giang,hue,"Quảng trường, phố & công trình",0,1,5,6
+154,dia_diem,Cầu Thuận An,hue,"Quảng trường, phố & công trình",0,6,0,6
+63,dia_diem,Cầu Câu Lâu,da_nang_hoi_an,"Quảng trường, phố & công trình",6,1,0,7
+76,dia_diem,Cầu Tuần,hue,"Quảng trường, phố & công trình",0,2,5,7
+105,dia_diem,Museum of Traditional Medicine,da_nang_hoi_an,Bảo tàng & nghệ thuật,7,0,0,7
+131,dia_diem,Hoi An memories show,da_nang_hoi_an,Vui chơi giải trí,0,7,0,7
+49,dia_diem,Đồi Vọng Cảnh,hue,Thiên nhiên,2,6,0,8
+73,dia_diem,Cầu Hữu Trạch,hue,"Quảng trường, phố & công trình",0,8,0,8
+44,dia_diem,Vinwonders Nam Hội An,da_nang_hoi_an,Vui chơi giải trí,6,3,1,10
+60,dia_diem,Bảo tàng Gốm sứ Mậu dịch,da_nang_hoi_an,Bảo tàng & nghệ thuật,0,5,5,10
+111,dia_diem,Chợ Hội An,da_nang_hoi_an,Chợ & mua sắm,0,10,0,10
+20,dia_diem,Vườn Tượng Apec,da_nang_hoi_an,"Công viên, hồ & cảnh quan",0,6,5,11
+108,dia_diem,CSO Gallery Hoi An,da_nang_hoi_an,Bảo tàng & nghệ thuật,0,0,12,12
+70,dia_diem,Công viên nước Hồ Thủy Tiên,hue,"Công viên, hồ & cảnh quan",0,13,0,13
+143,dia_diem,Công Viên Thương Bạc,hue,"Công viên, hồ & cảnh quan",0,14,0,14
+50,dia_diem,Thác Đỗ Quyên (Bạch Mã),hue,Thiên nhiên,1,11,3,15
+86,dia_diem,Thái Tổ Miếu (hoàng thành Huế),hue,"Đền, chùa & nhà thờ",0,15,0,15
+55,dia_diem,Cầu Cửa Đại,da_nang_hoi_an,"Quảng trường, phố & công trình",1,15,0,16
+47,dia_diem,Chợ Đêm Sơn Trà,da_nang_hoi_an,Chợ & mua sắm,8,7,2,17
+96,dia_diem,Nhà cổ Phùng Hưng,da_nang_hoi_an,Bảo tàng & nghệ thuật,3,12,2,17
+123,dia_diem,Nhà Trưng bày Hoàng Sa,da_nang_hoi_an,Bảo tàng & nghệ thuật,0,17,0,17
+67,dia_diem,Chùa Diệu Đế,hue,"Đền, chùa & nhà thờ",0,18,0,18
+92,dia_diem,Bảo tàng Văn hóa Sa Huỳnh,da_nang_hoi_an,Bảo tàng & nghệ thuật,11,5,2,18
+54,dia_diem,Đầm Cầu Hai,hue,Thiên nhiên,0,17,2,19
+110,dia_diem,Tượng đài Dũng sĩ Điện Ngọc,da_nang_hoi_an,Di tích lịch sử,0,19,0,19
+81,dia_diem,Lăng Kiến Phúc,hue,Di tích lịch sử,0,1,19,20
+153,dia_diem,Chùa Phổ Lại,hue,"Đền, chùa & nhà thờ",0,2,18,20
+27,dia_diem,Vịnh Đà Nẵng,da_nang_hoi_an,Thiên nhiên,7,13,1,21
+113,dia_diem,Chợ Cồn - Đà Nẵng,da_nang_hoi_an,Chợ & mua sắm,0,17,4,21
+32,dia_diem,Khu Du Lịch Xuân Thiều,da_nang_hoi_an,Vui chơi giải trí,16,6,0,22
+95,dia_diem,Cầu Nguyễn Văn Trỗi,da_nang_hoi_an,"Quảng trường, phố & công trình",8,14,0,22
+45,dia_diem,Công viên suối khoáng nóng Núi Thần Tài,da_nang_hoi_an,Vui chơi giải trí,4,18,2,24
+75,dia_diem,Cầu Phú Xuân,hue,"Quảng trường, phố & công trình",19,4,1,24
+77,dia_diem,Cầu ngói Thanh Toàn,hue,Di tích lịch sử,24,1,0,25
+93,dia_diem,Bảo tàng Hội An,da_nang_hoi_an,Bảo tàng & nghệ thuật,12,13,0,25
+120,dia_diem,Chợ đêm Hòa Khánh,da_nang_hoi_an,Chợ & mua sắm,13,0,12,25
+61,dia_diem,Bảo tàng Nghệ thuật Di sản vô giá,da_nang_hoi_an,Bảo tàng & nghệ thuật,25,1,0,26
+122,dia_diem,Bãi Biển BÌNH MINH,da_nang_hoi_an,Thiên nhiên,0,26,0,26
+134,dia_diem,Chùa Thánh Duyên,hue,"Đền, chùa & nhà thờ",0,26,0,26
+152,dia_diem,Bảo tàng Lịch sử Thừa Thiên Huế,hue,Bảo tàng & nghệ thuật,0,27,0,27
+53,dia_diem,Biển Thuận An,hue,Thiên nhiên,23,4,1,28
+84,dia_diem,"Nhà thờ Dòng Chúa Cứu Thế, Huế",hue,"Đền, chùa & nhà thờ",0,28,0,28
+24,dia_diem,Chùa Hải Tạng,da_nang_hoi_an,"Đền, chùa & nhà thờ",7,20,2,29
+100,dia_diem,Nhà cổ Đức An,da_nang_hoi_an,Bảo tàng & nghệ thuật,29,0,0,29
+151,dia_diem,Trấn Hải Thành,hue,Di tích lịch sử,29,2,0,31
+91,dia_diem,Chùa Linh Ứng Non Nước,da_nang_hoi_an,"Đền, chùa & nhà thờ",27,3,2,32
+133,dia_diem,Cồn Dã Viên,hue,Thiên nhiên,0,30,2,32
+150,dia_diem,Tháp Phú Diên,hue,Di tích lịch sử,0,32,0,32
+59,dia_diem,Cầu Thuận Phước,da_nang_hoi_an,"Quảng trường, phố & công trình",2,31,0,33
+65,dia_diem,Báo Quốc Pagoda,hue,"Đền, chùa & nhà thờ",1,32,0,33
+72,dia_diem,Cầu Dã Viên,hue,"Quảng trường, phố & công trình",1,31,1,33
+125,dia_diem,Museum of Folk Culture,da_nang_hoi_an,Bảo tàng & nghệ thuật,6,28,0,34
+28,dia_diem,Chùa Từ Hiếu,hue,"Đền, chùa & nhà thờ",3,33,0,36
+68,dia_diem,Chùa Quốc Ân,hue,"Đền, chùa & nhà thờ",0,36,0,36
+85,dia_diem,Nhà thờ chính tòa Phủ Cam,hue,"Đền, chùa & nhà thờ",34,3,0,37
+87,dia_diem,Văn miếu Huế,hue,"Đền, chùa & nhà thờ",37,1,0,38
+140,dia_diem,Công Viên 3/2,hue,"Công viên, hồ & cảnh quan",0,39,0,39
+114,dia_diem,Vọng Hải Đài (Bạch Mã),hue,Thiên nhiên,14,16,13,43
+129,dia_diem,Hoi An Traditional Art Performance House,da_nang_hoi_an,Bảo tàng & nghệ thuật,19,24,0,43
+13,dia_diem,Tượng Cá chép hóa rồng,da_nang_hoi_an,"Quảng trường, phố & công trình",15,28,1,44
+18,dia_diem,Nhà Cổ Tấn Ký,da_nang_hoi_an,Di tích lịch sử,14,30,0,44
+31,dia_diem,Điện Kiến Trung,hue,"Đền, chùa & nhà thờ",25,7,13,45
+69,dia_diem,Chùa Từ Đàm,hue,"Đền, chùa & nhà thờ",1,45,0,46
+106,dia_diem,Chợ đêm Helio,da_nang_hoi_an,Chợ & mua sắm,1,44,1,46
+34,dia_diem,Phá Tam Giang,hue,Thiên nhiên,11,34,3,48
+128,dia_diem,Minh Huong Communal House,da_nang_hoi_an,"Đền, chùa & nhà thờ",14,35,0,49
+30,dia_diem,Biển Cửa Đại,da_nang_hoi_an,Thiên nhiên,2,41,7,50
+41,dia_diem,Động Huyền Không,da_nang_hoi_an,Thiên nhiên,0,50,0,50
+130,dia_diem,Bamboo Circus,da_nang_hoi_an,Vui chơi giải trí,0,47,4,51
+149,dia_diem,Hổ Quyền,hue,Di tích lịch sử,14,37,0,51
+39,dia_diem,Nhà Thờ Chính Tòa Đà Nẵng,da_nang_hoi_an,"Đền, chùa & nhà thờ",1,51,0,52
+62,dia_diem,Công viên Hội An,da_nang_hoi_an,"Công viên, hồ & cảnh quan",0,52,0,52
+42,dia_diem,Biển An Bàng,da_nang_hoi_an,Thiên nhiên,10,40,3,53
+135,dia_diem,Bảo tàng Hồ Chí Minh,hue,Bảo tàng & nghệ thuật,1,28,24,53
+22,dia_diem,Chợ Đông Ba,hue,Chợ & mua sắm,15,9,31,55
+83,dia_diem,Nhà hát Sông Hương,hue,"Quảng trường, phố & công trình",0,55,0,55
+94,dia_diem,Quan Cong Temple,da_nang_hoi_an,"Đền, chùa & nhà thờ",0,55,0,55
+25,dia_diem,Cầu Trần Thị Lý,da_nang_hoi_an,"Quảng trường, phố & công trình",5,49,2,56
+97,dia_diem,Nhà cổ Quân Thắng,da_nang_hoi_an,Di tích lịch sử,0,57,0,57
+51,dia_diem,Vườn quốc gia Bạch Mã,hue,Thiên nhiên,6,44,8,58
+79,dia_diem,Lăng Dục Đức,hue,Di tích lịch sử,1,58,0,59
+16,dia_diem,Làng đá mỹ nghệ Non Nước,da_nang_hoi_an,Chợ & mua sắm,8,26,26,60
+142,dia_diem,Duyệt Thị Đường,hue,Di tích lịch sử,0,47,14,61
+46,dia_diem,Bảo tàng Điêu khắc Chăm,da_nang_hoi_an,Bảo tàng & nghệ thuật,13,52,4,69
+19,dia_diem,Chợ Hàn,da_nang_hoi_an,Chợ & mua sắm,12,55,4,71
+126,dia_diem,Cam Pho Communal House,da_nang_hoi_an,"Đền, chùa & nhà thờ",0,71,0,71
+98,dia_diem,Chinese Assembly Hall,da_nang_hoi_an,"Đền, chùa & nhà thờ",0,73,0,73
+21,dia_diem,Chùa Linh Ứng Bãi Bụt (Sơn Trà),da_nang_hoi_an,"Đền, chùa & nhà thờ",17,50,11,78
+101,dia_diem,Phúc Kiên Assembly Hall,da_nang_hoi_an,Bảo tàng & nghệ thuật,2,18,58,78
+14,dia_diem,Rừng Dừa Bảy Mẫu,da_nang_hoi_an,Thiên nhiên,19,56,4,79
+89,dia_diem,Thành Điện Hải,da_nang_hoi_an,Di tích lịch sử,0,0,80,80
+115,dia_diem,Bảo tàng Mỹ thuật Đà Nẵng,da_nang_hoi_an,Bảo tàng & nghệ thuật,20,63,0,83
+29,dia_diem,Lăng Tự Đức,hue,Di tích lịch sử,6,77,1,84
+103,dia_diem,Chợ Đêm An Hội,da_nang_hoi_an,Chợ & mua sắm,44,40,0,84
+15,dia_diem,Cầu sông Hàn (cầu quay),da_nang_hoi_an,"Quảng trường, phố & công trình",47,32,10,89
+38,dia_diem,Bãi Biển Thanh Bình,da_nang_hoi_an,Thiên nhiên,2,88,0,90
+57,dia_diem,Lăng Minh Mạng,hue,Di tích lịch sử,2,22,66,90
+48,dia_diem,Helio Center,da_nang_hoi_an,Vui chơi giải trí,89,0,2,91
+109,dia_diem,Chợ đêm Lê Duẩn,da_nang_hoi_an,Chợ & mua sắm,0,44,52,96
+82,dia_diem,Lăng Thiệu Trị,hue,Di tích lịch sử,0,93,4,97
+37,dia_diem,Cù Lao Chàm,da_nang_hoi_an,Thiên nhiên,54,38,9,101
+88,dia_diem,Cầu Tiên Sơn,da_nang_hoi_an,"Quảng trường, phố & công trình",0,102,0,102
+23,dia_diem,Sông Thu Bồn,da_nang_hoi_an,Thiên nhiên,3,51,52,106
+36,dia_diem,Thánh địa Mỹ Sơn,da_nang_hoi_an,Di tích lịch sử,72,25,10,107
+127,dia_diem,Trieu Chau Meeting Hall,da_nang_hoi_an,"Đền, chùa & nhà thờ",74,35,1,110
+66,dia_diem,Bảo tàng Mỹ thuật Cung đình Huế,hue,Bảo tàng & nghệ thuật,3,110,1,114
+90,dia_diem,Bãi Tắm Non Nước,da_nang_hoi_an,Thiên nhiên,25,86,3,114
+40,dia_diem,Cầu Trường Tiền,hue,"Quảng trường, phố & công trình",88,26,5,119
+12,dia_diem,Lăng Khải Định,hue,Di tích lịch sử,20,95,6,121
+80,dia_diem,Lăng Gia Long,hue,Di tích lịch sử,4,118,0,122
+26,dia_diem,Đầm Lập An,hue,Thiên nhiên,6,132,4,142
+78,dia_diem,Hòn Chén Temple,hue,"Đền, chùa & nhà thờ",43,55,47,145
+1,dia_diem,Bán đảo Sơn Trà,da_nang_hoi_an,Thiên nhiên,36,100,14,150
+3,dia_diem,Chùa Cầu (Cầu Nhật Bản),da_nang_hoi_an,Di tích lịch sử,60,71,19,150
+4,dia_diem,Cầu Vàng (Bà Nà),da_nang_hoi_an,"Quảng trường, phố & công trình",65,57,28,150
+6,dia_diem,Sông Hàn,da_nang_hoi_an,Thiên nhiên,54,79,17,150
+7,dia_diem,Đại Nội – Kinh thành Huế,hue,Di tích lịch sử,43,78,29,150
+8,dia_diem,Cầu Rồng,da_nang_hoi_an,"Quảng trường, phố & công trình",50,95,5,150
+9,dia_diem,Thế Miếu,hue,"Quảng trường, phố & công trình",80,57,13,150
+10,dia_diem,Sông Hương,hue,Thiên nhiên,37,103,10,150
+11,dia_diem,Chùa Thiên Mụ,hue,"Đền, chùa & nhà thờ",23,121,6,150
+17,dia_diem,Đèo Hải Vân,da_nang_hoi_an,Thiên nhiên,27,38,85,150
+33,dia_diem,Ngũ Hành Sơn,da_nang_hoi_an,Thiên nhiên,6,140,4,150
+35,dia_diem,Vịnh Lăng Cô,hue,Thiên nhiên,30,101,19,150
+52,dia_diem,Bãi biển Mỹ Khê,da_nang_hoi_an,Thiên nhiên,33,103,14,150
+102,dia_diem,3D Museum Art in Paradise,da_nang_hoi_an,Bảo tàng & nghệ thuật,110,0,40,150
+2,dia_diem,Phố cổ Hội An,da_nang_hoi_an,"Quảng trường, phố & công trình",74,87,10,171
+0,dia_diem,Chùa Linh Ứng Bà Nà,da_nang_hoi_an,"Đền, chùa & nhà thờ",98,97,3,198
+5,dia_diem,Sun World Bà Nà Hills,da_nang_hoi_an,Vui chơi giải trí,153,96,12,261
+ks14984979,khach_san,Hai Long homestay,da_nang_hoi_an,Khách sạn,11,11,7,29
+ks20309935,khach_san,The Five Villas & Resort Quangnam Danang,da_nang_hoi_an,Khách sạn,5,18,16,39
+ks16744582,khach_san,Sunbay Homestay,da_nang_hoi_an,Khách sạn,26,64,4,94
+ks15785579,khach_san,Nhà Nghỉ Cảnh Dương,hue,Khách sạn,16,66,14,96
+ks8595283,khach_san,Nhà nghỉ Trang Vũ,da_nang_hoi_an,Khách sạn,17,59,21,97
+ks10630757,khach_san,Lau Thu Homestay,da_nang_hoi_an,Khách sạn,6,69,25,100
+ks11851010,khach_san,Island Smiles Homestay,da_nang_hoi_an,Khách sạn,9,70,21,100
+ks10182538,khach_san,Homestay Bai Huong - Ngo Khanh,da_nang_hoi_an,Khách sạn,44,56,0,100
+ks23848924,khach_san,Bliss Hội An Beach Resort & Wellness,da_nang_hoi_an,Khách sạn,24,66,10,100
+ks634749,khach_san,Khách sạn Nam Hải Hội An,da_nang_hoi_an,Khách sạn,22,73,5,100
+ks20100319,khach_san,Shilla Monogram Quangnam Danang,da_nang_hoi_an,Khách sạn,2,75,23,100
+ks1792003,khach_san,Vedana Lagoon Resort & Spa,hue,Khách sạn,19,65,16,100
+ks456980,khach_san,Khu nghỉ dưỡng Bãi biển Lăng Cô,hue,Khách sạn,13,69,18,100
+ks1935361,khach_san,Lapochine Beach Resort,hue,Khách sạn,18,72,10,100
+ks3334545,khach_san,Banyan Tree Lang Co,hue,Khách sạn,20,65,15,100
+ks3504912,khach_san,Angsana Lang Co Vietnam,hue,Khách sạn,21,70,9,100
+ks12291545,khach_san,Laguna Park Townhouses,hue,Khách sạn,17,74,9,100
+ks8595278,khach_san,Villa Louise Hue Beach & Spa,hue,Khách sạn,16,73,11,100
+ks4599698,khach_san,The Beach Bar Hue,hue,Khách sạn,23,68,9,100
+ks21163958,khach_san,Hoiana Hotel & Suites,da_nang_hoi_an,Khách sạn,34,56,10,100

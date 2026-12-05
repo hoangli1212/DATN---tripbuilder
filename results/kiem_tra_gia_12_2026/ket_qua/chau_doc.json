@@ -1,0 +1,45 @@
+{
+ "vung": "chau_doc",
+ "nguon": {
+  "bs_0": {
+   "url": "https://mia.vn/cam-nang-du-lich/bo-tui-kinh-nghiem-di-rung-tram-tra-su-day-du-va-chi-tiet-nhat-8664",
+   "ngay": "2026",
+   "ten": "MIA.vn (cập nhật 2026): vé tham quan Trà Sư 120.000 đ/khách"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Miếu Bà Chúa Xứ Núi Sam",
+   "kl": "cong_cong",
+   "ghi": "miếu thờ, không bán vé; 40.000 đ cũ không có nguồn trong nước"
+  },
+  {
+   "ten": "Thiên Cấm Sơn",
+   "kl": "trong_ve",
+   "cha": "Lâm viên Núi Cấm"
+  },
+  {
+   "ten": "Làng Chăm Đa Phước",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Cù Lao Giêng",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Kênh Vĩnh Tế",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Vàm Nao",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Rừng Tràm Trà Sư",
+   "kl": "doi",
+   "gia": 120000,
+   "ghi": "xuồng máy / xuồng chèo ~60.000 đ mỗi lượt tính riêng",
+   "n": "bs_0"
+  }
+ ]
+}

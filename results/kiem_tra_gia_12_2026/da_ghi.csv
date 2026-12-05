@@ -1,0 +1,695 @@
+﻿id_sua,vung,ten,gia_cu,gia_moi
+1,ca_mau,Bán đảo Cà Mau,0,0
+2,ca_mau,Đầm Thị Tường,0,0
+3,ca_mau,Nhà thờ Tắc Sậy (Mộ Cha Diệp),0,0
+4,can_tho,Chợ Cần Thơ,0,0
+5,can_tho,Chợ Đêm Cần Thơ,0,0
+6,can_tho,Bến Ninh Kiều,0,0
+7,can_tho,Cầu Cần Thơ,0,0
+8,can_tho,Cầu Mỹ Thuận,0,0
+9,can_tho,Cầu Quang Trung,0,0
+10,can_tho,Cồn Lân,0,0
+11,can_tho,Cồn Sơn,0,0
+12,can_tho,Sông Hậu,0,0
+13,can_tho,Chùa Bửu Sơn,0,0
+14,can_tho,Chùa Dơi,0,0
+15,can_tho,Chùa Ông,0,0
+16,can_tho,Chùa Đất Sét,0,0
+17,can_tho,Thiền Viện Trúc Lâm,0,0
+18,can_tho,Wat Pătum Wôngsa Som Rông,0,0
+19,can_tho,Đình Bình Thủy,0,0
+20,cao_bang,Hồ Thang Hen,0,0
+21,cao_bang,Suối Lê Nin,0,0
+22,cao_bang,Thác Bản Giốc,40000,45000
+23,cao_bang,Đèo Cao Bắc,0,0
+24,cao_bang,Đèo Mã Phục,0,0
+25,cat_ba,Bãi Biển Cát Cò Đảo Cát Bà,0,0
+26,cat_ba,Vịnh Lan Hạ Hải Phòng,0,120000
+27,cat_ba,Île des Trois Sommets,0,0
+28,cat_ba,Đảo Khỉ,0,0
+29,cat_ba,Đảo Đầu Bê,0,0
+30,cat_tien,Hồ Trị An,0,0
+31,cat_tien,Đức Mẹ Núi Cúi,0,0
+32,cat_tien,Biển Lạc,0,0
+33,cat_tien,Chùa Di Đà,0,0
+34,cat_tien,Chùa Linh Quy Pháp Ấn,0,0
+35,cat_tien,Chùa Trà,0,0
+36,cat_tien,Đức Mẹ Tà Pao,0,0
+37,chau_doc,Chợ Châu Đốc,0,0
+38,chau_doc,Hồ Tà Pạ,0,0
+39,chau_doc,Thiên Cấm Sơn,50000,0
+40,chau_doc,Làng Chăm Đa Phước,0,0
+41,chau_doc,Thất Sơn,0,0
+42,chau_doc,Cù Lao Giêng,0,0
+43,chau_doc,Kênh Vĩnh Tế,0,0
+44,chau_doc,Vàm Nao,0,0
+45,chau_doc,Chùa Hang Châu Đốc,0,0
+46,chau_doc,Chùa Long Sơn,0,0
+47,chau_doc,Chùa Tà Pạ,0,0
+48,chau_doc,Chùa Tây An,0,0
+49,chau_doc,Miếu Bà Chúa Xứ Núi Sam,40000,0
+50,con_dao,Nghĩa Trang Hàng Dương,0,0
+51,con_dao,Cầu Tàu 914,0,0
+52,con_dao,Bãi Nhát,0,0
+53,con_dao,Bãi Đầm Trầu,0,0
+54,con_dao,Hòn Bà,0,0
+55,con_dao,Hòn Bảy Cạnh,0,0
+56,con_dao,Hòn Tre Lớn,0,0
+57,con_dao,Hòn Trọc,0,0
+58,con_dao,Hòn Tài Lớn,0,0
+59,con_dao,Vịnh Đầm Tre,0,0
+60,con_dao,Miếu Hoàng Tử Cải,0,0
+61,con_dao,Vân Sơn Tự,0,0
+62,da_lat,Chợ Đà Lạt,0,0
+63,da_lat,Chợ Đêm Đà Lạt,0,0
+64,da_lat,Hồ Tuyền Lâm,0,0
+65,da_lat,Hồ Xuân Hương,0,0
+66,da_lat,Hồ Đankia,0,0
+67,da_lat,Làng Cù Lần,0,100000
+68,da_lat,Quảng Trường Lâm Viên,0,0
+69,da_lat,Thung Lũng Tình Yêu,0,100000
+70,da_lat,Thác Datanla,30000,50000
+71,da_lat,Thác Pongour,20000,20000
+72,da_lat,Đèo Prenn,0,0
+73,da_lat,Đồi Cù,0,0
+74,da_lat,Chùa Linh Phong,0,0
+75,da_lat,Chùa Linh Phước,0,0
+76,da_lat,Chùa Linh Sơn (Đà Lạt),0,0
+77,da_lat,Chùa Tàu,0,0
+78,da_lat,Chùa Vạn Đức,0,0
+79,da_lat,Nhà Thờ Cam Ly,0,0
+80,da_lat,Nhà Thờ Con Gà,0,0
+81,da_lat,Nhà Thờ Domaine De Marie,0,0
+82,da_lat,Thiền Viện Trúc Lâm Đà Lạt,0,0
+83,da_lat,Thiền Viện Vạn Hạnh,0,0
+84,da_nang_hoi_an,Bảo tàng Hội An,30000,24000
+85,da_nang_hoi_an,Museum of Traditional Medicine,30000,24000
+86,da_nang_hoi_an,Chợ Cồn - Đà Nẵng,0,0
+87,da_nang_hoi_an,Chợ Hội An,0,0
+88,da_nang_hoi_an,Chợ Thanh Bình - Đà Nẵng,0,0
+89,da_nang_hoi_an,Chợ Tân Hiệp,0,0
+90,da_nang_hoi_an,"Chợ hoà Mỹ,quận Liên Chiểu,tp Đà Nẵng",0,0
+91,da_nang_hoi_an,Chợ Đêm An Hội,0,0
+92,da_nang_hoi_an,Chợ Đêm Sơn Trà,0,0
+93,da_nang_hoi_an,Chợ đêm Helio,0,0
+94,da_nang_hoi_an,Chợ đêm Hòa Khánh,0,0
+95,da_nang_hoi_an,Chợ đêm Lê Duẩn,0,0
+96,da_nang_hoi_an,Làng đá mỹ nghệ Non Nước,40000,0
+97,da_nang_hoi_an,Công Viên Hồ Nghinh,0,0
+98,da_nang_hoi_an,Công Viên Thanh Bình,0,0
+99,da_nang_hoi_an,Công viên Hội An,0,0
+100,da_nang_hoi_an,Vườn Tượng Apec,0,0
+101,da_nang_hoi_an,Chùa Cầu (Cầu Nhật Bản),0,24000
+102,da_nang_hoi_an,Nhà Cổ Tấn Ký,0,24000
+103,da_nang_hoi_an,Cầu Câu Lâu,0,0
+104,da_nang_hoi_an,Cầu Cửa Đại,0,0
+105,da_nang_hoi_an,Cầu Lăng Cô,0,0
+106,da_nang_hoi_an,Cầu Nguyễn Văn Trỗi,0,0
+107,da_nang_hoi_an,Cầu Rồng,0,0
+108,da_nang_hoi_an,Cầu Thuận Phước,0,0
+109,da_nang_hoi_an,Cầu Tiên Sơn,0,0
+110,da_nang_hoi_an,Cầu Trần Thị Lý,0,0
+111,da_nang_hoi_an,Cầu Vàng (Bà Nà),0,0
+112,da_nang_hoi_an,Cầu sông Hàn (cầu quay),0,0
+113,da_nang_hoi_an,Tượng Cá chép hóa rồng,0,0
+114,da_nang_hoi_an,Biển An Bàng,0,0
+115,da_nang_hoi_an,Biển Cửa Đại,0,0
+116,da_nang_hoi_an,Bãi Biển BÌNH MINH,0,0
+117,da_nang_hoi_an,Bãi Biển Thanh Bình,0,0
+118,da_nang_hoi_an,Bãi Chồng,0,0
+119,da_nang_hoi_an,Bãi Tắm Non Nước,0,0
+120,da_nang_hoi_an,Bãi biển Mỹ Khê,0,0
+121,da_nang_hoi_an,Sông Hàn,0,0
+122,da_nang_hoi_an,Vịnh Đà Nẵng,0,0
+123,da_nang_hoi_an,Đèo Hải Vân,0,0
+124,da_nang_hoi_an,Động Huyền Không,0,0
+125,da_nang_hoi_an,Chinese Assembly Hall,0,24000
+126,da_nang_hoi_an,Chùa Hải Tạng,0,0
+127,da_nang_hoi_an,Chùa Linh Ứng Bà Nà,0,0
+128,da_nang_hoi_an,Nhà Thờ Chính Tòa Đà Nẵng,0,0
+129,da_nang_hoi_an,Nhà thờ Tin Lành Hội An,0,0
+130,da_nang_hoi_an,Quan Cong Temple,0,24000
+131,da_nang_hoi_an,Trieu Chau Meeting Hall,0,24000
+132,ha_giang,Bản Nhùng,0,0
+133,ha_giang,Tây Côn Lĩnh,0,0
+134,ha_giang,Cao Nguyên Đá Đồng Văn,0,0
+135,ha_giang,Đèo Mã Pì Lèng,0,0
+136,ha_long,Chợ Cái Dăm,0,0
+137,ha_long,Chợ Hạ Long,0,0
+138,ha_long,Bạch Đằng Giang,0,0
+139,ha_long,Cao Lương,0,0
+140,ha_long,Cầu Bãi Cháy,0,0
+141,ha_long,Cầu Bạch Đằng,0,0
+142,ha_long,Cầu Tình Yêu,0,0
+143,ha_long,Bãi Biển Hùng Thắng,0,0
+144,ha_long,Bãi Biển Đồ Sơn,0,0
+145,ha_long,Hòn Gà Chọi,0,0
+146,ha_long,Hòn Vạy Trong,0,0
+147,ha_long,Sông Bạch Đằng,0,0
+148,ha_long,Île des Merveilles,0,0
+149,ha_long,Đảo Ti Tốp,0,0
+150,ha_long,Đảo Tuần Châu,0,0
+151,ha_long,Chùa Ba Vàng,0,0
+152,ha_long,Chùa Giải Oan,0,0
+153,ha_long,Chùa Đồng,0,0
+154,ha_long,Thiền Viện Trúc Lâm Yên Tử,0,0
+155,ha_noi,Bảo Tàng Dân Tộc Học,40000,40000
+156,ha_noi,Bảo tàng Mỹ thuật Việt Nam,40000,40000
+157,ha_noi,Chợ Trung Tâm,0,0
+158,ha_noi,Chợ Đồng Xuân,0,0
+159,ha_noi,Phố Tạ Hiện,0,0
+160,ha_noi,Công Viên Hòa Bình,0,0
+161,ha_noi,Hồ Bảy Mẫu,0,0
+162,ha_noi,Hồ Hữu Tiệp,0,0
+163,ha_noi,Hồ Thiền Quang,0,0
+164,ha_noi,Hồ Trúc Bạch,0,0
+165,ha_noi,Hồ Tây,0,0
+166,ha_noi,Hồ Văn,0,0
+167,ha_noi,Hồ Đại Lải,0,0
+168,ha_noi,Hồ Đồng Quan,0,0
+169,ha_noi,Vườn Thực Vật Hà Nội,0,0
+170,ha_noi,Vườn bách thảo Hà Nội,0,0
+171,ha_noi,Công Viên Thống Nhất,0,0
+172,ha_noi,Cột Cờ Hà Nội,50000,20000
+173,ha_noi,Hoàng Thành Thăng Long,100000,100000
+174,ha_noi,Lăng Bác,0,0
+175,ha_noi,Nhà tù Hỏa Lò,50000,50000
+176,ha_noi,Phủ Chủ tịch,0,0
+177,ha_noi,Tượng Đài Lý Thái Tổ,0,0
+178,ha_noi,Văn Miếu Quốc Tử Giám,70000,70000
+179,ha_noi,Đài tưởng niệm các Anh hùng liệt sĩ,0,0
+180,ha_noi,Cầu Giấy,0,0
+181,ha_noi,Cầu Long Biên,0,0
+182,ha_noi,Cầu Thê Húc,0,0
+183,ha_noi,Cầu vượt Daewoo,0,0
+184,ha_noi,Cổ Loa,0,30000
+185,ha_noi,Quảng Trường Hùng Vương,0,0
+186,ha_noi,Hồ Hoàn Kiếm,30000,0
+187,ha_noi,Núi Tản Viên,170000,0
+188,ha_noi,Sông Hồng,0,0
+189,ha_noi,Đảo Rùa,0,0
+190,ha_noi,Động Hương Tích,230000,230000
+191,ha_noi,Chùa Bà Đá,0,0
+192,ha_noi,Chùa Bút Tháp,0,0
+193,ha_noi,Chùa Côn Sơn,0,0
+194,ha_noi,Chùa Dâu,0,0
+195,ha_noi,Chùa Dạm,0,0
+196,ha_noi,Chùa Hàm Long,0,0
+197,ha_noi,Chùa Hòe Nhai,0,0
+198,ha_noi,Chùa Khánh Lâm,0,0
+199,ha_noi,Chùa Kim Liên,0,0
+200,ha_noi,Chùa Mía,0,0
+201,ha_noi,Chùa Một Cột,0,0
+202,ha_noi,Chùa Phật Tích,0,0
+203,ha_noi,Chùa Tam Thanh,0,0
+204,ha_noi,Chùa Trấn Quốc,0,0
+205,ha_noi,Chùa Tây Phương,0,0
+206,ha_noi,Chùa Vĩnh Nghiêm,0,0
+207,ha_noi,Hội thánh Tin Lành Thành phố Hà Nội,0,0
+208,ha_noi,Nhà Thờ Đá Tam Đảo,0,0
+209,ha_noi,Nhà thờ Cửa Bắc,0,0
+210,ha_noi,Nhà thờ Lớn,0,0
+211,ha_noi,Thiên Phúc tự,0,0
+212,ha_noi,Viên Sơn,0,0
+213,ha_noi,Đình Kim,0,0
+214,ha_noi,Đền Bà Chúa,0,0
+215,ha_noi,Đền Bạch Mã,0,0
+216,ha_noi,Đền Hùng,0,0
+217,ha_noi,Đền Hạ,0,0
+218,ha_noi,Đền Lý Quốc Sư,0,0
+219,ha_noi,Đền Ngọc,50000,50000
+220,ha_noi,Đền Sòng,0,0
+221,ha_noi,Đền Sơn Hải,0,0
+222,ha_noi,Đền Thượng,0,0
+223,ha_noi,Đền Thờ Mẫu,0,0
+224,ha_noi,Đền Trần,0,0
+225,ha_noi,Đền Voi Phục,0,0
+226,ha_noi,Đền Và,0,0
+227,ha_noi,Đền Đô,0,0
+228,ha_tien,Quần Đảo Hải Tặc,50000,0
+229,ha_tien,Cầu Tô Châu,0,0
+230,ha_tien,Hòn Bờ Đập,0,0
+231,ha_tien,Hòn Một,0,0
+232,ha_tien,Hòn Ngang,0,0
+233,ha_tien,Hòn Thơm Một,0,0
+234,ha_tien,Hòn Tre Vinh,0,0
+235,ha_tien,Hòn Đá Lửa,0,0
+236,ha_tien,Hòn Đước,0,0
+237,ha_tien,Hòn Đầm Dương,0,0
+238,ha_tien,Hòn Đầm Giếng,0,0
+239,ha_tien,Hòn Đốc,0,0
+240,ha_tien,Hòn Đụng,0,0
+241,ha_tien,Quần đảo Bà Lụa,0,0
+242,ha_tien,Chùa Hang Hòn Phụ Tử,0,0
+243,hue,Bảo tàng Mỹ thuật Cung đình Huế,50000,50000
+244,hue,Chợ Phú Bình,0,0
+245,hue,Chợ Thuận Hòa,0,0
+246,hue,Chợ Đông Ba,0,0
+247,hue,Công Viên 3/2,0,0
+248,hue,Công Viên Thương Bạc,0,0
+249,hue,Công viên Nguyễn Văn Trỗi,0,0
+250,hue,Lăng Dục Đức,50000,50000
+251,hue,Lăng Gia Long,150000,150000
+252,hue,Lăng Khải Định,150000,150000
+253,hue,Lăng Minh Mạng,150000,150000
+254,hue,Lăng Thiệu Trị,50000,50000
+255,hue,Lăng Tự Đức,150000,150000
+256,hue,Đại Nội – Kinh thành Huế,200000,200000
+257,hue,Cầu Chợ Dinh,0,0
+258,hue,Cầu Dã Viên,0,0
+259,hue,Cầu Hữu Trạch,0,0
+260,hue,Cầu Nguyễn Hoàng,0,0
+261,hue,Cầu Phú Xuân,0,0
+262,hue,Cầu Tam Giang,0,0
+263,hue,Cầu Thuận An,0,0
+264,hue,Cầu Trường Tiền,0,0
+265,hue,Cầu Tuần,0,0
+266,hue,Cầu Tư Hiền,0,0
+267,hue,Cầu Vĩ Dạ,0,0
+268,hue,Thế Miếu,0,0
+269,hue,Biển Thuận An,0,0
+270,hue,Cồn Dã Viên,0,0
+271,hue,Phá Tam Giang,0,0
+272,hue,Thung lũng A Sầu,0,0
+273,hue,Thác Đỗ Quyên (Bạch Mã),0,0
+274,hue,Vườn quốc gia Bạch Mã,0,65000
+275,hue,Vịnh Lăng Cô,0,0
+276,hue,Vọng Hải Đài (Bạch Mã),0,0
+277,hue,Đầm Chuồn,0,0
+278,hue,Đầm Cầu Hai,0,0
+279,hue,Đầm Lập An,0,0
+280,hue,Báo Quốc Pagoda,0,0
+281,hue,Chùa Diệu Đế,0,0
+282,hue,Chùa Phổ Lại,0,0
+283,hue,Chùa Quốc Ân,0,0
+284,hue,Chùa Thánh Duyên,0,0
+285,hue,Chùa Từ Hiếu,0,0
+286,hue,Chùa Từ Đàm,0,0
+287,hue,Hòn Chén Temple,50000,50000
+288,hue,"Nhà thờ Dòng Chúa Cứu Thế, Huế",0,0
+289,hue,Nhà thờ chính tòa Phủ Cam,0,0
+290,hue,Thái Tổ Miếu (hoàng thành Huế),0,0
+291,hue,Văn miếu Huế,0,0
+292,hue,Điện Kiến Trung,0,0
+293,ly_son,Đảo Bé,0,0
+294,ly_son,Chùa Hang,0,0
+295,ly_son,Chùa Đục,0,0
+296,mai_chau,Bản Lác,50000,0
+297,mai_chau,Tượng Đài Bác Hồ,0,0
+298,mai_chau,Sông Đà,0,0
+299,mai_chau,Đèo Thung Khe,0,0
+300,mai_chau,Chùa Phật Quang,0,0
+301,moc_chau,Bản Mù,0,0
+302,my_tho_ben_tre,Công Viên Vĩnh Tràng,0,0
+303,my_tho_ben_tre,Cầu Cổ Chiên,0,0
+304,my_tho_ben_tre,Cầu Quay,0,0
+305,my_tho_ben_tre,Cầu Rạch Miễu,0,0
+306,my_tho_ben_tre,Quảng Trường Hùng Vương,0,0
+307,my_tho_ben_tre,Cù Lao An Bình,0,0
+308,my_tho_ben_tre,Cú Lao Tân Nong,0,0
+309,my_tho_ben_tre,Cồn Lân,0,0
+310,my_tho_ben_tre,Sông Tiền,0,0
+311,my_tho_ben_tre,Sông Vàm Cỏ Đông,0,0
+312,my_tho_ben_tre,Chùa Phật Ân,0,0
+313,my_tho_ben_tre,Chùa Phổ Đức,0,0
+314,my_tho_ben_tre,Chùa Từ Vân,0,0
+315,my_tho_ben_tre,Chùa Vĩnh Tràng,0,0
+316,my_tho_ben_tre,Chùa Âng,0,0
+317,my_tho_ben_tre,Nhà thờ chính tòa Mỹ Tho,0,0
+318,my_tho_ben_tre,Thiền Viện Trúc Lâm Chánh Giác,0,0
+319,nha_trang,Chợ Đêm Nha Trang,0,0
+320,nha_trang,Chợ Đầm,0,0
+321,nha_trang,Tháp Bà Ponagar,30000,30000
+322,nha_trang,Cầu Trần Phú,0,0
+323,nha_trang,Cầu Xóm Bóng,0,0
+324,nha_trang,Bãi biển Nha Trang,0,0
+325,nha_trang,Dốc Lết,0,0
+326,nha_trang,Hòn Hèo,0,0
+327,nha_trang,Hòn Lớn,0,0
+328,nha_trang,Hòn Mun,0,22000
+329,nha_trang,Hòn Một,0,0
+330,nha_trang,Hòn Sam,0,0
+331,nha_trang,Hòn Thị,0,0
+332,nha_trang,Vịnh Cam Ranh,0,0
+333,nha_trang,Đèo Phượng Hoàng,0,0
+334,nha_trang,Đảo Bình Ba,0,0
+335,nha_trang,Chùa Long Sơn,0,0
+336,nha_trang,Chùa Lộc Thọ,0,0
+337,nha_trang,Chùa Từ Vân (chùa ốc Cam Ranh),0,0
+338,nha_trang,Nhà Thờ Chánh Tòa,0,0
+339,ninh_binh,Phố Hiến,0,0
+340,ninh_binh,Lam Kinh,0,20000
+341,ninh_binh,Quần Thể Danh Thắng Tràng An,300000,300000
+342,ninh_binh,Thành Nhà Hồ,50000,40000
+343,ninh_binh,Bãi Biển Sầm Sơn,0,0
+344,ninh_binh,Sông Hồng,0,0
+345,ninh_binh,Sông Ngô Đồng,0,0
+346,ninh_binh,Động Người Xưa,125000,0
+347,ninh_binh,Chùa Bích Động,0,0
+348,ninh_binh,Chùa Giải Oan,0,0
+349,ninh_binh,Chùa Keo Thái Bình,0,0
+350,ninh_binh,Chùa Tam Chúc,0,0
+351,ninh_binh,Nhà Thờ Đá Phát Diệm,0,0
+352,ninh_binh,Vương Cung Thánh Đường Phú Nhai,0,0
+353,ninh_binh,Đền Cô Tiên,0,0
+354,ninh_binh,Đền Trình,0,0
+355,ninh_binh,Đền Vua Lê,0,0
+356,ninh_binh,Đền Vua Đinh Tiên Hoàng,0,0
+357,ninh_binh,Đền Độc Cước,0,0
+358,ninh_thuan,Bảo Tàng Ninh Thuận,30000,15000
+359,ninh_thuan,Cà Ná,0,0
+360,ninh_thuan,Làng Gốm Bàu Trúc,0,0
+361,ninh_thuan,Bãi Cà Tiên,0,0
+362,ninh_thuan,Bãi Đá Bảy Màu,0,0
+363,ninh_thuan,Vịnh Cam Ranh,0,0
+364,ninh_thuan,Vịnh Phan Rang,0,0
+365,ninh_thuan,Đảo Bình Hưng,0,0
+366,ninh_thuan,Đầm Nại,0,0
+367,ninh_thuan,Trùng Sơn Cổ Tự,0,0
+368,phan_thiet,Chợ Phan Thiết,0,0
+369,phan_thiet,Làng Chài Mũi Né,0,0
+370,phan_thiet,Bãi Đá Ông Địa,0,0
+371,phan_thiet,Hòn Lao,0,0
+372,phan_thiet,Vịnh Phan Thiết,0,0
+373,phan_thiet,Đồi Cát Bay Mũi Né,0,0
+374,phan_thiet,Chùa Pháp Hội,0,0
+375,phan_thiet,Chùa Thiện Quang,0,0
+376,phong_nha,Chợ Đồng Hới,0,0
+377,phong_nha,Tượng Đài Mẹ Suốt,0,0
+378,phong_nha,Cầu Nhật Lệ,0,0
+379,phong_nha,Quảng Trường Hồ Chí Minh,0,0
+380,phong_nha,Đá Nhảy,0,0
+381,phong_nha,Hang Thiên Đường,270000,250000
+382,phong_nha,Sông Nhật Lệ,0,0
+383,phong_nha,Sông Son,0,0
+384,phong_nha,Đèo Ngang,0,0
+385,phong_nha,Động Phong Nha,150000,150000
+386,phong_nha,Chùa Hoằng Phúc,0,0
+387,phong_nha,Nhà Thờ Tam Tòa,0,0
+388,phu_quoc,Chợ Đêm Dinh Cậu,0,0
+389,phu_quoc,Chợ Đêm Phú Quốc,0,0
+390,phu_quoc,Dinh Cậu,0,0
+391,phu_quoc,Grand World,0,0
+392,phu_quoc,Làng Chài Hàm Ninh,0,0
+393,phu_quoc,Bãi Dài Phú Quốc,0,0
+394,phu_quoc,Bãi Khem,0,0
+395,phu_quoc,Bãi Sao,0,0
+396,phu_quoc,Bãi Vòng,0,0
+397,phu_quoc,Bãi Ông Lang,0,0
+398,phu_quoc,Hòn Dừa,0,0
+399,phu_quoc,Hòn Gầm Ghì,0,0
+400,phu_quoc,Hòn Mây Rút,0,0
+401,phu_quoc,Hòn Móng Tay,0,0
+402,phu_quoc,Hòn Một,0,0
+403,phu_quoc,Hòn Rỏi,0,0
+404,phu_quoc,Long Beach,0,0
+405,phu_quoc,Mũi Gành Dầu,0,0
+406,phu_quoc,Vinpearl Safari Phú Quốc,850000,850000
+407,phu_quoc,Chùa Hộ Quốc,0,0
+408,phu_quoc,Sùng Hưng Cổ Tự,0,0
+409,phu_quoc,Đình Thần Nguyễn Trung Trực,0,0
+410,phu_yen,Cầu Đà Rằng,0,0
+411,phu_yen,Vũng Rô,0,0
+412,phu_yen,Bãi Môn,0,0
+413,phu_yen,Bãi Xép,0,0
+414,phu_yen,Hòn Bịp,0,0
+415,phu_yen,Hòn Chùa,0,0
+416,phu_yen,Hòn Nưa,0,0
+417,phu_yen,Hòn Yến,0,0
+418,phu_yen,Vịnh Vân Phong,0,0
+419,phu_yen,Đèo Cả,0,0
+420,phu_yen,Đầm Ô Loan,0,0
+421,phu_yen,Chùa Thanh Lương,0,0
+422,phu_yen,Nhà Thờ Mằng Lăng,0,0
+423,quy_nhon,Tượng Đài Nguyễn Sinh Sắc Nguyễn Tất Thành,0,0
+424,quy_nhon,Cầu Thị Nại,0,0
+425,quy_nhon,Đồ Bàn,0,0
+426,quy_nhon,Bãi Kỳ Co,0,60000
+427,quy_nhon,Bãi Tắm Hoàng Hậu,0,0
+428,quy_nhon,Hòn Khô,0,80000
+429,quy_nhon,Đầm Thị Nại,0,0
+430,quy_nhon,Chùa Long Khánh,0,0
+431,quy_nhon,Chùa Thiên Hưng,0,0
+432,quy_nhon,Chùa Ông Núi,0,0
+433,quy_nhon,Nhà thờ chính tòa Qui Nhơn,0,0
+434,quy_nhon,Thiền Viện Thiên Hưng,0,0
+435,quy_nhon,Tiểu Chủng Viện Làng Sông,0,0
+436,quy_nhon,Tịnh Xá Ngọc Hòa,0,0
+437,sa_pa,Chợ Bắc Hà,0,0
+438,sa_pa,Chợ Cán Cấu,0,0
+439,sa_pa,Chợ Cốc Lếu,0,0
+440,sa_pa,Chợ Sa Pa,0,0
+441,sa_pa,Bãi đá cổ Chapa,0,0
+442,sa_pa,Bản Cát Cát,0,0
+443,sa_pa,Bản Hồ,0,0
+444,sa_pa,Thung Lũng Mường Hoa,0,0
+445,sa_pa,Đèo Ô Quy Hồ,0,0
+446,sa_pa,Đỉnh Fansipan,850000,850000
+447,sa_pa,Nhà Thờ Đá Sapa,0,0
+448,sa_pa,Đền Bắc Hà,0,0
+449,sa_pa,Đền Mẫu,0,0
+450,tay_bac,Cầu Pá Uôn,0,0
+451,tay_bac,Đèo Khau Phạ,0,0
+452,tay_bac,Đền Bảo Hà,0,0
+453,tay_nguyen,Hồ Lắk,0,0
+454,tay_nguyen,Chùa Sắc Tứ Khải Đoan,0,0
+455,tay_nguyen,Nhà thờ chính tòa Ban Mê Thuột,0,0
+456,tay_ninh,Chợ Long Hoa,0,0
+457,tay_ninh,Hồ Dầu Tiếng,0,0
+458,tay_ninh,Đình Hiệp Ninh,0,0
+459,tay_ninh,Tòa Thánh Tây Ninh,0,0
+460,tay_ninh,Đền Bến Dược,0,0
+461,tphcm,Bảo tàng Chứng tích chiến tranh,40000,40000
+462,tphcm,Chợ An Đông,0,0
+463,tphcm,Chợ Bình Tây,0,0
+464,tphcm,Chợ Bến Thành,0,0
+465,tphcm,Chợ Dân Sinh,0,0
+466,tphcm,Chợ Kim Biên,0,0
+467,tphcm,Chợ Thiếc,0,0
+468,tphcm,Chợ Thái Bình,0,0
+469,tphcm,Chợ Tân Định,0,0
+470,tphcm,Crescent Mall,0,0
+471,tphcm,Phố Đi Bộ Nguyễn Huệ,0,0
+472,tphcm,Công viên 30/4,0,0
+473,tphcm,Công viên Chi Lăng,0,0
+474,tphcm,Công viên Hoàng Văn Thụ,0,0
+475,tphcm,Công viên Lê Văn Tám,0,0
+476,tphcm,Hồ Bán Nguyệt,0,0
+477,tphcm,Hồ Con Rùa,0,0
+478,tphcm,Dinh Độc Lập,40000,80000
+479,tphcm,Bitexco Financial Tower,0,240000
+480,tphcm,Cầu Ba Son,0,0
+481,tphcm,Cầu Bùi Hữu Nghĩa,0,0
+482,tphcm,Cầu Calmette,0,0
+483,tphcm,Cầu Kiệu,0,0
+484,tphcm,Cầu Kênh Tẻ,0,0
+485,tphcm,Cầu Mống,0,0
+486,tphcm,Cầu Phú Mỹ,0,0
+487,tphcm,Cầu Sài Gòn,0,0
+488,tphcm,Cầu Thủ Thiêm,0,0
+489,tphcm,Cầu vượt Lăng Cha Cả,0,0
+490,tphcm,Cầu vượt vòng xoay Cây Gõ,0,0
+491,tphcm,Cầu Ánh Sao,0,0
+492,tphcm,Cầu Ông Lãnh,0,0
+493,tphcm,Cầu Điện Biên Phủ,0,0
+494,tphcm,Diamond Plaza,0,0
+495,tphcm,Ngã sáu Cộng Hòa,0,0
+496,tphcm,Thảo Cầm Viên Sài Gòn,0,60000
+497,tphcm,Đường Bùi Viện,0,0
+498,tphcm,Đầm Sen,0,300000
+499,tphcm,Chùa Bà,0,0
+500,tphcm,Chùa Bồ Đề Đạo Tràng,0,0
+501,tphcm,Chùa Bửu Long,0,0
+502,tphcm,Chùa Bửu Quang,0,0
+503,tphcm,Chùa Giác Lâm,0,0
+504,tphcm,Chùa Hoằng Pháp,0,0
+505,tphcm,Chùa Huyền Trang,0,0
+506,tphcm,Chùa Linh Phước,0,0
+507,tphcm,Chùa Minh Đức,0,0
+508,tphcm,Chùa Một Cột,0,0
+509,tphcm,Chùa Niết Bàn,0,0
+510,tphcm,Chùa Phước Hải,0,0
+511,tphcm,Chùa Phật Quang,0,0
+512,tphcm,Chùa Phổ Hiền,0,0
+513,tphcm,Chùa Quán Thế Âm,0,0
+514,tphcm,Chùa Tam Bửu,0,0
+515,tphcm,Chùa Thiên Ân,0,0
+516,tphcm,Chùa Thiền Lâm,0,0
+517,tphcm,Chùa Thích Ca,0,0
+518,tphcm,Chùa Từ Quang,0,0
+519,tphcm,Chùa Vân Sơn,0,0
+520,tphcm,Chùa Vĩnh Nghiêm,0,0
+521,tphcm,Chùa Vạn Linh,0,0
+522,tphcm,Chùa Vạn Phật,0,0
+523,tphcm,Chùa Xá Lợi,0,0
+524,tphcm,Chùa Ông,0,0
+525,tphcm,Chùa Đại Giác,0,0
+526,tphcm,Chùa Ấn Quang,0,0
+527,tphcm,Hội quán Quỳnh Phủ,0,0
+528,tphcm,Hội quán Ôn Lăng,0,0
+529,tphcm,Nhà Thờ Cha Tam,0,0
+530,tphcm,Nhà Thờ Huyện Sĩ,0,0
+531,tphcm,Nhà Thờ Đức Bà,0,0
+532,tphcm,Nhà thờ Thánh Jeanne d'Arc,0,0
+533,tphcm,Nhà thờ Tân Định,0,0
+534,tphcm,Pháp Viện Minh Đăng Quang,0,0
+535,tphcm,Phước Hải,0,0
+536,tphcm,Phật Thích Ca,0,0
+537,tphcm,Thánh Thất Cao Đài,0,0
+538,tphcm,Thánh thất Sài Gòn,0,0
+539,tphcm,Việt Nam Quốc Tự,0,0
+540,tphcm,Đình Phú Thạnh,0,0
+541,tphcm,Đình Xuân Hòa,0,0
+542,tphcm,Đền Bà Ấn (Thành phố Hồ Chí Minh),0,0
+543,tphcm,Đền Sri Thenday Yutthapani,0,0
+544,tphcm,Đền Subramaniam Swamy,0,0
+545,tphcm,Đền Vua Hùng,0,0
+546,tphcm,Đền thờ Trần Hưng Đạo (Thành phố Hồ Chí Minh),0,0
+547,vung_tau,Chợ Bà Rịa,0,0
+548,vung_tau,Chợ Xóm Lưới,0,0
+549,vung_tau,Hồ Cốc,0,0
+550,vung_tau,Tượng Chúa Kitô Vua,0,0
+551,vung_tau,Cát Lở,0,0
+552,vung_tau,Long Sơn,0,0
+553,vung_tau,Biển Hồ Cốc,0,0
+554,vung_tau,Bãi Dâu,0,0
+555,vung_tau,Bãi Sau,0,0
+556,vung_tau,Bãi Thùy Vân,0,0
+557,vung_tau,Bãi Trước (Vũng Tàu),0,0
+558,vung_tau,Bãi Tắm Long Cung,0,0
+559,vung_tau,Cù lao Tào,0,0
+560,vung_tau,Hòn Bà,0,0
+561,vung_tau,Mũi Nghinh Phong,0,0
+562,vung_tau,Sông Dinh,0,0
+563,vung_tau,Đảo Gò Găng,0,0
+564,vung_tau,Chùa Bàu Sen,0,0
+565,vung_tau,Chùa Bồ Đề,0,0
+566,vung_tau,Chùa Phước Hải,0,0
+567,vung_tau,Chùa Vạn Phước,0,0
+568,vung_tau,Linh Sơn Cổ Tự,0,0
+569,vung_tau,Miếu Ngũ Hành,0,0
+570,vung_tau,Niết Bàn Tịnh Xá,0,0
+571,vung_tau,Thiền Viện Chơn Không,0,0
+572,vung_tau,Thiền Viện Thường Chiếu,0,0
+573,vung_tau,Thiền Viện Trúc Lâm Chân Nguyên,0,0
+574,vung_tau,Thích Ca Phật Đài,0,0
+575,vung_tau,Tịnh Xá Ngọc Hải,0,0
+576,vung_tau,Đình Thần Thắng Tam,0,0
+577,vung_tau,Đền Dinh Cô,0,0
+578,cat_tien,Thác Đambri,35000,200000
+579,chau_doc,Rừng Tràm Trà Sư,150000,120000
+580,con_dao,Bảo Tàng Côn Đảo,50000,50000
+581,da_lat,Vườn Hoa Thành Phố Đà Lạt,0,40000
+582,da_lat,Núi Langbiang,170000,50000
+583,ha_long,Bảo Tàng Quảng Ninh,30000,40000
+584,ha_long,Dragon Park,0,150000
+585,ha_long,Phi Long Thần Tốc,0,0
+586,ha_tien,Thạch Động,0,20000
+587,moc_chau,Thác Dải Yếm,150000,50000
+588,my_tho_ben_tre,Làng Nổi Tân Lập,0,70000
+589,ninh_binh,Lam Kinh,0,30000
+590,ninh_binh,Thành Nhà Hồ,50000,40000
+591,ninh_binh,Hang Múa,100000,150000
+592,ninh_binh,Vườn quốc gia Cúc Phương,60000,60000
+593,ninh_binh,Chùa Bái Đính,15000,0
+594,ninh_thuan,Vịnh Vĩnh Hy,200000,80000
+595,phan_thiet,Làng Chài Xưa,0,100000
+596,phong_nha,Hang Tám Cô,125000,0
+597,phu_quoc,Hòn Thơm,850000,850000
+598,phu_quoc,Sunset Sanato,0,100000
+599,phu_quoc,Vườn quốc gia Phú Quốc,60000,0
+600,phu_yen,Bãi Môn,0,0
+601,phu_yen,Ghềnh Đá Đĩa,0,40000
+602,phu_yen,Mũi Điện,0,30000
+603,quy_nhon,Cù Lao Xanh,0,0
+604,quy_nhon,Khu Du Lịch Ghềnh Ráng,0,0
+605,tay_nguyen,Chư Yang Sin,0,25000
+606,tay_nguyen,Làng Cà Phê Trung Nguyên,0,0
+607,tphcm,Suối Tiên,0,180000
+608,ca_mau,Vườn Quốc Gia U Minh Hạ,60000,10000
+609,can_tho,Làng du lịch Mỹ Khánh,0,99000
+610,cao_bang,Pác Bó,25000,25000
+611,cao_bang,Động Ngườm Ngao,40000,40000
+612,cat_tien,Suối Mơ,0,70000
+613,da_lat,Hồ Than Thở,0,20000
+614,da_lat,Đồi Chè Cầu Đất,0,90000
+615,da_lat,Đồi Mộng Mơ,0,50000
+616,ha_long,Vịnh Hạ Long,290000,290000
+617,ha_noi,Thành Cổ Sơn Tây,50000,0
+618,ha_noi,Đền Quán Thánh,10000,10000
+619,hue,Le Ba Dang Art Museum,30000,30000
+620,hue,Trung tâm Nghệ thuật Điềm Phùng Thị,30000,30000
+621,hue,Không Gian Văn Hóa Vọng Lục Bộ Huế,50000,0
+622,mai_chau,Suối Cá Thần Cẩm Lương,0,20000
+623,my_tho_ben_tre,Cồn Phụng,0,150000
+624,nha_trang,Hòn Miễu,0,170000
+625,nha_trang,Hòn Tre,0,0
+626,ninh_thuan,Tháp Pô Klong Garai,30000,20000
+627,quy_nhon,Bảo Tàng Bình Định,30000,10000
+628,quy_nhon,Tháp Dương Long,30000,15000
+629,quy_nhon,Tháp Đôi,20000,20000
+630,sa_pa,Núi Hàm Rồng,70000,70000
+631,tay_ninh,Vườn quốc gia Lò Gò-Xa Mát,60000,0
+632,tphcm,Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ,30000,0
+633,tphcm,Dinh Thống Đốc Nam Kỳ,50000,30000
+634,ha_noi,Núi Hàm Lợn,170000,0
+635,ha_tien,Núi Đá Dựng,170000,0
+636,phan_thiet,Núi Tà Cú,170000,0
+637,sa_pa,Núi Hoàng Liên Sơn,170000,0
+638,tay_bac,Núi Phu Luông,170000,0
+639,vung_tau,Núi Thị Vải,170000,0
+640,da_nang_hoi_an,Bảo tàng Nghệ thuật Di sản vô giá,30000,0
+641,da_nang_hoi_an,Khu Du Lịch Xuân Thiều,200000,0
+642,ha_long,Núi Yên Tử,350000,390000
+643,ha_long,Chùa Hoa Yên,280000,320000
+644,ha_noi,Rạp Xiếc Trung Ương,200000,200000
+645,hue,Tháp Phú Diên,50000,0
+646,nha_trang,Vịnh Nha Trang,600000,600000
+647,phan_thiet,Di Tích Trường Dục Thanh,50000,0
+648,phong_nha,Hang Tiên,125000,2000000
+649,phu_yen,Tháp Nhạn,30000,0
+650,sa_pa,Cầu Kính Rồng Mây,0,500000
+651,sa_pa,Thác Tiên Sa,250000,0
+652,cat_tien,Thác Bobla,35000,180000
+653,tay_nguyen,Buôn Jun,0,0
+654,can_tho,Chợ Nổi Cái Răng,100000,0
+655,da_nang_hoi_an,CSO Gallery Hoi An,30000,0
+656,ha_giang,Nhà Của Pao,50000,0
+657,ha_giang,Vườn quốc gia Du Già,60000,0
+658,ha_long,Nhà Hát Lớn Hải Phòng,30000,0
+659,ha_long,Tuyệt Tình Cốc,50000,0
+660,ha_long,Khu dự trữ sinh quyển châu thổ sông Hồng,60000,0
+661,ha_long,Vườn quốc gia Bái Tử Long,60000,0
+662,ha_noi,Văn miếu Mao Điền,50000,0
+663,ha_noi,Văn miếu Xích Đằng,50000,0
+664,hue,Boi Tran Garden,30000,0
+665,hue,Nhà trưng bày nông cụ,30000,0
+666,moc_chau,Vườn quốc gia Xuân Sơn,60000,0
+667,ninh_binh,Đàn Kính Thiên,50000,0
+668,ninh_thuan,Tháp Chàm,30000,0
+669,phu_yen,Hòn Ông,160000,0
+670,sa_pa,Vườn Quốc Gia Hoàng Liên Sơn,60000,0
+671,can_tho,Vườn Mận,0,0
+672,can_tho,Vườn Sinh Thái,0,0
+673,cat_tien,Suối Tre,0,0
+674,da_lat,Làng Cổ Tích,0,90000
+675,da_lat,Hòn Bà,0,0
+676,da_lat,Hòn Giao,0,0
+677,da_nang_hoi_an,Cam Pho Communal House,0,24000
+678,da_nang_hoi_an,Minh Huong Communal House,0,24000
+679,da_nang_hoi_an,Văn chỉ Minh Hương,0,0
+680,ha_giang,Thạch Sơn Thần,0,0
+681,ha_long,Hòn Dáu,0,0
+682,ha_noi,Vườn Hồng,0,0
+683,ha_noi,Thiền Viện Trúc Lâm Tây Thiên,0,0
+684,hue,Công viên nước Hồ Thủy Tiên,0,0
+685,hue,Nhà hát Sông Hương,0,0
+686,nha_trang,Hòn Nội,0,0
+687,nha_trang,Hòn Tằm,0,360000
+688,phan_thiet,Bikini Beach,0,0
+689,tay_nguyen,Nâm Nung,0,0
+690,tphcm,Bò Sữa Long Thành,0,0
+691,tphcm,Tượng Phật Di Lặc,0,0
+692,tphcm,Tượng Phật Thích Ca Mâu Ni,0,0
+693,vung_tau,Rừng Ngập Mặn Cần Giờ,0,60000
+694,vung_tau,Công Viên Nước Vũng Tàu,0,199000

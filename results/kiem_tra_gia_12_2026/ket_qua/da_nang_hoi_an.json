@@ -1,0 +1,137 @@
+{
+ "vung": "da_nang_hoi_an",
+ "nguon": {
+  "hoian": {
+   "url": "https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026",
+   "ngay": "2026",
+   "ten": "Cổng du lịch Đà Nẵng: vé tham quan phố cổ Hội An 2026 – 80.000 đ khách Việt, 120.000 đ khách quốc tế, 5 điểm"
+  },
+  "bs_1": {
+   "url": "https://www.rehahnphotographer.com/precious-heritage-museum",
+   "ngay": "",
+   "ten": "Trang chính thức Réhahn: Precious Heritage Museum (26 Phan Bội Châu) miễn phí hoàn toàn"
+  },
+  "bs_2": {
+   "url": "https://quangnamtourism.com.vn/gia-ve-pho-co-hoi-an/",
+   "ngay": "2026-01-20",
+   "ten": "Quảng Nam Tourism 01/2026: Đình Cẩm Phô nằm trong danh sách điểm của vé tham quan phố cổ Hội An"
+  },
+  "bs_3": {
+   "url": "https://quangnamtourism.com.vn/gia-ve-pho-co-hoi-an/",
+   "ngay": "2026-01-20",
+   "ten": "Quảng Nam Tourism 01/2026: Tụy Tiên Đường (đình) Minh Hương nằm trong danh sách điểm của vé tham quan phố cổ Hội An"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Chùa Cầu (Cầu Nhật Bản)",
+   "kl": "doi",
+   "gia": 24000,
+   "n": "hoian",
+   "ghi": "1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)"
+  },
+  {
+   "ten": "Quan Công Miếu (Chùa Ông)",
+   "kl": "doi",
+   "gia": 24000,
+   "n": "hoian",
+   "ghi": "1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)"
+  },
+  {
+   "ten": "Hội quán Triều Châu",
+   "kl": "doi",
+   "gia": 24000,
+   "n": "hoian",
+   "ghi": "1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)"
+  },
+  {
+   "ten": "Hội quán Trung Hoa (Ngũ Bang)",
+   "kl": "doi",
+   "gia": 24000,
+   "n": "hoian",
+   "ghi": "1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)"
+  },
+  {
+   "ten": "Nhà Cổ Tấn Ký",
+   "kl": "doi",
+   "gia": 24000,
+   "n": "hoian",
+   "ghi": "1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)"
+  },
+  {
+   "ten": "Bảo tàng Hội An",
+   "kl": "doi",
+   "gia": 24000,
+   "n": "hoian",
+   "ghi": "1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)"
+  },
+  {
+   "ten": "Bảo tàng Y học Cổ truyền Hội An",
+   "kl": "doi",
+   "gia": 24000,
+   "n": "hoian",
+   "ghi": "1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)"
+  },
+  {
+   "ten": "Cầu Vàng (Bà Nà)",
+   "kl": "trong_ve",
+   "cha": "Sun World Bà Nà Hills"
+  },
+  {
+   "ten": "Chùa Linh Ứng Bà Nà",
+   "kl": "trong_ve",
+   "cha": "Sun World Bà Nà Hills"
+  },
+  {
+   "ten": "Động Huyền Không",
+   "kl": "trong_ve",
+   "cha": "Ngũ Hành Sơn (núi Thủy Sơn)"
+  },
+  {
+   "ten": "Làng đá mỹ nghệ Non Nước",
+   "kl": "cong_cong",
+   "ghi": "làng nghề, cửa hàng; 40.000 đ cũ là vé Ngũ Hành Sơn"
+  },
+  {
+   "ten": "Vườn Tượng Apec",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Cầu Lăng Cô",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Khu Du Lịch Xuân Thiều",
+   "kl": "cong_cong",
+   "ghi": "bãi biển Xuân Thiều (Liên Chiểu) – bãi công cộng; SUP, kayak, phao kéo tính riêng"
+  },
+  {
+   "ten": "Bảo tàng Nghệ thuật Di sản vô giá",
+   "kl": "mien_phi",
+   "n": "bs_1"
+  },
+  {
+   "ten": "CSO Gallery Hoi An",
+   "kl": "chua_thay_phi"
+  },
+  {
+   "ten": "Đình Cẩm Phô",
+   "kl": "doi",
+   "gia": 24000,
+   "ghi": "1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)",
+   "n": "bs_2"
+  },
+  {
+   "ten": "Đình Minh Hương",
+   "kl": "doi",
+   "gia": 24000,
+   "ghi": "1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)",
+   "n": "bs_3"
+  },
+  {
+   "ten": "Văn chỉ Minh Hương",
+   "kl": "cong_cong",
+   "ghi": "nơi thờ tự, không có trong danh sách điểm của vé phố cổ"
+  }
+ ]
+}

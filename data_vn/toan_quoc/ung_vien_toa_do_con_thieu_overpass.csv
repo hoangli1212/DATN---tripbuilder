@@ -1,0 +1,79 @@
+﻿nguon,lat,lon,mo_ta,ma_dd
+overture,11.977195739746094,109.19270324707031,"Công Viên Phù Đổng Nha Trang [park; Overture,meta; tin cay 0.57]",249
+osm,12.2402335,109.1857854,Phù Đổng [highway=tertiary; way/162826356],249
+overture,20.849998474121094,104.61700439453125,"Thung Lũng Mận Nà Ka [mountain; Overture,meta; tin cay 0.71]",288
+overture,20.897022247314453,104.65301513671875,"Thung lũng mận Nà Ka, Mộc Châu [historic_site; Overture,meta; tin cay 0.75]",288
+overture,20.849998474121094,104.61700439453125,"Thung Lũng Mận Nà Ka [mountain; Overture,meta; tin cay 0.71]",288
+overture,20.897022247314453,104.65301513671875,"Thung lũng mận Nà Ka, Mộc Châu [historic_site; Overture,meta; tin cay 0.75]",288
+overture,21.237709045410156,105.24850463867188,"Jackie Mariana Kaitlin [nan; Overture,meta; tin cay 0.05]",288
+osm,22.3153883,103.8399788,Thị xã Sa Pa [boundary=historic; relation/7097141],307
+osm,22.3333676,103.8426607,Phường Sa Pa [boundary=administrative; relation/19428217],307
+osm,22.3359172,103.8423664,Sa Pa [; node/369498600; Overpass],307
+osm,22.3389195,103.8457463,UBND phường Sa Pa [; node/989239246; Overpass],307
+osm,22.3378107,103.8482967,Mua Sam Tong Hop Sa Pa [shop=supermarket; node/3770242735; Overpass],307
+osm,22.335382,103.8407385,Sa Pa Tourist Information Center [tourism=information; node/3856260582; Overpass],307
+osm,22.3361818,103.845314,Du lịch Sa Pa [; node/3890292224; Overpass],307
+osm,22.338292,103.8519846,Chợ Sa Pa [amenity=marketplace; node/4811351954; Overpass],307
+osm,22.3395155,103.8535388,Bến xe khách Sa Pa [amenity=bus_station; node/5933435287; Overpass],307
+osm,22.3333676,103.8426607,Sa Pa [place=city; node/7244010173; Overpass],307
+osm,22.3355649,103.8422745,Trạm Khí tượng Sa Pa [; node/11347721966; Overpass],307
+osm,22.3397375,103.853385,Sa Pa Bus [; node/13283374734; Overpass],307
+osm,22.3396895,103.8458238,Đảng ủy phường Sa Pa [; node/13323702382; Overpass],307
+osm,22.339578,103.844598,Phòng Kinh Tế Hạ Tầng Huyện Sa Pa [; node/13323702387; Overpass],307
+osm,22.3394788,103.8473489,Chi cục Thuế thị xã Sa Pa [; node/13323702390; Overpass],307
+osm,22.4734943,103.9725428,To Sa Pa [; node/14337540315; Overpass],307
+osm,22.363636,103.8654958,"Quốc lộ 4D, TTSa Pa, Lào Cai [highway=primary; way/209730064; Overpass]",307
+osm,22.3620123,103.8647235,"Quốc lộ 4D, TTSa Pa, Lào Cai [highway=primary; way/321497928; Overpass]",307
+osm,22.1448642,103.9554799,Văn Bàn - Sa Pa [; way/469990033; Overpass],307
+osm,22.4756535,103.7660562,Bát Xát - Sa Pa [; way/470115129; Overpass],307
+osm,22.2902669,104.0532645,Bảo Thắng - Sa Pa [; way/481996431; Overpass],307
+osm,22.3335076,103.9737296,Sa Pa - Lào Cai [; way/482000287; Overpass],307
+osm,22.3674736,103.8681221,"Quốc lộ 4D, TTSa Pa, Lào Cai [highway=trunk; way/482000303; Overpass]",307
+osm,22.4757518,103.9646541,Đi Sa Pa [highway=motorway_link; way/546816742; Overpass],307
+osm,22.4719102,103.9674954,Đi Sa Pa Thành Phố Lào Cai [highway=motorway_link; way/546816743; Overpass],307
+osm,22.3574925,103.8624086,"Quốc lộ 4D, TTSa Pa, Lào Cai [highway=primary; way/892148648; Overpass]",307
+osm,22.3763041,103.8750846,"Quốc lộ 4D, TTSa Pa, Lào Cai [highway=trunk; way/892148649; Overpass]",307
+osm,22.3351552,103.8673355,Sa Pa - Sa Pả [; way/926321910; Overpass],307
+osm,22.3616229,103.841891,Đường tránh Sa Pa [highway=trunk; way/927412693; Overpass],307
+osm,22.3653293,103.8656318,Đường tránh Sa Pa [highway=trunk; way/927421990; Overpass],307
+osm,22.3652225,103.8659359,Đường tránh Sa Pa [highway=trunk; way/927421991; Overpass],307
+osm,22.3271605,103.858769,Cầu Mây - Sa Pa [; way/927952392; Overpass],307
+osm,22.336887,103.8437168,Phan Si Păng - Sa Pa [; way/928187064; Overpass],307
+osm,22.3411091,103.8530998,Hàm Rồng - Sa Pa [; way/928202005; Overpass],307
+osm,22.3388928,103.8888194,Sa Pả - Mường Hoa [; way/952257709; Overpass],307
+osm,22.3567909,103.8828283,Sa Pả - Trung Chải [; way/952257710; Overpass],307
+osm,22.3774626,103.9149168,Lào Cai - Sa Pa [; way/952257711; Overpass],307
+osm,22.3250251,103.8800732,Sa Pa - Mường Hoa [; way/952257712; Overpass],307
+osm,22.3530435,103.8613444,Hàm Rồng - Sa Pả [; way/952257713; Overpass],307
+osm,22.3302623,103.9075756,Lào Cai - Sa Pa [; way/955484410; Overpass],307
+osm,22.4212878,103.9111835,Bát Xát - Sa Pa [; way/955982082; Overpass],307
+osm,22.4280546,103.8480754,Bát Xát - Sa Pa [; way/955987754; Overpass],307
+osm,11.2791811,106.1137423,Kinh Gò Kén [waterway=ditch; way/571031929],316
+osm,11.2887316,106.1211349,Kinh Gò Kén [waterway=ditch; way/1149398532],316
+osm,11.2631089,106.1071895,Cầu Gò Kén [highway=residential; way/917716525],316
+osm,11.2816497,106.1157202,Bờ kênh Gò Kén [highway=service; way/906187655],316
+osm,11.2730495,106.1037532,Cầu Gò Kén [highway=path; way/1192979239],316
+osm,11.2743514,106.1064528,Chùa Thiền Lâm [landuse=religious; way/571029995],316
+osm,11.2815086,106.1120002,Kinh Gò Kén [; way/571031929; Overpass],316
+osm,11.2631089,106.1071895,Cầu Gò Kén [highway=residential; way/917716525; Overpass],316
+osm,11.2887316,106.1211349,Kinh Gò Kén [; way/1149398532; Overpass],316
+osm,11.2730495,106.1037531,Cầu Gò Kén [highway=path; way/1192979239; Overpass],316
+osm,12.6891195,109.2227538,"Cảng ngồi tàu ra điệp sơn vạn giã, vạn ninh, khánh hòa [tourism=artwork; node/4362369089]",322
+overture,12.252079963684082,109.19244384765625,"Suối Hoa Lan [mountain; Overture,meta; tin cay 0.51]",335
+overture,12.253962516784668,109.19281005859375,"Khu Du Lich Suối Hoa Lan [sports_and_recreation; Overture,meta; tin cay 0.54]",335
+osm,12.405242,109.2383754,Hoa Lan [tourism=wilderness_hut; node/6994234485],335
+osm,12.405242,109.2383754,Hoa Lan [tourism=wilderness_hut; node/6994234485; Overpass],335
+osm,12.4048244,109.2425217,Bến phà Khu du lịch Đảo Hoa Lan [amenity=ferry_terminal; node/7350836432; Overpass],335
+overture,20.817432403564453,104.59115600585938,"Cầu Kính Tình Yêu [bridge; Overture,meta; tin cay 0.44]",338
+overture,11.834992408752441,109.23930358886719,"Bãi Nồm [beach; Overture,meta; tin cay 0.46]",345
+overture,20.950241088867188,107.0380859375,"Typhoon Water Park [park; Overture,meta; tin cay 0.71]",411
+overture,20.813040733337402,105.31204986572266,"Đền Đôi Cô Bé Cửa Chương Hoà Bình [historic_site; Overture,meta; tin cay 0.78]",427
+overture,21.078804969787598,105.84516143798828,"Đền Đôi Cô [christian_place_of_worship; Overture,meta; tin cay 0.83]",427
+overture,9.547406673431396,105.93252563476562,"Chùa Chén Kiểu Mỹ Xuyên [buddhist_place_of_worship; Overture,meta; tin cay 0.53]",419
+overture,9.537764072418213,105.91998291015625,"Chùa Chén Kiểu [buddhist_place_of_worship; Overture,meta; tin cay 0.90]",419
+overture,10.43244218826294,105.08422088623047,"Chùa Sà Lôn - Phật Trùm, Tri Tôn, An Giang, Việt Nam [historic_site; Overture,meta; tin cay 0.77]",419
+overture,9.53803300857544,105.92020416259766,"Chua Sa Lon [buddhist_place_of_worship; Overture,meta; tin cay 0.90]",419
+osm,10.4386816,104.9624942,Núi Sà Lôn [natural=peak; node/10118124366],419
+osm,13.095037,109.2991634,Thành phố Tuy Hòa [boundary=historic; relation/7078287],420
+osm,13.0846393,109.2995948,Phường Tuy Hòa [boundary=administrative; relation/19392098],420
+osm,13.0867279,109.3072275,Tuy Hòa [place=city; node/13955358213],420

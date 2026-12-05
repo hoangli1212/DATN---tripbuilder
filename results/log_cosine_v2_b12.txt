@@ -1,0 +1,41 @@
+ung vien tour 663 | app 229 | tour test 1143 | user dev/test 40/80
+  [1-2] PhoBERT gốc – 1 vector / địa điểm              tour_test MRR 0.486 R@1 0.304 R@5 0.723
+  [1-2] PhoBERT gốc – 1 vector / địa điểm              user_dev  P@1 0.875 nDCG@5 0.862 MRR 0.925
+  [1-2] PhoBERT gốc – 1 vector / địa điểm              user_test P@1 0.650 nDCG@5 0.756 MRR 0.761
+  [1-2] PhoBERT gốc – 1 vector / địa điểm + TF-IDF (lai, a=0.1) tour_test MRR 0.683 R@1 0.530 R@5 0.892
+  [1-2] PhoBERT gốc – 1 vector / địa điểm + TF-IDF (lai, a=0.8) user_dev  P@1 0.950 nDCG@5 0.927 MRR 0.975
+  [1-2] PhoBERT gốc – 1 vector / địa điểm + TF-IDF (lai, a=0.8) user_test P@1 0.700 nDCG@5 0.803 MRR 0.793
+  [1-2] PhoBERT gốc – nhiều vector (max)               tour_test MRR 0.702 R@1 0.573 R@5 0.880
+  [1-2] PhoBERT gốc – nhiều vector (max)               user_dev  P@1 0.825 nDCG@5 0.842 MRR 0.895
+  [1-2] PhoBERT gốc – nhiều vector (max)               user_test P@1 0.600 nDCG@5 0.690 MRR 0.712
+  [1-2] PhoBERT gốc – nhiều vector (max) + TF-IDF (lai, a=0.7) tour_test MRR 0.709 R@1 0.560 R@5 0.907
+  [1-2] PhoBERT gốc – nhiều vector (max) + TF-IDF (lai, a=0.9) user_dev  P@1 0.875 nDCG@5 0.870 MRR 0.926
+  [1-2] PhoBERT gốc – nhiều vector (max) + TF-IDF (lai, a=0.9) user_test P@1 0.637 nDCG@5 0.717 MRR 0.736
+  [1-2] PhoBERT gốc – nhiều vector (TB top-3)          tour_test MRR 0.682 R@1 0.541 R@5 0.878
+  [1-2] PhoBERT gốc – nhiều vector (TB top-3)          user_dev  P@1 0.850 nDCG@5 0.849 MRR 0.915
+  [1-2] PhoBERT gốc – nhiều vector (TB top-3)          user_test P@1 0.650 nDCG@5 0.719 MRR 0.736
+  [1-2] PhoBERT gốc – nhiều vector (TB top-3) + TF-IDF (lai, a=0.7) tour_test MRR 0.717 R@1 0.570 R@5 0.910
+  [1-2] PhoBERT gốc – nhiều vector (TB top-3) + TF-IDF (lai, a=0.9) user_dev  P@1 0.925 nDCG@5 0.891 MRR 0.956
+  [1-2] PhoBERT gốc – nhiều vector (TB top-3) + TF-IDF (lai, a=0.9) user_test P@1 0.662 nDCG@5 0.737 MRR 0.747
+  [1-2] PhoBERT tinh chỉnh v1 – 1 vector / địa điểm    tour_test MRR 0.592 R@1 0.405 R@5 0.841
+  [1-2] PhoBERT tinh chỉnh v1 – 1 vector / địa điểm    user_dev  P@1 0.775 nDCG@5 0.875 MRR 0.879
+  [1-2] PhoBERT tinh chỉnh v1 – 1 vector / địa điểm    user_test P@1 0.725 nDCG@5 0.830 MRR 0.821
+  [1-2] PhoBERT tinh chỉnh v1 – 1 vector / địa điểm + TF-IDF (lai, a=0.4) tour_test MRR 0.698 R@1 0.544 R@5 0.911
+  [1-2] PhoBERT tinh chỉnh v1 – 1 vector / địa điểm + TF-IDF (lai, a=0.9) user_dev  P@1 0.875 nDCG@5 0.911 MRR 0.929
+  [1-2] PhoBERT tinh chỉnh v1 – 1 vector / địa điểm + TF-IDF (lai, a=0.9) user_test P@1 0.738 nDCG@5 0.850 MRR 0.831
+  [1-2] PhoBERT tinh chỉnh v1 – nhiều vector (max)     tour_test MRR 0.734 R@1 0.610 R@5 0.908
+  [1-2] PhoBERT tinh chỉnh v1 – nhiều vector (max)     user_dev  P@1 0.900 nDCG@5 0.899 MRR 0.942
+  [1-2] PhoBERT tinh chỉnh v1 – nhiều vector (max)     user_test P@1 0.688 nDCG@5 0.825 MRR 0.817
+  [1-2] PhoBERT tinh chỉnh v1 – nhiều vector (max) + TF-IDF (lai, a=0.8) tour_test MRR 0.719 R@1 0.571 R@5 0.921
+  [1-2] PhoBERT tinh chỉnh v1 – nhiều vector (max) + TF-IDF (lai, a=0.8) user_dev  P@1 0.900 nDCG@5 0.906 MRR 0.940
+  [1-2] PhoBERT tinh chỉnh v1 – nhiều vector (max) + TF-IDF (lai, a=0.8) user_test P@1 0.713 nDCG@5 0.842 MRR 0.826
+  [1-2] PhoBERT tinh chỉnh v1 – nhiều vector (TB top-3) tour_test MRR 0.716 R@1 0.570 R@5 0.920
+  [1-2] PhoBERT tinh chỉnh v1 – nhiều vector (TB top-3) user_dev  P@1 0.900 nDCG@5 0.887 MRR 0.942
+  [1-2] PhoBERT tinh chỉnh v1 – nhiều vector (TB top-3) user_test P@1 0.713 nDCG@5 0.818 MRR 0.816
+  [1-2] PhoBERT tinh chỉnh v1 – nhiều vector (TB top-3) + TF-IDF (lai, a=0.8) tour_test MRR 0.733 R@1 0.590 R@5 0.929
+  [1-2] PhoBERT tinh chỉnh v1 – nhiều vector (TB top-3) + TF-IDF (lai, a=0.9) user_dev  P@1 0.925 nDCG@5 0.910 MRR 0.956
+  [1-2] PhoBERT tinh chỉnh v1 – nhiều vector (TB top-3) + TF-IDF (lai, a=0.9) user_test P@1 0.738 nDCG@5 0.832 MRR 0.825
+  [1-2] TF-IDF (mốc)                                   tour_test MRR 0.684 R@1 0.533 R@5 0.892
+  [1-2] TF-IDF (mốc)                                   user_dev  P@1 0.775 nDCG@5 0.833 MRR 0.868
+  [1-2] TF-IDF (mốc)                                   user_test P@1 0.613 nDCG@5 0.705 MRR 0.714
+(110s)

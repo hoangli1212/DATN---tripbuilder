@@ -1,0 +1,109 @@
+﻿buoc,phuong_phap,nhiem_vu,MRR,R@1,R@5,P@1,nDCG@5
+1-2,PhoBERT gốc – 1 vector / địa điểm,tour_test,0.4859,0.3036,0.7227,,
+1-2,PhoBERT gốc – 1 vector / địa điểm,user_dev,0.925,,,0.875,0.8617
+1-2,PhoBERT gốc – 1 vector / địa điểm,user_test,0.7605,,,0.65,0.7561
+1-2,"PhoBERT gốc – 1 vector / địa điểm + TF-IDF (lai, a=0.1)",tour_test,0.6833,0.5302,0.8915,,
+1-2,"PhoBERT gốc – 1 vector / địa điểm + TF-IDF (lai, a=0.8)",user_dev,0.975,,,0.95,0.9268
+1-2,"PhoBERT gốc – 1 vector / địa điểm + TF-IDF (lai, a=0.8)",user_test,0.7929,,,0.7,0.8026
+1-2,PhoBERT gốc – nhiều vector (max),tour_test,0.7018,0.5731,0.8801,,
+1-2,PhoBERT gốc – nhiều vector (max),user_dev,0.8946,,,0.825,0.8423
+1-2,PhoBERT gốc – nhiều vector (max),user_test,0.7115,,,0.6,0.6897
+1-2,"PhoBERT gốc – nhiều vector (max) + TF-IDF (lai, a=0.7)",tour_test,0.7091,0.5599,0.9073,,
+1-2,"PhoBERT gốc – nhiều vector (max) + TF-IDF (lai, a=0.9)",user_dev,0.9258,,,0.875,0.8699
+1-2,"PhoBERT gốc – nhiều vector (max) + TF-IDF (lai, a=0.9)",user_test,0.7364,,,0.6375,0.7169
+1-2,PhoBERT gốc – nhiều vector (TB top-3),tour_test,0.6822,0.5407,0.8775,,
+1-2,PhoBERT gốc – nhiều vector (TB top-3),user_dev,0.9146,,,0.85,0.8492
+1-2,PhoBERT gốc – nhiều vector (TB top-3),user_test,0.736,,,0.65,0.7195
+1-2,"PhoBERT gốc – nhiều vector (TB top-3) + TF-IDF (lai, a=0.7)",tour_test,0.7166,0.5696,0.9099,,
+1-2,"PhoBERT gốc – nhiều vector (TB top-3) + TF-IDF (lai, a=0.9)",user_dev,0.9563,,,0.925,0.8908
+1-2,"PhoBERT gốc – nhiều vector (TB top-3) + TF-IDF (lai, a=0.9)",user_test,0.7473,,,0.6625,0.7375
+1-2,PhoBERT tinh chỉnh v1 – 1 vector / địa điểm,tour_test,0.5921,0.4051,0.8408,,
+1-2,PhoBERT tinh chỉnh v1 – 1 vector / địa điểm,user_dev,0.8792,,,0.775,0.8748
+1-2,PhoBERT tinh chỉnh v1 – 1 vector / địa điểm,user_test,0.8213,,,0.725,0.8301
+1-2,"PhoBERT tinh chỉnh v1 – 1 vector / địa điểm + TF-IDF (lai, a=0.4)",tour_test,0.6976,0.5442,0.9108,,
+1-2,"PhoBERT tinh chỉnh v1 – 1 vector / địa điểm + TF-IDF (lai, a=0.9)",user_dev,0.9292,,,0.875,0.9106
+1-2,"PhoBERT tinh chỉnh v1 – 1 vector / địa điểm + TF-IDF (lai, a=0.9)",user_test,0.8307,,,0.7375,0.8501
+1-2,PhoBERT tinh chỉnh v1 – nhiều vector (max),tour_test,0.7343,0.6098,0.9081,,
+1-2,PhoBERT tinh chỉnh v1 – nhiều vector (max),user_dev,0.9417,,,0.9,0.8994
+1-2,PhoBERT tinh chỉnh v1 – nhiều vector (max),user_test,0.8173,,,0.6875,0.8255
+1-2,"PhoBERT tinh chỉnh v1 – nhiều vector (max) + TF-IDF (lai, a=0.8)",tour_test,0.7194,0.5713,0.9213,,
+1-2,"PhoBERT tinh chỉnh v1 – nhiều vector (max) + TF-IDF (lai, a=0.8)",user_dev,0.9396,,,0.9,0.9062
+1-2,"PhoBERT tinh chỉnh v1 – nhiều vector (max) + TF-IDF (lai, a=0.8)",user_test,0.8262,,,0.7125,0.8423
+1-2,PhoBERT tinh chỉnh v1 – nhiều vector (TB top-3),tour_test,0.7162,0.5704,0.9204,,
+1-2,PhoBERT tinh chỉnh v1 – nhiều vector (TB top-3),user_dev,0.9417,,,0.9,0.8868
+1-2,PhoBERT tinh chỉnh v1 – nhiều vector (TB top-3),user_test,0.8158,,,0.7125,0.8177
+1-2,"PhoBERT tinh chỉnh v1 – nhiều vector (TB top-3) + TF-IDF (lai, a=0.8)",tour_test,0.7325,0.5897,0.9291,,
+1-2,"PhoBERT tinh chỉnh v1 – nhiều vector (TB top-3) + TF-IDF (lai, a=0.9)",user_dev,0.9563,,,0.925,0.9097
+1-2,"PhoBERT tinh chỉnh v1 – nhiều vector (TB top-3) + TF-IDF (lai, a=0.9)",user_test,0.8253,,,0.7375,0.8323
+1-2,TF-IDF (mốc),tour_test,0.6836,0.5328,0.8924,,
+1-2,TF-IDF (mốc),user_dev,0.8677,,,0.775,0.8329
+1-2,TF-IDF (mốc),user_test,0.7141,,,0.6125,0.7047
+3,"PhoBERT – dữ liệu sạch (lr 2e-05, 2 epoch) – nhiều vector (max)",tour_test,0.7002,0.5519,0.8953,,
+3,"PhoBERT – dữ liệu sạch (lr 2e-05, 2 epoch) – nhiều vector (max)",user_dev,0.8792,,,0.775,0.8777
+3,"PhoBERT – dữ liệu sạch (lr 2e-05, 2 epoch) – nhiều vector (max)",user_test,0.7763,,,0.65,0.786
+3,"PhoBERT – dữ liệu sạch (lr 2e-05, 2 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.7)",tour_test,0.6951,0.5313,0.9186,,
+3,"PhoBERT – dữ liệu sạch (lr 2e-05, 2 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.6)",user_dev,0.9292,,,0.875,0.8991
+3,"PhoBERT – dữ liệu sạch (lr 2e-05, 2 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.6)",user_test,0.7789,,,0.675,0.7884
+4,"PhoBERT – sạch + âm khó (lr 2e-05, 2 epoch) – nhiều vector (max)",tour_test,0.7002,0.5546,0.9034,,
+4,"PhoBERT – sạch + âm khó (lr 2e-05, 2 epoch) – nhiều vector (max)",user_dev,0.9042,,,0.825,0.8773
+4,"PhoBERT – sạch + âm khó (lr 2e-05, 2 epoch) – nhiều vector (max)",user_test,0.7994,,,0.675,0.7999
+4,"PhoBERT – sạch + âm khó (lr 2e-05, 2 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.7)",tour_test,0.6943,0.5349,0.924,,
+4,"PhoBERT – sạch + âm khó (lr 2e-05, 2 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.6)",user_dev,0.9292,,,0.875,0.8966
+4,"PhoBERT – sạch + âm khó (lr 2e-05, 2 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.6)",user_test,0.7771,,,0.6625,0.7967
+5,"PhoBERT – sạch + âm khó + nhiều epoch (lr 2e-05, 6 epoch) – nhiều vector (max)",tour_test,0.722,0.5859,0.907,,
+5,"PhoBERT – sạch + âm khó + nhiều epoch (lr 2e-05, 6 epoch) – nhiều vector (max)",user_dev,0.8875,,,0.8,0.8687
+5,"PhoBERT – sạch + âm khó + nhiều epoch (lr 2e-05, 6 epoch) – nhiều vector (max)",user_test,0.7678,,,0.6375,0.7829
+5,"PhoBERT – sạch + âm khó + nhiều epoch (lr 2e-05, 6 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.8)",tour_test,0.7078,0.5474,0.9222,,
+5,"PhoBERT – sạch + âm khó + nhiều epoch (lr 2e-05, 6 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.8)",user_dev,0.9125,,,0.85,0.8919
+5,"PhoBERT – sạch + âm khó + nhiều epoch (lr 2e-05, 6 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.8)",user_test,0.7707,,,0.65,0.7942
+6,"PhoBERT – + câu giả lập người dùng (lr 2e-05, 5 epoch) – nhiều vector (max)",tour_test,0.7169,0.5841,0.9034,,
+6,"PhoBERT – + câu giả lập người dùng (lr 2e-05, 5 epoch) – nhiều vector (max)",user_dev,0.9083,,,0.85,0.8712
+6,"PhoBERT – + câu giả lập người dùng (lr 2e-05, 5 epoch) – nhiều vector (max)",user_test,0.8129,,,0.7125,0.8214
+6,"PhoBERT – + câu giả lập người dùng (lr 2e-05, 5 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.8)",tour_test,0.7063,0.5537,0.9141,,
+6,"PhoBERT – + câu giả lập người dùng (lr 2e-05, 5 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.6)",user_dev,0.9292,,,0.875,0.895
+6,"PhoBERT – + câu giả lập người dùng (lr 2e-05, 5 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.6)",user_test,0.7842,,,0.675,0.796
+7,Tầng 1: v1 nhiều vector (max),tour_test,0.7343,0.6098,0.9081,,
+7,Tầng 1: v1 1 vector + TF-IDF (a=0.9),user_dev,0.9292,,,0.875,0.9106
+7,Tầng 1: v1 1 vector + TF-IDF (a=0.9),user_test,0.8307,,,0.7375,0.8501
+7,"+ xếp lại cross-encoder (chỉ CE, 2 epoch)",tour_test,0.6431,0.4812,0.8836,,
+7,+ xếp lại cross-encoder (b=0.4),tour_test,0.7289,0.5871,0.9239,,
+7,"+ xếp lại cross-encoder (chỉ CE, 2 epoch)",user_dev,0.7794,,,0.65,0.7546
+7,+ xếp lại cross-encoder (b=0.3),user_dev,0.9417,,,0.9,0.9181
+7,"+ xếp lại cross-encoder (chỉ CE, 2 epoch)",user_test,0.6175,,,0.4375,0.6474
+7,+ xếp lại cross-encoder (b=0.3),user_test,0.8457,,,0.75,0.8611
+8,bge-m3 dùng nguyên – 1 vector / địa điểm,tour_test,0.4909,0.3185,0.6973,,
+8,bge-m3 dùng nguyên – 1 vector / địa điểm,user_dev,0.8333,,,0.725,0.8035
+8,bge-m3 dùng nguyên – 1 vector / địa điểm,user_test,0.7135,,,0.5875,0.6909
+8,"bge-m3 dùng nguyên – 1 vector / địa điểm + TF-IDF (lai, a=0.0)",tour_test,0.6836,0.5328,0.8924,,
+8,"bge-m3 dùng nguyên – 1 vector / địa điểm + TF-IDF (lai, a=0.7)",user_dev,0.8821,,,0.8,0.8502
+8,"bge-m3 dùng nguyên – 1 vector / địa điểm + TF-IDF (lai, a=0.7)",user_test,0.7486,,,0.625,0.7594
+8,bge-m3 dùng nguyên – nhiều vector (max),tour_test,0.7352,0.6203,0.8871,,
+8,bge-m3 dùng nguyên – nhiều vector (max),user_dev,0.8692,,,0.775,0.7982
+8,bge-m3 dùng nguyên – nhiều vector (max),user_test,0.6873,,,0.575,0.6557
+8,"bge-m3 dùng nguyên – nhiều vector (max) + TF-IDF (lai, a=1.0)",tour_test,0.7352,0.6203,0.8871,,
+8,"bge-m3 dùng nguyên – nhiều vector (max) + TF-IDF (lai, a=0.8)",user_dev,0.9194,,,0.875,0.8518
+8,"bge-m3 dùng nguyên – nhiều vector (max) + TF-IDF (lai, a=0.8)",user_test,0.7114,,,0.6,0.7026
+8,bge-m3 dùng nguyên – nhiều vector (TB top-3),tour_test,0.7035,0.5687,0.8863,,
+8,bge-m3 dùng nguyên – nhiều vector (TB top-3),user_dev,0.8461,,,0.725,0.7855
+8,bge-m3 dùng nguyên – nhiều vector (TB top-3),user_test,0.6353,,,0.5,0.6165
+8,"bge-m3 dùng nguyên – nhiều vector (TB top-3) + TF-IDF (lai, a=0.6)",tour_test,0.7133,0.5626,0.9134,,
+8,"bge-m3 dùng nguyên – nhiều vector (TB top-3) + TF-IDF (lai, a=0.7)",user_dev,0.9125,,,0.85,0.8453
+8,"bge-m3 dùng nguyên – nhiều vector (TB top-3) + TF-IDF (lai, a=0.7)",user_test,0.6967,,,0.5875,0.693
+8,bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – 1 vector / địa điểm,tour_test,0.5706,0.3911,0.8128,,
+8,bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – 1 vector / địa điểm,user_dev,0.8771,,,0.8,0.8493
+8,bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – 1 vector / địa điểm,user_test,0.7688,,,0.6625,0.7693
+8,"bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – 1 vector / địa điểm + TF-IDF (lai, a=0.2)",tour_test,0.6852,0.5293,0.8924,,
+8,"bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – 1 vector / địa điểm + TF-IDF (lai, a=0.4)",user_dev,0.8717,,,0.775,0.8593
+8,"bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – 1 vector / địa điểm + TF-IDF (lai, a=0.4)",user_test,0.78,,,0.675,0.7805
+8,bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – nhiều vector (max),tour_test,0.7487,0.6334,0.9064,,
+8,bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – nhiều vector (max),user_dev,0.9125,,,0.85,0.8692
+8,bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – nhiều vector (max),user_test,0.7213,,,0.5875,0.737
+8,"bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – nhiều vector (max) + TF-IDF (lai, a=1.0)",tour_test,0.7487,0.6334,0.9064,,
+8,"bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.7)",user_dev,0.9217,,,0.875,0.8755
+8,"bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.7)",user_test,0.7473,,,0.6375,0.7519
+8,bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – nhiều vector (TB top-3),tour_test,0.7091,0.5652,0.9046,,
+8,bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – nhiều vector (TB top-3),user_dev,0.8958,,,0.8,0.8597
+8,bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – nhiều vector (TB top-3),user_test,0.7048,,,0.5625,0.7163
+8,"bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – nhiều vector (TB top-3) + TF-IDF (lai, a=0.6)",tour_test,0.72,0.5739,0.9213,,
+8,"bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – nhiều vector (TB top-3) + TF-IDF (lai, a=0.7)",user_dev,0.9313,,,0.875,0.8884
+8,"bge-m3 tinh chỉnh 4 lớp trên (4 epoch) – nhiều vector (TB top-3) + TF-IDF (lai, a=0.7)",user_test,0.7426,,,0.625,0.7475

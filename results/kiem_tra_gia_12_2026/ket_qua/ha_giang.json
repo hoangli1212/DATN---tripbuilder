@@ -1,0 +1,24 @@
+{
+ "vung": "ha_giang",
+ "nguon": {},
+ "ds": [
+  {
+   "ten": "Cao Nguyên Đá Đồng Văn",
+   "kl": "cong_cong",
+   "ghi": "vùng cao nguyên, không bán vé"
+  },
+  {
+   "ten": "Nhà Của Pao",
+   "kl": "chua_thay_phi"
+  },
+  {
+   "ten": "Vườn quốc gia Du Già",
+   "kl": "chua_thay_phi"
+  },
+  {
+   "ten": "Thạch Sơn Thần",
+   "kl": "chua_thay_phi",
+   "ghi": "điểm ngắm cảnh núi đá ở Quản Bạ"
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+loai,vung,ten,dia_chi,ket_qua,osm_ten,lat,lon
+quan,ha_noi,Phở Gia Truyền Bát Đàn,49 Bát Đàn,OpenStreetMap node/5116302421 – cùng tên + địa chỉ,Phở Gia Truyền,21.033638,105.846379
+quan,ha_noi,Phở 10 Lý Quốc Sư,10 Lý Quốc Sư,OpenStreetMap node/773601261 – cùng tên + địa chỉ,Phở 10 Lý Quố Sư,21.030472,105.848847
+quan,ha_noi,Phở Khôi Hói,50 Hàng Vải,"giữa phố Hàng Vải (cả phố dài 0.24 km, 2 đoạn OSM)",,21.035534,105.847088
+quan,ha_noi,Phở gà Nguyệt,5B Phủ Doãn,"OpenStreetMap node/5920353327 – cùng tên, nằm trên phố Phủ Doãn",Pho Ga Nguyet,21.030291,105.847648
+quan,ha_noi,Miến lươn Đông Thịnh,87 Hàng Điếu,OpenStreetMap node/4381924889 – cùng tên + địa chỉ,Miến Lươn Đông Thịnh,21.031853,105.846905
+quan,ha_noi,Tuyết bún chả 34,34 Hàng Than,OpenStreetMap node/5609443523 – cùng tên + địa chỉ,Cửa Hàng Bún Chả 34,21.041312,105.84723
+quan,ha_noi,Bún Chả Chan,114 Mai Hắc Đế,OpenStreetMap node/11672849014 – cùng tên + địa chỉ,Bún Chả Chan,21.010222,105.850671
+quan,ha_noi,Chả cá Thăng Long,Đường Thành,"OpenStreetMap node/11491405059 – cùng tên, nằm trên phố Đường Thành",Chả Cá Thăng Long,21.032965,105.846123
+quan,ha_noi,1946 Cửa Bắc,61 Cửa Bắc,"OpenStreetMap node/6036440285 – cùng tên, nằm trên phố Cửa Bắc",Nhà Hàng 1946,21.042882,105.843037
+quan,tphcm,Cơm tấm Ba Ghiền,84 Đặng Văn Ngữ,"giữa phố Đặng Văn Ngữ (cả phố dài 0.90 km, 7 đoạn OSM)",,10.794366,106.668281
+quan,tphcm,Phở miến gà Kỳ Đồng,14/5Bis Kỳ Đồng,"OpenStreetMap node/5624736521 – cùng tên, cách số nhà ≤ 300 m",Quán Miến Kỳ Đồng,10.783031,106.682137
+quan,tphcm,Phở Minh,63/6 Pasteur,Nominatim – số nhà 63 Pasteur,,10.774866,106.700601
+quan,tphcm,Phở Phượng,25 Hoàng Sa,"BỎ – phố Hoàng Sa dài 5.3 km, không có số nhà",,,
+quan,tphcm,Phở Lệ,413 Nguyễn Trãi,"OpenStreetMap way/1536912862 – cùng tên, cách số nhà ≤ 300 m",Phở Lệ,10.755249,106.673528
+quan,tphcm,Hủ tiếu Hồng Phát,389 Võ Văn Tần,"OpenStreetMap node/11782344869 – cùng tên, nằm trên phố Võ Văn Tần",Hủ Tiếu Hồng Phát,10.770509,106.684836
+quan,tphcm,Bánh xèo 46A,46A Đinh Công Tráng,OpenStreetMap node/3506699501 – cùng tên + địa chỉ,Bánh Xèo 46A,10.789605,106.691299
+quan,tphcm,Cục Gạch Quán,10 Đặng Tất,"OpenStreetMap node/4707519389 – cùng tên, cách số nhà ≤ 300 m",Cục Gạch Quán,10.793,106.68893
+quan,da_lat,Phở Uyên,167 Xô Viết Nghệ Tĩnh,"BỎ – phố Xô Viết Nghệ Tĩnh dài 2.8 km, không có số nhà",,,
+quan,da_lat,Bánh mì xíu mại Hồng,72 Yersin,OpenStreetMap node/7003724789 – cùng tên + địa chỉ,bánh mì xíu mại Hồng,11.941771,108.451959
+quan,da_lat,Bánh căn Lệ,27/44 Yersin,"OpenStreetMap node/7147596488 – cùng tên, nằm trên phố Yersin",Banh Can Le,11.942296,108.450565
+quan,da_lat,Bánh canh cá lóc An,21/9 Trần Phú,"OpenStreetMap node/13887294601 – cùng tên, nằm trên phố Trần Phú",Banh Canh Ca Loc,11.938973,108.433206
+quan,da_lat,Hủ tiếu Nam Vang Gia Cát,15 Trần Bình Trọng,"giữa phố Trần Bình Trọng (cả phố dài 0.62 km, 2 đoạn OSM)",,11.944851,108.427972
+quan,da_lat,Bún bò Bà Sồi,51/6 Phan Đình Phùng,"BỎ – phố Phan Đình Phùng dài 1.6 km, không có số nhà",,,
+quan,da_lat,Lẩu Mà La,24 Nguyễn Văn Cừ,"giữa phố Nguyễn Văn Cừ (cả phố dài 0.67 km, 6 đoạn OSM)",,11.939956,108.434534
+quan,da_lat,Bò tay cầm Kim Gia,65 Quang Trung,"BỎ – phố Quang Trung dài 1.3 km, không có số nhà",,,
+quan,da_lat,Cơm gà Tóc Tóc,9 Trần Nhật Duật,"giữa phố Trần Nhật Duật (cả phố dài 0.39 km, 1 đoạn OSM)",,11.944461,108.429187
+quan,da_lat,Cơm tấm Mei,5 Hòa Bình,BỎ – không tìm được tọa độ,,,
+quan,da_lat,Quán nướng Chu,5 Hải Thượng,"giữa phố Hải Thượng (cả phố dài 0.41 km, 5 đoạn OSM)",,11.942916,108.43118
+quan,da_lat,Gà nướng cơm lam Tư Béo,321 Hai Bà Trưng,"BỎ – phố Hai Bà Trưng dài 2.1 km, không có số nhà",,,
+quan,nha_trang,Quán Bờ Kè,52 Cù Huân,"giữa phố Cù Huân (cả phố dài 0.44 km, 1 đoạn OSM)",,12.264773,109.198343
+quan,nha_trang,Hải sản Thanh Sương,15 Trần Phú,"OpenStreetMap node/12079657607 – cùng tên, cách số nhà ≤ 300 m",Hải sản Thanh Sương,12.213054,109.21119
+quan,nha_trang,Quán ốc Xuân Anh,23 Tháp Bà,"giữa phố Tháp Bà (cả phố dài 0.46 km, 2 đoạn OSM)",,12.265429,109.198436
+quan,nha_trang,Nem nướng Ngọc Tiên,59 Lê Thành Phương,"giữa phố Lê Thành Phương (cả phố dài 0.55 km, 2 đoạn OSM)",,12.2498,109.188347
+quan,nha_trang,Bún cá Lá Cây Bàng,6 Hàn Thuyên,"giữa phố Hàn Thuyên (cả phố dài 0.39 km, 4 đoạn OSM)",,12.253378,109.194587
+quan,nha_trang,Bánh canh Hai Cá,156 Nguyễn Thị Minh Khai,"BỎ – phố Nguyễn Thị Minh Khai dài 1.2 km, không có số nhà",,,
+quan,nha_trang,Bún cá cô Ba,105 Hoàng Hoa Thám,"giữa phố Hoàng Hoa Thám (cả phố dài 0.91 km, 2 đoạn OSM)",,12.247111,109.193954
+quan,nha_trang,Bánh xèo chảo Tô Hiến Thành,81 Tô Hiến Thành,"giữa phố Tô Hiến Thành (cả phố dài 0.66 km, 4 đoạn OSM)",,12.241328,109.19231
+quan,nha_trang,Lẩu cá kèo 2 Tôm,71 Nguyễn Thị Minh Khai,"BỎ – phố Nguyễn Thị Minh Khai dài 1.2 km, không có số nhà",,,
+quan,phu_quoc,Bún quậy Kiến Xây,28 Bạch Đằng,"giữa phố Bạch Đằng (cả phố dài 0.86 km, 3 đoạn OSM)",,10.217357,103.961216
+quan,phu_quoc,Hủ tiếu mực Tư Hường,42 30 Tháng 4,"BỎ – phố 30 Tháng 4 dài 3.8 km, không có số nhà",,,
+quan,phu_quoc,Bún kèn Út Lượm,52 30 Tháng 4,"BỎ – phố 30 Tháng 4 dài 3.8 km, không có số nhà",,,
+quan,phu_quoc,Quán Ra Khơi,131 30 Tháng 4,"OpenStreetMap node/4575048891 – cùng tên, nằm trên phố 30 Tháng 4",Quán Ra Khói,10.213745,103.964532
+quan,phu_quoc,Nhà hàng Xin Chào,66 Trần Hưng Đạo,Nominatim – số nhà 66 Trần Hưng Đạo,,10.203505,103.962167
+quan,phu_quoc,Cơm tấm Huỳnh Nhu,42 Nguyễn Trãi,"OpenStreetMap node/6178283986 – cùng tên, nằm trên phố Nguyễn Trãi",Com Tam Huynh Nhur,10.21644,103.960164
+quan,phu_quoc,Quán hải sản Ớt Ngọt,129 Trần Hưng Đạo,Nominatim – số nhà 129 Trần Hưng Đạo,,10.197516,103.968636
+quan,phu_quoc,The Home Pizza,128 Trần Hưng Đạo,"OpenStreetMap node/7074254686 – cùng tên, nằm trên phố Trần Hưng Đạo",The Home Pizza,10.196967,103.968188
+quan,phu_quoc,Crab House – Nhà Ghẹ,26 Nguyễn Trãi,"giữa phố Nguyễn Trãi (cả phố dài 0.28 km, 1 đoạn OSM)",,10.217087,103.959855
+quan,phu_quoc,Nhà hàng Hương Biển,1 Võ Thị Sáu,"giữa phố Võ Thị Sáu (cả phố dài 0.30 km, 1 đoạn OSM)",,10.215939,103.958347
+quan,ha_long,Bánh cuốn chả mực Gốc Bàng,Nhà Hát,"giữa phố Nhà Hát (cả phố dài 0.18 km, 1 đoạn OSM)",,20.950904,107.079292
+quan,ha_long,Nhà hàng Ngọc Phương Nam,Đỗ Sĩ Họa,"OpenStreetMap node/12998531301 – cùng tên, nằm trên phố Đỗ Sĩ Họa",Nhà hàng Ngọc Phương Nam 1,20.948009,107.023362
+quan,ha_long,Sam Bà Tỵ,103 Nguyễn Thái Bình,BỎ – không tìm được tọa độ,,,
+quan,ninh_binh,Đức Dê,29 Nguyễn Huệ,"BỎ – phố Nguyễn Huệ dài 2.7 km, không có số nhà",,,
+quan,ninh_binh,Miến lươn bà Phấn,995 Trần Hưng Đạo,"OpenStreetMap node/5344416324 – cùng tên, nằm trên phố Trần Hưng Đạo",Miến lương bà Phấn,20.254105,105.973197
+quan,ninh_binh,Bún chả quạt Tình Mai,07 Phạm Hồng Thái,"giữa phố Phạm Hồng Thái (cả phố dài 0.41 km, 2 đoạn OSM)",,20.256253,105.975324
+quan,ninh_binh,Tam Gia Trang,35 Tràng An 2,"giữa phố Tràng An 2 (cả phố dài 0.51 km, 2 đoạn OSM)",,20.262599,105.964594
+quan,sa_pa,A Phủ Sapa,15 Fansipan,"giữa phố Fansipan (cả phố dài 0.68 km, 5 đoạn OSM)",,22.333916,103.838729
+quan,sa_pa,Cá Hồi Vua Sapa,06 Xuân Viên,"giữa phố Xuân Viên (cả phố dài 0.80 km, 3 đoạn OSM)",,22.337663,103.844655
+quan,sa_pa,Hải Lâm Sa Pa,69 Xuân Viên,"giữa phố Xuân Viên (cả phố dài 0.80 km, 3 đoạn OSM)",,22.337663,103.844655
+quan,sa_pa,Lẩu nướng Hoa Phượng,Hàm Rồng,"giữa phố Hàm Rồng (cả phố dài 0.24 km, 5 đoạn OSM)",,22.334976,103.842943
+quan,sa_pa,Chợ Quê Quán,18B Ngũ Chỉ Sơn,"giữa phố Ngũ Chỉ Sơn (cả phố dài 0.65 km, 1 đoạn OSM)",,22.337286,103.847162
+quan,sa_pa,Red Dzao House,4B Thác Bạc,OpenStreetMap node/4338110892 – cùng tên + địa chỉ,Red Dao House,22.336287,103.839887
+quan,vung_tau,Ốc Thiên Nhiên,60 Võ Thị Sáu,"BỎ – phố Võ Thị Sáu dài 2.2 km, không có số nhà",,,
+quan,vung_tau,Bánh khọt Bà Hai,42 Trần Đồng,OpenStreetMap node/2669581769 – cùng tên + địa chỉ,Bánh khọt Bà Hai,10.344115,107.081452
+quan,vung_tau,Ốc Diễm,473 Trương Công Định,"OpenStreetMap node/10968999605 – cùng tên, nằm trên phố Trương Công Định",Ốc Diễm,10.36323,107.089059
+quan,vung_tau,Bún riêu tôm Thuận Phúc,94 Hoàng Hoa Thám,OpenStreetMap node/5103204621 – cùng tên + địa chỉ,Thuân Phúc,10.339536,107.083327
+quan,vung_tau,Bún Hải Sản Bề Bề Lộc Dương,125 Võ Thị Sáu,"BỎ – phố Võ Thị Sáu dài 2.2 km, không có số nhà",,,
+quan,vung_tau,Bún bò Cô Tư,44/17 Trần Đồng,"giữa phố Trần Đồng (cả phố dài 0.32 km, 1 đoạn OSM)",,10.344315,107.081347
+quan,vung_tau,Cơm tấm Ngày Xưa,3 Trưng Nhị,"giữa phố Trưng Nhị (cả phố dài 0.30 km, 1 đoạn OSM)",,10.348505,107.07559
+quan,vung_tau,Cơm Niêu 55,55 Lê Hồng Phong,"BỎ – phố Lê Hồng Phong dài 2.9 km, không có số nhà",,,
+quan,vung_tau,Bánh bèo Tuyết Mai,09 Phan Chu Trinh,"OpenStreetMap node/2304958294 – cùng tên, nằm trên phố Phan Chu Trinh",Bánh bèo Tuyết Mai,10.338811,107.079696
+quan,vung_tau,"Bún mắm, bún gà Lệ",34 Bà Huyện Thanh Quan,"giữa phố Bà Huyện Thanh Quan (cả phố dài 0.42 km, 1 đoạn OSM)",,10.356882,107.079165
+quan,can_tho,Nhà hàng Cây Bưởi,09 Lý Thái Tổ,"OpenStreetMap way/542576775 – cùng tên, nằm trên phố Lý Thái Tổ",Cay Buoi 3,10.019233,105.784582
+quan,can_tho,Quán Hồi Đó,54 Trần Bình Trọng,"OpenStreetMap node/5211512509 – cùng tên, nằm trên phố Trần Bình Trọng",Quán Hồi Đó,10.034546,105.77629
+quan,can_tho,Nhà hàng Alô Dzô 100,55B1B Hồ Bún Xáng,"BỎ – phố Hồ Bún Xáng dài 1.1 km, không có số nhà",,,
+quan,can_tho,Cơm Niêu Quê Ngoại,22 Trần Quang Khải,"giữa phố Trần Quang Khải (cả phố dài 0.87 km, 2 đoạn OSM)",,10.046383,105.784586
+quan,can_tho,Quán Đồng Xanh 2,211 Nguyễn Văn Linh,"OpenStreetMap node/5253418586 – cùng tên, nằm trên phố Nguyễn Văn Linh",Đồng Xanh,10.018374,105.770641
+quan,can_tho,Lẩu Vịt Nấu Chao Thành Giao,Lý Tự Trọng,"OpenStreetMap node/5253410041 – cùng tên, nằm trên phố Lý Tự Trọng",Quán Lẩu Vịt Nấu Chao Thành Giao,10.033829,105.779208
+quan,can_tho,Lẩu mắm Quê Mi,77 Huỳnh Cương,"giữa phố Huỳnh Cương (cả phố dài 0.69 km, 8 đoạn OSM)",,10.037565,105.779807
+quan,quy_nhon,Quán Ông Hùng,24 Diên Hồng,"BỎ – phố Diên Hồng dài 1.5 km, không có số nhà",,,
+quan,quy_nhon,Bánh xèo rau mầm,91 Đống Đa,Nominatim – số nhà 91 Đống Đa,,13.784059,109.223159
+quan,quy_nhon,Quán Gia Vỹ,19 Diên Hồng,"BỎ – phố Diên Hồng dài 1.5 km, không có số nhà",,,
+quan,quy_nhon,Quán Anh Vũ,14 Diên Hồng,"BỎ – phố Diên Hồng dài 1.5 km, không có số nhà",,,
+quan,quy_nhon,Bánh xèo tôm nhảy Mỹ Cang,144 Đống Đa,"BỎ – phố Đống Đa dài 2.9 km, không có số nhà",,,
+quan,cat_ba,Nhà hàng Phương Phương,237 1 Tháng 4,BỎ – không tìm được tọa độ,,,
+quan,cat_ba,Nhà hàng Yummy 1,140 Núi Ngọc,"OpenStreetMap node/5456714723 – cùng tên, cách số nhà ≤ 300 m",Yummy 2 Restaurant,20.726657,107.052723
+quan,cat_ba,Nhà hàng Viễn Dương,12 Núi Ngọc,Nominatim – số nhà 12 Núi Ngọc,,20.726601,107.050823
+quan,cat_ba,Buffet Hải Sản Ốc Ba Tàu,29 Tùng Dinh,"giữa phố Tùng Dinh (cả phố dài 0.54 km, 6 đoạn OSM)",,20.727574,107.04441
+quan,cat_ba,Quân Cát Bà,180 1 Tháng 4,BỎ – không tìm được tọa độ,,,
+quan,cat_ba,Nhà hàng The Three M,252 1 Tháng 4,BỎ – không tìm được tọa độ,,,
+quan,cat_ba,Lẩu nướng Thúy Anh,66 Cái Bèo,"BỎ – phố Cái Bèo dài 1.2 km, không có số nhà",,,
+quan,cat_ba,Nhà hàng Vũ Dương,45 Tùng Dinh,"OpenStreetMap node/13404096964 – cùng tên, nằm trên phố Tùng Dinh",Vu Duong,20.728475,107.04512
+quan,cat_ba,Nhà hàng Hải Yến,258 1 Tháng 4,BỎ – không tìm được tọa độ,,,
+quan,cat_ba,Nhà hàng Làng Chài,256 1 Tháng 4,BỎ – không tìm được tọa độ,,,
+quan,cat_ba,Nhà hàng Marigold,173 1 Tháng 4,BỎ – không tìm được tọa độ,,,
+quan,cat_ba,My Way Pizza,71 Núi Ngọc,"giữa phố Núi Ngọc (cả phố dài 0.68 km, 4 đoạn OSM)",,20.72627,107.051467
+quan,tay_nguyen,Cà Te Quán,140 Lê Thánh Tông,"BỎ – phố Lê Thánh Tông dài 1.8 km, không có số nhà",,,
+quan,tay_nguyen,Hoa Lư Quán,89B Nguyễn Khuyến,"BỎ – phố Nguyễn Khuyến dài 1.3 km, không có số nhà",,,
+quan,tay_nguyen,Nhà hàng Cơm Nhà,45 Y Bih Alêô,"BỎ – phố Y Bih Alêô dài 1.1 km, không có số nhà",,,
+quan,tay_nguyen,Cơm niêu Buôn Ma Thuột,259A Phan Bội Châu,"BỎ – phố Phan Bội Châu dài 3.1 km, không có số nhà",,,
+quan,tay_nguyen,Quán Dê Thủy Cương,01 Nguyễn Khuyến,"BỎ – phố Nguyễn Khuyến dài 1.3 km, không có số nhà",,,
+quan,tay_nguyen,Quán ăn rau sạch,51 Trần Phú,"BỎ – phố Trần Phú dài 2.7 km, không có số nhà",,,
+quan,tay_nguyen,Quán cơm chay Giác Đức,169 Y Jut,"OpenStreetMap node/7097510685 – cùng tên, nằm trên phố Y Jut",Quán Cơm Chay Giác Đức,12.684077,108.042731
+quan,tay_nguyen,Gà nướng cơm lam,30/4 Phạm Văn Đồng,"BỎ – phố Phạm Văn Đồng dài 3.7 km, không có số nhà",,,
+quan,ha_giang,Pizza Here Hà Giang,137 Nguyễn Thái Học,OpenStreetMap node/8730374517 – cùng tên + địa chỉ,Pizza Here | Restaurant & Delivery,22.825952,104.985716
+quan,ha_giang,Nhà hàng Cơm Dân Tộc,18 Nguyễn Văn Linh,"BỎ – phố Nguyễn Văn Linh dài 4.4 km, không có số nhà",,,
+quan,ha_giang,Quán phở Nga Công,271 Nguyễn Thái Học,"BỎ – phố Nguyễn Thái Học dài 1.7 km, không có số nhà",,,
+quan,ha_giang,Quán Phở Chua gia truyền,12 Bạch Đằng,"giữa phố Bạch Đằng (cả phố dài 0.33 km, 1 đoạn OSM)",,22.828435,104.982364
+quan,ha_giang,Nhà hàng Trung Vân,345 Trần Phú,"BỎ – phố Trần Phú dài 64.0 km, không có số nhà",,,
+quan,phan_thiet,Bánh bèo Thủ Khoa Huân,249 Thủ Khoa Huân,"BỎ – phố Thủ Khoa Huân dài 2.0 km, không có số nhà",,,
+quan,phan_thiet,Bánh hỏi Đồng Khánh,40 Trần Phú,BỎ – không tìm được tọa độ,,,
+quan,phan_thiet,Bánh canh chả cá Cô Xí,298 Huỳnh Thúc Kháng,"BỎ – phố Huỳnh Thúc Kháng dài 4.3 km, không có số nhà",,,
+quan,phan_thiet,Cơm gà Hạnh Hương,55 Tuyên Quang,BỎ – không tìm được tọa độ,,,
+quan,phan_thiet,Mì Quảng Bà Phượng,29 Nguyễn Du,BỎ – không tìm được tọa độ,,,
+quan,phan_thiet,Cơm niêu Panda Food,80 Võ Hữu,BỎ – không tìm được tọa độ,,,
+quan,phan_thiet,Cơm tấm Mỹ Hồng,198 Trần Hưng Đạo,BỎ – không tìm được tọa độ,,,
+quan,phan_thiet,Bánh căn Lân Nguyệt,8 Hải Thượng Lãn Ông,BỎ – không tìm được tọa độ,,,
+quan,phan_thiet,Nem nướng Minh Hiếu,425 Trần Hưng Đạo,BỎ – không tìm được tọa độ,,,
+quan,phan_thiet,Gỏi cá mai Vân Anh,19 Huỳnh Thúc Kháng,OpenStreetMap node/5104363824 – cùng tên + địa chỉ,vân anh quán,10.952667,108.251955
+quan,phan_thiet,Bánh xèo Cây Phượng,49 Tuyên Quang,BỎ – không tìm được tọa độ,,,
+quan,my_tho_ben_tre,Bánh mì Chín Ngón,50 Lê Lợi,"BỎ – phố Lê Lợi dài 6.9 km, không có số nhà",,,
+quan,my_tho_ben_tre,Quán cơm Chí Thành,279 Tết Mậu Thân,"BỎ – phố Tết Mậu Thân dài 1.1 km, không có số nhà",,,
+quan,my_tho_ben_tre,Cơm tấm Cầu Đôi,256A Ấp Bắc,"BỎ – phố Ấp Bắc dài 3.4 km, không có số nhà",,,
+quan,my_tho_ben_tre,Hủ tiếu chay Cây Bồ Đề,24 Nam Kỳ Khởi Nghĩa,OpenStreetMap node/3867250055 – cùng tên + địa chỉ,Hủ Tiếu Chay Cây Bồ Đề,10.353357,106.361405
+quan,my_tho_ben_tre,Hủ tiếu Tuyết Ngân,481 Ấp Bắc,"OpenStreetMap node/5325288921 – cùng tên, nằm trên phố Ấp Bắc",Quán hủ tiếu Tuyết,10.362814,106.362226
+quan,my_tho_ben_tre,Hủ tiếu Quần Ký,55 Ngô Quyền,"giữa phố Ngô Quyền (cả phố dài 0.71 km, 1 đoạn OSM)",,10.360036,106.365235
+quan,my_tho_ben_tre,Hủ tiếu sa tế Chín Hoàng,206A Nam Kỳ Khởi Nghĩa,"BỎ – phố Nam Kỳ Khởi Nghĩa dài 1.1 km, không có số nhà",,,
+quan,my_tho_ben_tre,Hủ tiếu mực Quán 139,139 Lê Thị Hồng Gấm,"BỎ – phố Lê Thị Hồng Gấm dài 2.5 km, không có số nhà",,,
+quan,my_tho_ben_tre,Hủ tiếu – Phở bò viên A Mẹt,36 Ấp Bắc,"BỎ – phố Ấp Bắc dài 3.4 km, không có số nhà",,,
+quan,con_dao,Cơm niêu Sài Gòn Côn Đảo,Tô Hiệu,"giữa phố Tô Hiệu (cả phố dài 0.31 km, 1 đoạn OSM)",,8.686307,106.609571
+quan,con_dao,Bar 200,Nguyễn Văn Linh,"OpenStreetMap node/7112313887 – cùng tên, nằm trên phố Nguyễn Văn Linh",Bar 200,8.687125,106.606065
+quan,con_dao,Bún riêu Bà 2 Khiêm,22 Nguyễn Huệ,"OpenStreetMap node/7187657885 – cùng tên, nằm trên phố Nguyễn Huệ",Bún riêu cua bà Hai Khiêm,8.685023,106.609792
+quan,con_dao,Quán Dê Lang Thang,1A Võ Thị Sáu,"BỎ – phố Võ Thị Sáu dài 1.2 km, không có số nhà",,,
+quan,con_dao,Quán ăn Gia Đình,Trần Phú,"BỎ – phố Trần Phú dài 1.5 km, không có số nhà",,,
+quan,con_dao,Quán Hải Sản Sang Tuyền,Nguyễn Huệ,"BỎ – phố Nguyễn Huệ dài 1.4 km, không có số nhà",,,
+quan,con_dao,Nhà hàng Thu Ba,Võ Thị Sáu,"BỎ – phố Võ Thị Sáu dài 1.2 km, không có số nhà",,,
+quan,con_dao,Nhà hàng Tri Kỷ,Nguyễn Đức Thuận,"giữa phố Nguyễn Đức Thuận (cả phố dài 0.78 km, 4 đoạn OSM)",,8.678965,106.601867
+quan,con_dao,Nhà hàng Thanh Bình,Phạm Văn Đồng,"BỎ – phố Phạm Văn Đồng dài 1.6 km, không có số nhà",,,
+quan,con_dao,Nhà hàng hải sản Ớt,Nguyễn Đức Thuận,"giữa phố Nguyễn Đức Thuận (cả phố dài 0.78 km, 4 đoạn OSM)",,8.678965,106.601867
+quan,chau_doc,Lẩu mắm Quê Tui,160 Trưng Nữ Vương,"BỎ – phố Trưng Nữ Vương dài 1.5 km, không có số nhà",,,
+quan,chau_doc,Lẩu mắm Mỹ Huệ,104 Bạch Đằng,"giữa phố Bạch Đằng (cả phố dài 0.37 km, 1 đoạn OSM)",,10.710949,105.118445
+quan,chau_doc,Lẩu mắm Bảy Bồng,20 Sương Nguyệt Anh,"giữa phố Sương Nguyệt Anh (cả phố dài 0.39 km, 1 đoạn OSM)",,10.711744,105.117804
+quan,chau_doc,Quán Ăn Lưu Luyến,135 Trưng Nữ Vương,"BỎ – phố Trưng Nữ Vương dài 1.5 km, không có số nhà",,,
+quan,chau_doc,Lộc Vừng Quán,175 Trưng Nữ Vương,"BỎ – phố Trưng Nữ Vương dài 1.5 km, không có số nhà",,,
+quan,chau_doc,Hội Quán Châu Đốc,68 Hoàng Diệu,"BỎ – phố Hoàng Diệu dài 1.8 km, không có số nhà",,,
+quan,chau_doc,Bún Cá Bé Hai,185 Trưng Nữ Vương,"OpenStreetMap node/14280531581 – cùng tên, nằm trên phố Trưng Nữ Vương",Bé Hai Bún Cá,10.704829,105.11615
+quan,chau_doc,Bún cá Cô The,92 Trần Hưng Đạo,"BỎ – phố Trần Hưng Đạo dài 1.1 km, không có số nhà",,,
+quan,chau_doc,Bún cá Vân,105 Phan Đình Phùng,"BỎ – phố Phan Đình Phùng dài 1.8 km, không có số nhà",,,
+quan,chau_doc,Bún cá 4 Lý Thường Kiệt,4 Lý Thường Kiệt,BỎ – không tìm được tọa độ,,,
+quan,ninh_thuan,Nhà hàng Four Seasons,16 Tháng 4,"BỎ – phố 16 Tháng 4 dài 3.5 km, không có số nhà",,,
+quan,ninh_thuan,Le Napoli,03 Nguyễn Thị Minh Khai,"BỎ – phố Nguyễn Thị Minh Khai dài 2.3 km, không có số nhà",,,
+quan,ninh_thuan,Cơm niêu Lộc Ký,81 16 Tháng 4,"BỎ – phố 16 Tháng 4 dài 3.5 km, không có số nhà",,,
+quan,ninh_thuan,Nhà hàng chay Om Vegetarian,Cao Bá Quát,"OpenStreetMap node/13245580709 – cùng tên, nằm trên phố Cao Bá Quát",Nhà Hàng Chay Om Vegetarian,11.573784,108.996423
+quan,ninh_thuan,Nhà hàng Hương Việt,283A Ngô Gia Tự,"BỎ – phố Ngô Gia Tự dài 3.1 km, không có số nhà",,,
+quan,ninh_thuan,Nhà hàng Cừu Ông Vương,123 Trần Quang Diệu,"BỎ – phố Trần Quang Diệu dài 1.2 km, không có số nhà",,,
+quan,ninh_thuan,Cầu Nghiêng Quán,Thống Nhất,"BỎ – phố Thống Nhất dài 5.9 km, không có số nhà",,,
+quan,ninh_thuan,Quán ốc Thảo,29 Nguyễn Trãi,"giữa phố Nguyễn Trãi (cả phố dài 0.52 km, 3 đoạn OSM)",,11.563507,108.992794
+quan,ninh_thuan,Cháo lòng Ngô Quyền,21 Ngô Quyền,"giữa phố Ngô Quyền (cả phố dài 0.44 km, 2 đoạn OSM)",,11.561121,108.98775
+quan,ninh_thuan,Chả lụi LaGi,Nguyễn Trực,"giữa phố Nguyễn Trực (cả phố dài 0.58 km, 1 đoạn OSM)",,11.569694,108.995821
+quan,phu_yen,Ốc Ngon 25K,74B Nguyễn Huệ,"BỎ – phố Nguyễn Huệ dài 2.7 km, không có số nhà",,,
+quan,phu_yen,Quán Ốc Nẫu,233 Điện Biên Phủ,"BỎ – phố Điện Biên Phủ dài 1.8 km, không có số nhà",,,
+quan,phu_yen,Bò tơ Dì Mai,350 Trần Hưng Đạo,"BỎ – phố Trần Hưng Đạo dài 3.1 km, không có số nhà",,,
+quan,phu_yen,Bún sứa Hoàng Linh,166 Hùng Vương,"BỎ – phố Hùng Vương dài 7.5 km, không có số nhà",,,
+quan,phu_yen,Quán Yến,118 Hùng Vương,"BỎ – phố Hùng Vương dài 7.5 km, không có số nhà",,,
+quan,phu_yen,Bánh xèo Lê Thánh Tôn,20 Lê Thánh Tôn,"giữa phố Lê Thánh Tôn (cả phố dài 0.85 km, 1 đoạn OSM)",,13.086398,109.302712
+quan,phu_yen,Bánh canh cá lóc Bà Cả,27 Tản Đà,"giữa phố Tản Đà (cả phố dài 0.50 km, 1 đoạn OSM)",,13.083544,109.300148
+quan,phu_yen,Nhà hàng Sala Tuy Hòa Beach,51 Độc Lập,"BỎ – phố Độc Lập dài 5.9 km, không có số nhà",,,
+quan,phu_yen,Nhà hàng Hoàng Gia,262 Hùng Vương,"BỎ – phố Hùng Vương dài 7.5 km, không có số nhà",,,
+quan,phong_nha,Phong Nha Family Restaurant,,"BỎ – nguồn không ghi phố, không có quán trùng tên trên OSM",,,
+quan,phong_nha,The Rice House Phong Nha,,"BỎ – nguồn không ghi phố, không có quán trùng tên trên OSM",,,
+quan,phong_nha,Tree House Cafe & Restaurant,,OpenStreetMap node/12311206501 – trùng tên (nguồn không ghi phố),Tree House,17.609883,106.31121
+quan,phong_nha,The Villas Restaurant Phong Nha,,"BỎ – nguồn không ghi phố, không có quán trùng tên trên OSM",,,
+quan,phong_nha,Quán gà nướng Chính Hà,,"BỎ – nguồn không ghi phố, không có quán trùng tên trên OSM",,,
+quan,phong_nha,Bamboo Chopstick Restaurant,,"BỎ – nguồn không ghi phố, không có quán trùng tên trên OSM",,,
+quan,phong_nha,Phong Nha Vegan Restaurant,,"BỎ – nguồn không ghi phố, không có quán trùng tên trên OSM",,,
+quan,phong_nha,Ganesh Indian Restaurant,,"BỎ – nguồn không ghi phố, không có quán trùng tên trên OSM",,,
+quan,phong_nha,Friendly Garden Restaurant,,OpenStreetMap node/13472705301 – trùng tên (nguồn không ghi phố),Friendly Garden Restaurant,17.601704,106.298313
+quan,phong_nha,Lantern Vietnamese Restaurant,,"BỎ – nguồn không ghi phố, không có quán trùng tên trên OSM",,,
+quan,phong_nha,Drifter's Paradise Pizza,,"BỎ – nguồn không ghi phố, không có quán trùng tên trên OSM",,,
+quan,ca_mau,Hủ tiếu mực A Vòi,52 Lý Thường Kiệt,"BỎ – phố Lý Thường Kiệt dài 8.0 km, không có số nhà",,,
+quan,ca_mau,Nem nướng Thanh Hương,112 Bùi Thị Trường,"giữa phố Bùi Thị Trường (cả phố dài 0.80 km, 1 đoạn OSM)",,9.179914,105.155234
+quan,ca_mau,Quán Cây Sứ,49 Châu Văn Đặng,"giữa phố Châu Văn Đặng (cả phố dài 0.28 km, 1 đoạn OSM)",,9.179357,105.158186
+quan,ca_mau,Bánh tầm cay Lan,Bùi Thị Xuân,"giữa phố Bùi Thị Xuân (cả phố dài 0.21 km, 1 đoạn OSM)",,9.183079,105.148203
+quan,ca_mau,Lẩu mắm Đồng Quê,91A Tôn Đức Thắng,"BỎ – phố Tôn Đức Thắng dài 1.9 km, không có số nhà",,,
+quan,ca_mau,Bánh khọt Cô 3 Phượng,37B Nguyễn Hữu Lễ,"giữa phố Nguyễn Hữu Lễ (cả phố dài 0.36 km, 1 đoạn OSM)",,9.180677,105.147321
+quan,ca_mau,Quán ốc Cô Ba,135 Nguyễn Tất Thành,"BỎ – phố Nguyễn Tất Thành dài 4.2 km, không có số nhà",,,
+quan,ca_mau,Quán nhậu Bốn Phương,102 Quốc lộ 1A,BỎ – không tìm được tọa độ,,,
+quan,ca_mau,Nhà hàng Hoàng Hổ,255 Trần Hưng Đạo,"BỎ – phố Trần Hưng Đạo dài 3.9 km, không có số nhà",,,
+quan,ca_mau,Nhà hàng Tân Tân,153 Nguyễn Đình Chiểu,"BỎ – phố Nguyễn Đình Chiểu dài 1.2 km, không có số nhà",,,
+quan,ha_tien,Quán cơm Hiền,07 Quốc lộ 80,"BỎ – phố Quốc lộ 80 dài 17.9 km, không có số nhà",,,
+quan,ha_tien,Quán Cây Bàng,273 Quốc lộ 80,"BỎ – phố Quốc lộ 80 dài 17.9 km, không có số nhà",,,
+quan,ha_tien,Hải Sản 5 Lửa,36 Đặng Thùy Trâm,"giữa phố Đặng Thùy Trâm (cả phố dài 0.31 km, 1 đoạn OSM)",,10.380033,104.485959
+quan,ha_tien,Quán Ốc Lượm,60/1 Mạc Cửu,"giữa phố Mạc Cửu (cả phố dài 0.89 km, 3 đoạn OSM)",,10.386015,104.487112
+quan,ha_tien,Nhà hàng Xuân Thạnh,20 Trần Hầu,"giữa phố Trần Hầu (cả phố dài 0.70 km, 2 đoạn OSM)",,10.380963,104.487076
+quan,moc_chau,Quán cá hồi Vườn Đào,Quốc lộ 6,"BỎ – phố Quốc lộ 6 dài 42.2 km, không có số nhà",,,
+quan,moc_chau,Nhà hàng Đông Hải,316 Trần Huy Liệu,"BỎ – phố Trần Huy Liệu dài 2.5 km, không có số nhà",,,
+quan,moc_chau,Trịnh Hậu Quán,Nguyễn Lương Bằng,"BỎ – phố Nguyễn Lương Bằng dài 3.7 km, không có số nhà",,,
+quan,moc_chau,Nhà hàng Xuân Dung BBQ,333 Lê Thanh Nghị,"BỎ – phố Lê Thanh Nghị dài 2.7 km, không có số nhà",,,
+quan,moc_chau,Nhà hàng Tuân Gù,336 Nguyễn Lương Bằng,"OpenStreetMap node/6402135885 – cùng tên, nằm trên phố Nguyễn Lương Bằng",Tuân Gù Quán,20.859307,104.605835
+quan,moc_chau,Nhà hàng cá hồi 64,Quốc lộ 6,"BỎ – phố Quốc lộ 6 dài 42.2 km, không có số nhà",,,
+quan,moc_chau,Nhà hàng 75 – Trâu Tây Bắc,359 Hoàng Quốc Việt,BỎ – không tìm được tọa độ,,,
+quan,moc_chau,Nhà hàng Hoa Mộc Châu,86 Hoàng Quốc Việt,BỎ – không tìm được tọa độ,,,
+quan,tay_ninh,Gia Gia Food,5 Nam Kỳ Khởi Nghĩa,"BỎ – phố Nam Kỳ Khởi Nghĩa dài 1.7 km, không có số nhà",,,
+quan,tay_ninh,Hủ tiếu bánh canh Sơn Ka 3,59 Nguyễn Trãi,"BỎ – phố Nguyễn Trãi dài 1.7 km, không có số nhà",,,
+quan,tay_ninh,Bánh canh Trảng Bàng Út Thiên,88 Nguyễn Đình Chiểu,"giữa phố Nguyễn Đình Chiểu (cả phố dài 0.25 km, 4 đoạn OSM)",,11.315274,106.091825
+quan,cao_bang,Nhà hàng Huy Linh (Vua Vịt Trời),08 Ngọc Xuân,BỎ – không tìm được tọa độ,,,
+quan,cao_bang,Á Đông BBQ Cao Bằng,018 Phố Cũ,OpenStreetMap node/11212270538 – cùng tên + địa chỉ,Á Đông BBQ Chicken,22.665192,106.256411
+quan,cao_bang,Lẩu Phố,15 Kim Đồng,"giữa phố Kim Đồng (cả phố dài 0.68 km, 3 đoạn OSM)",,22.66302,106.260258
+quan,hue,Hủ tiếu Nam Vang Trần Phú,151 Trần Phú,Nominatim – số nhà 151 Trần Phú,,16.450883,107.588774
+quan,hue,Cơm Âm Phủ,35 Nguyễn Thái Học,"OpenStreetMap node/5519781723 – cùng tên, nằm trên phố Nguyễn Thái Học",Cóm Âm Phù,16.468032,107.598642
+quan,hue,Bún bò O Cương Chú Điệp,6 Trần Thúc Nhẫn,"giữa phố Trần Thúc Nhẫn (cả phố dài 0.50 km, 1 đoạn OSM)",,16.457513,107.582621
+quan,hue,Bánh canh Bà Đợi,75 Nguyễn Trãi,"BỎ – phố Nguyễn Trãi dài 2.7 km, không có số nhà",,,
+quan,hue,Cơm chay Liên Hoa,81 Lê Quý Đôn,"giữa phố Lê Quý Đôn (cả phố dài 0.62 km, 2 đoạn OSM)",,16.465262,107.597244
+quan,hue,Niêu Deli,50A Hùng Vương,Nominatim – số nhà 50A Hùng Vương,,16.462809,107.594246
+quan,hue,Huế 1986's Bistro & Cafe,2 Võ Thị Sáu,Nominatim – số nhà 2 Võ Thị Sáu,,16.468723,107.595492
+quan,hue,Cơm niêu Khải Hoàn,90 Lê Lợi,"BỎ – phố Lê Lợi dài 2.4 km, không có số nhà",,,
+quan,hue,Nhà hàng chay Bồ Đề,11 Lê Lợi,Nominatim – số nhà 11 Lê Lợi,,16.464683,107.586686
+quan,hue,Cơm niêu Cá Bống,39 Nguyễn Thái Học,"giữa phố Nguyễn Thái Học (cả phố dài 0.49 km, 1 đoạn OSM)",,16.468078,107.596689
+quan,ha_long,Cua Vàng,32 Phan Chu Trinh,BỎ – không tìm được tọa độ,,,
+quan,ha_long,Queen Hạ Long,424 Hạ Long,"OpenStreetMap way/677184638 – cùng tên, nằm trên phố Hạ Long",Hạ Long 1,20.952118,107.042631
+quan,ha_long,Siêu thị ốc Kim Quy,660 Hạ Long,"BỎ – phố Hạ Long dài 5.7 km, không có số nhà",,,
+quan,ha_long,Hồng Hạnh 3,50 Hạ Long,OpenStreetMap node/12998514201 – cùng tên + địa chỉ,Nhà hàng Hồng Hạnh 3,20.956668,107.055847
+quan,ha_long,Miến ngan Cô Thủy,233 Hạ Long,"BỎ – phố Hạ Long dài 5.7 km, không có số nhà",,,
+quan,ha_long,Bánh mì Thúy Thùy,420 Cái Dăm,"BỎ – phố Cái Dăm dài 1.4 km, không có số nhà",,,
+ca_phe,ha_noi,Cà phê Giảng,39 Nguyễn Hữu Huân,OpenStreetMap node/4306911795 – cùng tên + địa chỉ,Cà Phê Giang,21.034271,105.854499
+ca_phe,ha_noi,Cà phê trứng Lermalermer,16 Ngõ Yên Thế,"giữa phố Ngõ Yên Thế (cả phố dài 0.15 km, 3 đoạn OSM)",,21.028574,105.840109
+ca_phe,ha_noi,BlackBird Coffee,5 Chân Cầm,OpenStreetMap node/6835375013 – cùng tên + địa chỉ,Cà Phê Blackbird,21.03034,105.84858
+ca_phe,ha_noi,All Day Coffee,37 Quang Trung,Nominatim – số nhà 37 Quang Trung,,21.020599,105.848424
+ca_phe,ha_noi,Loading T Café,8 Chân Cầm,OpenStreetMap node/4381918992 – cùng tên + địa chỉ,Cà Phê Loading T,21.030525,105.848587
+ca_phe,ha_noi,Neo Cafe,47 Nguyễn Du,OpenStreetMap node/12116589717 – cùng tên + địa chỉ,Neo Cafe,21.01856,105.849555
+ca_phe,tphcm,Tiệm cà phê Sài Gòn Xưa,101 Phạm Ngũ Lão,"OpenStreetMap node/14128372301 – cùng tên, cách số nhà ≤ 300 m",Tiêm Câphê Sài Gòn Xua,10.769785,106.696257
+ca_phe,tphcm,Bâng Khuâng Cafe,9 Thái Văn Lung,Nominatim – số nhà 9 Thái Văn Lung,,10.778702,106.705251
+ca_phe,tphcm,Lão Hạc Quán,299B Hoàng Sa,"OpenStreetMap node/6292588485 – cùng tên, nằm trên phố Hoàng Sa",Lão Hạc Quán,10.79578,106.685273
+ca_phe,tphcm,Tiệm Cà Phê Linh,1 Trương Định,"OpenStreetMap node/10296583010 – cùng tên, nằm trên phố Trương Định",Linh,10.771293,106.696433
+ca_phe,tphcm,Okkio Caffe Lê Lợi,120 Lê Lợi,"OpenStreetMap node/10690009990 – cùng tên, nằm trên phố Lê Lợi",Okkio,10.775772,106.703233
+ca_phe,tphcm,Cộng Cà Phê Lý Tự Trọng,26 Lý Tự Trọng,OpenStreetMap node/5832350885 – cùng tên + địa chỉ,Cộng Cà Phê,10.778168,106.701026
+ca_phe,tphcm,Soo Kafe,35 Phan Chu Trinh,OpenStreetMap node/12485938001 – cùng tên + địa chỉ,Soo Kafe Bến Thành,10.772543,106.697155
+ca_phe,tphcm,Tonkin Specialty Coffee,91 Lý Tự Trọng,"BỎ – phố Lý Tự Trọng dài 1.8 km, không có số nhà",,,
+ca_phe,da_lat,Tiệm cà phê Túi Mơ To,Sào Nam,BỎ – không tìm được tọa độ,,,
+ca_phe,da_lat,Lưng Chừng Cafe,3 Tháng 4,BỎ – không tìm được tọa độ,,,
+ca_phe,da_lat,Tiệm Cà Phê Bình Minh Ơi,89 Hoàng Hoa Thám,"BỎ – phố Hoàng Hoa Thám dài 2.1 km, không có số nhà",,,
+ca_phe,da_lat,Tiệm Cà Phê Ngủ Ngày,82 Nguyễn Thị Nghĩa,"giữa phố Nguyễn Thị Nghĩa (cả phố dài 0.66 km, 5 đoạn OSM)",,11.949175,108.441004
+ca_phe,da_lat,Tiệm Cà Phê Ô Cửa Mùa Đông,86 Đồng Tâm,"giữa phố Đồng Tâm (cả phố dài 0.59 km, 2 đoạn OSM)",,11.937163,108.425318
+ca_phe,da_lat,Cà Phê Đợi Một Người,24 Yersin,"BỎ – phố Yersin dài 1.5 km, không có số nhà",,,
+ca_phe,da_lat,Still Café,59 Nguyễn Trãi,OpenStreetMap node/6152524285 – cùng tên + địa chỉ,Still Cafe,11.944332,108.454585
+ca_phe,nha_trang,Hòn Chồng Cafe,Hòn Chồng,"giữa phố Hòn Chồng (cả phố dài 0.43 km, 1 đoạn OSM)",,12.274425,109.200179
+ca_phe,nha_trang,Cookbook Cafe,32 Trần Phú,"BỎ – phố Trần Phú dài 6.8 km, không có số nhà",,,
+ca_phe,nha_trang,Sentosa Cafe,50 Phạm Văn Đồng,Nominatim – số nhà 50 Phạm Văn Đồng,,12.278783,109.202444
+ca_phe,nha_trang,Lan Chi Cafe,36 Phạm Văn Đồng,"BỎ – phố Phạm Văn Đồng dài 5.7 km, không có số nhà",,,
+ca_phe,nha_trang,Sailing Club Nha Trang,72 Trần Phú,"OpenStreetMap node/1997696139 – cùng tên, cách số nhà ≤ 300 m",Sailing Club Divers,12.233966,109.197869
+ca_phe,nha_trang,K Cafe,3 Phan Đình Phùng,"giữa phố Phan Đình Phùng (cả phố dài 0.23 km, 1 đoạn OSM)",,12.256026,109.193748
+ca_phe,phu_quoc,Chuồn Chuồn Bistro & Skybar,69 Trần Hưng Đạo,Nominatim – số nhà 69 Trần Hưng Đạo,,10.203547,103.96188
+ca_phe,phu_quoc,Cafe Phố Biển,2 Bạch Đằng,"giữa phố Bạch Đằng (cả phố dài 0.86 km, 3 đoạn OSM)",,10.217357,103.961216
+ca_phe,phu_quoc,OCSEN Beach Bar,124 Trần Hưng Đạo,"BỎ – phố Trần Hưng Đạo dài 7.3 km, không có số nhà",,,
+ca_phe,phu_quoc,Aroi Dessert Cafe,24 Trần Hưng Đạo,Nominatim – số nhà 24 Trần Hưng Đạo,,10.203391,103.962101
+ca_phe,phu_quoc,Nắng Coffee,415 Nguyễn Văn Cừ,"BỎ – phố Nguyễn Văn Cừ dài 2.1 km, không có số nhà",,,
+ca_phe,da_nang_hoi_an,Faifo Coffee,130 Trần Phú,OpenStreetMap node/4889357333 – cùng tên + địa chỉ,Faifo Coffee,15.877227,108.328127
+ca_phe,da_nang_hoi_an,Hoi An Roastery,36 Trần Quý Cáp,"OpenStreetMap node/4717672963 – cùng tên, nằm trên phố Trần Quý Cáp",Hoi An Roastery,15.877563,108.326912
+ca_phe,da_nang_hoi_an,Reaching Out Teahouse,131 Trần Phú,OpenStreetMap way/632030501 – cùng tên + địa chỉ,Reaching out Teahouse,15.877042,108.327243
+ca_phe,da_nang_hoi_an,Mót Hội An,150 Trần Phú,"OpenStreetMap node/4703186899 – cùng tên, nằm trên phố Trần Phú","Mót, Hoi An",15.877156,108.327292
+ca_phe,da_nang_hoi_an,Chu Chu Cafe,74 Trần Phú,Nominatim – số nhà 74 Trần Phú,,15.877326,108.329663
+ca_phe,da_nang_hoi_an,Cửa Ngõ Cafe,102 Nguyễn Thị Minh Khai,"OpenStreetMap node/13760498701 – cùng tên, nằm trên phố Nguyễn Thị Minh Khai",Cửa Ngõ Café,16.059511,108.244589
+ca_phe,da_nang_hoi_an,Moss Coffee,2 Phan Bội Châu,Nominatim – số nhà 2A Phan Bội Châu,,15.877543,108.335692
+ca_phe,da_nang_hoi_an,Gé Cafe,24 Lê Hồng Phong,"OpenStreetMap node/12345255101 – cùng tên, nằm trên phố Lê Hồng Phong",Gé Cafe,16.063954,108.222668
+ca_phe,da_nang_hoi_an,J Cafe,4 Đào Tấn,"giữa phố Đào Tấn (cả phố dài 0.25 km, 6 đoạn OSM)",,16.056995,108.221321
+ca_phe,hue,Cà phê Muối (quán gốc),10 Nguyễn Lương Bằng,OpenStreetMap node/6305298885 – cùng tên + địa chỉ,Cafe Muối,16.462752,107.598892
+ca_phe,hue,Diamond Coffee,27 Trần Quang Khải,"giữa phố Trần Quang Khải (cả phố dài 0.44 km, 1 đoạn OSM)",,16.466138,107.595138
+ca_phe,hue,Mô Coffee,4 Nguyễn Thị Minh Khai,"giữa phố Nguyễn Thị Minh Khai (cả phố dài 0.32 km, 1 đoạn OSM)",,16.461221,107.597042
+ca_phe,hue,Sanh Café,16A Điện Biên Phủ,"BỎ – phố Điện Biên Phủ dài 2.4 km, không có số nhà",,,
+ca_phe,hue,Giao Café,118 Chi Lăng,"BỎ – phố Chi Lăng dài 2.6 km, không có số nhà",,,
+ca_phe,hue,Laph Coffee,4 Trương Định,"giữa phố Trương Định (cả phố dài 0.49 km, 1 đoạn OSM)",,16.465387,107.589413
+ca_phe,hue,Tân Cafe,14 Phạm Hồng Thái,"giữa phố Phạm Hồng Thái (cả phố dài 0.32 km, 3 đoạn OSM)",,16.464535,107.589514
+ca_phe,ha_long,La Luna Coffee Hạ Long,780 Hạ Long,"BỎ – phố Hạ Long dài 5.7 km, không có số nhà",,,
+ca_phe,ha_long,Rooftop Cafe & Bar,1 25 Tháng 4,"BỎ – phố 25 Tháng 4 dài 1.2 km, không có số nhà",,,
+ca_phe,ha_long,Quán 1900 Coffee House,6 Bồ Nâu,BỎ – không tìm được tọa độ,,,
+ca_phe,ha_long,Gió Coffee,55 Đặng Bá Hát,"giữa phố Đặng Bá Hát (cả phố dài 0.88 km, 3 đoạn OSM)",,20.955632,107.0714
+ca_phe,ha_long,Bayside Café & more,10 Trần Quốc Nghiễn,"BỎ – phố Trần Quốc Nghiễn dài 5.6 km, không có số nhà",,,
+ca_phe,ha_long,Toki – Tiệm Café Gốm,A2 Hải Long,"giữa phố Hải Long (cả phố dài 0.74 km, 8 đoạn OSM)",,20.952087,107.099498
+ca_phe,ha_long,Đồi Mặt Trời,Đặng Bá Hát,"giữa phố Đặng Bá Hát (cả phố dài 0.88 km, 3 đoạn OSM)",,20.955632,107.0714
+ca_phe,sa_pa,Viettrekking Coffee,33 Hoàng Liên,"giữa phố Hoàng Liên (cả phố dài 0.32 km, 1 đoạn OSM)",,22.334637,103.839632
+ca_phe,sa_pa,Swing Sapa,87 Nguyễn Chí Thanh,BỎ – không tìm được tọa độ,,,
+ca_phe,sa_pa,Le Gecko Café,02 Ngũ Chỉ Sơn,"OpenStreetMap node/5473353423 – cùng tên, cách số nhà ≤ 300 m",Le Gecko,22.336298,103.842871
+ca_phe,sa_pa,Fansipan Terrace Cafe,67 Fansipan,"giữa phố Fansipan (cả phố dài 0.68 km, 5 đoạn OSM)",,22.333916,103.838729
+ca_phe,vung_tau,SOHO Coffee,66 Hạ Long,Nominatim – số nhà 66/7 Hạ Long,,10.330611,107.076797
+ca_phe,vung_tau,Mi Amor Beach,13 Trần Phú,"BỎ – phố Trần Phú dài 4.7 km, không có số nhà",,,
+ca_phe,vung_tau,Beach Stop Lounge & Café,17 Trần Phú,"BỎ – phố Trần Phú dài 4.7 km, không có số nhà",,,
+ca_phe,vung_tau,Lightroom Coffee,2/23 Hải Đăng,"OpenStreetMap node/5215704422 – cùng tên, nằm trên phố Hải Đăng",Lightroom,10.336977,107.072308
+ca_phe,vung_tau,Love Beach Coffee,310 Phan Chu Trinh,"BỎ – phố Phan Chu Trinh dài 1.6 km, không có số nhà",,,
+ca_phe,vung_tau,The View Hải Đăng,12 Hải Đăng,"OpenStreetMap node/7543097988 – cùng tên, nằm trên phố Hải Đăng",Cà phê Hải Đăng,10.338308,107.076739
+ca_phe,vung_tau,Gazebo,90 Hạ Long,OpenStreetMap node/2649361496 – cùng tên + địa chỉ,Gazebo,10.334582,107.072211
+ca_phe,can_tho,Côti Cafe,180 Huỳnh Cương,"giữa phố Huỳnh Cương (cả phố dài 0.69 km, 8 đoạn OSM)",,10.037565,105.779807
+ca_phe,can_tho,Tiệm Trà Cỏ Ngọt,102/18 Lê Lai,"giữa phố Lê Lai (cả phố dài 0.25 km, 5 đoạn OSM)",,10.032704,105.779597
+ca_phe,can_tho,Studio 102 Coffee,102/16 Lê Lai,"giữa phố Lê Lai (cả phố dài 0.25 km, 5 đoạn OSM)",,10.032704,105.779597
+ca_phe,can_tho,Infini-T,38A Xô Viết Nghệ Tĩnh,"giữa phố Xô Viết Nghệ Tĩnh (cả phố dài 0.83 km, 2 đoạn OSM)",,10.038331,105.783912
+ca_phe,can_tho,Tiệm Cà Phê Ga Cần Thơ,10 Trần Đại Nghĩa,"giữa phố Trần Đại Nghĩa (cả phố dài 0.25 km, 1 đoạn OSM)",,10.044573,105.786192
+ca_phe,can_tho,Coffee Time,438 Nguyễn Văn Cừ Nối Dài,BỎ – không tìm được tọa độ,,,
+ca_phe,quy_nhon,Brownie Coffee,65 Lê Lợi,"BỎ – phố Lê Lợi dài 1.3 km, không có số nhà",,,
+ca_phe,quy_nhon,Marina Coffee,5 Trần Quý Cáp,"giữa phố Trần Quý Cáp (cả phố dài 0.22 km, 1 đoạn OSM)",,13.774061,109.233261
+ca_phe,quy_nhon,Retro Coffee Roastery,87 Trần Cao Vân,Nominatim – số nhà 87 Trần Cao Vân,,13.77163,109.230378
+ca_phe,quy_nhon,Coho Coffee,8 Trần Cao Vân,"BỎ – phố Trần Cao Vân dài 1.0 km, không có số nhà",,,
+ca_phe,quy_nhon,Hari Hari Coffee,4 Trương Văn Của,"giữa phố Trương Văn Của (cả phố dài 0.36 km, 1 đoạn OSM)",,13.754318,109.214023
+ca_phe,quy_nhon,Chôm Coffee & Tea,2 Võ Thị Yến,"giữa phố Võ Thị Yến (cả phố dài 0.55 km, 2 đoạn OSM)",,13.755902,109.214872
+ca_phe,tay_nguyen,Tom & Cafe Studio,389 Phan Chu Trinh,"BỎ – phố Phan Chu Trinh dài 2.2 km, không có số nhà",,,
+ca_phe,tay_nguyen,House Of Lens Coffee,14/19 Cù Chính Lan,"giữa phố Cù Chính Lan (cả phố dài 0.22 km, 3 đoạn OSM)",,12.668522,108.042741
+ca_phe,tay_nguyen,Orange Cafe,315 Y Jut,"BỎ – phố Y Jut dài 1.1 km, không có số nhà",,,
+ca_phe,tay_nguyen,Pause Coffee,80 Nguyễn Khuyến,"BỎ – phố Nguyễn Khuyến dài 1.3 km, không có số nhà",,,
+ca_phe,tay_nguyen,Shinin' Coffee,146 Ngô Quyền,"BỎ – phố Ngô Quyền dài 1.9 km, không có số nhà",,,
+ca_phe,tay_nguyen,Hoang's Valentino Coffee & Lounge,185A Nguyễn Đình Chiểu,"BỎ – phố Nguyễn Đình Chiểu dài 2.8 km, không có số nhà",,,
+ca_phe,my_tho_ben_tre,Nước mía Giếng Nước,236 Ấp Bắc,"BỎ – phố Ấp Bắc dài 3.4 km, không có số nhà",,,

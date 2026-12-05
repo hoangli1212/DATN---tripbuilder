@@ -1,0 +1,53 @@
+{
+ "dia_diem": 156,
+ "dia_diem_theo_nguon": {
+  "tour": 60,
+  "mo_rong:osm;overture": 37,
+  "yfcc_wikidata": 28,
+  "mo_rong:wikivoyage": 7,
+  "mo_rong:wikidata": 6,
+  "wikidata_dn": 3,
+  "mo_rong:osm;overture;wikivoyage": 2,
+  "mo_rong:osm;wikidata": 2,
+  "mo_rong:osm;wikivoyage": 2,
+  "them_tay": 1,
+  "mo_rong:osm;overture;wikidata;wikivoyage": 1,
+  "mo_rong:osm;overture;wikidata": 1,
+  "mo_rong:osm;wikidata;wikivoyage": 1,
+  "mo_rong:geonames;osm;wikidata": 1,
+  "mo_rong:geonames;overture;wikivoyage": 1,
+  "mo_rong:overture;wikivoyage": 1,
+  "mo_rong:geonames;wikidata": 1,
+  "mo_rong:overture;wikidata": 1
+ },
+ "dia_diem_theo_vung": {
+  "da_nang_hoi_an": 88,
+  "hue": 68
+ },
+ "dia_diem_bo_vi_khong_ai_ghe": 46,
+ "hanh_trinh": 1065,
+ "hanh_trinh_theo_nguon": {
+  "tour": 614,
+  "yfcc": 451
+ },
+ "hanh_trinh_>=2_diem": {
+  "tour": 475,
+  "yfcc": 187
+ },
+ "hanh_trinh_theo_vung": {
+  "da_nang_hoi_an": 799,
+  "hue": 266
+ },
+ "luot_ghe": 3114,
+ "yfcc_anh_trong_khung": 8021,
+ "yfcc_anh_gan_duoc_dia_diem": 3443,
+ "yfcc_nguoi_dung": 193,
+ "cau_mo_ta": 1954,
+ "cau_mo_ta_theo_tap": {
+  "train": 964,
+  "test": 882,
+  "val": 108
+ },
+ "cau_che_them_ten_khac": 237,
+ "tai_lieu": 86
+}

@@ -1,0 +1,8 @@
+# Thêm cho HUẤN LUYỆN / ĐÁNH GIÁ / THU THẬP / VẼ HÌNH BÁO CÁO (CPU)
+-r requirements.txt
+xgboost==3.4.1
+catboost==1.2.10
+pyarrow==25.0.1
+matplotlib==3.11.2
+pmtiles==3.8.1             # cat ban do ngoai tuyen theo vung (xu_ly/tao_ban_do_ngoai_tuyen.py)
+vietnamadminunits==1.0.4   # danh muc 34 tinh / thanh tu 1/7/2025 (xu_ly/tao_tinh_thanh_34.py)

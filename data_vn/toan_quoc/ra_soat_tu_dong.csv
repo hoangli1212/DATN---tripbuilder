@@ -1,0 +1,43 @@
+﻿khoa_ten,ten,vung_nhan,lat_de_xuat,lon_de_xuat,vung_de_xuat,sua_toa_do,nguon_tim_thay,wikidata,de_xuat
+thac bac,Thác Bạc,Sa Pa,22.3632406,103.7768287,Sa Pa,True,osm,,khoi_phuc
+cho dem can tho,Chợ Đêm Cần Thơ,Hà Tiên,10.0322506,105.7873829,Cần Thơ,True,osm,,khoi_phuc
+vuon hoa thanh pho,Vườn Hoa Thành Phố,Đà Lạt,11.9518163,108.4494401,Đà Lạt,True,osm;overture,,khoi_phuc
+vuon sinh thai,Vườn Sinh Thái,Cần Thơ,9.978128,105.7396373,Cần Thơ,True,osm,,khoi_phuc
+ha long bay,Hạ Long Bay,Tây Bắc,20.9,107.2,Hạ Long,True,wikidata,Q190128,khoi_phuc
+vuon dau,Vườn Dâu,Đà Lạt,11.948837,108.4271406,Đà Lạt,True,osm,,khoi_phuc
+vuon thuc vat ha noi,Vườn Thực Vật Hà Nội,,21.0586661,105.7550488,Hà Nội,True,osm,,khoi_phuc
+chua long son nha trang,Chùa Long Sơn Nha Trang,Nha Trang,12.2513064,109.1806381,Nha Trang,True,osm,,khoi_phuc
+vien son,Viên Sơn,Hà Nội,21.139444444444,105.515,Hà Nội,True,wikidata;osm,Q10832738,khoi_phuc
+ha long bay,Ha Long Bay,Hà Nội,20.9,107.2,Hạ Long,True,wikidata,Q190128,khoi_phuc
+ha long bay,Ha Long Bay,TP.HCM,20.9,107.2,Hạ Long,True,wikidata,Q190128,khoi_phuc
+cho chau doc,Chợ Châu Đốc,TP.HCM,10.7110765,105.1188769,Châu Đốc,True,osm,,khoi_phuc
+nha hat lon hai phong,Nhà Hát Lớn Hải Phòng,Hạ Long,20.85741,106.6818,Hạ Long,True,wikidata,Q5639462,khoi_phuc
+toa thanh tay ninh,Tòa Thánh Tây Ninh,Cần Thơ,11.303858,106.133525,Tây Ninh,True,wikidata,Q10831162,khoi_phuc
+bao tang ho chi minh,Bảo tàng Hồ Chí Minh,Hà Nội,21.035693,105.832624,Hà Nội,True,wikidata;osm,Q1055897,khoi_phuc
+dao khi,Đảo Khỉ,Cát Bà,20.7310677,107.0792337,Cát Bà,True,osm,,khoi_phuc
+bao tang ho chi minh,Bảo Tàng Hồ Chí Minh,TP.HCM,10.7682508,106.7068074,TP.HCM,True,osm,,khoi_phuc
+lang moc kim bong,Làng Mộc Kim Bồng,Hội An,15.867,108.314,Hội An,True,wikidata;osm,Q12061003,khoi_phuc
+chua pho hien,Chùa Phổ Hiền,TP.HCM,10.8462811,106.784436,TP.HCM,True,osm,,khoi_phuc
+phap vien minh dang quang,Pháp Viện Minh Đăng Quang,TP.HCM,10.8026983,106.7512806,TP.HCM,True,osm;overture,,khoi_phuc
+cho ha long,Chợ Hạ Long,Hạ Long,21.0812942,107.4378655,Hạ Long,True,osm,,khoi_phuc
+con son can tho,Cồn Sơn Cần Thơ,Cần Thơ,10.0845129,105.74988,Cần Thơ,True,osm,,khoi_phuc
+chua tra,Chùa Trà,Cát Tiên,11.5738731,107.8171831,Cát Tiên,True,osm,,khoi_phuc
+dinh kim,Đình Kim,Hà Nội,21.010764592908338,105.8382712842465,Hà Nội,True,wikidata,Q10840590,khoi_phuc
+bai dai phu quoc,Bãi Dài Phú Quốc,Phú Quốc,10.3359331,103.8490737,Phú Quốc,True,osm,,khoi_phuc
+duc me ta pao,Đức Mẹ Tà Pao,Cát Tiên,11.1378275,107.730719,Cát Tiên,True,osm;overture,,khoi_phuc
+lang co tich,Làng Cổ Tích,Đà Lạt,11.9485347,108.4029778,Đà Lạt,True,osm,,khoi_phuc
+chua hang chau doc,Chùa Hang Châu Đốc,Châu Đốc,10.6769381,105.0731646,Châu Đốc,True,osm,,khoi_phuc
+dao rua,Đảo Rùa,Hà Nội,21.0278627,105.852292,Hà Nội,True,osm,,khoi_phuc
+nha tho huyen si,Nhà Thờ Huyện Sĩ,TP.HCM,10.7686091,106.6889567,TP.HCM,True,osm;overture,,khoi_phuc
+thanh co quang tri,Thành Cổ Quảng Trị,Huế,16.75392,107.18951,Huế,False,wikidata;osm;overture,Q10825609,xac_nhan
+lang co beach,Lang Co Beach,Đà Nẵng,16.2694,108.0623,Đà Nẵng,False,wikidata;osm;overture,Q124453557,xac_nhan
+vuon co ha,Vườn Cơ Hạ,Huế,16.4717874,107.5789007,Huế,False,osm;overture,,xac_nhan
+dan nam giao,Đàn Nam Giao,Huế,16.4377,107.5826,Huế,False,wikidata;overture,Q10840433,xac_nhan
+cung dien tho,Cung Diên Thọ,Huế,16.468,107.575,Huế,False,wikidata;overture,Q10751139,xac_nhan
+trieu to mieu,Triệu Tổ Miếu,Huế,16.47,107.58,Huế,False,wikidata;overture,Q10828164,xac_nhan
+binh quy,Bình Quý,Hội An,15.70139,108.33917,Hội An,True,wikidata,Q2053182,xac_nhan
+ho tinh tam,Hồ Tịnh Tâm,Huế,16.4775919,107.5757009,Huế,False,osm,,xac_nhan
+dong co tien,Động Cô Tiên,Huế,16.3808,107.2467,Huế,False,wikidata,Q31640055,xac_nhan
+dai nam,Đại Nam,Đà Nẵng,16.0,108.0,Đà Nẵng,True,wikidata,Q6500483,xac_nhan
+cho tay loc,Chợ Tây Lộc,Huế,16.4733387,107.5672745,Huế,False,osm,,xac_nhan
+cho an cuu,Chợ An Cựu,Huế,16.4575055,107.6006711,Huế,False,osm,,xac_nhan

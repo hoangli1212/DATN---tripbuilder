@@ -1,0 +1,36 @@
+# Môi trường CHẠY ỨNG DỤNG (CPU) – Python 3.12. Phiên bản = bản đã kiểm thử (11/2026).
+# Cài:  py -3.12 -m venv .venv  &&  .venv\Scripts\python.exe -m pip install -r requirements.txt
+fastapi==0.162.0
+starlette==1.8.0
+uvicorn==0.54.0
+pydantic==2.14.2
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+lightgbm==4.7.0
+ortools==9.15.6755
+requests==2.34.2
+# cong cu ma nguon mo them 22/11/2026 (web/README.md muc "Công cụ mã nguồn mở")
+slowapi==0.1.10            # gioi han tan suat goi API (web/backend/gioi_han.py)
+holidays==0.109            # ngay le chinh thuc Viet Nam, gom nghi bu (lap_lich_vn.ngay_le_vn)
+sse-starlette==3.7.0       # tro ly AI tra loi dan tung chu (/api/chat_dong)
+pywebpush==2.5.0           # thong bao day nhac chuyen di (web/backend/thong_bao_day.py)
+apscheduler==3.11.3        # tac vu dinh ky gui nhac
+authlib==1.9.10            # dang nhap bang Google (OpenID Connect) - chi bat khi co GOOGLE_CLIENT_ID
+httpx==0.28.1              # Authlib dung (khac httpx2 cua TestClient)
+trafilatura==2.3.1         # doc noi dung chinh trang web khi tra gia qua SearXNG
+underthesea==9.5.0         # nhan dien ten dia danh (NER) tieng Viet
+faster-whisper==1.2.1      # nhan dang giong noi PhoWhisper tren may chu (ASR_BAT=1)
+av==15.1.0                 # giai ma am thanh cho faster-whisper (av 16+ bo tham so faster-whisper 1.2.1 dung)
+sentry-sdk==2.75.0         # bao loi tu dong - chi bat khi co SENTRY_DSN
+playwright==1.65.2         # kiem thu giao dien (web/kiem_thu_giao_dien.py, dung Edge cai san)
+defusedxml==0.7.1          # doc tep GPX / KML / KMZ nguoi dung tai len an toan (chan XML bomb, thuc the ngoai)
+pillow==12.3.0             # anh nhat ky: ma hoa lai JPEG, bo EXIF / GPS, chan anh qua lon (anh_nhat_ky.py)
+onnxruntime==1.32.0        # "Day la dau?": CLIP ViT-B/32 ONNX nhan dien dia danh qua anh (nhan_dien_anh.py, models/clip/)
+# bản giao diện cũ (ung_dung/app_vn.py, Streamlit)
+streamlit==1.65.0
+plotly==7.1.0
+# kiểm thử API (fastapi.testclient)
+httpx2==2.13.1

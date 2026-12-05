@@ -1,0 +1,79 @@
+{
+ "che_do": "that",
+ "ngay": "2026-12-04",
+ "tom_tat": {
+  "so_cau": 2,
+  "dung_cong_cu": 0,
+  "ty_le_dung_cong_cu": 0.0,
+  "co_so_chua_doi_chieu": 0,
+  "loi": 0,
+  "tong_token": 11291,
+  "tb_token": 5646,
+  "tb_giay": 3.4,
+  "gui_ca_15": false,
+  "mo_hinh": "openai/gpt-oss-120b",
+  "hoi_quy": {
+   "so_cau": 0,
+   "dat": 0
+  }
+ },
+ "cau": [
+  {
+   "ma": 1,
+   "nhom": "Gợi ý nơi đến",
+   "cau": "Tháng 12 nên đi biển ở đâu?",
+   "can": [
+    [
+     "tim_diem_den"
+    ]
+   ],
+   "da_goi": [
+    "tim_web"
+   ],
+   "dung_cong_cu": false,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 6084,
+   "giay": 4.9,
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_diem_den",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "**Tháng 12 nên đi biển ở các khu vực miền Nam, nơi thời tiết khô ráo, biển êm và nước trong.** \n\n- **Phú Quốc (Kiên Giang, nay thuộc An Giang)** – Bãi Sao và các bãi biển phía Đông rất yên tĩnh, nước xanh ngọc; tháng 12 là mùa khô, nắng ấm, sóng nhẹ. \n- **Phú Yên** – Bãi Xép, Ghềnh Ráng và bãi biển Đá Đen có thời tiết ấm áp, ít mưa, thích hợp cho tắm biển và dã ngoại. \n- **Mũi Né (Bình Thuận, nay thuộc Lâm Đồng)** – Tháng 12 bắt đầu mùa khô, gió nhẹ, biển cát trắng và các khu nghỉ dưỡng phát triển. \n- **Hòn Mù Cu & các đảo Bé (Quảng Ngãi)** – Nơi lý tưởng để lặn ngắm san hô, thời tiết ổn định,"
+  },
+  {
+   "ma": 3,
+   "nhom": "Chỗ ở / chi phí",
+   "cau": "Khách sạn 3 sao ở Đà Lạt khoảng bao nhiêu tiền?",
+   "can": [
+    [
+     "chi_phi_vung"
+    ],
+    [
+     "tim_web"
+    ]
+   ],
+   "da_goi": [
+    "chi_phi_vung"
+   ],
+   "dung_cong_cu": false,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 5207,
+   "giay": 1.9,
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "Giá phòng khách sạn 3 sao ở Đà Lạt ước tính khoảng **700.000 đồng/đêm**. \n(Nguồn: ước lượng của ứng dụng – dựa trên dữ liệu KAYAK, chưa được kiểm chứng trên web)."
+  }
+ ],
+ "hoi_quy": []
+}

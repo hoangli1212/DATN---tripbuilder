@@ -1,0 +1,26 @@
+# DICH VU TU CHAY - TUY CHON (22/11/2026). App chay binh thuong khi KHONG co cac dich vu nay; bat cai nao thi dat bien
+# moi truong tuong ung roi chay lai may chu app (xem README.md cung thu muc).
+#   docker compose up -d searxng    -> tra gia ve tren web KHONG gioi han luot      SEARXNG_URL=http://localhost:8888
+#   docker compose up -d valhalla   -> chi duong XE MAY + "15 phut di bo" tren ban do VALHALLA_URL=http://localhost:8002
+# Can Docker Desktop. Valhalla dung du lieu duong Viet Nam lan dau: tai ~300 MB, can ~2-4 GB RAM va vai GB o dia, mat
+# 20-60 phut; cac lan sau khoi dong ngay.
+services:
+  searxng:
+    image: docker.io/searxng/searxng:latest
+    ports: ["8888:8080"]
+    volumes: ["./searxng:/etc/searxng:rw"]
+    environment:
+      - SEARXNG_BASE_URL=http://localhost:8888/
+    restart: unless-stopped
+
+  valhalla:
+    image: ghcr.io/valhalla/valhalla-scripted:latest
+    ports: ["8002:8002"]
+    volumes: ["./valhalla:/custom_files"]
+    environment:
+      - tile_urls=https://download.geofabrik.de/asia/vietnam-latest.osm.pbf
+      - build_elevation=False
+      - build_admins=True
+      - build_time_zones=True
+      - serve_tiles=True
+    restart: unless-stopped

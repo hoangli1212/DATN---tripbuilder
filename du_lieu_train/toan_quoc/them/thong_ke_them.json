@@ -1,0 +1,25 @@
+{
+ "moc": 1795600745.0,
+ "tep_moi": 355,
+ "bo_nuoc_ngoai": 93,
+ "tour_hop_le": 203,
+ "bo_vi_trung_B_C": 66,
+ "tour_giu": 137,
+ "nhom_moi": 99,
+ "hanh_trinh_them": 328,
+ "luot_ghe_them": 1061,
+ "theo_cong_ty": {
+  "ivivu": 200,
+  "indochinavoyages": 61,
+  "saigontourist": 45,
+  "datviettour": 18,
+  "pystravel": 4
+ },
+ "kiem_tra_bo_trich": {
+  "diem_goc": 1258,
+  "diem_trich_lai": 1312,
+  "diem_trung": 997,
+  "do_phu": 0.793,
+  "do_chinh_xac": 0.76
+ }
+}

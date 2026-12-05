@@ -1,0 +1,23 @@
+{
+ "kieu": "perfect",
+ "eta": 1.0,
+ "p_che": 0.2,
+ "p_chot": 0.75,
+ "seed": 0,
+ "so_phien": 775,
+ "theo_nguon": {
+  "tour": 600,
+  "commons": 25,
+  "yfcc": 150
+ },
+ "su_kien": {
+  "bo": 1414,
+  "chot": 4563,
+  "doi": 599,
+  "giu": 5940,
+  "hien_goi_y_rieng": 9736,
+  "hien_lich_trinh": 15912,
+  "tao_lich": 775,
+  "them": 1250
+ }
+}

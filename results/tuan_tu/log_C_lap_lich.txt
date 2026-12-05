@@ -1,0 +1,18 @@
+tap C: 20 vung du ngay tour (8+): {'can_tho': 31, 'cao_bang': 57, 'chau_doc': 10, 'con_dao': 13, 'da_lat': 101, 'ha_giang': 10, 'ha_long': 66, 'ha_noi': 122, 'my_tho_ben_tre': 17, 'nha_trang': 60, 'ninh_binh': 38, 'ninh_thuan': 33, 'phan_thiet': 13, 'phong_nha': 16, 'phu_quoc': 46, 'phu_yen': 28, 'quy_nhon': 27, 'sa_pa': 58, 'tay_nguyen': 14, 'tphcm': 17}
+day_du xong
+dong xong
+bo_hanh_vi xong
+chi_pho_bien xong
+              giong_tour  phu_phai_di  diem_ngay  km_giua_diem  km_tong     zic  sai_ngay  ngay_it_diem  ty_le_chi
+cau_hinh                                                                                                          
+bo_hanh_vi        0.4397       0.8903     4.7056       48.4761  91.4284  1.2293    0.2587        0.0333     0.6330
+chi_pho_bien      0.4632       0.8826     4.4764       45.1964  84.7851  1.1502    0.2679        0.0083     0.6047
+day_du            0.4430       0.8868     4.7722       48.6978  90.5073  1.2189    0.2590        0.0208     0.6277
+dong              0.4354       0.8826     4.7625       45.1465  87.4679  1.2177    0.2199        0.0250     0.6218
+  dong - day_du | giong_tour: -0.0076 [-0.0175; +0.0021] (n = 120)
+  dong - day_du | phu_phai_di: -0.0042 [-0.0125; +0.0028] (n = 120)
+  bo_hanh_vi - day_du | giong_tour: -0.0033 [-0.0143; +0.0079] (n = 120)
+  bo_hanh_vi - day_du | phu_phai_di: +0.0035 [-0.0104; +0.0174] (n = 120)
+  chi_pho_bien - day_du | giong_tour: +0.0202 [+0.0028; +0.0377] * (n = 120)
+  chi_pho_bien - day_du | phu_phai_di: -0.0042 [-0.0208; +0.0125] (n = 120)
+ghi D:\DoAnTotNghiep\tripbuilder\results\danh_gia_toan_quoc_app_C_tuan_tu.csv

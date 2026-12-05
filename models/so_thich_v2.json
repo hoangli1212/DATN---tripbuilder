@@ -1,0 +1,30 @@
+{
+ "tham_so": {
+  "w_tk": 1.0,
+  "w_dd": 0.0,
+  "w_ml": 0.0,
+  "chan": 0.5,
+  "nguong": 0.4,
+  "K": 10,
+  "tau_them": 0.75
+ },
+ "chon_tren": "DEV 2 mien: 160 cau chatbot dot 1 + 71 cau chuyen di (cau_thu, cau_thu_doc_lap)",
+ "dev": {
+  "v2_chatbot": 0.8125,
+  "v2_chuyen_di": 0.9295774647887324,
+  "cu_chatbot": 0.43125,
+  "cu_chuyen_di": 0.9154929577464789
+ },
+ "lan_thu_dau": {
+  "tham_so": {
+   "w_tk": 0.5,
+   "w_dd": 0.0,
+   "w_ml": 0.0,
+   "chan": 0.5,
+   "nguong": 0.4,
+   "K": 5
+  },
+  "ghi_chu": "chi chon tren cau chatbot; TEST2 0,792 (cu 0,475) nhung cau_thu.json 0,702 (cu 0,915)"
+ },
+ "ngay": "2026-11-11"
+}

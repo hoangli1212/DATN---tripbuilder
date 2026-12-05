@@ -1,0 +1,14 @@
+du lieu SACH: 2589 cau mo ta train (truoc khi loc 2979)
+cap / bo ba huan luyen: 2585 (vd: ['lễ phật tại [địa điểm] cầu bình an nơi địa đầu tổ quốc', 'chùa phật tích trúc lâm bản giốc. Loại: Đền, chùa & nhà thờ.'])
+{'train_runtime': 44.7493, 'train_samples_per_second': 57.766, 'train_steps_per_second': 0.916, 'train_loss': 3.397929121808308, 'epoch': 1.0}
+    lr 2e-05 epoch 1: val MRR (nhieu vector) 0.656
+Computing widget examples:   0%|          | 0/1 [00:00<?, ?example/s]Computing widget examples: 100%|██████████| 1/1 [00:00<00:00,  7.67example/s]                                                                             {'train_runtime': 43.6039, 'train_samples_per_second': 59.284, 'train_steps_per_second': 0.94, 'train_loss': 2.889629643137862, 'epoch': 1.0}
+    lr 2e-05 epoch 2: val MRR (nhieu vector) 0.669
+  chon: lr 2e-05, 2 epoch (val MRR 0.669)
+  [3] PhoBERT – dữ liệu sạch (lr 2e-05, 2 epoch) – nhiều vector (max) tour_test MRR 0.700 R@1 0.552 R@5 0.895
+  [3] PhoBERT – dữ liệu sạch (lr 2e-05, 2 epoch) – nhiều vector (max) user_dev  P@1 0.775 nDCG@5 0.878 MRR 0.879
+  [3] PhoBERT – dữ liệu sạch (lr 2e-05, 2 epoch) – nhiều vector (max) user_test P@1 0.650 nDCG@5 0.786 MRR 0.776
+  [3] PhoBERT – dữ liệu sạch (lr 2e-05, 2 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.7) tour_test MRR 0.695 R@1 0.531 R@5 0.919
+  [3] PhoBERT – dữ liệu sạch (lr 2e-05, 2 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.6) user_dev  P@1 0.875 nDCG@5 0.899 MRR 0.929
+  [3] PhoBERT – dữ liệu sạch (lr 2e-05, 2 epoch) – nhiều vector (max) + TF-IDF (lai, a=0.6) user_test P@1 0.675 nDCG@5 0.788 MRR 0.779
+(132s)

@@ -1,0 +1,13 @@
+﻿cau_hinh,trong_so,reranker_b,nDCG@5_dev,P@1_dev,MRR_dev,nDCG@5_test,P@1_test,MRR_test
+APP HIEN TAI: A 1 vector D3v + TF-IDF,"(0.7, 0.0, 0.3)",0.8,0.7464,0.6585,0.7712,0.8334,0.75,0.846
+"1 vector, D3v","(np.float64(0.4), np.float64(0.4), np.float64(0.2))",0.0,0.7257,0.6585,0.7351,0.7791,0.6625,0.7854
+"1 vector, D3v + reranker","(np.float64(0.4), np.float64(0.4), np.float64(0.2))",0.4,0.7434,0.6829,0.7557,0.844,0.75,0.8563
+"nhieu vector, D3v","(np.float64(0.2), np.float64(0.4), np.float64(0.4))",0.0,0.7144,0.6341,0.7356,0.7222,0.6,0.7357
+"nhieu vector, D3v + reranker","(np.float64(0.2), np.float64(0.4), np.float64(0.4))",0.6,0.7359,0.6585,0.7568,0.7883,0.725,0.8146
+"1 vector, Dtq","(np.float64(0.3), np.float64(0.5), np.float64(0.2))",0.0,0.6914,0.6341,0.7179,0.722,0.6625,0.7564
+"nhieu vector, Dtq","(np.float64(0.4), np.float64(0.4), np.float64(0.2))",0.0,0.6711,0.6585,0.7299,0.7179,0.6125,0.7414
+"nhieu vector, Dtq + reranker","(np.float64(0.4), np.float64(0.4), np.float64(0.2))",0.4,0.6758,0.6829,0.7513,0.7719,0.675,0.792
+"1 vector, Dgop","(np.float64(0.3), np.float64(0.5), np.float64(0.2))",0.0,0.7192,0.6585,0.7255,0.773,0.675,0.7853
+"1 vector, Dgop + reranker","(np.float64(0.3), np.float64(0.5), np.float64(0.2))",0.4,0.7325,0.6829,0.7568,0.8486,0.7625,0.8598
+"nhieu vector, Dgop","(np.float64(0.6), np.float64(0.3), np.float64(0.1))",0.0,0.7038,0.6341,0.7314,0.739,0.6125,0.7493
+"nhieu vector, Dgop + reranker","(np.float64(0.6), np.float64(0.3), np.float64(0.1))",0.4,0.7669,0.7073,0.7893,0.8194,0.7375,0.8288

@@ -1,0 +1,94 @@
+{
+ "vung": "quy_nhon",
+ "nguon": {
+  "mia": {
+   "url": "https://mia.vn/cam-nang-du-lich/review-quy-nhon-tron-bo-19089",
+   "ngay": "",
+   "ten": "MIA.vn: Kỳ Co 60.000 đ/người lớn (+ ca-nô 150.000 đ), Hòn Khô 80.000 đ (+ ca-nô)"
+  },
+  "bs_1": {
+   "url": "https://www.vietnamairlines.com/at/vi/plan-book/travel/travel-guide/ghenh-rang-tien-sa",
+   "ngay": "",
+   "ten": "Vietnam Airlines: Ghềnh Ráng Tiên Sa không thu phí vào cổng"
+  },
+  "bs_2": {
+   "url": "https://www.vietnamairlines.com/at/vi/plan-book/travel/travel-guide/cu-lao-xanh",
+   "ngay": "",
+   "ten": "Vietnam Airlines: Cù Lao Xanh không thu vé tham quan"
+  },
+  "bs_3": {
+   "url": "https://intour.vn/kinh-nghiem-du-lich/update-bang-gia-ve-cac-diem-tham-quan-tai-binh-dinh-moi-nhat-1665.html",
+   "ngay": "",
+   "ten": "Intour: bảng giá vé tham quan Bình Định – Tháp Dương Long 15.000 đ (trang ghi 2026, có thể đăng từ trước)"
+  },
+  "bs_4": {
+   "url": "https://intour.vn/kinh-nghiem-du-lich/update-bang-gia-ve-cac-diem-tham-quan-tai-binh-dinh-moi-nhat-1665.html",
+   "ngay": "",
+   "ten": "Intour: bảng giá vé tham quan Bình Định – Bảo tàng tổng hợp Bình Định 10.000 đ (trang ghi 2026, có thể đăng từ trước)"
+  },
+  "bs_5": {
+   "url": "https://intour.vn/kinh-nghiem-du-lich/update-bang-gia-ve-cac-diem-tham-quan-tai-binh-dinh-moi-nhat-1665.html",
+   "ngay": "",
+   "ten": "Intour: bảng giá vé tham quan Bình Định – Tháp Đôi 20.000 đ (trang ghi 2026)"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Bãi Kỳ Co",
+   "kl": "doi",
+   "gia": 60000,
+   "n": "mia",
+   "ghi": "vé vào bãi; ca-nô tính riêng"
+  },
+  {
+   "ten": "Hòn Khô",
+   "kl": "doi",
+   "gia": 80000,
+   "n": "mia",
+   "ghi": "vé lên đảo; ca-nô tính riêng"
+  },
+  {
+   "ten": "Bãi Tắm Hoàng Hậu",
+   "kl": "trong_ve",
+   "cha": "Khu du lịch Ghềnh Ráng"
+  },
+  {
+   "ten": "Tượng Đài Nguyễn Sinh Sắc Nguyễn Tất Thành",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Tiểu Chủng Viện Làng Sông",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Khu Du Lịch Ghềnh Ráng",
+   "kl": "mien_phi",
+   "ghi": "thăm mộ Hàn Mặc Tử 10.000 đ",
+   "n": "bs_1"
+  },
+  {
+   "ten": "Cù Lao Xanh",
+   "kl": "mien_phi",
+   "ghi": "tàu / tour tính riêng",
+   "n": "bs_2"
+  },
+  {
+   "ten": "Tháp Dương Long",
+   "kl": "doi",
+   "gia": 15000,
+   "n": "bs_3"
+  },
+  {
+   "ten": "Bảo Tàng Bình Định",
+   "kl": "doi",
+   "gia": 10000,
+   "n": "bs_4"
+  },
+  {
+   "ten": "Tháp Đôi",
+   "kl": "giu",
+   "gia": 20000,
+   "n": "bs_5"
+  }
+ ]
+}

@@ -1,0 +1,692 @@
+﻿vung,ten,ten_hien_thi,ket_luan,gia_cu,gia_moi,ly_do
+ca_mau,Bán đảo Cà Mau,Bán đảo Cà Mau,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – vùng địa lý, không bán vé (xác định theo loại điểm)"
+ca_mau,Vườn Quốc Gia U Minh Hạ,Vườn Quốc Gia U Minh Hạ,doi,60000,10000,Kiểm tra giá 2026-12-02: Bảng giá dịch vụ của Vườn quốc gia U Minh Hạ: vé vào cổng 10.000 đ/người; vỏ lãi tham quan rừng 300.000 đ/chuyến (tối đa 8 người); giá cũ 60.000 đ – https://vuonqgumh.camau.gov.vn/wps/portal/?1dmy&page=tct.chitiet&urile=wcm:path:/vqgumhlibrary/tttdtvqgmcm/dlst/tuan56
+ca_mau,Đầm Thị Tường,Đầm Thị Tường,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ca_mau,Nhà thờ Tắc Sậy (Mộ Cha Diệp),Nhà thờ Tắc Sậy (Mộ Cha Diệp),cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Chợ Cần Thơ,Chợ Cần Thơ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Chợ Nổi Cái Răng,Chợ Nổi Cái Răng,chua_thay_phi,100000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 100.000 đ về 0 đ theo duyệt của người dùng 2026-12-02; chợ không bán vé; thuê thuyền tính riêng
+can_tho,Chợ Đêm Cần Thơ,Chợ Đêm Cần Thơ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Vườn Mận,Vườn Mận,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – công viên (OSM leisure=park) (xác định theo loại điểm)
+can_tho,Vườn Sinh Thái,Vườn Sinh Thái,chua_thay_phi,0,0,"Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – giữ 0 đ; tên chung trên OSM, không xác định được khu vườn cụ thể"
+can_tho,Bến Ninh Kiều,Bến Ninh Kiều,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Cầu Cần Thơ,Cầu Cần Thơ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Cầu Mỹ Thuận,Cầu Mỹ Thuận,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Cầu Quang Trung,Cầu Quang Trung,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Làng du lịch Mỹ Khánh,Làng du lịch Mỹ Khánh,doi,0,99000,Kiểm tra giá 2026-12-02: Finhay (cẩm nang Cần Thơ 2026): làng du lịch Mỹ Khánh vé cổng ~99.000 đ người lớn; chưa gồm trò chơi bên trong; giá cũ 0 đ – https://www.finhay.com.vn/cam-nang-du-lich-can-tho
+can_tho,Cồn Lân,Cồn Lân,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Cồn Sơn,Cồn Sơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Sông Hậu,Sông Hậu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Chùa Bửu Sơn,Chùa Bửu Sơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Chùa Dơi,Chùa Dơi,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Chùa Ông,Chùa Ông,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Chùa Đất Sét,Chùa Đất Sét,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Thiền Viện Trúc Lâm,Thiền Viện Trúc Lâm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Wat Pătum Wôngsa Som Rông,Wat Pătum Wôngsa Som Rông,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+can_tho,Đình Bình Thủy,Đình Bình Thủy,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+cao_bang,Hồ Thang Hen,Hồ Thang Hen,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+cao_bang,Pác Bó,Pác Bó,giu,25000,25000,"Kiểm tra giá 2026-12-02: Intour: bảng giá vé tham quan Cao Bằng – Pác Bó 25.000 đ người lớn, trẻ dưới 1,2 m miễn phí – https://intour.vn/kinh-nghiem-du-lich/update-bang-gia-ve-cac-diem-tham-quan-tai-cao-bang-moi-nhat-1621.html"
+cao_bang,Suối Lê Nin,Suối Lê Nin,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Khu di tích Pác Bó
+cao_bang,Thác Bản Giốc,Thác Bản Giốc,doi,40000,45000,Kiểm tra giá 2026-12-02: Cẩm nang thác Bản Giốc 2026: vé vào cửa 45.000 đ; giá cũ 40.000 đ – https://www.vietnamtourism.com/vi/cao-bang-en-thac-ban-gioc-cam-nang-du-lich-ay-u-cho-nam-2026
+cao_bang,Đèo Cao Bắc,Đèo Cao Bắc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+cao_bang,Đèo Mã Phục,Đèo Mã Phục,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+cao_bang,Động Ngườm Ngao,Động Ngườm Ngao,giu,40000,40000,"Kiểm tra giá 2026-12-02: Dulich.Pro.Vn (review 2026): động Ngườm Ngao 40.000 đ người lớn, 20.000 đ trẻ em; trẻ em 20.000 đ – https://dulich.pro.vn/tour-du-lich-thac-ban-gioc"
+cat_ba,Bãi Biển Cát Cò Đảo Cát Bà,Bãi Biển Cát Cò Đảo Cát Bà,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+cat_ba,Vịnh Lan Hạ Hải Phòng,Vịnh Lan Hạ Hải Phòng,doi,0,120000,"Kiểm tra giá 2026-12-02: Vé tham quan vịnh Lan Hạ 2026 (BQL vịnh Lan Hạ): người lớn 120.000 đ, trẻ em 60.000 đ; trẻ em 60.000 đ; phí thắng cảnh; tàu / tour tính riêng; giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/kham-pha-vinh-lan-ha-noi-tieng-the-gioi-21220"
+cat_ba,Île des Trois Sommets,Île des Trois Sommets,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong vé tham quan vịnh Lan Hạ (120.000 đ)
+cat_ba,Đảo Khỉ,Đảo Khỉ,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong vé tham quan vịnh Lan Hạ (120.000 đ)
+cat_ba,Đảo Đầu Bê,Đảo Đầu Bê,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong vé tham quan vịnh Lan Hạ (120.000 đ)
+cat_tien,Hồ Trị An,Hồ Trị An,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+cat_tien,Đức Mẹ Núi Cúi,Đức Mẹ Núi Cúi,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+cat_tien,Biển Lạc,Biển Lạc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+cat_tien,Suối Mơ,Suối Mơ,doi,0,70000,"Kiểm tra giá 2026-12-02: Foody: khu du lịch Suối Mơ (Tân Phú, Đồng Nai) 70.000 đ người lớn, ngày thường rẻ hơn cuối tuần; giá cũ 0 đ – https://www.foody.vn/dong-nai/suoi-mo-park"
+cat_tien,Suối Tre,Suối Tre,chua_thay_phi,0,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – giữ 0 đ; hồ đập Suối Tre (Long Khánh)
+cat_tien,Thác Bobla,Thác Bobla,doi,35000,180000,"Kiểm tra giá 2026-12-02: Vietnam Coracle – bình luận khách (không ghi ngày): khu du lịch Tea Bobla sau cải tạo thu vé 180.000 đ người lớn (bình luận trước đó 220.000 đ); nguồn là phản hồi của khách, cần kiểm lại; giá cũ 35.000 đ – https://vietnamcoracle.com/?p=10017"
+cat_tien,Thác Đambri,Thác Đambri,doi,35000,200000,"Kiểm tra giá 2026-12-02: MIA.vn: thác Đambri 200.000 đ người lớn, 100.000 đ trẻ em (gồm tiện ích, dịch vụ trong khu); trẻ em 100.000 đ; giá cũ 35.000 đ – https://mia.vn/cam-nang-du-lich/thac-dambri-lac-vao-chon-bong-lai-giua-nui-rung-cao-nguyen-lam-dong-1345"
+cat_tien,Chùa Di Đà,Chùa Di Đà,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+cat_tien,Chùa Linh Quy Pháp Ấn,Chùa Linh Quy Pháp Ấn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+cat_tien,Chùa Trà,Chùa Trà,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+cat_tien,Đức Mẹ Tà Pao,Đức Mẹ Tà Pao,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+chau_doc,Chợ Châu Đốc,Chợ Châu Đốc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+chau_doc,Hồ Tà Pạ,Hồ Tà Pạ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+chau_doc,Thiên Cấm Sơn,Thiên Cấm Sơn,trong_ve,50000,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Lâm viên Núi Cấm
+chau_doc,Làng Chăm Đa Phước,Làng Chăm Đa Phước,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+chau_doc,Thất Sơn,Thất Sơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+chau_doc,Cù Lao Giêng,Cù Lao Giêng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+chau_doc,Kênh Vĩnh Tế,Kênh Vĩnh Tế,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+chau_doc,Rừng Tràm Trà Sư,Rừng Tràm Trà Sư,doi,150000,120000,Kiểm tra giá 2026-12-02: MIA.vn (cập nhật 2026): vé tham quan Trà Sư 120.000 đ/khách; xuồng máy / xuồng chèo ~60.000 đ mỗi lượt tính riêng; giá cũ 150.000 đ – https://mia.vn/cam-nang-du-lich/bo-tui-kinh-nghiem-di-rung-tram-tra-su-day-du-va-chi-tiet-nhat-8664
+chau_doc,Vàm Nao,Vàm Nao,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+chau_doc,Chùa Hang Châu Đốc,Chùa Hang Châu Đốc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+chau_doc,Chùa Long Sơn,Chùa Long Sơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+chau_doc,Chùa Tà Pạ,Chùa Tà Pạ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+chau_doc,Chùa Tây An,Chùa Tây An,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+chau_doc,Miếu Bà Chúa Xứ Núi Sam,Miếu Bà Chúa Xứ Núi Sam,cong_cong,40000,0,"Kiểm tra giá 2026-12-02: không bán vé – miếu thờ, không bán vé; 40.000 đ cũ không có nguồn trong nước (xác định theo loại điểm)"
+con_dao,Bảo Tàng Côn Đảo,Bảo Tàng Côn Đảo,giu,50000,50000,"Kiểm tra giá 2026-12-02: Vietnam Airlines: vé 50.000 đ/người/lượt cho 5 điểm (Bảo tàng Côn Đảo, Nhà Chúa Đảo, Trại Phú Hải…) – https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/bao-tang-con-dao"
+con_dao,Nghĩa Trang Hàng Dương,Nghĩa Trang Hàng Dương,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+con_dao,Cầu Tàu 914,Cầu Tàu 914,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+con_dao,Bãi Nhát,Bãi Nhát,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+con_dao,Bãi Đầm Trầu,Bãi Đầm Trầu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+con_dao,Hòn Bà,Hòn Bà,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Vườn quốc gia Côn Đảo
+con_dao,Hòn Bảy Cạnh,Hòn Bảy Cạnh,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Vườn quốc gia Côn Đảo
+con_dao,Hòn Tre Lớn,Hòn Tre Lớn,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Vườn quốc gia Côn Đảo
+con_dao,Hòn Trọc,Hòn Trọc,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Vườn quốc gia Côn Đảo
+con_dao,Hòn Tài Lớn,Hòn Tài Lớn,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Vườn quốc gia Côn Đảo
+con_dao,Vịnh Đầm Tre,Vịnh Đầm Tre,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+con_dao,Miếu Hoàng Tử Cải,Miếu Hoàng Tử Cải,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+con_dao,Vân Sơn Tự,Vân Sơn Tự,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Chợ Đà Lạt,Chợ Đà Lạt,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Chợ Đêm Đà Lạt,Chợ Đêm Đà Lạt,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Hồ Than Thở,Hồ Than Thở,doi,0,20000,"Kiểm tra giá 2026-12-02: Vinpearl / MIA.vn: Hồ Than Thở 20.000 đ người lớn, 10.000 đ trẻ em, gồm đồi thông Hai Mộ; trẻ em 10.000 đ; giá cũ 0 đ – https://vinpearl.com/vi/ho-than-tho-da-lat"
+da_lat,Hồ Tuyền Lâm,Hồ Tuyền Lâm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Hồ Xuân Hương,Hồ Xuân Hương,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Hồ Đankia,Hồ Đankia,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Vườn Hoa Thành Phố Đà Lạt,Vườn Hoa Thành Phố Đà Lạt,doi,0,40000,"Kiểm tra giá 2026-12-02: Vinwonders (giá 2026): Vườn hoa thành phố Đà Lạt 40.000 đ người lớn, 20.000 đ trẻ em; trẻ em 20.000 đ; giá cũ 0 đ – https://vinwonders.com/vi/bai-viet-du-lich/vuon-hoa-thanh-pho-da-lat/"
+da_lat,Làng Cù Lần,Làng Cù Lần,doi,0,100000,Kiểm tra giá 2026-12-02: MIA.vn / Vinwonders: Làng Cù Lần 100.000 đ/người tại cổng; giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/lang-cu-lan-da-lat-16228
+da_lat,Làng Cổ Tích,Làng Cổ Tích,doi,0,90000,"Kiểm tra giá 2026-12-02: MIA.vn 07/2026: Dalat Fairytale Land (Làng Cổ Tích, 81D Hoàng Văn Thụ) vé vào cổng người lớn 90.000 đ; trẻ em 40.000 đ; giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/bo-tui-kinh-nghiem-vui-choi-tai-dalat-fairytale-land-chi-tiet-nhat-1665"
+da_lat,Quảng Trường Lâm Viên,Quảng Trường Lâm Viên,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Hòn Bà,Hòn Bà,chua_thay_phi,0,0,"Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – giữ 0 đ; núi Hòn Bà (Wikidata Q31644742), khác khu bảo tồn Hòn Bà ở Khánh Hòa"
+da_lat,Hòn Giao,Hòn Giao,chua_thay_phi,0,0,"Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – giữ 0 đ; leo đỉnh Hòn Giao thường đi theo tour, phí tour tính riêng"
+da_lat,Núi Langbiang,Núi Langbiang,doi,170000,50000,"Kiểm tra giá 2026-12-02: Vietnamtourism 11/2026: vé cổng Langbiang 50.000 đ người lớn, 25.000 đ trẻ em; trẻ em 25.000 đ; xe jeep lên đồi Radar ~120.000 đ/người tính riêng; giá cũ 170.000 đ – https://www.vietnamtourism.com/vi/nui-lang-biang-gan-da-lat-truyen-thuyet-di-bo-hay-di-jeep"
+da_lat,Thung Lũng Tình Yêu,Thung Lũng Tình Yêu,doi,0,100000,Kiểm tra giá 2026-12-02: Vietnam Airlines: Thung lũng Tình Yêu 100.000–510.000 đ tùy gói (2025); mức thấp nhất của bảng 100.000–510.000 đ (2025); giá cũ 0 đ – https://www.vietnamairlines.com/at/vi/plan-book/travel/travel-guide/thung-lung-tinh-yeu
+da_lat,Thác Datanla,Thác Datanla,doi,30000,50000,"Kiểm tra giá 2026-12-02: Vietnamtourism: Datanla vé vào cửa 50.000 đ, Pongour ~20.000 đ; vé vào cửa; máng trượt tính riêng; giá cũ 30.000 đ – https://www.vietnamtourism.com/vi/nhung-ieu-nen-lam-o-a-lat-thac-nuoc-nong-trai-va-crazy-house"
+da_lat,Thác Pongour,Thác Pongour,giu,20000,20000,"Kiểm tra giá 2026-12-02: Vietnamtourism: Datanla vé vào cửa 50.000 đ, Pongour ~20.000 đ – https://www.vietnamtourism.com/vi/nhung-ieu-nen-lam-o-a-lat-thac-nuoc-nong-trai-va-crazy-house"
+da_lat,Đèo Prenn,Đèo Prenn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Đồi Chè Cầu Đất,Đồi Chè Cầu Đất,doi,0,90000,"Kiểm tra giá 2026-12-02: MIA.vn: Cầu Đất Farm 90.000 đ/vé người lớn, trẻ dưới 1,2 m miễn phí; giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/kham-pha-cau-dat-farm-14120"
+da_lat,Đồi Cù,Đồi Cù,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Đồi Mộng Mơ,Đồi Mộng Mơ,doi,0,50000,"Kiểm tra giá 2026-12-02: Vietnambooking (bảng giá 2024): Đồi Mộng Mơ vé cổng 50.000 đ người lớn, 25.000 đ trẻ em; trẻ em 25.000 đ; gói kèm xe điện, pedalo… 250.000 đ; giá cũ 0 đ – https://www.vietnambooking.com/du-lich/blog-du-lich/cap-nhat-bang-gia-cac-diem-tham-quan-o-da-lat-nam-2023.html"
+da_lat,Chùa Linh Phong,Chùa Linh Phong,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Chùa Linh Phước,Chùa Linh Phước,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Chùa Linh Sơn (Đà Lạt),Chùa Linh Sơn (Đà Lạt),cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Chùa Tàu,Chùa Tàu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Chùa Vạn Đức,Chùa Vạn Đức,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Nhà Thờ Cam Ly,Nhà Thờ Cam Ly,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Nhà Thờ Con Gà,Nhà Thờ Con Gà,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Nhà Thờ Domaine De Marie,Nhà Thờ Domaine De Marie,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Thiền Viện Trúc Lâm Đà Lạt,Thiền Viện Trúc Lâm Đà Lạt,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_lat,Thiền Viện Vạn Hạnh,Thiền Viện Vạn Hạnh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Bảo tàng Hội An,Bảo tàng Hội An,doi,30000,24000,"Kiểm tra giá 2026-12-02: Cổng du lịch Đà Nẵng: vé tham quan phố cổ Hội An 2026 – 80.000 đ khách Việt, 120.000 đ khách quốc tế, 5 điểm; 1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.0… – https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026"
+da_nang_hoi_an,Bảo tàng Nghệ thuật Di sản vô giá,Bảo tàng Nghệ thuật Di sản vô giá,mien_phi,30000,0,Kiểm tra giá 2026-12-02: miễn phí; Trang chính thức Réhahn: Precious Heritage Museum (26 Phan Bội Châu) miễn phí hoàn toàn – https://www.rehahnphotographer.com/precious-heritage-museum
+da_nang_hoi_an,CSO Gallery Hoi An,CSO Gallery Hoi An,chua_thay_phi,30000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 30.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+da_nang_hoi_an,Museum of Traditional Medicine,Bảo tàng Y học Cổ truyền Hội An,doi,30000,24000,"Kiểm tra giá 2026-12-02: Cổng du lịch Đà Nẵng: vé tham quan phố cổ Hội An 2026 – 80.000 đ khách Việt, 120.000 đ khách quốc tế, 5 điểm; 1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.0… – https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026"
+da_nang_hoi_an,Chợ Cồn - Đà Nẵng,Chợ Cồn - Đà Nẵng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Chợ Hội An,Chợ Hội An,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Chợ Thanh Bình - Đà Nẵng,Chợ Thanh Bình - Đà Nẵng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Chợ Tân Hiệp,Chợ Tân Hiệp,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,"Chợ hoà Mỹ,quận Liên Chiểu,tp Đà Nẵng","Chợ hoà Mỹ,quận Liên Chiểu,tp Đà Nẵng",cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Chợ Đêm An Hội,Chợ Đêm An Hội,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Chợ Đêm Sơn Trà,Chợ Đêm Sơn Trà,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Chợ đêm Helio,Chợ đêm Helio,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Chợ đêm Hòa Khánh,Chợ đêm Hòa Khánh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Chợ đêm Lê Duẩn,Chợ đêm Lê Duẩn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Làng đá mỹ nghệ Non Nước,Làng đá mỹ nghệ Non Nước,cong_cong,40000,0,"Kiểm tra giá 2026-12-02: không bán vé – làng nghề, cửa hàng; 40.000 đ cũ là vé Ngũ Hành Sơn (xác định theo loại điểm)"
+da_nang_hoi_an,Công Viên Hồ Nghinh,Công Viên Hồ Nghinh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Công Viên Thanh Bình,Công Viên Thanh Bình,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Công viên Hội An,Công viên Hội An,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Vườn Tượng Apec,Vườn Tượng Apec,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Chùa Cầu (Cầu Nhật Bản),Chùa Cầu (Cầu Nhật Bản),doi,0,24000,"Kiểm tra giá 2026-12-02: Cổng du lịch Đà Nẵng: vé tham quan phố cổ Hội An 2026 – 80.000 đ khách Việt, 120.000 đ khách quốc tế, 5 điểm; 1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.0… – https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026"
+da_nang_hoi_an,Nhà Cổ Tấn Ký,Nhà Cổ Tấn Ký,doi,0,24000,"Kiểm tra giá 2026-12-02: Cổng du lịch Đà Nẵng: vé tham quan phố cổ Hội An 2026 – 80.000 đ khách Việt, 120.000 đ khách quốc tế, 5 điểm; 1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.0… – https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026"
+da_nang_hoi_an,Cầu Câu Lâu,Cầu Câu Lâu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Cầu Cửa Đại,Cầu Cửa Đại,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Cầu Lăng Cô,Cầu Lăng Cô,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Cầu Nguyễn Văn Trỗi,Cầu Nguyễn Văn Trỗi,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Cầu Rồng,Cầu Rồng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Cầu Thuận Phước,Cầu Thuận Phước,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Cầu Tiên Sơn,Cầu Tiên Sơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Cầu Trần Thị Lý,Cầu Trần Thị Lý,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Cầu Vàng (Bà Nà),Cầu Vàng (Bà Nà),trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Sun World Bà Nà Hills
+da_nang_hoi_an,Cầu sông Hàn (cầu quay),Cầu sông Hàn (cầu quay),cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Tượng Cá chép hóa rồng,Tượng Cá chép hóa rồng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Biển An Bàng,Biển An Bàng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Biển Cửa Đại,Biển Cửa Đại,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Bãi Biển BÌNH MINH,Bãi Biển BÌNH MINH,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Bãi Biển Thanh Bình,Bãi Biển Thanh Bình,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Bãi Chồng,Bãi Chồng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Bãi Tắm Non Nước,Bãi Tắm Non Nước,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Bãi biển Mỹ Khê,Bãi biển Mỹ Khê,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Sông Hàn,Sông Hàn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Vịnh Đà Nẵng,Vịnh Đà Nẵng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Đèo Hải Vân,Đèo Hải Vân,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Động Huyền Không,Động Huyền Không,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Ngũ Hành Sơn (núi Thủy Sơn)
+da_nang_hoi_an,Khu Du Lịch Xuân Thiều,Khu Du Lịch Xuân Thiều,cong_cong,200000,0,"Kiểm tra giá 2026-12-02: không bán vé – bãi biển Xuân Thiều (Liên Chiểu) – bãi công cộng; SUP, kayak, phao kéo tính riêng (xác định theo loại điểm)"
+da_nang_hoi_an,Cam Pho Communal House,Đình Cẩm Phô,doi,0,24000,Kiểm tra giá 2026-12-02: Quảng Nam Tourism 01/2026: Đình Cẩm Phô nằm trong danh sách điểm của vé tham quan phố cổ Hội An; 1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm); giá cũ 0 đ – https://quangnamtourism.com.vn/gia-ve-pho-co-hoi-an/
+da_nang_hoi_an,Chinese Assembly Hall,Hội quán Trung Hoa (Ngũ Bang),doi,0,24000,"Kiểm tra giá 2026-12-02: Cổng du lịch Đà Nẵng: vé tham quan phố cổ Hội An 2026 – 80.000 đ khách Việt, 120.000 đ khách quốc tế, 5 điểm; 1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.0… – https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026"
+da_nang_hoi_an,Chùa Hải Tạng,Chùa Hải Tạng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Chùa Linh Ứng Bà Nà,Chùa Linh Ứng Bà Nà,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Sun World Bà Nà Hills
+da_nang_hoi_an,Minh Huong Communal House,Đình Minh Hương,doi,0,24000,Kiểm tra giá 2026-12-02: Quảng Nam Tourism 01/2026: Tụy Tiên Đường (đình) Minh Hương nằm trong danh sách điểm của vé tham quan phố cổ Hội An; 1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm); giá cũ 0 đ – https://quangnamtourism.com.vn/gia-ve-pho-co-hoi-an/
+da_nang_hoi_an,Nhà Thờ Chính Tòa Đà Nẵng,Nhà Thờ Chính Tòa Đà Nẵng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Nhà thờ Tin Lành Hội An,Nhà thờ Tin Lành Hội An,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+da_nang_hoi_an,Quan Cong Temple,Quan Công Miếu (Chùa Ông),doi,0,24000,"Kiểm tra giá 2026-12-02: Cổng du lịch Đà Nẵng: vé tham quan phố cổ Hội An 2026 – 80.000 đ khách Việt, 120.000 đ khách quốc tế, 5 điểm; 1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.0… – https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026"
+da_nang_hoi_an,Trieu Chau Meeting Hall,Hội quán Triều Châu,doi,0,24000,"Kiểm tra giá 2026-12-02: Cổng du lịch Đà Nẵng: vé tham quan phố cổ Hội An 2026 – 80.000 đ khách Việt, 120.000 đ khách quốc tế, 5 điểm; 1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.0… – https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026"
+da_nang_hoi_an,Văn chỉ Minh Hương,Văn chỉ Minh Hương,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – nơi thờ tự, không có trong danh sách điểm của vé phố cổ (xác định theo loại điểm)"
+ha_giang,Nhà Của Pao,Nhà Của Pao,chua_thay_phi,50000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 50.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+ha_giang,Bản Nhùng,Bản Nhùng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_giang,Tây Côn Lĩnh,Tây Côn Lĩnh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_giang,Cao Nguyên Đá Đồng Văn,Cao Nguyên Đá Đồng Văn,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – vùng cao nguyên, không bán vé (xác định theo loại điểm)"
+ha_giang,Thạch Sơn Thần,Thạch Sơn Thần,chua_thay_phi,0,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – giữ 0 đ; điểm ngắm cảnh núi đá ở Quản Bạ
+ha_giang,Vườn quốc gia Du Già,Vườn quốc gia Du Già,chua_thay_phi,60000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 60.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+ha_giang,Đèo Mã Pì Lèng,Đèo Mã Pì Lèng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Bảo Tàng Quảng Ninh,Bảo Tàng Quảng Ninh,doi,30000,40000,"Kiểm tra giá 2026-12-02: MIA.vn (2026): Bảo tàng Quảng Ninh người lớn 40.000 đ, học sinh – sinh viên 20.000 đ, trẻ từ 1,2 m 10.000 đ; trẻ em 10.000 đ; giá cũ 30.000 đ – https://mia.vn/cam-nang-du-lich/bao-tang-quang-ninh-ha-long-18837"
+ha_long,Nhà Hát Lớn Hải Phòng,Nhà Hát Lớn Hải Phòng,chua_thay_phi,30000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 30.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+ha_long,Chợ Cái Dăm,Chợ Cái Dăm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Chợ Hạ Long,Chợ Hạ Long,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Dragon Park,Công viên Rồng Hạ Long,doi,0,150000,"Kiểm tra giá 2026-12-02: VTC News 12/03/2026: Công viên Rồng Sun World Hạ Long mở lại, vé 150.000 đ/người, trẻ dưới 1 m miễn phí; giá cũ 0 đ – https://vtcnews.vn/cong-vien-rong-sun-world-ha-long-mo-cua-tro-lai-gia-ve-chi-150-000-dong-ar1007257.html"
+ha_long,Tuyệt Tình Cốc,Tuyệt Tình Cốc,chua_thay_phi,50000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 50.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+ha_long,Bạch Đằng Giang,Bạch Đằng Giang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Cao Lương,Cao Lương,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Cầu Bãi Cháy,Cầu Bãi Cháy,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Cầu Bạch Đằng,Cầu Bạch Đằng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Cầu Tình Yêu,Cầu Tình Yêu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Phi Long Thần Tốc,Phi Long Thần Tốc,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Công viên Rồng Hạ Long (150.000 đ)
+ha_long,Bãi Biển Hùng Thắng,Bãi Biển Hùng Thắng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Bãi Biển Đồ Sơn,Bãi Biển Đồ Sơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Hòn Dáu,Hòn Dáu,chua_thay_phi,0,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – giữ 0 đ; đảo có hải đăng ngoài Đồ Sơn – tàu ra đảo tính riêng
+ha_long,Hòn Gà Chọi,Hòn Gà Chọi,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong vé tham quan vịnh Hạ Long
+ha_long,Hòn Vạy Trong,Hòn Vạy Trong,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong vé tham quan vịnh Hạ Long
+ha_long,Khu dự trữ sinh quyển châu thổ sông Hồng,Khu dự trữ sinh quyển châu thổ sông Hồng,chua_thay_phi,60000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 60.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+ha_long,Núi Yên Tử,Núi Yên Tử,doi,350000,390000,Kiểm tra giá 2026-12-02: Báo chí 11/2026: cáp treo Yên Tử khứ hồi cả 2 tuyến (Giải Oan – Hoa Yên – chùa Đồng) 390.000 đ/người; phí tham quan Yên Tử 0 đ 2026–2028 (NQ 101/2026/NQ-HĐND); giá cũ 350.000 đ – https://congly.vn/mien-phi-cap-treo-len-yen-tu-vao-ngay-van-hoa-viet-nam-24-11-547725.html
+ha_long,Sông Bạch Đằng,Sông Bạch Đằng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Vườn quốc gia Bái Tử Long,Vườn quốc gia Bái Tử Long,chua_thay_phi,60000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 60.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+ha_long,Vịnh Hạ Long,Vịnh Hạ Long,giu,290000,290000,"Kiểm tra giá 2026-12-02: Junglebosstours / Vinwonders: vé tham quan vịnh Hạ Long tuyến 1 từ 290.000 đ/người, chưa gồm tàu; phí theo Nghị quyết 51/2025/NQ-HĐND Quảng Ninh; tàu tính riêng – https://junglebosstours.com/vi/kham-pha/blog-du-lich/vinh-ha-long"
+ha_long,Île des Merveilles,Île des Merveilles,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong vé tham quan vịnh Hạ Long
+ha_long,Đảo Ti Tốp,Đảo Ti Tốp,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong vé tham quan vịnh Hạ Long
+ha_long,Đảo Tuần Châu,Đảo Tuần Châu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Chùa Ba Vàng,Chùa Ba Vàng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Chùa Giải Oan,Chùa Giải Oan,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Chùa Hoa Yên,Chùa Hoa Yên,doi,280000,320000,Kiểm tra giá 2026-12-02: Báo chí 11/2026: cáp treo Yên Tử khứ hồi chặng Giải Oan – chùa Hoa Yên 320.000 đ/người; phí tham quan Yên Tử 0 đ (NQ 101/2026/NQ-HĐND Quảng Ninh); giá là cáp treo lên chùa; giá cũ 2… – https://congly.vn/mien-phi-cap-treo-len-yen-tu-vao-ngay-van-hoa-viet-nam-24-11-547725.html
+ha_long,Chùa Đồng,Chùa Đồng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_long,Thiền Viện Trúc Lâm Yên Tử,Thiền Viện Trúc Lâm Yên Tử,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Bảo Tàng Dân Tộc Học,Bảo Tàng Dân Tộc Học,giu,40000,40000,Kiểm tra giá 2026-12-02: Vinpearl: giá vé Bảo tàng Dân tộc học – https://vinpearl.com/vi/bao-tang-dan-toc-hoc-viet-nam
+ha_noi,Bảo tàng Mỹ thuật Việt Nam,Bảo tàng Mỹ thuật Việt Nam,giu,40000,40000,Kiểm tra giá 2026-12-02: Thời báo Tài chính: phí tham quan Bảo tàng Mỹ thuật Việt Nam 10.000–40.000 đ; trẻ em 10.000 đ – https://thoibaotaichinhvietnam.vn/phi-tham-quan-bao-tang-my-thuat-viet-nam-tu-10000-40000-dongluot-59634.html
+ha_noi,Chợ Trung Tâm,Chợ Trung Tâm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chợ Đồng Xuân,Chợ Đồng Xuân,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Phố Tạ Hiện,Phố Tạ Hiện,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Công Viên Hòa Bình,Công Viên Hòa Bình,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Hồ Bảy Mẫu,Hồ Bảy Mẫu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Hồ Hữu Tiệp,Hồ Hữu Tiệp,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Hồ Thiền Quang,Hồ Thiền Quang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Hồ Trúc Bạch,Hồ Trúc Bạch,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Hồ Tây,Hồ Tây,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Hồ Văn,Hồ Văn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Hồ Đại Lải,Hồ Đại Lải,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Hồ Đồng Quan,Hồ Đồng Quan,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Vườn Hồng,Vườn Hồng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – vườn hoa trong khu đô thị (OSM leisure=garden) (xác định theo loại điểm)
+ha_noi,Vườn Thực Vật Hà Nội,Vườn Thực Vật Hà Nội,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Vườn bách thảo Hà Nội,Vườn bách thảo Hà Nội,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Công Viên Thống Nhất,Công Viên Thống Nhất,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Cột Cờ Hà Nội,Cột Cờ Hà Nội,doi,50000,20000,Kiểm tra giá 2026-12-02: Vinpearl: Cột cờ Hà Nội người lớn 20.000 đ; giá cũ 50.000 đ – https://vinpearl.com/vi/cot-co-ha-noi
+ha_noi,Hoàng Thành Thăng Long,Hoàng Thành Thăng Long,giu,100000,100000,Kiểm tra giá 2026-12-02: Mức phí tham quan mới các di tích Hà Nội (Nhân Dân); vẫn áp dụng – Hà Nội miễn phí 17 di tích dịp Tết 2026 – https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html
+ha_noi,Lăng Bác,Lăng Bác,mien_phi,0,0,Kiểm tra giá 2026-12-02: miễn phí; Lăng Chủ tịch Hồ Chí Minh không thu phí – https://thuvienphapluat.vn/hoi-dap-phap-luat/lich-mo-cua-lang-chu-tich-ho-chi-minh
+ha_noi,Nhà tù Hỏa Lò,Nhà tù Hỏa Lò,giu,50000,50000,Kiểm tra giá 2026-12-02: Mức phí tham quan mới các di tích Hà Nội (Nhân Dân); vẫn áp dụng – Hà Nội miễn phí 17 di tích dịp Tết 2026 – https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html
+ha_noi,Phủ Chủ tịch,Phủ Chủ tịch,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Khu di tích Phủ Chủ tịch – Nhà sàn Bác Hồ (40.000 đ)
+ha_noi,Thành Cổ Sơn Tây,Thành Cổ Sơn Tây,mien_phi,50000,0,Kiểm tra giá 2026-12-02: miễn phí; Dulich.Pro.Vn (2025): thành cổ Sơn Tây không thu vé tham quan; gửi xe 5.000–10.000 đ – https://dulich.pro.vn/thanh-co-son-tay
+ha_noi,Tượng Đài Lý Thái Tổ,Tượng Đài Lý Thái Tổ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Văn Miếu Quốc Tử Giám,Văn Miếu Quốc Tử Giám,giu,70000,70000,Kiểm tra giá 2026-12-02: Mức phí tham quan mới các di tích Hà Nội (Nhân Dân); vẫn áp dụng – Hà Nội miễn phí 17 di tích dịp Tết 2026 – https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html
+ha_noi,Văn miếu Mao Điền,Văn miếu Mao Điền,chua_thay_phi,50000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 50.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+ha_noi,Văn miếu Xích Đằng,Văn miếu Xích Đằng,chua_thay_phi,50000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 50.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+ha_noi,Đài tưởng niệm các Anh hùng liệt sĩ,Đài tưởng niệm các Anh hùng liệt sĩ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Cầu Giấy,Cầu Giấy,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Cầu Long Biên,Cầu Long Biên,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Cầu Thê Húc,Cầu Thê Húc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Cầu vượt Daewoo,Cầu vượt Daewoo,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Cổ Loa,Cổ Loa,doi,0,30000,"Kiểm tra giá 2026-12-02: Vinpearl: Cổ Loa người lớn 30.000 đ, học sinh / người già 15.000 đ; giá cũ 0 đ – https://vinpearl.com/vi/cam-nang-tham-quan-thanh-co-loa"
+ha_noi,Quảng Trường Hùng Vương,Quảng Trường Hùng Vương,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Hồ Hoàn Kiếm,Hồ Hoàn Kiếm,cong_cong,30000,0,Kiểm tra giá 2026-12-02: không bán vé – hồ công cộng; 30.000 đ cũ là vé đền Ngọc Sơn (xác định theo loại điểm)
+ha_noi,Núi Hàm Lợn,Núi Hàm Lợn,chua_thay_phi,170000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 170.000 đ về 0 đ theo duyệt của người dùng 2026-12-02; một nguồn nói có thu phí cổng nhưng không ghi số tiền
+ha_noi,Núi Tản Viên,Núi Tản Viên,trong_ve,170000,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Vườn quốc gia Ba Vì (60.000 đ)
+ha_noi,Sông Hồng,Sông Hồng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đảo Rùa,Đảo Rùa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Động Hương Tích,Động Hương Tích,giu,230000,230000,Kiểm tra giá 2026-12-02: Vietnam Airlines: vé thắng cảnh ~120.000 + đò ~110.000; cáp treo khứ hồi 260.000 (2026); vé thắng cảnh + đò; cáp treo tính riêng – https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/du-lich-chua-huong
+ha_noi,Rạp Xiếc Trung Ương,Rạp Xiếc Trung Ương,giu,200000,200000,"Kiểm tra giá 2026-12-02: Dân trí 07/2026: Rạp Xiếc Trung ương bán vé online 100.000–200.000 đ/ghế tùy vị trí, suất diễn; lấy mức cao của khoảng giá – https://dantri.com.vn/giai-tri/rap-xiec-trung-uong-ban-ve-online-gia-100000-200000-dongghe-20260723091746475.htm"
+ha_noi,Chùa Bà Đá,Chùa Bà Đá,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Bút Tháp,Chùa Bút Tháp,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Côn Sơn,Chùa Côn Sơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Dâu,Chùa Dâu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Dạm,Chùa Dạm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Hàm Long,Chùa Hàm Long,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Hòe Nhai,Chùa Hòe Nhai,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Khánh Lâm,Chùa Khánh Lâm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Kim Liên,Chùa Kim Liên,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Mía,Chùa Mía,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Một Cột,Chùa Một Cột,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Phật Tích,Chùa Phật Tích,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Tam Thanh,Chùa Tam Thanh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Trấn Quốc,Chùa Trấn Quốc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Tây Phương,Chùa Tây Phương,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Chùa Vĩnh Nghiêm,Chùa Vĩnh Nghiêm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Hội thánh Tin Lành Thành phố Hà Nội,Hội thánh Tin Lành Thành phố Hà Nội,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Nhà Thờ Đá Tam Đảo,Nhà Thờ Đá Tam Đảo,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Nhà thờ Cửa Bắc,Nhà thờ Cửa Bắc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Nhà thờ Lớn,Nhà thờ Lớn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Thiên Phúc tự,Thiên Phúc tự,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Thiền Viện Trúc Lâm Tây Thiên,Thiền Viện Trúc Lâm Tây Thiên,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – thiền viện – nơi thờ tự; cáp treo Tây Thiên khứ hồi khoảng 260.000 đ (giá trong tour) tính riêng (xác định theo loại điểm)
+ha_noi,Viên Sơn,Viên Sơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đình Kim,Đình Kim,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Bà Chúa,Đền Bà Chúa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Bạch Mã,Đền Bạch Mã,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Hùng,Đền Hùng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Hạ,Đền Hạ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Lý Quốc Sư,Đền Lý Quốc Sư,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Ngọc,Đền Ngọc,giu,50000,50000,Kiểm tra giá 2026-12-02: Mức phí tham quan mới các di tích Hà Nội (Nhân Dân); vẫn áp dụng – Hà Nội miễn phí 17 di tích dịp Tết 2026; đền Ngọc Sơn – https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html
+ha_noi,Đền Quán Thánh,Đền Quán Thánh,giu,10000,10000,"Kiểm tra giá 2026-12-02: MIA.vn: đền Quán Thánh 10.000 đ/người, trẻ em miễn phí – https://mia.vn/cam-nang-du-lich/linh-thieng-de-n-qua-n-tha-nh-tran-giu-phia-bac-thanh-thang-long-12211"
+ha_noi,Đền Sòng,Đền Sòng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Sơn Hải,Đền Sơn Hải,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Thượng,Đền Thượng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Thờ Mẫu,Đền Thờ Mẫu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Trần,Đền Trần,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Voi Phục,Đền Voi Phục,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Và,Đền Và,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_noi,Đền Đô,Đền Đô,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_tien,Quần Đảo Hải Tặc,Quần Đảo Hải Tặc,cong_cong,50000,0,"Kiểm tra giá 2026-12-02: không bán vé – quần đảo, đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Cầu Tô Châu,Cầu Tô Châu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ha_tien,Hòn Bờ Đập,Hòn Bờ Đập,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Hòn Một,Hòn Một,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Hòn Ngang,Hòn Ngang,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Hòn Thơm Một,Hòn Thơm Một,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Hòn Tre Vinh,Hòn Tre Vinh,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Hòn Đá Lửa,Hòn Đá Lửa,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Hòn Đước,Hòn Đước,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Hòn Đầm Dương,Hòn Đầm Dương,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Hòn Đầm Giếng,Hòn Đầm Giếng,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Hòn Đốc,Hòn Đốc,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Hòn Đụng,Hòn Đụng,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Núi Đá Dựng,Núi Đá Dựng,chua_thay_phi,170000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 170.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+ha_tien,Quần đảo Bà Lụa,Quần đảo Bà Lụa,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – quần đảo, đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+ha_tien,Thạch Động,Thạch Động,doi,0,20000,Kiểm tra giá 2026-12-02: Vinpearl / Trung tâm xúc tiến du lịch Hà Tiên: vé vào khu di tích Thạch Động 20.000 đ; giá cũ 0 đ – https://vinpearl.com/vi/thach-dong-ha-tien-dia-diem-du-lich-bi-an-noi-tieng
+ha_tien,Chùa Hang Hòn Phụ Tử,Chùa Hang Hòn Phụ Tử,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Boi Tran Garden,Nhà vườn Bội Trân,chua_thay_phi,30000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 30.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+hue,Bảo tàng Mỹ thuật Cung đình Huế,Bảo tàng Mỹ thuật Cung đình Huế,giu,50000,50000,Kiểm tra giá 2026-12-02: Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026); Bảo tàng Cổ vật Cung đình Huế – https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html
+hue,Le Ba Dang Art Museum,Không gian Nghệ thuật Lê Bá Đảng,giu,30000,30000,Kiểm tra giá 2026-12-02: Mytour: Trung tâm nghệ thuật Lê Bá Đảng (15 Lê Lợi) 30.000 đ; vé chung với Điềm Phùng Thị 50.000 đ – https://mytour.vn/vi/blog/bai-viet/explore-the-beauty-of-3-exquisite-art-museums-in-hue.html
+hue,Nhà trưng bày nông cụ,Nhà trưng bày nông cụ,chua_thay_phi,30000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 30.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+hue,Trung tâm Nghệ thuật Điềm Phùng Thị,Trung tâm Nghệ thuật Điềm Phùng Thị,giu,30000,30000,"Kiểm tra giá 2026-12-02: Cổng thông tin Thừa Thiên Huế – Hue Museums: Điềm Phùng Thị 30.000 đ người lớn, 20.000 đ trẻ em; trẻ em 20.000 đ – https://thuathienhue.gov.vn/Visitor/Visitor-detail/tid/Hue-Museums/newsid/2C577A6F-2EE8-4825-9CCF-B01C00A5A2E9/cid/13F65AE6-650B-4AB3-8564-C2F011F387FA"
+hue,Chợ Phú Bình,Chợ Phú Bình,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Chợ Thuận Hòa,Chợ Thuận Hòa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Chợ Đông Ba,Chợ Đông Ba,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Công Viên 3/2,Công Viên 3/2,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Công Viên Thương Bạc,Công Viên Thương Bạc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Công viên Nguyễn Văn Trỗi,Công viên Nguyễn Văn Trỗi,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Công viên nước Hồ Thủy Tiên,Công viên nước Hồ Thủy Tiên,mien_phi,0,0,Kiểm tra giá 2026-12-02: miễn phí; Người Quan Sát 08/2026: công viên hồ Thủy Tiên chỉnh trang xong giai… – https://nguoiquansat.vn/viet-nam-co-mot-cong-vien-rong-50ha-tung-bi-bo-hoang-gan-2-thap-ky-duoc-bao-chi-quoc-te-nhieu-lan-nhac-ten-khung-canh-hau-tan-the-hut-du-khach-den-tham-quan-308951.html
+hue,Không Gian Văn Hóa Vọng Lục Bộ Huế,Không Gian Văn Hóa Vọng Lục Bộ Huế,mien_phi,50000,0,"Kiểm tra giá 2026-12-02: miễn phí; Foody: Vọng Lục Bộ là quán cà phê kết hợp không gian nghề truyền thống Huế, không bán vé; đồ uống tính riêng – https://www.foody.vn/hue/vong-luc-bo"
+hue,Lăng Dục Đức,Lăng Dục Đức,giu,50000,50000,Kiểm tra giá 2026-12-02: Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026) – https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html
+hue,Lăng Gia Long,Lăng Gia Long,giu,150000,150000,Kiểm tra giá 2026-12-02: Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026); trẻ em miễn phí – https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html
+hue,Lăng Khải Định,Lăng Khải Định,giu,150000,150000,Kiểm tra giá 2026-12-02: Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026); trẻ em 30.000 đ – https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html
+hue,Lăng Minh Mạng,Lăng Minh Mạng,giu,150000,150000,Kiểm tra giá 2026-12-02: Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026); trẻ em 30.000 đ – https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html
+hue,Lăng Thiệu Trị,Lăng Thiệu Trị,giu,50000,50000,Kiểm tra giá 2026-12-02: Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026) – https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html
+hue,Lăng Tự Đức,Lăng Tự Đức,giu,150000,150000,Kiểm tra giá 2026-12-02: Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026); trẻ em 30.000 đ – https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html
+hue,Tháp Phú Diên,Tháp Phú Diên,mien_phi,50000,0,"Kiểm tra giá 2026-12-02: miễn phí; MIA.vn: tháp Chăm Phú Diên miễn phí, giờ tự do; nhà bảo vệ tháp có lúc khóa – https://mia.vn/cam-nang-du-lich/thap-cham-phu-dien-thap-co-phong-cach-cham-nam-duoi-muc-nuoc-bien-2541"
+hue,Đại Nội – Kinh thành Huế,Đại Nội – Kinh thành Huế,giu,200000,200000,Kiểm tra giá 2026-12-02: Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026); trẻ em 40.000 đ – https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html
+hue,Cầu Chợ Dinh,Cầu Chợ Dinh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Cầu Dã Viên,Cầu Dã Viên,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Cầu Hữu Trạch,Cầu Hữu Trạch,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Cầu Nguyễn Hoàng,Cầu Nguyễn Hoàng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Cầu Phú Xuân,Cầu Phú Xuân,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Cầu Tam Giang,Cầu Tam Giang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Cầu Thuận An,Cầu Thuận An,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Cầu Trường Tiền,Cầu Trường Tiền,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Cầu Tuần,Cầu Tuần,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Cầu Tư Hiền,Cầu Tư Hiền,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Cầu Vĩ Dạ,Cầu Vĩ Dạ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Nhà hát Sông Hương,Nhà hát Sông Hương,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – công trình kiến trúc xem từ bên ngoài; vé xem biểu diễn theo suất diễn tính riêng (xác định theo loại điểm)
+hue,Thế Miếu,Thế Miếu,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Đại Nội (200.000 đ)
+hue,Biển Thuận An,Biển Thuận An,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Cồn Dã Viên,Cồn Dã Viên,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Phá Tam Giang,Phá Tam Giang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Thung lũng A Sầu,Thung lũng A Sầu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Thác Đỗ Quyên (Bạch Mã),Thác Đỗ Quyên (Bạch Mã),trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Vườn quốc gia Bạch Mã (65.000 đ)
+hue,Vườn quốc gia Bạch Mã,Vườn quốc gia Bạch Mã,doi,0,65000,Kiểm tra giá 2026-12-02: Kinh nghiệm khám phá Vườn Quốc gia Bạch Mã năm 2026; trẻ em 25.000 đ; giá cũ 0 đ – https://junglebosstours.com/vi/kham-pha/blog-du-lich/vuon-quoc-gia-bach-ma
+hue,Vịnh Lăng Cô,Vịnh Lăng Cô,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Vọng Hải Đài (Bạch Mã),Vọng Hải Đài (Bạch Mã),trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Vườn quốc gia Bạch Mã (65.000 đ)
+hue,Đầm Chuồn,Đầm Chuồn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Đầm Cầu Hai,Đầm Cầu Hai,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Đầm Lập An,Đầm Lập An,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Báo Quốc Pagoda,Chùa Báo Quốc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Chùa Diệu Đế,Chùa Diệu Đế,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Chùa Phổ Lại,Chùa Phổ Lại,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Chùa Quốc Ân,Chùa Quốc Ân,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Chùa Thánh Duyên,Chùa Thánh Duyên,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Chùa Từ Hiếu,Chùa Từ Hiếu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Chùa Từ Đàm,Chùa Từ Đàm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Hòn Chén Temple,Điện Hòn Chén,giu,50000,50000,Kiểm tra giá 2026-12-02: Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026) – https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html
+hue,"Nhà thờ Dòng Chúa Cứu Thế, Huế","Nhà thờ Dòng Chúa Cứu Thế, Huế",cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Nhà thờ chính tòa Phủ Cam,Nhà thờ chính tòa Phủ Cam,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+hue,Thái Tổ Miếu (hoàng thành Huế),Thái Tổ Miếu (hoàng thành Huế),trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Đại Nội (200.000 đ)
+hue,Văn miếu Huế,Văn miếu Huế,mien_phi,0,0,Kiểm tra giá 2026-12-02: miễn phí; Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026); không có trong biểu phí tham quan di tích Huế – https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html
+hue,Điện Kiến Trung,Điện Kiến Trung,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Đại Nội (200.000 đ)
+ly_son,Đảo Bé,Đảo Bé,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ly_son,Chùa Hang,Chùa Hang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ly_son,Chùa Đục,Chùa Đục,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+mai_chau,Bản Lác,Bản Lác,cong_cong,50000,0,"Kiểm tra giá 2026-12-02: không bán vé – bản làng, không bán vé (xác định theo loại điểm)"
+mai_chau,Tượng Đài Bác Hồ,Tượng Đài Bác Hồ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+mai_chau,Suối Cá Thần Cẩm Lương,Suối Cá Thần Cẩm Lương,doi,0,20000,"Kiểm tra giá 2026-12-02: Vinpearl / MIA.vn: suối cá thần Cẩm Lương 20.000 đ người lớn, 10.000 đ trẻ em; trẻ em 10.000 đ; xe điện ~27.000 đ khứ hồi; giá cũ 0 đ – https://vinpearl.com/vi/du-lich-suoi-ca-than-thanh-hoa-hanh-trinh-ly-ky-kham-pha-bi-an-tu-nhien"
+mai_chau,Sông Đà,Sông Đà,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+mai_chau,Đèo Thung Khe,Đèo Thung Khe,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+mai_chau,Chùa Phật Quang,Chùa Phật Quang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+moc_chau,Bản Mù,Bản Mù,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+moc_chau,Thác Dải Yếm,Thác Dải Yếm,doi,150000,50000,Kiểm tra giá 2026-12-02: MIA.vn / Mytour: vé tham quan thác Dải Yếm 50.000 đ/người; cầu kính 100.000 đ tính riêng; giá cũ 150.000 đ – https://mia.vn/cam-nang-du-lich/mach-ban-nhung-kinh-nghiem-di-thac-dai-yem-moc-chau-chi-tiet-4038
+moc_chau,Vườn quốc gia Xuân Sơn,Vườn quốc gia Xuân Sơn,chua_thay_phi,60000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 60.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+my_tho_ben_tre,Công Viên Vĩnh Tràng,Công Viên Vĩnh Tràng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Cầu Cổ Chiên,Cầu Cổ Chiên,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Cầu Quay,Cầu Quay,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Cầu Rạch Miễu,Cầu Rạch Miễu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Làng Nổi Tân Lập,Làng Nổi Tân Lập,doi,0,70000,"Kiểm tra giá 2026-12-02: MIA.vn (cập nhật 2026): vé tham quan Làng nổi Tân Lập 70.000 đ; xuồng ba lá 80.000 đ, vỏ lãi 90.000 đ tính riêng; giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/lang-noi-tan-lap-doa-hoa-dai-giua-song-nuoc-dong-thap-muoi-12193"
+my_tho_ben_tre,Quảng Trường Hùng Vương,Quảng Trường Hùng Vương,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Cù Lao An Bình,Cù Lao An Bình,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Cú Lao Tân Nong,Cú Lao Tân Nong,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Cồn Lân,Cồn Lân,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Cồn Phụng,Cồn Phụng,doi,0,150000,"Kiểm tra giá 2026-12-02: MIA.vn: Cồn Phụng nhóm 3–9 khách 150.000 đ/người (nhóm 1–3 người 600.000 đ/nhóm, nhóm trên 20 người 85.000 đ/người); giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/khu-du-lich-con-phung-12810"
+my_tho_ben_tre,Sông Tiền,Sông Tiền,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Sông Vàm Cỏ Đông,Sông Vàm Cỏ Đông,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Chùa Phật Ân,Chùa Phật Ân,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Chùa Phổ Đức,Chùa Phổ Đức,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Chùa Từ Vân,Chùa Từ Vân,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Chùa Vĩnh Tràng,Chùa Vĩnh Tràng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Chùa Âng,Chùa Âng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Nhà thờ chính tòa Mỹ Tho,Nhà thờ chính tòa Mỹ Tho,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+my_tho_ben_tre,Thiền Viện Trúc Lâm Chánh Giác,Thiền Viện Trúc Lâm Chánh Giác,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+nha_trang,Chợ Đêm Nha Trang,Chợ Đêm Nha Trang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+nha_trang,Chợ Đầm,Chợ Đầm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+nha_trang,Tháp Bà Ponagar,Tháp Bà Ponagar,giu,30000,30000,Kiểm tra giá 2026-12-02: Finhay (cập nhật 2026): Tháp Bà Ponagar 30.000 đ/người – https://www.finhay.com.vn/cac-diem-tham-quan-tai-nha-trang-dep
+nha_trang,Cầu Trần Phú,Cầu Trần Phú,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+nha_trang,Cầu Xóm Bóng,Cầu Xóm Bóng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+nha_trang,Bãi biển Nha Trang,Bãi biển Nha Trang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+nha_trang,Dốc Lết,Dốc Lết,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – bãi biển công cộng (xác định theo loại điểm)
+nha_trang,Hòn Hèo,Hòn Hèo,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+nha_trang,Hòn Lớn,Hòn Lớn,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+nha_trang,Hòn Miễu,Hòn Miễu,doi,0,170000,"Kiểm tra giá 2026-12-02: Vinwonders (bảng giá 2026): Thủy cung Trí Nguyên trên Hòn Miễu 170.000 đ người lớn, 85.000 đ trẻ em; trẻ em 85.000 đ; tàu / ca-nô ra đảo từ ~150.000 đ tính riêng; giá cũ 0 đ – https://vinwonders.com/vi/wonderpedia/news/thuy-cung-tri-nguyen-kinh-nghiem-kham-pha-chi-tiet/"
+nha_trang,Hòn Mun,Hòn Mun,doi,0,22000,"Kiểm tra giá 2026-12-02: MIA.vn: Hòn Mun vé vào khu bảo tồn 22.000 đ/người lớn (chưa gồm tàu); trẻ em 12.000 đ; vé vào khu bảo tồn biển, chưa gồm tàu; giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/cap-nhat-gia-ve-cac-diem-tham-quan-co-thu-phi-o-nha-trang-1084"
+nha_trang,Hòn Một,Hòn Một,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+nha_trang,Hòn Nội,Hòn Nội,chua_thay_phi,0,0,"Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – giữ 0 đ; đảo nhỏ ngoài khơi Cam Lâm (Wikidata Q32199869), không phải đảo Yến; tàu tính riêng"
+nha_trang,Hòn Sam,Hòn Sam,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+nha_trang,Hòn Thị,Hòn Thị,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+nha_trang,Hòn Tre,Hòn Tre,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong VinWonders Nha Trang (đảo Hòn Tre)
+nha_trang,Hòn Tằm,Hòn Tằm,doi,0,360000,"Kiểm tra giá 2026-12-02: MIA.vn 03/2025: vé tham quan Hòn Tằm 360.000 đ người lớn, trẻ dưới 1 m miễn phí; trẻ em 250.000 đ; gói tắm bùn + ăn trưa đến khoảng 1.040.000 đ (Vinpearl); giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/cap-nhat-gia-ve-cac-diem-tham-quan-co-thu-phi-o-nha-trang-1084"
+nha_trang,Vịnh Cam Ranh,Vịnh Cam Ranh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+nha_trang,Vịnh Nha Trang,Vịnh Nha Trang,giu,600000,600000,"Kiểm tra giá 2026-12-02: Vinpearl: tour biển đảo Nha Trang từ 600.000 đ/người; đây là giá tour 3–4 đảo, vịnh không bán vé – https://vinpearl.com/vi/cap-nhat-cac-tour-nha-trang-hap-dan-gia-tot-nhieu-uu-dai"
+nha_trang,Đèo Phượng Hoàng,Đèo Phượng Hoàng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+nha_trang,Đảo Bình Ba,Đảo Bình Ba,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+nha_trang,Chùa Long Sơn,Chùa Long Sơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+nha_trang,Chùa Lộc Thọ,Chùa Lộc Thọ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+nha_trang,Chùa Từ Vân (chùa ốc Cam Ranh),Chùa Từ Vân (chùa ốc Cam Ranh),cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+nha_trang,Nhà Thờ Chánh Tòa,Nhà Thờ Chánh Tòa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Phố Hiến,Phố Hiến,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Lam Kinh,Lam Kinh,doi,0,30000,"Kiểm tra giá 2026-12-02: Nhân Dân 02/2026: phí tham quan di tích Lam Kinh 30.000 đ người lớn, 15.000 đ trẻ em; miễn phí theo dịp lễ; trẻ em 1… – https://nhandan.vn/thanh-hoa-khong-thu-phi-trong-giu-phuong-tien-cua-nguoi-den-tham-quan-thanh-nha-ho-lam-kinh-den-ba-trieu-den-nua-am-tien-post944878.html"
+ninh_binh,Quần Thể Danh Thắng Tràng An,Quần Thể Danh Thắng Tràng An,giu,300000,300000,"Kiểm tra giá 2026-12-02: CafeF 07/2026: Tràng An 300.000 đ/người lớn (trên 1,3 m), 150.000 đ trẻ em, gồm đò; trẻ em 150.000 đ – https://cafef.vn/tu-hom-nay-trang-an-tam-dung-tuyen-tham-quan-nay-du-khach-chu-y-188260731122241394.chn"
+ninh_binh,Thành Nhà Hồ,Thành Nhà Hồ,doi,50000,40000,"Kiểm tra giá 2026-12-02: Nhân Dân 02/2026: phí tham quan di sản Thành nhà Hồ 40.000 đ người lớn, 20.000 đ trẻ em; miễn phí theo dịp lễ; trẻ e… – https://nhandan.vn/thanh-hoa-khong-thu-phi-trong-giu-phuong-tien-cua-nguoi-den-tham-quan-thanh-nha-ho-lam-kinh-den-ba-trieu-den-nua-am-tien-post944878.html"
+ninh_binh,Đàn Kính Thiên,Đàn Kính Thiên,chua_thay_phi,50000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 50.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+ninh_binh,Bãi Biển Sầm Sơn,Bãi Biển Sầm Sơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Hang Múa,Hang Múa,doi,100000,150000,Kiểm tra giá 2026-12-02: Hang Múa 150.000 đ từ 01/04/2026 (Sun Paradise Land; Vietnamtourism 10/2026 cùng mức); giá cũ 100.000 đ – https://sunparadiseland.com/SunParadiseLandHaNam/tin-tuc/gia-ve-hang-mua-bao-nhieu-cap-nhat-moi-nhat-va-kinh-nghiem-di-27632
+ninh_binh,Sông Hồng,Sông Hồng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Sông Ngô Đồng,Sông Ngô Đồng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Vườn quốc gia Cúc Phương,Vườn quốc gia Cúc Phương,giu,60000,60000,"Kiểm tra giá 2026-12-02: Vietnamtourism (09/10/2026): vé vào vườn 60.000 đ, trẻ dưới 1,2 m miễn phí, gồm Trung tâm Linh trưởng và Rùa – https://www.vietnamtourism.com/vi/vuon-quoc-gia-cuc-phuong-khu-bao-ton-thien-nhien-lau-oi-nhat"
+ninh_binh,Động Người Xưa,Động Người Xưa,trong_ve,125000,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Vườn quốc gia Cúc Phương
+ninh_binh,Chùa Bái Đính,Chùa Bái Đính,mien_phi,15000,0,Kiểm tra giá 2026-12-02: miễn phí; Vietnamtourism (2026): chùa Bái Đính vào cửa miễn phí; xe điện ~30.000 đ/chiều tính riêng – https://www.vietnamtourism.com/vi/chua-bai-inh-cam-nang-ay-u-ve-quan-the-chua-lon-nhat-viet
+ninh_binh,Chùa Bích Động,Chùa Bích Động,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Chùa Giải Oan,Chùa Giải Oan,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Chùa Keo Thái Bình,Chùa Keo Thái Bình,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Chùa Tam Chúc,Chùa Tam Chúc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Nhà Thờ Đá Phát Diệm,Nhà Thờ Đá Phát Diệm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Vương Cung Thánh Đường Phú Nhai,Vương Cung Thánh Đường Phú Nhai,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Đền Cô Tiên,Đền Cô Tiên,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Đền Trình,Đền Trình,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_binh,Đền Vua Lê,Đền Vua Lê,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Cố đô Hoa Lư (20.000 đ)
+ninh_binh,Đền Vua Đinh Tiên Hoàng,Đền Vua Đinh Tiên Hoàng,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Cố đô Hoa Lư (20.000 đ)
+ninh_binh,Đền Độc Cước,Đền Độc Cước,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_thuan,Bảo Tàng Ninh Thuận,Bảo Tàng Ninh Thuận,doi,30000,15000,"Kiểm tra giá 2026-12-02: Vinpearl: Bảo tàng Ninh Thuận người lớn 15.000 đ, trẻ em 7.000 đ; trẻ em 7.000 đ; giá cũ 30.000 đ – https://vinpearl.com/vi/bao-tang-ninh-thuan-khanh-hoa"
+ninh_thuan,Tháp Chàm,Tháp Chàm,chua_thay_phi,30000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 30.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+ninh_thuan,Tháp Pô Klong Garai,Tháp Pô Klong Garai,doi,30000,20000,"Kiểm tra giá 2026-12-02: Review Tháp Po Klong Garai (2026): 20.000 đ người lớn, 10.000 đ trẻ em – thu theo NQ 32/2017, 12/2019, 13/2020 HĐND Ninh Thuận; trẻ em 10.000 đ; xe điện 25.000 đ khứ hồi tính riêng; giá cũ 30.000 đ – https://newlifetravel.vn/thap-po-klong-garai/"
+ninh_thuan,Cà Ná,Cà Ná,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_thuan,Làng Gốm Bàu Trúc,Làng Gốm Bàu Trúc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_thuan,Bãi Cà Tiên,Bãi Cà Tiên,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_thuan,Bãi Đá Bảy Màu,Bãi Đá Bảy Màu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_thuan,Vịnh Cam Ranh,Vịnh Cam Ranh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_thuan,Vịnh Phan Rang,Vịnh Phan Rang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_thuan,Vịnh Vĩnh Hy,Vịnh Vĩnh Hy,doi,200000,80000,"Kiểm tra giá 2026-12-02: Vinwonders: tàu đáy kính ngắm san hô ~80.000 đ/người (gồm phí bảo tồn); ca-nô + tắm, lặn 150.000–200.000 đ; giá cũ 200.000 đ – https://vinwonders.com/vi/bai-viet-du-lich/kham-pha-vinh-vinh-hy/"
+ninh_thuan,Đảo Bình Hưng,Đảo Bình Hưng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_thuan,Đầm Nại,Đầm Nại,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+ninh_thuan,Trùng Sơn Cổ Tự,Trùng Sơn Cổ Tự,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phan_thiet,Chợ Phan Thiết,Chợ Phan Thiết,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phan_thiet,Di Tích Trường Dục Thanh,Di Tích Trường Dục Thanh,mien_phi,50000,0,Kiểm tra giá 2026-12-02: miễn phí; MIA.vn: khu di tích Trường Dục Thanh miễn phí tham quan – https://mia.vn/cam-nang-du-lich/khu-di-tich-truong-duc-thanh-18852
+phan_thiet,Làng Chài Mũi Né,Làng Chài Mũi Né,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phan_thiet,Làng Chài Xưa,Làng Chài Xưa,doi,0,100000,"Kiểm tra giá 2026-12-02: Vinwonders: bảo tàng Làng Chài Xưa 100.000 đ/người, trẻ dưới 1 m miễn phí; giá cũ 0 đ – https://vinwonders.com/vi/wonderpedia/news/lang-chai-phan-thiet/"
+phan_thiet,Bikini Beach,Bikini Beach,mien_phi,0,0,"Kiểm tra giá 2026-12-02: miễn phí; MIA.vn: Bikini Beach (NovaWorld Phan Thiết) không thu vé vào cổng; công viên nước Wonderland, Circus Land trong khu bán vé riêng – https://mia.vn/cam-nang-du-lich/check-in-bikini-beach-phan-thiet-16820"
+phan_thiet,Bãi Đá Ông Địa,Bãi Đá Ông Địa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phan_thiet,Hòn Lao,Hòn Lao,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng (xác định theo loại điểm)"
+phan_thiet,Núi Tà Cú,Núi Tà Cú,chua_thay_phi,170000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 170.000 đ về 0 đ theo duyệt của người dùng 2026-12-02; cáp treo tính riêng
+phan_thiet,Vịnh Phan Thiết,Vịnh Phan Thiết,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phan_thiet,Đồi Cát Bay Mũi Né,Đồi Cát Bay Mũi Né,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – đồi cát công cộng; thuê xe địa hình tính riêng (xác định theo loại điểm)
+phan_thiet,Chùa Pháp Hội,Chùa Pháp Hội,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phan_thiet,Chùa Thiện Quang,Chùa Thiện Quang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phong_nha,Chợ Đồng Hới,Chợ Đồng Hới,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phong_nha,Tượng Đài Mẹ Suốt,Tượng Đài Mẹ Suốt,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phong_nha,Cầu Nhật Lệ,Cầu Nhật Lệ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phong_nha,Quảng Trường Hồ Chí Minh,Quảng Trường Hồ Chí Minh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phong_nha,Đá Nhảy,Đá Nhảy,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phong_nha,Hang Thiên Đường,Hang Thiên Đường,doi,270000,250000,Kiểm tra giá 2026-12-02: Động Thiên Đường: giá vé 2026 – 250.000 đ/người; giá cũ 270.000 đ – https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh
+phong_nha,Hang Tiên,Hang Tiên,doi,125000,2000000,"Kiểm tra giá 2026-12-02: Vinpearl: Hang Tiên chỉ tham quan theo tour Oxalis – tour 1 ngày (HT1) 2.000.000 đ/người; tour Hang Tiên – Tú Làn 5.200.000–5.800.000 đ; giá tour, có thể đã thay đổi; giá cũ 125.000 đ – https://vinpearl.com/en/hang-tien-cave-quang-binh"
+phong_nha,Hang Tám Cô,Hang Tám Cô,mien_phi,125000,0,"Kiểm tra giá 2026-12-02: miễn phí; Vietnam Airlines: di tích tưởng niệm, không bán vé (khách có thể đóng góp tùy tâm) – https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/eight-ladies-cave"
+phong_nha,Sông Nhật Lệ,Sông Nhật Lệ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phong_nha,Sông Son,Sông Son,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phong_nha,Đèo Ngang,Đèo Ngang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phong_nha,Động Phong Nha,Động Phong Nha,giu,150000,150000,Kiểm tra giá 2026-12-02: Vé Vườn quốc gia Phong Nha – Kẻ Bàng: hướng dẫn giá 2026 (động Phong Nha 150.000 đ + thuyền 550.000 đ/thuyền); vé vào động; thuyền 550.000 đ/thuyền tính riêng – https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac
+phong_nha,Chùa Hoằng Phúc,Chùa Hoằng Phúc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phong_nha,Nhà Thờ Tam Tòa,Nhà Thờ Tam Tòa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Chợ Đêm Dinh Cậu,Chợ Đêm Dinh Cậu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Chợ Đêm Phú Quốc,Chợ Đêm Phú Quốc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Dinh Cậu,Dinh Cậu,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đền thờ, không bán vé (xác định theo loại điểm)"
+phu_quoc,Grand World,Grand World,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Làng Chài Hàm Ninh,Làng Chài Hàm Ninh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Bãi Dài Phú Quốc,Bãi Dài Phú Quốc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Bãi Khem,Bãi Khem,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Bãi Sao,Bãi Sao,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Bãi Vòng,Bãi Vòng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Bãi Ông Lang,Bãi Ông Lang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Hòn Dừa,Hòn Dừa,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+phu_quoc,Hòn Gầm Ghì,Hòn Gầm Ghì,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+phu_quoc,Hòn Mây Rút,Hòn Mây Rút,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+phu_quoc,Hòn Móng Tay,Hòn Móng Tay,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+phu_quoc,Hòn Một,Hòn Một,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+phu_quoc,Hòn Rỏi,Hòn Rỏi,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+phu_quoc,Hòn Thơm,Hòn Thơm,giu,850000,850000,"Kiểm tra giá 2026-12-02: Sun Paradise Land 04/2026: cáp treo Hòn Thơm người lớn 850.000 đ, trẻ em 700.000 đ; trẻ em 700.000 đ; vé cáp treo khứ hồi – https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/ve-cap-treo-hon-thom-30-4-2026-gia-bao-nhieu-17408"
+phu_quoc,Long Beach,Bãi biển Bãi Trường,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Mũi Gành Dầu,Mũi Gành Dầu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Sunset Sanato,Sunset Sanato,doi,0,100000,"Kiểm tra giá 2026-12-02: MIA.vn: Sunset Sanato 100.000 đ/lượt (từ 1,3 m), người có hộ khẩu Kiên Giang miễn phí; giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/bai-bien-sunset-sanato-21449"
+phu_quoc,Vườn quốc gia Phú Quốc,Vườn quốc gia Phú Quốc,mien_phi,60000,0,Kiểm tra giá 2026-12-02: miễn phí; Vinpearl: vào Vườn quốc gia Phú Quốc miễn phí – https://vinpearl.com/vi/vuon-quoc-gia-phu-quoc
+phu_quoc,Vinpearl Safari Phú Quốc,Vinpearl Safari Phú Quốc,giu,850000,850000,"Kiểm tra giá 2026-12-02: Vinpearl: Vinpearl Safari 850.000 đ người lớn, 650.000 đ trẻ em (điều chỉnh từ 07/01/2026); trẻ em 650.000 đ – https://vinpearl.com/vi/moi-nhat-gia-ve-vinpearl-safari-phu-quoc-va-uu-dai-hap-dan"
+phu_quoc,Chùa Hộ Quốc,Chùa Hộ Quốc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Sùng Hưng Cổ Tự,Sùng Hưng Cổ Tự,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_quoc,Đình Thần Nguyễn Trung Trực,Đình Thần Nguyễn Trung Trực,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_yen,Tháp Nhạn,Tháp Nhạn,mien_phi,30000,0,"Kiểm tra giá 2026-12-02: miễn phí; Vinpearl / MIA.vn: tháp Nhạn miễn phí tham quan, mở 6:30–23:00 – https://vinpearl.com/vi/thap-nhan-phu-yen-dak-lak"
+phu_yen,Cầu Đà Rằng,Cầu Đà Rằng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_yen,Vũng Rô,Vũng Rô,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_yen,Bãi Môn,Bãi Môn,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong vé danh thắng Bãi Môn – Mũi Điện (30.000 đ)
+phu_yen,Bãi Xép,Bãi Xép,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_yen,Ghềnh Đá Đĩa,Ghềnh Đá Đĩa,doi,0,40000,Kiểm tra giá 2026-12-02: VnEconomy: Nghị quyết 19/2023/NQ-HĐND Phú Yên – vé Gành Đá Đĩa 40.000 đ/người (gồm bảo hiểm); trẻ em 10.000 đ; giá cũ 0 đ – https://vneconomy.vn/phu-yen-tang-gia-ve-tham-quan-ganh-da-dia-bai-mon-mui-dien.htm
+phu_yen,Hòn Bịp,Hòn Bịp,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+phu_yen,Hòn Chùa,Hòn Chùa,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+phu_yen,Hòn Nưa,Hòn Nưa,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+phu_yen,Hòn Yến,Hòn Yến,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng (xác định theo loại điểm)"
+phu_yen,Hòn Ông,Hòn Ông,chua_thay_phi,160000,0,"Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 160.000 đ về 0 đ theo duyệt của người dùng 2026-12-02; đảo đi bằng tàu của resort, tính riêng"
+phu_yen,Mũi Điện,Mũi Điện,doi,0,30000,Kiểm tra giá 2026-12-02: VnEconomy: Nghị quyết 19/2023/NQ-HĐND Phú Yên – vé danh thắng Bãi Môn – Mũi Điện 30.000 đ/người/lần; giá cũ 0 đ – https://vneconomy.vn/phu-yen-tang-gia-ve-tham-quan-ganh-da-dia-bai-mon-mui-dien.htm
+phu_yen,Vịnh Vân Phong,Vịnh Vân Phong,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_yen,Đèo Cả,Đèo Cả,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_yen,Đầm Ô Loan,Đầm Ô Loan,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_yen,Chùa Thanh Lương,Chùa Thanh Lương,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+phu_yen,Nhà Thờ Mằng Lăng,Nhà Thờ Mằng Lăng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+quy_nhon,Bảo Tàng Bình Định,Bảo Tàng Bình Định,doi,30000,10000,"Kiểm tra giá 2026-12-02: Intour: bảng giá vé tham quan Bình Định – Bảo tàng tổng hợp Bình Định 10.000 đ (trang ghi 2026, có thể đăng từ trước); giá cũ 30.000 đ – https://intour.vn/kinh-nghiem-du-lich/update-bang-gia-ve-cac-diem-tham-quan-tai-binh-dinh-moi-nhat-1665.html"
+quy_nhon,Tháp Dương Long,Tháp Dương Long,doi,30000,15000,"Kiểm tra giá 2026-12-02: Intour: bảng giá vé tham quan Bình Định – Tháp Dương Long 15.000 đ (trang ghi 2026, có thể đăng từ trước); giá cũ 30.000 đ – https://intour.vn/kinh-nghiem-du-lich/update-bang-gia-ve-cac-diem-tham-quan-tai-binh-dinh-moi-nhat-1665.html"
+quy_nhon,Tháp Đôi,Tháp Đôi,giu,20000,20000,Kiểm tra giá 2026-12-02: Intour: bảng giá vé tham quan Bình Định – Tháp Đôi 20.000 đ (trang ghi 2026) – https://intour.vn/kinh-nghiem-du-lich/update-bang-gia-ve-cac-diem-tham-quan-tai-binh-dinh-moi-nhat-1665.html
+quy_nhon,Tượng Đài Nguyễn Sinh Sắc Nguyễn Tất Thành,Tượng Đài Nguyễn Sinh Sắc Nguyễn Tất Thành,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+quy_nhon,Cầu Thị Nại,Cầu Thị Nại,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+quy_nhon,Đồ Bàn,Đồ Bàn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+quy_nhon,Bãi Kỳ Co,Bãi Kỳ Co,doi,0,60000,"Kiểm tra giá 2026-12-02: MIA.vn: Kỳ Co 60.000 đ/người lớn (+ ca-nô 150.000 đ), Hòn Khô 80.000 đ (+ ca-nô); vé vào bãi; ca-nô tính riêng; giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/review-quy-nhon-tron-bo-19089"
+quy_nhon,Bãi Tắm Hoàng Hậu,Bãi Tắm Hoàng Hậu,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong Khu du lịch Ghềnh Ráng
+quy_nhon,Cù Lao Xanh,Cù Lao Xanh,mien_phi,0,0,Kiểm tra giá 2026-12-02: miễn phí; Vietnam Airlines: Cù Lao Xanh không thu vé tham quan; tàu / tour tính riêng – https://www.vietnamairlines.com/at/vi/plan-book/travel/travel-guide/cu-lao-xanh
+quy_nhon,Hòn Khô,Hòn Khô,doi,0,80000,"Kiểm tra giá 2026-12-02: MIA.vn: Kỳ Co 60.000 đ/người lớn (+ ca-nô 150.000 đ), Hòn Khô 80.000 đ (+ ca-nô); vé lên đảo; ca-nô tính riêng; giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/review-quy-nhon-tron-bo-19089"
+quy_nhon,Đầm Thị Nại,Đầm Thị Nại,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+quy_nhon,Khu Du Lịch Ghềnh Ráng,Khu Du Lịch Ghềnh Ráng,mien_phi,0,0,Kiểm tra giá 2026-12-02: miễn phí; Vietnam Airlines: Ghềnh Ráng Tiên Sa không thu phí vào cổng; thăm mộ Hàn Mặc Tử 10.000 đ – https://www.vietnamairlines.com/at/vi/plan-book/travel/travel-guide/ghenh-rang-tien-sa
+quy_nhon,Chùa Long Khánh,Chùa Long Khánh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+quy_nhon,Chùa Thiên Hưng,Chùa Thiên Hưng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+quy_nhon,Chùa Ông Núi,Chùa Ông Núi,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+quy_nhon,Nhà thờ chính tòa Qui Nhơn,Nhà thờ chính tòa Qui Nhơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+quy_nhon,Thiền Viện Thiên Hưng,Thiền Viện Thiên Hưng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+quy_nhon,Tiểu Chủng Viện Làng Sông,Tiểu Chủng Viện Làng Sông,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+quy_nhon,Tịnh Xá Ngọc Hòa,Tịnh Xá Ngọc Hòa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+sa_pa,Chợ Bắc Hà,Chợ Bắc Hà,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+sa_pa,Chợ Cán Cấu,Chợ Cán Cấu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+sa_pa,Chợ Cốc Lếu,Chợ Cốc Lếu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+sa_pa,Chợ Sa Pa,Chợ Sa Pa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+sa_pa,Bãi đá cổ Chapa,Bãi đá cổ Chapa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+sa_pa,Bản Cát Cát,Bản Cát Cát,trong_ve,0,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong vé tham quan bản Cát Cát – thác Cát Cát (150.000 đ)
+sa_pa,Bản Hồ,Bản Hồ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+sa_pa,Cầu Kính Rồng Mây,Cầu Kính Rồng Mây,doi,0,500000,"Kiểm tra giá 2026-12-02: Bảng giá Khu du lịch Cầu kính Rồng Mây: 500.000 đ người lớn (gồm thang máy), 300.000 đ trẻ 1–1,4 m; vẫn hoạt động sau 01/10/2026 (Tiền Phong); trẻ em 300.000 đ; giá cũ 0 đ – https://junglebosstours.com/vi/kham-pha/blog-du-lich/khu-du-lich-cau-kinh-rong-may"
+sa_pa,Núi Hoàng Liên Sơn,Núi Hoàng Liên Sơn,chua_thay_phi,170000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 170.000 đ về 0 đ theo duyệt của người dùng 2026-12-02; lên đỉnh Fansipan bằng cáp treo tính riêng
+sa_pa,Núi Hàm Rồng,Núi Hàm Rồng,giu,70000,70000,"Kiểm tra giá 2026-12-02: Vietnambooking / MIA.vn: khu du lịch Hàm Rồng 70.000 đ người lớn, 20.000 đ trẻ dưới 1,2 m; trẻ em 20.000 đ – https://www.vietnambooking.com/du-lich/faqs-tour/nui-ham-rong-sapa.html"
+sa_pa,Thung Lũng Mường Hoa,Thung Lũng Mường Hoa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – thung lũng xem từ đường; vé bản Lao Chải – Tả Van tính riêng (xác định theo loại điểm)
+sa_pa,Thác Tiên Sa,Thác Tiên Sa,trong_ve,250000,0,Kiểm tra giá 2026-12-02: không bán vé riêng – đã gồm trong vé tham quan bản Cát Cát – thác Cát Cát (150.000 đ; thác Tiên Sa là tên khác của thác Cát Cát theo Tiền Phong)
+sa_pa,Vườn Quốc Gia Hoàng Liên Sơn,Vườn Quốc Gia Hoàng Liên Sơn,chua_thay_phi,60000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 60.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+sa_pa,Đèo Ô Quy Hồ,Đèo Ô Quy Hồ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+sa_pa,Đỉnh Fansipan,Đỉnh Fansipan,giu,850000,850000,Kiểm tra giá 2026-12-02: Giá vé cáp treo Fansipan 2026: người lớn 850.000 đ khứ hồi; cáp treo khứ hồi – https://sunparadiseland.com/SunParadiseLandSaPa/tin-tuc/gia-ve-cap-treo-fansipan-2026-moi-nhat-cap-nhat-chi-tiet-cho-du-khach-17572
+sa_pa,Nhà Thờ Đá Sapa,Nhà Thờ Đá Sapa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+sa_pa,Đền Bắc Hà,Đền Bắc Hà,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+sa_pa,Đền Mẫu,Đền Mẫu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tay_bac,Cầu Pá Uôn,Cầu Pá Uôn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tay_bac,Núi Phu Luông,Núi Phu Luông,chua_thay_phi,170000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 170.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+tay_bac,Đèo Khau Phạ,Đèo Khau Phạ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tay_bac,Đền Bảo Hà,Đền Bảo Hà,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tay_nguyen,Hồ Lắk,Hồ Lắk,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tay_nguyen,Buôn Jun,Buôn Jun,mien_phi,0,0,Kiểm tra giá 2026-12-02: miễn phí; Vietnambooking: khu hồ Lắk (có buôn Jun) không thu vé vào cổng khi chỉ ngắm cảnh; thuyền độc mộc 80.000–150.000 đ/30 phút tính riêng – https://www.vietnambooking.com/du-lich/blog-du-lich/ho-lak.html
+tay_nguyen,Chư Yang Sin,Chư Yang Sin,doi,0,25000,Kiểm tra giá 2026-12-02: MIA.vn / GreenSM (12/2024): vé tham quan VQG Chư Yang Sin ~25.000 đ; BQL khuyến cáo không trekking tự phát; giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/hoa-minh-cung-thien-nhien-voi-vuon-quoc-gia-chu-yang-sin-5512
+tay_nguyen,Làng Cà Phê Trung Nguyên,Làng Cà Phê Trung Nguyên,mien_phi,0,0,Kiểm tra giá 2026-12-02: miễn phí; MIA.vn: Làng cà phê Trung Nguyên miễn phí vào cổng – https://mia.vn/cam-nang-du-lich/tham-khao-muc-gia-ve-tham-quan-lang-ca-phe-trung-nguyen-cung-miavn-5668
+tay_nguyen,Nâm Nung,Nâm Nung,chua_thay_phi,0,0,"Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – giữ 0 đ; khu bảo tồn thiên nhiên, chưa thấy dịch vụ tham quan có thu phí"
+tay_nguyen,Chùa Sắc Tứ Khải Đoan,Chùa Sắc Tứ Khải Đoan,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tay_nguyen,Nhà thờ chính tòa Ban Mê Thuột,Nhà thờ chính tòa Ban Mê Thuột,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tay_ninh,Chợ Long Hoa,Chợ Long Hoa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tay_ninh,Hồ Dầu Tiếng,Hồ Dầu Tiếng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tay_ninh,Đình Hiệp Ninh,Đình Hiệp Ninh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tay_ninh,Vườn quốc gia Lò Gò-Xa Mát,Vườn quốc gia Lò Gò-Xa Mát,mien_phi,60000,0,Kiểm tra giá 2026-12-02: miễn phí; Sun World Bà Đen: Vườn quốc gia Lò Gò – Xa Mát miễn phí vào cửa; thuê ghe tham quan tính riêng – https://sunworld.vn/vi/ba-den/an-choi/vuon-quoc-gia-lo-go-xa-mat
+tay_ninh,Tòa Thánh Tây Ninh,Tòa Thánh Tây Ninh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tay_ninh,Đền Bến Dược,Đền Bến Dược,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Bảo tàng Chứng tích chiến tranh,Bảo tàng Chứng tích chiến tranh,giu,40000,40000,"Kiểm tra giá 2026-12-02: SGGP: Bảo tàng Chứng tích chiến tranh bán vé trực tuyến, 40.000 đ/lượt – https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-van-hanh-he-thong-ban-ve-truc-tuyen-post838106.html"
+tphcm,Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ,Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ,mien_phi,30000,0,Kiểm tra giá 2026-12-02: miễn phí; MIA.vn / GreenSM: miễn phí với khách Việt Nam; khách nước ngoài 40.000 đ; chụp ảnh 10.000 đ – https://mia.vn/cam-nang-du-lich/bao-tang-luc-luong-vu-trang-mien-dong-nam-bo-18234
+tphcm,Bò Sữa Long Thành,Bò Sữa Long Thành,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – trạm dừng chân bán sữa, khô bò ven đường – tiền mua hàng tính riêng (xác định theo loại điểm) – https://www.foody.vn/dong-nai/tram-dung-chan-bo-sua-long-thanh"
+tphcm,Chợ An Đông,Chợ An Đông,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chợ Bình Tây,Chợ Bình Tây,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chợ Bến Thành,Chợ Bến Thành,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chợ Dân Sinh,Chợ Dân Sinh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chợ Kim Biên,Chợ Kim Biên,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chợ Thiếc,Chợ Thiếc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chợ Thái Bình,Chợ Thái Bình,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chợ Tân Định,Chợ Tân Định,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Crescent Mall,Crescent Mall,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Phố Đi Bộ Nguyễn Huệ,Phố Đi Bộ Nguyễn Huệ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Công viên 30/4,Công viên 30/4,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Công viên Chi Lăng,Công viên Chi Lăng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Công viên Hoàng Văn Thụ,Công viên Hoàng Văn Thụ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Công viên Lê Văn Tám,Công viên Lê Văn Tám,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Hồ Bán Nguyệt,Hồ Bán Nguyệt,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Hồ Con Rùa,Hồ Con Rùa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Dinh Thống Đốc Nam Kỳ,Dinh Thống Đốc Nam Kỳ,doi,50000,30000,"Kiểm tra giá 2026-12-02: Vietnam Airlines / Thư viện Pháp luật: Bảo tàng TP.HCM (65 Lý Tự Trọng, dinh Gia Long) 30.000 đ, học sinh – sinh viên giảm 50%; giá cũ 50.000 đ – https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh"
+tphcm,Dinh Độc Lập,Dinh Độc Lập,doi,40000,80000,"Kiểm tra giá 2026-12-02: Trang chính thức Dinh Độc Lập: vé tham quan (Dinh + trưng bày) 80.000 đ, áp dụng từ 01/05/2026; giá cũ 40.000 đ – https://dinhdoclap.gov.vn/en/?p=346"
+tphcm,Tượng Phật Di Lặc,Tượng Phật Di Lặc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – tượng Phật ngoài trời (OSM tourism=artwork) – nơi thờ tự (xác định theo loại điểm)
+tphcm,Tượng Phật Thích Ca Mâu Ni,Tượng Phật Thích Ca Mâu Ni,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – tượng Phật ngoài trời (OSM tourism=artwork) – nơi thờ tự (xác định theo loại điểm)
+tphcm,Bitexco Financial Tower,Tháp Tài chính Bitexco,doi,0,240000,Kiểm tra giá 2026-12-02: Saigon Skydeck: người lớn 240.000 đ (10/2026); đài quan sát Saigon Skydeck tầng 49; giá cũ 0 đ – https://www.vietnamtourism.com/vi/thap-bitexco-va-saigon-skydeck-lich-su-tam-nhin-ve-va-danh
+tphcm,Cầu Ba Son,Cầu Ba Son,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu Bùi Hữu Nghĩa,Cầu Bùi Hữu Nghĩa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu Calmette,Cầu Calmette,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu Kiệu,Cầu Kiệu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu Kênh Tẻ,Cầu Kênh Tẻ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu Mống,Cầu Mống,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu Phú Mỹ,Cầu Phú Mỹ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu Sài Gòn,Cầu Sài Gòn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu Thủ Thiêm,Cầu Thủ Thiêm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu vượt Lăng Cha Cả,Cầu vượt Lăng Cha Cả,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu vượt vòng xoay Cây Gõ,Cầu vượt vòng xoay Cây Gõ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu Ánh Sao,Cầu Ánh Sao,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu Ông Lãnh,Cầu Ông Lãnh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Cầu Điện Biên Phủ,Cầu Điện Biên Phủ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Diamond Plaza,Diamond Plaza,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Ngã sáu Cộng Hòa,Ngã sáu Cộng Hòa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Thảo Cầm Viên Sài Gòn,Thảo Cầm Viên Sài Gòn,doi,0,60000,"Kiểm tra giá 2026-12-02: Thảo Cầm Viên: người lớn (từ 1,3 m) 60.000 đ, trẻ em 40.000 đ; trẻ em 40.000 đ; giá cũ 0 đ – https://vinpearl.com/vi/tron-bo-kinh-nghiem-di-thao-cam-vien-sieu-thu-vi-danh-cho-ban"
+tphcm,Đường Bùi Viện,Đường Bùi Viện,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Suối Tiên,Suối Tiên,doi,0,180000,"Kiểm tra giá 2026-12-02: MIA.vn / GreenSM (bảng giá 2025): vé cổng + xe lửa Suối Tiên 180.000 đ người lớn, 90.000–100.000 đ trẻ em; trẻ em 90.000 đ; giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/cong-vien-van-hoa-suoi-tien-12467"
+tphcm,Đầm Sen,Đầm Sen,doi,0,300000,"Kiểm tra giá 2026-12-02: MIA.vn: CVVH Đầm Sen người lớn 300.000 đ mua tại cổng (01/2026, chưa đối chiếu trang chính thức); giá cũ 0 đ – https://mia.vn/cam-nang-du-lich/dam-sen-kho-13079"
+tphcm,Chùa Bà,Chùa Bà,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Bồ Đề Đạo Tràng,Chùa Bồ Đề Đạo Tràng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Bửu Long,Chùa Bửu Long,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Bửu Quang,Chùa Bửu Quang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Giác Lâm,Chùa Giác Lâm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Hoằng Pháp,Chùa Hoằng Pháp,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Huyền Trang,Chùa Huyền Trang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Linh Phước,Chùa Linh Phước,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Minh Đức,Chùa Minh Đức,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Một Cột,Chùa Một Cột,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Niết Bàn,Chùa Niết Bàn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Phước Hải,Chùa Phước Hải,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Phật Quang,Chùa Phật Quang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Phổ Hiền,Chùa Phổ Hiền,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Quán Thế Âm,Chùa Quán Thế Âm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Tam Bửu,Chùa Tam Bửu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Thiên Ân,Chùa Thiên Ân,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Thiền Lâm,Chùa Thiền Lâm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Thích Ca,Chùa Thích Ca,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Từ Quang,Chùa Từ Quang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Vân Sơn,Chùa Vân Sơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Vĩnh Nghiêm,Chùa Vĩnh Nghiêm,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Vạn Linh,Chùa Vạn Linh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Vạn Phật,Chùa Vạn Phật,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Xá Lợi,Chùa Xá Lợi,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Ông,Chùa Ông,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Đại Giác,Chùa Đại Giác,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Chùa Ấn Quang,Chùa Ấn Quang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Hội quán Quỳnh Phủ,Hội quán Quỳnh Phủ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Hội quán Ôn Lăng,Hội quán Ôn Lăng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Nhà Thờ Cha Tam,Nhà Thờ Cha Tam,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Nhà Thờ Huyện Sĩ,Nhà Thờ Huyện Sĩ,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Nhà Thờ Đức Bà,Nhà Thờ Đức Bà,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Nhà thờ Thánh Jeanne d'Arc,Nhà thờ Thánh Jeanne d'Arc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Nhà thờ Tân Định,Nhà thờ Tân Định,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Pháp Viện Minh Đăng Quang,Pháp Viện Minh Đăng Quang,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Phước Hải,Phước Hải,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Phật Thích Ca,Phật Thích Ca,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Thánh Thất Cao Đài,Thánh Thất Cao Đài,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Thánh thất Sài Gòn,Thánh thất Sài Gòn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Việt Nam Quốc Tự,Việt Nam Quốc Tự,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Đình Phú Thạnh,Đình Phú Thạnh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Đình Xuân Hòa,Đình Xuân Hòa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Đền Bà Ấn (Thành phố Hồ Chí Minh),Đền Bà Ấn (Thành phố Hồ Chí Minh),cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Đền Sri Thenday Yutthapani,Đền Sri Thenday Yutthapani,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Đền Subramaniam Swamy,Đền Subramaniam Swamy,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Đền Vua Hùng,Đền Vua Hùng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+tphcm,Đền thờ Trần Hưng Đạo (Thành phố Hồ Chí Minh),Đền thờ Trần Hưng Đạo (Thành phố Hồ Chí Minh),cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Chợ Bà Rịa,Chợ Bà Rịa,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Chợ Xóm Lưới,Chợ Xóm Lưới,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Hồ Cốc,Hồ Cốc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Tượng Chúa Kitô Vua,Tượng Chúa Kitô Vua,cong_cong,0,0,"Kiểm tra giá 2026-12-02: không bán vé – nơi tôn giáo, không bán vé (xác định theo loại điểm)"
+vung_tau,Cát Lở,Cát Lở,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Long Sơn,Long Sơn,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Biển Hồ Cốc,Biển Hồ Cốc,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Bãi Dâu,Bãi Dâu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Bãi Sau,Bãi Sau,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Bãi Thùy Vân,Bãi Thùy Vân,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Bãi Trước (Vũng Tàu),Bãi Trước (Vũng Tàu),cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Bãi Tắm Long Cung,Bãi Tắm Long Cung,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Cù lao Tào,Cù lao Tào,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Hòn Bà,Hòn Bà,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Mũi Nghinh Phong,Mũi Nghinh Phong,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Núi Thị Vải,Núi Thị Vải,chua_thay_phi,170000,0,Kiểm tra giá 2026-12-02: chưa thấy thông tin thu phí (đã tra web 12/2026) – hạ ước lượng 170.000 đ về 0 đ theo duyệt của người dùng 2026-12-02
+vung_tau,Rừng Ngập Mặn Cần Giờ,Rừng Ngập Mặn Cần Giờ,doi,0,60000,"Kiểm tra giá 2026-12-02: Lại An Gift 2025: vé vào cổng khu du lịch sinh thái Vàm Sát (rừng ngập mặn Cần Giờ) 60.000 đ/người; trại cá sấu, đầm dơi… và đảo Khỉ bán vé riêng; giá cũ 0 đ – https://www.laiangift.com/cap-nhat-gia-ve-tham-quan-du-lich-can-gio-2025.html"
+vung_tau,Sông Dinh,Sông Dinh,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Đảo Gò Găng,Đảo Gò Găng,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Công Viên Nước Vũng Tàu,Công Viên Nước Vũng Tàu,doi,0,199000,"Kiểm tra giá 2026-12-02: Sun World Vũng Tàu 08/2026: công viên nước Aqua Adventure ngày thường 199.000 đ người lớn; trẻ em 150.000 đ; cuối tuần, lễ 300.000 đ; giá cũ 0 đ – https://sunparadiseland.com/SunParadiseLandVungTau/tin-tuc/ve-sun-world-vung-tau-gia-ve-uu-dai-va-cach-mua-moi-nhat-26049"
+vung_tau,Chùa Bàu Sen,Chùa Bàu Sen,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Chùa Bồ Đề,Chùa Bồ Đề,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Chùa Phước Hải,Chùa Phước Hải,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Chùa Vạn Phước,Chùa Vạn Phước,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Linh Sơn Cổ Tự,Linh Sơn Cổ Tự,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Miếu Ngũ Hành,Miếu Ngũ Hành,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Niết Bàn Tịnh Xá,Niết Bàn Tịnh Xá,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Thiền Viện Chơn Không,Thiền Viện Chơn Không,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Thiền Viện Thường Chiếu,Thiền Viện Thường Chiếu,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Thiền Viện Trúc Lâm Chân Nguyên,Thiền Viện Trúc Lâm Chân Nguyên,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Thích Ca Phật Đài,Thích Ca Phật Đài,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Tịnh Xá Ngọc Hải,Tịnh Xá Ngọc Hải,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Đình Thần Thắng Tam,Đình Thần Thắng Tam,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)
+vung_tau,Đền Dinh Cô,Đền Dinh Cô,cong_cong,0,0,Kiểm tra giá 2026-12-02: không bán vé – không gian công cộng / nơi thờ tự (xác định theo loại điểm)

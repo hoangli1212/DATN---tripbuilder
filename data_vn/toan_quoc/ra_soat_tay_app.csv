@@ -1,0 +1,83 @@
+﻿ma_dd,ten,vung,nguon_tim_thay,wikidata,osm,lat_moi,lon_moi,vung_moi,cach_cu_km,de_xuat,ten_moi,ten_tra,ly_do
+150,Tháp Bà,Nha Trang,wikidata,Q600269,,12.26527778,109.19555556,Nha Trang,0.1,xac_nhan,Tháp Bà Ponagar,Tháp Bà Ponagar,
+157,Bến Ninh Kiều,Cần Thơ,hai_nguon,,commons:Cong vien ben Ninh Kieu Cantho,10.03235,105.78876,Cần Thơ,0.1,xac_nhan,,Bến Ninh Kiều,"anh Commons 'Cong vien ben Ninh Kieu Cantho' + 'Ninh Kieu Quay' (cach 0,4 km) + Overture 'Cho Co Ben Ninh Kieu'"
+161,Phố Biển Nha Trang,Nha Trang,osm,,way/207742943 natural=beach,12.2363052,109.1979116,Nha Trang,5.0,sua,Bãi biển Nha Trang,Bãi biển Nha Trang,
+172,Chợ Đầm,Nha Trang,osm,,relation/21159862 shop=mall,12.2553289,109.1916641,Nha Trang,0.1,xac_nhan,,Chợ Đầm,
+178,Thung Lũng Mường Hoa,Sa Pa,wikidata;osm,Q10771772,node/1905935412 place=village,22.31361111,103.8988889,Sa Pa,1.3,xac_nhan,,Mường Hoa,
+181,Đèo Thung Khe,Mai Châu,wikidata,Q10825382,,20.65333333,105.1305556,Mai Châu,1.6,xac_nhan,,Thung Khe,
+221,Đèo Đá Trắng,Mai Châu,wikidata,Q10825382,,20.65333333,105.1305556,Mai Châu,1.5,xac_nhan,,Thung Khe,
+185,Đồi Cát Bay,Phan Thiết,hai_nguon,,way/1453744510 natural=dune,10.94907,108.29536,Phan Thiết,9.6,sua,Đồi Cát Bay Mũi Né,Đồi Cát Bay,"OSM way/1453744510 natural=dune 'Doi cat bay Mui Ne' + Overture 'Red Sand Dunes' (0,1 km)"
+195,Chợ Đêm Nha Trang,Nha Trang,osm,,way/196749901 amenity=marketplace,12.2396492,109.1957898,Nha Trang,0.0,xac_nhan,,Nha Trang Night Market,
+203,Chợ Tình Sapa,Sa Pa,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Chợ tình Sa Pa | Chợ Tình Sapa
+209,Bò Sữa Long Thành,TP.HCM,hai_nguon,,node/8987507238 highway=bus_stop,10.83519,106.93442,TP.HCM,0.1,xac_nhan,,Trang trại bò sữa Long Thành,"OSM node/8987507238 'Tram dung chan Bo Sua Long Thanh' + 2 anh Commons + Overture (<= 0,1 km)"
+174,Nhà Thờ Chánh Tòa,Nha Trang,wikidata,Q2942901,,12.24677,109.18813,Nha Trang,0.0,xac_nhan,,Nhà thờ Núi,
+224,Nhà Thờ Tắc Sậy,Cà Mau,hai_nguon,,node/4278629792 amenity=place_of_worship,9.2218,105.39743,Cà Mau,7.7,sua,Nhà thờ Tắc Sậy (Mộ Cha Diệp),Nhà thờ Tắc Sậy,OSM node/4278629792 'Mo Cha Diep' + anh Commons 'Nha Tho Tac Say - Bac Lieu' + Overture 'Nha tho Giao xu Tac Say'
+229,Bãi Nhát,Côn Đảo,osm,,node/6232490486 tourism=viewpoint,8.643449,106.6009887,Côn Đảo,3.5,sua,,Nhat Beach,
+240,Vườn Nho,TP.HCM,,,,,,,,khong_thay,,,"tên chung 'Vườn Nho', tour ghi vùng TP.HCM - không xác định được vườn nào"
+241,Viện Hải Dương Học,Nha Trang,osm,,way/1158459582 amenity=research_institute,12.2075631,109.2147089,Nha Trang,3.9,sua,,Viện Hải dương học,
+251,Bàu Trúc,Ninh Thuận,osm,,node/5091041221 tourism=museum,11.530951,108.9284631,Ninh Thuận,7.8,sua,Làng Gốm Bàu Trúc,Bàu Trúc,
+249,Công Viên Phù Đổng,Nha Trang,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Công viên Phù Đổng
+252,Chùa Hộ Quốc,Phú Quốc,osm,,way/1489845999 building=yes,10.109177,104.0274983,Phú Quốc,0.2,xac_nhan,,Thiền viện Trúc Lâm Hộ Quốc,
+256,Làng Hoa Vạn Thành,Đà Lạt,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Làng hoa Vạn Thành
+262,Thác Tiên Sa,Sa Pa,osm,,node/991996378 waterway=waterfall,22.3269558,103.8343586,Sa Pa,0.5,xac_nhan,,Tien Sa cascada,
+254,Chợ Cốc Lếu,Sa Pa,hai_nguon,,commons:Cho Coc Leu - panoramio,22.50118,103.96837,Sa Pa,0.2,xac_nhan,,Chợ Cốc Lếu,"anh Commons 'Cho Coc Leu' + OSM node/5274640418 khu pho Coc Leu (0,6 km)"
+279,Miếu Bà Chúa Xứ,TP.HCM,wikidata;osm,Q32208850,way/1159104301 amenity=place_of_worship,10.682254,105.080132,Châu Đốc,169.5,sua,Miếu Bà Chúa Xứ Núi Sam,Miếu Bà Chúa Xứ Núi Sam,
+358,Miếu Bà Chúa Xứ,Cần Thơ,wikidata;osm,Q32208850,way/1159104301 amenity=place_of_worship,10.682254,105.080132,Châu Đốc,110.4,sua,Miếu Bà Chúa Xứ Núi Sam,Miếu Bà Chúa Xứ Núi Sam,
+277,Sunset Sanato,Phú Quốc,hai_nguon,,node/12104426720 highway=bus_stop,10.15127,103.97404,Phú Quốc,0.0,xac_nhan,,Sunset Sanato,"Overture 'Sunset Sanato' (beach) + OSM node/12104426720 diem dung 'Sunset Sanato' (0,7 km)"
+278,Mũi Né Phan Thiết,Phan Thiết,,,,,,,,khong_thay,,,"tên khu vực (Mũi Né), không phải một điểm tham quan"
+280,Thung Lũng Mai Châu,Mai Châu,,,,,,,,khong_thay,,,"tên khu vực (thung lũng Mai Châu), không phải một điểm tham quan"
+282,Làng Chài Hàm Ninh,Phú Quốc,wikidata,Q8010890,,10.183333333333,104.05,Phú Quốc,0.3,xac_nhan,,Hàm Ninh,
+290,Chùa Một Mái,Hạ Long,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Chùa Một Mái
+293,Chùa Khmer,Cần Thơ,,,,,,,,khong_thay,,,tên chung 'Chùa Khmer' - không xác định được chùa nào
+292,Chùa Sắc Tứ Khải Đoan,Tây Nguyên,osm,,way/241740050 amenity=place_of_worship,12.6820008,108.038859,Tây Nguyên,0.0,xac_nhan,,Khải Đoan,
+288,Thung Lũng Mận Nà Ka,Mộc Châu,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Thung lũng mận Nà Ka | Nà Ka
+295,Làng Du Lịch Mỹ Khánh,Cần Thơ,hai_nguon,,node/679022452 tourism=hotel,9.98835,105.70603,Cần Thơ,10.3,sua,Làng du lịch Mỹ Khánh,Làng du lịch Mỹ Khánh,"OSM node/679022452 'My Khanh' (tourism) + Overture 'Lang du lich My Khanh' amusement_park (0,1 km)"
+321,Khu Du Lịch Mỹ Khánh,Cần Thơ,hai_nguon,,node/679022452 tourism=hotel,9.98835,105.70603,Cần Thơ,0.1,xac_nhan,,Làng du lịch Mỹ Khánh,trung 295 (cung khu du lich My Khanh)
+405,Vườn Trái Cây Mỹ Khánh,Cần Thơ,hai_nguon,,node/679022452 tourism=hotel,9.98835,105.70603,Cần Thơ,0.6,xac_nhan,,Làng du lịch Mỹ Khánh,trung 295 (vuon trai cay trong khu My Khanh)
+300,Chùa Đất Sét,Cần Thơ,osm,,way/668640550 amenity=place_of_worship,9.6145358,105.9801992,Cần Thơ,51.9,sua,,Bửu Sơn Tự,
+283,Vũng Chùa Đảo Yến,Phong Nha,wikidata;osm,Q32255830,node/11563767582 natural=bay,17.933333333333,106.51666666667,Phong Nha,2.7,sua,,Vũng Chùa,
+307,Chợ Đêm Sapa,Sa Pa,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Chợ đêm Sa Pa | Sa Pa Night Market
+311,Đỉnh Núi Fansipan,Sa Pa,wikidata,Q123782,,22.3033319,103.7753148,Sa Pa,8.4,sua,Đỉnh Fansipan,Fansipan,
+367,Đỉnh Fansipan,Sa Pa,wikidata,Q123782,,22.3033319,103.7753148,Sa Pa,7.9,sua,Đỉnh Fansipan,Fansipan,
+382,Fansipan Nóc Nhà Đông Dương,Sa Pa,wikidata,Q123782,,22.3033319,103.7753148,Sa Pa,7.7,sua,Đỉnh Fansipan,Fansipan,
+316,Chùa Gò,Tây Ninh,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Chùa Gò Kén | Thiền Lâm Tự
+314,Cồn Thới Sơn,Mỹ Tho - Bến Tre,wikidata;osm,Q10826649,relation/21102352 boundary=administrative,10.33917,106.34306,Mỹ Tho - Bến Tre,0.1,xac_nhan,,Thới Sơn,
+322,Đảo Điệp Sơn,Phú Yên,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Đảo Điệp Sơn
+323,Hồ Cốc,TP.HCM,wikidata;osm,Q5874026,node/1276258120 tourism=viewpoint,10.49964,107.47866,Vũng Tàu,92.1,sua,,Hồ Cốc,
+330,Địa Trung Hải Phú Quốc,Phú Quốc,hai_nguon,,way/718108394 landuse=commercial,10.02943,104.00831,Phú Quốc,0.2,xac_nhan,Thị trấn Địa Trung Hải (Sunset Town),Địa Trung Hải Phú Quốc,"OSM way/718108394 'Sun Premier Village Primavera' + relation/20340998 'Cau Hon' + Overture 'Thi tran Dia Trung Hai' (0,2 km)"
+332,Làng Chài Mũi Né,Phan Thiết,hai_nguon,,node/12698776242 information=board,10.94098,108.27936,Phan Thiết,0.1,xac_nhan,,Làng chài Mũi Né,"OSM node/12698776242 bang 'Lang Chai Mui Ne' + Overture 'Lang Chai Mui Ne - Muine Fishing Village' (0,02 km)"
+386,Vườn Dâu Tây,Đà Lạt,,,,,,,,khong_thay,,,tên chung 'Vườn Dâu Tây' - Đà Lạt có nhiều vườn
+335,Suối Hoa Lan,Nha Trang,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Suối Hoa Lan
+333,Chùa Linh Phong,Quy Nhơn,hai_nguon,,node/1966237296 amenity=place_of_worship,13.95309,109.23453,Quy Nhơn,0.5,xac_nhan,Chùa Linh Phong (Chùa Ông Núi),Chùa Linh Phong,"OSM node/1966237296 'Chua Ong Nui' + Overture 'Chua Ong Nui - Chua Linh Phong' (0,07 km)"
+273,Dốc Lết,Nha Trang,osm,,way/753496272 natural=beach,12.5593789,109.231646,Nha Trang,0.8,xac_nhan,,Bãi biển Dốc Lết,
+336,Lào Cai Sapa,Sa Pa,,,,,,,,khong_thay,,,"tên vùng (Lào Cai / Sa Pa), không phải một điểm tham quan"
+339,Thiền Viện Trúc Lâm,Hà Nội,,,,,,,,khong_thay,,,"'Thiền Viện Trúc Lâm' có nhiều nơi, tour ghi Hà Nội - không xác định được thiền viện nào"
+338,Cầu Kính Tình Yêu,Mộc Châu,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Cầu Kính Tình Yêu
+342,Làng Gốm,TP.HCM,,,,,,,,khong_thay,,,"tên chung 'Làng Gốm', tour ghi TP.HCM - không xác định được làng nào"
+345,Bãi Nồm,Nha Trang,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Bãi Nồm
+349,Phố Sơn,Hà Nội,,,,,,,,khong_thay,,,'Phố Sơn' không xác định được
+352,Khu Du Lịch Con Sẻ Tre,Nha Trang,hai_nguon,,node/5123397937 amenity=restaurant,12.2279,109.23053,Nha Trang,3.2,sua,,Con Sẻ Tre,"OSM node/5123397937 'Con se tre' + anh Commons 'Entrance of Con Se Tre tourist attraction' (0,02 km)"
+346,Notre Dame,TP.HCM,wikidata,Q428129,,10.779722,106.699167,TP.HCM,8.9,sua,Nhà Thờ Đức Bà Sài Gòn,Nhà thờ Đức Bà Sài Gòn,
+351,Quảng Trường Quy Nhơn,Quy Nhơn,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Quảng trường Nguyễn Tất Thành | Quảng trường Quy Nhơn
+366,Vườn Nho Ninh Thuận,Ninh Thuận,,,,,,,,khong_thay,,,tên chung 'Vườn Nho' - Ninh Thuận có nhiều vườn
+363,Bãi Đá Ông Địa,Phan Thiết,hai_nguon,,node/12698785329 information=board,10.93685,108.18425,Phan Thiết,3.9,sua,,Bãi đá Ông Địa,"OSM node/12698785329 'Bai Da Ong Dia' + 9 anh Commons + Overture (<= 0,1 km)"
+359,Tòa Thánh Cao Đài,Tây Ninh,wikidata,Q10831162,,11.303858,106.133525,Tây Ninh,0.1,xac_nhan,Tòa Thánh Tây Ninh,Tòa Thánh Tây Ninh,
+356,Bờ Kè Hàm Tiến,Phan Thiết,,,,,,,,khong_thay,,,"bờ kè (đường ven biển), không phải một điểm tham quan"
+383,Hồ Kỳ Lân,Ninh Bình,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Hồ Kỳ Lân
+391,Dinh Hoàng A Tưởng,Sa Pa,osm,,node/1754818866 tourism=museum,22.541003,104.2955632,Sa Pa,0.0,xac_nhan,,Hoàng A Tưởng,
+393,Tháp Trầm Hương,Nha Trang,osm,,way/232454020 building=yes,12.2405539,109.196926,Nha Trang,0.1,xac_nhan,,Tháp Trầm Hương,
+381,Làng Chài Xưa,Phan Thiết,hai_nguon,,node/5933102986 amenity=theatre,10.93942,108.16487,Phan Thiết,0.0,xac_nhan,,Làng Chài Xưa,"Overture 'Bao tang nuoc mam Lang Chai Xua' (tin cay 0,99) + OSM node/5933102986 'Lang Chai theatre' (0,1 km)"
+400,Cổng Trời Ô Quy Hồ,Sa Pa,wikidata,Q10840552,,22.353333333333,103.76444444444,Sa Pa,0.1,xac_nhan,,Đèo Ô Quy Hồ,
+404,Thành Công,TP.HCM,,,,,,,,khong_thay,,,'Thành Công' không xác định được
+413,Chùa Từ Vân,Nha Trang,hai_nguon,,node/5307980522 amenity=place_of_worship,11.90933,109.14906,Nha Trang,37.0,sua,Chùa Từ Vân (chùa ốc Cam Ranh),Chùa Từ Vân,"OSM node/5307980522 'Tu Van' (chua oc, Cam Ranh) + Overture 'Chua Tu Van Cam Ranh' (0,2 km)"
+411,Typhoon Water Park,Hạ Long,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Typhoon Water Park | Công viên nước Typhoon
+551,Bản Cát Cát Sapa,Sa Pa,wikidata,Q10743160,,22.3277,103.8341,Sa Pa,1.3,xac_nhan,Bản Cát Cát,Bản Cát Cát,
+429,Đồi Cát Quang Phú,Phong Nha,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Đồi cát Quang Phú
+427,Đền Đôi Cô,Hà Nội,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Đền Đôi Cô
+419,Chùa Chén Kiểu,Cần Thơ,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Chùa Chén Kiểu | Chùa Sà Lôn
+425,Chợ Đêm Cà Mau,Cà Mau,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Chợ đêm Cà Mau
+420,Chợ Đêm Tuy Hòa,Phú Yên,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Chợ đêm Tuy Hòa
+432,Hoa Lư Ninh Bình,Ninh Bình,wikidata;osm,Q2421186,way/1362974362 tourism=attraction,20.25527778,105.95416667,Ninh Bình,1.1,xac_nhan,,Cố đô Hoa Lư,
+435,Hồ Suối Chiếu,Hà Nội,,,,,,,,khong_thay,,,tên chính thức cũng không có trên Wikidata / OSM: Hồ Suối Chiếu
+179,Vinpearl Land,Nha Trang,,,,,,,,khong_thay,,,"trùng 'Vinwonders Nha Trang' (Vinpearl Land Nha Trang đã đổi tên thành VinWonders); tọa độ Wikidata 12,3667; 109,4 nằm ngoài biển"
+765,Hòn Thơm Phú Quốc,Phú Quốc,,,,,,,,khong_thay,,,"trùng 'Hòn Thơm' (cùng đảo, cách 0,2 km)"

@@ -1,0 +1,28 @@
+663 dia diem co tai lieu | cau hoi val 579, test 1143 (bo trung)
+  TF-IDF + cosine                  toan quoc R@1 0.334 R@10 0.668 MRR 0.455 | cung vung R@1 0.514 R@5 0.864 MRR 0.665 
+'(ProtocolError('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)), '(Request ID: e36c4e12-049a-4c03-9dfc-83e108020159)')' thrown while requesting HEAD https://huggingface.co/intfloat/multilingual-e5-base/resolve/main/modules.json
+Retrying in 1s [Retry 1/5].
+'(ProtocolError('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)), '(Request ID: 2e72f508-744c-4085-acbb-e165f6f379e8)')' thrown while requesting HEAD https://huggingface.co/api/resolve-cache/models/intfloat/multilingual-e5-base/d128750597153bb5987e10b1c3493a34e5a4502a/modules.json
+Retrying in 1s [Retry 1/5].
+'(ProtocolError('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)), '(Request ID: 40fb723c-93e8-4cfc-91ab-35bc91136685)')' thrown while requesting HEAD https://huggingface.co/api/resolve-cache/models/intfloat/multilingual-e5-base/d128750597153bb5987e10b1c3493a34e5a4502a/modules.json
+Retrying in 2s [Retry 2/5].
+  e5 (dùng nguyên)                 toan quoc R@1 0.166 R@10 0.463 MRR 0.269 | cung vung R@1 0.355 R@5 0.745 MRR 0.528 (35s)
+  e5 (tinh chỉnh trên tour)        toan quoc R@1 0.257 R@10 0.603 MRR 0.379 | cung vung R@1 0.468 R@5 0.847 MRR 0.631 (dùng lại mô hình đã tinh chỉnh)
+Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+'(ProtocolError('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)), '(Request ID: 762dde20-7132-4b5b-bac2-54499ec019f6)')' thrown while requesting HEAD https://huggingface.co/bkai-foundation-models/vietnamese-bi-encoder/resolve/84f9d9ada0d1a3c37557398b9ae9fcedcdf40be0/1_Pooling/config.json
+Retrying in 1s [Retry 1/5].
+  phobert (dùng nguyên)            toan quoc R@1 0.127 R@10 0.388 MRR 0.210 | cung vung R@1 0.302 R@5 0.686 MRR 0.474 (68s)
+{'train_runtime': 61.3578, 'train_samples_per_second': 54.467, 'train_steps_per_second': 3.406, 'train_loss': 1.6265070426977422, 'epoch': 1.0}
+    phobert epoch 1: val cung vung MRR 0.579
+Computing widget examples:   0%|          | 0/1 [00:00<?, ?example/s]Computing widget examples: 100%|██████████| 1/1 [00:00<00:00,  9.54example/s]                                                                             {'train_runtime': 60.634, 'train_samples_per_second': 55.118, 'train_steps_per_second': 3.447, 'train_loss': 1.1473109049089787, 'epoch': 1.0}
+    phobert epoch 2: val cung vung MRR 0.595
+  phobert (tinh chỉnh trên tour)   toan quoc R@1 0.228 R@10 0.605 MRR 0.356 | cung vung R@1 0.444 R@5 0.828 MRR 0.609 (220s)
+
+                                     R@1                R@10                 MRR          
+kieu                           toan_quoc cung_vung toan_quoc cung_vung toan_quoc cung_vung
+phuong_phap                                                                               
+TF-IDF + cosine                    0.334     0.514     0.668     0.945     0.455     0.665
+e5 (dùng nguyên)                   0.166     0.355     0.463     0.856     0.269     0.528
+e5 (tinh chỉnh trên tour)          0.257     0.468     0.603     0.935     0.379     0.631
+phobert (dùng nguyên)              0.127     0.302     0.388     0.826     0.210     0.474
+phobert (tinh chỉnh trên tour)     0.228     0.444     0.605     0.920     0.356     0.609

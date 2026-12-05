@@ -1,0 +1,191 @@
+{
+ "vung": "hue",
+ "nguon": {
+  "nq55": {
+   "url": "https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html",
+   "ngay": "2026-01-04",
+   "ten": "Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026)"
+  },
+  "bachma": {
+   "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/vuon-quoc-gia-bach-ma",
+   "ngay": "2026",
+   "ten": "Kinh nghiệm khám phá Vườn Quốc gia Bạch Mã năm 2026"
+  },
+  "bs_2": {
+   "url": "https://thuathienhue.gov.vn/Visitor/Visitor-detail/tid/Hue-Museums/newsid/2C577A6F-2EE8-4825-9CCF-B01C00A5A2E9/cid/13F65AE6-650B-4AB3-8564-C2F011F387FA",
+   "ngay": "",
+   "ten": "Cổng thông tin Thừa Thiên Huế – Hue Museums: Điềm Phùng Thị 30.000 đ người lớn, 20.000 đ trẻ em"
+  },
+  "bs_3": {
+   "url": "https://mytour.vn/vi/blog/bai-viet/explore-the-beauty-of-3-exquisite-art-museums-in-hue.html",
+   "ngay": "",
+   "ten": "Mytour: Trung tâm nghệ thuật Lê Bá Đảng (15 Lê Lợi) 30.000 đ; vé chung với Điềm Phùng Thị 50.000 đ"
+  },
+  "bs_4": {
+   "url": "https://www.foody.vn/hue/vong-luc-bo",
+   "ngay": "",
+   "ten": "Foody: Vọng Lục Bộ là quán cà phê kết hợp không gian nghề truyền thống Huế, không bán vé"
+  },
+  "bs_5": {
+   "url": "https://mia.vn/cam-nang-du-lich/thap-cham-phu-dien-thap-co-phong-cach-cham-nam-duoi-muc-nuoc-bien-2541",
+   "ngay": "",
+   "ten": "MIA.vn: tháp Chăm Phú Diên miễn phí, giờ tự do"
+  },
+  "bs_6": {
+   "url": "https://nguoiquansat.vn/viet-nam-co-mot-cong-vien-rong-50ha-tung-bi-bo-hoang-gan-2-thap-ky-duoc-bao-chi-quoc-te-nhieu-lan-nhac-ten-khung-canh-hau-tan-the-hut-du-khach-den-tham-quan-308951.html",
+   "ngay": "2026-08-07",
+   "ten": "Người Quan Sát 08/2026: công viên hồ Thủy Tiên chỉnh trang xong giai đoạn 1, mở cửa miễn phí cho người dân và du khách"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Đại Nội – Kinh thành Huế",
+   "kl": "giu",
+   "gia": 200000,
+   "tre": 40000,
+   "n": "nq55"
+  },
+  {
+   "ten": "Lăng Minh Mạng",
+   "kl": "giu",
+   "gia": 150000,
+   "tre": 30000,
+   "n": "nq55"
+  },
+  {
+   "ten": "Lăng Tự Đức",
+   "kl": "giu",
+   "gia": 150000,
+   "tre": 30000,
+   "n": "nq55"
+  },
+  {
+   "ten": "Lăng Khải Định",
+   "kl": "giu",
+   "gia": 150000,
+   "tre": 30000,
+   "n": "nq55"
+  },
+  {
+   "ten": "Lăng Gia Long",
+   "kl": "giu",
+   "gia": 150000,
+   "tre": 0,
+   "n": "nq55"
+  },
+  {
+   "ten": "Lăng Thiệu Trị",
+   "kl": "giu",
+   "gia": 50000,
+   "n": "nq55"
+  },
+  {
+   "ten": "Lăng Dục Đức",
+   "kl": "giu",
+   "gia": 50000,
+   "n": "nq55"
+  },
+  {
+   "ten": "Điện Hòn Chén",
+   "kl": "giu",
+   "gia": 50000,
+   "n": "nq55"
+  },
+  {
+   "ten": "Bảo tàng Mỹ thuật Cung đình Huế",
+   "kl": "giu",
+   "gia": 50000,
+   "n": "nq55",
+   "ghi": "Bảo tàng Cổ vật Cung đình Huế"
+  },
+  {
+   "ten": "Thế Miếu",
+   "kl": "trong_ve",
+   "cha": "Đại Nội (200.000 đ)"
+  },
+  {
+   "ten": "Thái Tổ Miếu (hoàng thành Huế)",
+   "kl": "trong_ve",
+   "cha": "Đại Nội (200.000 đ)"
+  },
+  {
+   "ten": "Điện Kiến Trung",
+   "kl": "trong_ve",
+   "cha": "Đại Nội (200.000 đ)"
+  },
+  {
+   "ten": "Văn miếu Huế",
+   "kl": "mien_phi",
+   "n": "nq55",
+   "ghi": "không có trong biểu phí tham quan di tích Huế"
+  },
+  {
+   "ten": "Vườn quốc gia Bạch Mã",
+   "kl": "doi",
+   "gia": 65000,
+   "tre": 25000,
+   "n": "bachma"
+  },
+  {
+   "ten": "Thác Đỗ Quyên (Bạch Mã)",
+   "kl": "trong_ve",
+   "cha": "Vườn quốc gia Bạch Mã (65.000 đ)"
+  },
+  {
+   "ten": "Vọng Hải Đài (Bạch Mã)",
+   "kl": "trong_ve",
+   "cha": "Vườn quốc gia Bạch Mã (65.000 đ)"
+  },
+  {
+   "ten": "Thung lũng A Sầu",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Vịnh Lăng Cô",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Trung tâm Nghệ thuật Điềm Phùng Thị",
+   "kl": "giu",
+   "gia": 30000,
+   "tre": 20000,
+   "n": "bs_2"
+  },
+  {
+   "ten": "Không gian Nghệ thuật Lê Bá Đảng",
+   "kl": "giu",
+   "gia": 30000,
+   "n": "bs_3"
+  },
+  {
+   "ten": "Không Gian Văn Hóa Vọng Lục Bộ Huế",
+   "kl": "mien_phi",
+   "ghi": "đồ uống tính riêng",
+   "n": "bs_4"
+  },
+  {
+   "ten": "Tháp Phú Diên",
+   "kl": "mien_phi",
+   "ghi": "nhà bảo vệ tháp có lúc khóa",
+   "n": "bs_5"
+  },
+  {
+   "ten": "Nhà vườn Bội Trân",
+   "kl": "chua_thay_phi"
+  },
+  {
+   "ten": "Nhà trưng bày nông cụ",
+   "kl": "chua_thay_phi"
+  },
+  {
+   "ten": "Công viên nước Hồ Thủy Tiên",
+   "kl": "mien_phi",
+   "n": "bs_6"
+  },
+  {
+   "ten": "Nhà hát Sông Hương",
+   "kl": "cong_cong",
+   "ghi": "công trình kiến trúc xem từ bên ngoài; vé xem biểu diễn theo suất diễn tính riêng"
+  }
+ ]
+}

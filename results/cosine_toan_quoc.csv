@@ -1,0 +1,42 @@
+﻿cau_hinh,cach,nhiem_vu,MRR,R@1,R@5,nDCG@5,P@1
+A,1 vector,test_tour,0.4399,0.2727,0.6381,,
+A,1 vector + TF-IDF a=0.5,test_tour,0.6531,0.4967,0.861,,
+A,1 vector,test_ngoai,0.4399,0.2727,0.6381,,
+A,1 vector + TF-IDF a=0.5,test_ngoai,0.6531,0.4967,0.861,,
+A,1 vector,user_test,0.5835,,,0.5512,0.45
+A,1 vector + TF-IDF a=0.8,user_test,0.6653,,,0.6158,0.55
+A,nhieu vector (max),test_tour,0.652,0.5099,0.8316,,
+A,nhieu vector (max) + TF-IDF a=0.8,test_tour,0.6961,0.5506,0.8811,,
+A,nhieu vector (max),test_ngoai,0.652,0.5099,0.8316,,
+A,nhieu vector (max) + TF-IDF a=0.8,test_ngoai,0.6961,0.5506,0.8811,,
+A,nhieu vector (max),user_test,0.5886,,,0.5569,0.4375
+A,nhieu vector (max) + TF-IDF a=0.8,user_test,0.6474,,,0.6076,0.5125
+B,1 vector,test_tour,0.604,0.4334,0.8176,,
+B,1 vector + TF-IDF a=0.8,test_tour,0.6808,0.5286,0.877,,
+B,1 vector,test_ngoai,0.604,0.4334,0.8176,,
+B,1 vector + TF-IDF a=0.8,test_ngoai,0.6808,0.5286,0.877,,
+B,1 vector,user_test,0.5067,,,0.4828,0.3875
+B,1 vector + TF-IDF a=0.8,user_test,0.5936,,,0.5776,0.475
+B,nhieu vector (max),test_tour,0.7304,0.6109,0.8817,,
+B,nhieu vector (max) + TF-IDF a=1.0,test_tour,0.7305,0.6112,0.8817,,
+B,nhieu vector (max),test_ngoai,0.7304,0.6109,0.8817,,
+B,nhieu vector (max) + TF-IDF a=1.0,test_ngoai,0.7305,0.6112,0.8817,,
+B,nhieu vector (max),user_test,0.5755,,,0.5163,0.4625
+B,nhieu vector (max) + TF-IDF a=0.7,user_test,0.6227,,,0.585,0.5125
+C,1 vector,test_tour,0.6146,0.4472,0.8343,,
+C,1 vector + TF-IDF a=0.8,test_tour,0.6861,0.5347,0.8795,,
+C,1 vector,test_ngoai,0.6146,0.4472,0.8343,,
+C,1 vector + TF-IDF a=0.8,test_ngoai,0.6861,0.5347,0.8795,,
+C,1 vector,user_test,0.5268,,,0.4729,0.4125
+C,1 vector + TF-IDF a=0.7,user_test,0.6302,,,0.5974,0.5125
+C,nhieu vector (max),test_tour,0.7306,0.6101,0.8869,,
+C,nhieu vector (max) + TF-IDF a=1.0,test_tour,0.7307,0.6101,0.8869,,
+C,nhieu vector (max),test_ngoai,0.7306,0.6101,0.8869,,
+C,nhieu vector (max) + TF-IDF a=1.0,test_ngoai,0.7307,0.6101,0.8869,,
+C,nhieu vector (max),user_test,0.5627,,,0.5067,0.4375
+C,nhieu vector (max) + TF-IDF a=0.8,user_test,0.6371,,,0.5953,0.525
+TF-IDF,moc,test_tour,0.641,0.4873,0.842,,
+TF-IDF,moc,user_test,0.5268,,,0.4984,0.3875
+A+C,"max, w(A,C,TF-IDF)=(np.float64(0.6), np.float64(0.2), np.float64(0.2))",user_test,0.6552,,,0.6199,0.525
+A+C,"max, w(A,C,TF-IDF)=(np.float64(0.0), np.float64(1.0), np.float64(0.0))",test_tour,0.7307,0.6101,0.8869,,
+A+C,"max, w(A,C,TF-IDF)=(np.float64(0.6), np.float64(0.2), np.float64(0.2)) (trong so nguoi dung)",test_tour,0.7097,0.5641,0.893,,

@@ -1,0 +1,47 @@
+{
+ "che_do": "that",
+ "ngay": "2026-12-04",
+ "tom_tat": {
+  "so_cau": 1,
+  "dung_cong_cu": 1,
+  "ty_le_dung_cong_cu": 1.0,
+  "co_so_chua_doi_chieu": 0,
+  "loi": 0,
+  "tong_token": 3305,
+  "tb_token": 3305,
+  "tb_giay": 4.4,
+  "gui_ca_15": false,
+  "mo_hinh": "openai/gpt-oss-120b",
+  "hoi_quy": {
+   "so_cau": 0,
+   "dat": 0
+  }
+ },
+ "cau": [
+  {
+   "ma": 1,
+   "nhom": "Gợi ý nơi đến",
+   "cau": "Tháng 12 nên đi biển ở đâu?",
+   "can": [
+    [
+     "tim_diem_den"
+    ]
+   ],
+   "da_goi": [
+    "tim_diem_den"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 3305,
+   "giay": 4.4,
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_diem_den"
+   ],
+   "tra_loi": "Tháng 12, thời tiết biển khô ráo, nhiệt độ 28‑30 °C, thích hợp tắm biển và ngắm cảnh. Dưới đây là các địa điểm biển được đề xuất:\n\n| Vùng | Tỉnh (theo quy chuẩn 2025) | Điểm nổi bật | Lưu ý tháng 12 |\n|------|---------------------------|--------------|----------------|\n| Vũng Tàu | Hồ Chí Minh (trước: Bà Rịa‑Vũng Tàu) | Hồ Cốc, Long Sơn, Thích Ca Phật Đài | Tháng 12 ít mưa, trời nắng, nước ấm – rất thích hợp tắm biển |\n| Phú Quốc | An Giang (trước: Kiên Giang) | Bãi Sao, Dinh Cậu, Hòn Thơm | Thời tiết khô ráo, nhiệt độ cao, biển trong xanh |\n| Phan Thiết | Lâm Đồng (trước: Bình Thuận) | Đồi Cá"
+  }
+ ],
+ "hoi_quy": []
+}

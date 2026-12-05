@@ -1,0 +1,55 @@
+Overture (loc) 19296 | Wikidata (loai du lich / di san) 2214 trong 32 vung (1s)
+19792 nut sau khi gop (16s)
+noi diem da co: {'wikidata': 275, 'overture': 441, 'vi_tri_ten': 107, 'nut_rieng': 470}
+bo 780 nut chi la dia danh (hanh chinh / ten vung)
+XONG: 19482 nut, 1111 co tour (132s) -> d:\DoAnTotNghiep\tripbuilder\data_vn\toan_quoc\ung_vien_mo.csv
+19012 nut co dac trung mo; do phu {'so_diem': 1111, 'so_diem_co_nguon_mo': 676, 'ti_le_diem': 0.6084608460846085, 'ti_le_theo_ngay_tour': 0.7477942116704318}; DEV 16 vung, TEST 16 vung
+  DEV hoi_quy {'num_leaves': 7}: NDCG10 0.467 AUC 0.804
+  DEV hoi_quy {'num_leaves': 15}: NDCG10 0.459 AUC 0.793
+  DEV hoi_quy {'num_leaves': 31, 'min_child_samples': 50}: NDCG10 0.459 AUC 0.775
+  DEV nhi_phan {'num_leaves': 7}: NDCG10 0.487 AUC 0.826
+  DEV nhi_phan {'num_leaves': 15}: NDCG10 0.463 AUC 0.820
+  DEV nhi_phan {'num_leaves': 31, 'min_child_samples': 50}: NDCG10 0.421 AUC 0.803
+nguong (DEV): 0.3618 -> 172 nut DEV, ti le co tour 0.55
+       Mô hình (chọn trên DEV) 0.493680 0.774915 0.352206 +0.379 [+0.291; +0.466]*
+             tổng tín hiệu (z) 0.428300 0.693629 0.302906 +0.313 [+0.213; +0.419]*
+          số liên kết Wikidata 0.407555 0.651711 0.278433 +0.292 [+0.198; +0.387]*
+số bản ghi + số nguồn Overture 0.310859 0.574285 0.229013 +0.196 [+0.082; +0.306]*
+     trung bình theo nhóm loại 0.115108 0.597314 0.128478                        –
+                    ngẫu nhiên 0.044961 0.449191 0.058603  -0.070 [-0.145; +0.001]
+XONG (44s) -> d:\DoAnTotNghiep\tripbuilder\results\cold_start.md
+                diem_cu  them_hien  them_an  tong_hien
+vung                                                  
+ca_mau                3          2        4          5
+ly_son                3          0        9          3
+tay_bac               4          2       12          6
+moc_chau              4          5        9          9
+tay_ninh              5          6       40         11
+mai_chau              7          5       15         12
+cat_ba                7          4        2         11
+cao_bang              7          1        6          8
+ha_giang              8          4       16         12
+tay_nguyen           13          0       38         13
+cat_tien             13          2       40         15
+phan_thiet           15          5       32         20
+ninh_thuan           15          2       21         17
+phong_nha            16          2       29         18
+con_dao              16          0       12         16
+ha_tien              17          2        6         19
+chau_doc             20          1       40         21
+my_tho_ben_tre       21          0       40         21
+phu_yen              21          0       16         21
+sa_pa                22          3       39         25
+quy_nhon             22          2       40         24
+can_tho              22          0       40         22
+phu_quoc             28          2       40         30
+ha_long              30          7       40         37
+ninh_binh            31          4       40         35
+nha_trang            33          2       40         35
+da_lat               34          3       40         37
+vung_tau             39          4       40         43
+hue                  68          1       40         69
+ha_noi               81         15       40         96
+da_nang_hoi_an       88          2       40         90
+tphcm               105          1       40        106
+XONG: 818 diem cu + 89 hien + 906 an (nguong 0.3618) -> ung_dung/dia_diem_app_mo_rong.csv

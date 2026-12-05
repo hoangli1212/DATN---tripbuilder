@@ -1,0 +1,31 @@
+﻿mo_hinh,tham_so,so_vong,NDCG10_B,giay
+LightGBM LambdaMART,"{'num_leaves': 7, 'learning_rate': 0.05, 'min_child_samples': 100}",541,0.6454,18.9
+LightGBM nhi phan,"{'num_leaves': 7, 'learning_rate': 0.05, 'min_child_samples': 50}",1499,0.6384,31.5
+LightGBM nhi phan,"{'num_leaves': 7, 'learning_rate': 0.05, 'min_child_samples': 100}",1339,0.6348,29.4
+LightGBM nhi phan,"{'num_leaves': 15, 'learning_rate': 0.05, 'min_child_samples': 50}",838,0.6346,24.3
+LightGBM nhi phan,"{'num_leaves': 15, 'learning_rate': 0.05, 'min_child_samples': 100}",946,0.6381,23.0
+LightGBM nhi phan,"{'num_leaves': 31, 'learning_rate': 0.05, 'min_child_samples': 50}",560,0.6387,18.8
+LightGBM nhi phan,"{'num_leaves': 31, 'learning_rate': 0.05, 'min_child_samples': 100}",429,0.6411,15.9
+XGBoost rank:ndcg,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",494,0.6395,45.3
+XGBoost rank:ndcg,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 10}",407,0.6407,37.2
+XGBoost rank:ndcg,"{'max_depth': 4, 'learning_rate': 0.05, 'min_child_weight': 1}",300,0.6417,31.0
+XGBoost rank:ndcg,"{'max_depth': 4, 'learning_rate': 0.05, 'min_child_weight': 10}",458,0.6449,45.4
+XGBoost rank:ndcg,"{'max_depth': 6, 'learning_rate': 0.05, 'min_child_weight': 1}",120,0.6411,19.3
+XGBoost rank:ndcg,"{'max_depth': 6, 'learning_rate': 0.05, 'min_child_weight': 10}",169,0.6433,25.1
+XGBoost rank:pairwise,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 1}",360,0.6394,31.3
+XGBoost rank:pairwise,"{'max_depth': 3, 'learning_rate': 0.05, 'min_child_weight': 10}",360,0.6394,31.5
+XGBoost rank:pairwise,"{'max_depth': 4, 'learning_rate': 0.05, 'min_child_weight': 1}",286,0.6436,27.4
+XGBoost rank:pairwise,"{'max_depth': 4, 'learning_rate': 0.05, 'min_child_weight': 10}",387,0.6435,35.8
+XGBoost rank:pairwise,"{'max_depth': 6, 'learning_rate': 0.05, 'min_child_weight': 1}",164,0.6448,22.3
+XGBoost rank:pairwise,"{'max_depth': 6, 'learning_rate': 0.05, 'min_child_weight': 10}",148,0.6411,20.3
+CatBoost YetiRank,"{'depth': 4, 'learning_rate': 0.05}",192,0.6367,72.7
+CatBoost YetiRank,"{'depth': 4, 'learning_rate': 0.1}",75,0.6354,37.1
+CatBoost YetiRank,"{'depth': 6, 'learning_rate': 0.05}",165,0.6405,64.4
+CatBoost YetiRank,"{'depth': 6, 'learning_rate': 0.1}",78,0.6394,37.4
+Hoi quy logistic,{'C': 0.01},0,0.6127,3.4
+Hoi quy logistic,{'C': 0.1},0,0.6116,2.4
+Hoi quy logistic,{'C': 1.0},0,0.6116,2.6
+MLP,"{'hidden_layer_sizes': (64,), 'alpha': 0.0001, 'learning_rate_init': 0.001}",12,0.6211,30.6
+MLP,"{'hidden_layer_sizes': (64,), 'alpha': 0.001, 'learning_rate_init': 0.001}",18,0.6266,43.4
+MLP,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.0001, 'learning_rate_init': 0.001}",21,0.6127,130.3
+MLP,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.001, 'learning_rate_init': 0.001}",21,0.6089,132.4

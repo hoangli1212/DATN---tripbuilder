@@ -1,0 +1,24 @@
+vung,ten,truong,gia_tri,ly_do
+ninh_binh,Trang An Scenic Landscap Complex,loai_bo,,"trùng Quần Thể Danh Thắng Tràng An (bản dịch tiếng Anh, cách 1 km; nguồn Overture) – bổ sung cho rà soát sua_du_lieu_toan_quoc.csv (đã loại Di Sản Tràng An là bản trùng của điểm này) – 17/11/2026"
+mai_chau,Bản Lác,doi_nhom,"Quảng trường, phố & công trình",loại sai: bản làng xếp 'Di tích lịch sử'; dùng nhóm của làng chài / phố cổ – rà soát 17/11/2026
+nha_trang,Fun island Nha Trang - Green Oasis,doi_nhom,Vui chơi giải trí,loại sai: khu vui chơi xếp 'Di tích lịch sử' (nguồn Overture) – rà soát 17/11/2026
+quy_nhon,Hải Giang Merry Land Quy Nhơn,doi_nhom,Vui chơi giải trí,loại sai: khu vui chơi xếp 'Di tích lịch sử' (nguồn Overture) – rà soát 17/11/2026
+phong_nha,Son Doong Cave - The World's Biggest Cave In Viet Nam,loai_bo,,"trùng Hang Sơn Đoòng (tên tiếng nước ngoài từ nguồn Overture, tọa độ Overture lệch ~25 km) – rà soát 20/11/2026"
+phong_nha,Son Doong Cave - Hidden World,loai_bo,,"trùng Hang Sơn Đoòng (tên tiếng nước ngoài từ nguồn Overture, cách 6,7 km) – rà soát 20/11/2026"
+phong_nha,Son Doong Cave,loai_bo,,"trùng Hang Sơn Đoòng (tên tiếng nước ngoài từ nguồn Overture, cách 6,1 km) – rà soát 20/11/2026"
+phong_nha,Hang En Cave,loai_bo,,"trùng Hang Én (tên tiếng nước ngoài từ nguồn Overture, cách 5,5 km) – rà soát 20/11/2026"
+tay_nguyen,Lak Lake,loai_bo,,"trùng Hồ Lắk (tên tiếng nước ngoài từ nguồn Overture, tọa độ Overture lệch ~32 km) – rà soát 20/11/2026"
+tay_nguyen,Thac Draynur,loai_bo,,"trùng Thác Dray Nur (tên tiếng nước ngoài từ nguồn Overture, tọa độ Overture lệch ~23 km) – rà soát 20/11/2026"
+phu_quoc,Tranh Waterfall,loai_bo,,"trùng Khu Du Lịch Suối Tranh (tên tiếng nước ngoài từ nguồn Overture, tọa độ Overture là trung tâm Dương Đông) – rà soát 20/11/2026"
+phu_quoc,Dinh Cau Night Market,loai_bo,,"trùng Chợ Đêm Dinh Cậu (tên tiếng nước ngoài từ nguồn Overture, cách 0,3 km; nguồn xếp sai loại 'Thiên nhiên') – rà soát 20/11/2026"
+ha_giang,Lung Cu Flag Point,loai_bo,,"trùng Cột Cờ Lũng Cú (tên tiếng nước ngoài từ nguồn Overture, cách 0,3 km) – rà soát 20/11/2026"
+ha_noi,Lake of the Restored Sword,loai_bo,,"trùng Hồ Hoàn Kiếm (tên tiếng nước ngoài từ nguồn Overture, cách 0,4 km) – rà soát 20/11/2026"
+sa_pa,Fansipan Peak 3143m,loai_bo,,"trùng Đỉnh Fansipan (tên tiếng nước ngoài từ nguồn Overture, cách 5,9 km) – rà soát 20/11/2026"
+sa_pa,Mount Fansipan National Park,loai_bo,,"trùng Vườn Quốc Gia Hoàng Liên Sơn (tên tiếng nước ngoài từ nguồn Overture, cách 15,8 km) – rà soát 20/11/2026"
+sa_pa,Hoàng Liên National Park,loai_bo,,"trùng Vườn Quốc Gia Hoàng Liên Sơn (tên tiếng nước ngoài từ nguồn Overture, tọa độ tròn 22,25 / 103,5 – không chính xác) – rà soát 20/11/2026"
+ninh_thuan,Nui Chua National Park,loai_bo,,"trùng Vườn Quốc Gia Núi Chúa (tên tiếng nước ngoài từ nguồn Overture, cách 5,9 km) – rà soát 20/11/2026"
+ninh_thuan,Núi Chúa National Park,loai_bo,,"trùng Vườn Quốc Gia Núi Chúa (tên tiếng nước ngoài từ nguồn Overture, cách 20,9 km) – rà soát 20/11/2026"
+tay_nguyen,Vườn Quốc gia Yok Don National Park,loai_bo,,"trùng Vườn Quốc Gia Yok Đôn (tên tiếng nước ngoài từ nguồn Overture, tọa độ Overture lệch ~33 km) – rà soát 20/11/2026"
+tay_ninh,Ba Den Mountain Tay Ninh,loai_bo,,"trùng Núi Bà Đen (tên tiếng nước ngoài từ nguồn Overture, cách 0,6 km) – rà soát 20/11/2026"
+da_nang_hoi_an,สะพานมือ Golden Bridge,loai_bo,,"trùng Cầu Vàng (Bà Nà) (tên tiếng nước ngoài từ nguồn Overture, tên tiếng Thái; cách ~0,4 km) – rà soát 20/11/2026"
+phu_quoc,Sunset Sanato,doi_nhom,Vui chơi giải trí,"loại sai: bãi biển thương mại có bán vé của Sunset Sanato Resort & Villas (beach club, tượng nghệ thuật) xếp 'Thiên nhiên' theo nhãn 'beach' của Overture – người dùng duyệt 02/12/2026"

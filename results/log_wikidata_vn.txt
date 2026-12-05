@@ -1,0 +1,24 @@
+SPARQL p31: 35642 dong
+SPARQL di_san: 71 dong
+5144 thuc the; con 5135 chua co chi tiet
+  chi tiet 50/5135
+  chi tiet 550/5135
+  HTTP 429 - doi 23 s
+  chi tiet 1050/5135
+  HTTP 429 - doi 24 s
+  chi tiet 1550/5135
+  HTTP 429 - doi 24 s
+  chi tiet 2050/5135
+  HTTP 429 - doi 23 s
+  chi tiet 2550/5135
+  HTTP 429 - doi 23 s
+  chi tiet 3050/5135
+  HTTP 429 - doi 24 s
+  chi tiet 3550/5135
+  HTTP 429 - doi 22 s
+  chi tiet 4050/5135
+  HTTP 429 - doi 23 s
+  chi tiet 4550/5135
+  HTTP 429 - doi 23 s
+  chi tiet 5050/5135
+XONG: 5144 thuc the, 5346 cap (thuc the, loai), 179 loai

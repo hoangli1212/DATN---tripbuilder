@@ -1,0 +1,6 @@
+﻿phuong_phap,P1,P3,R5,nDCG5,MRR
+TF-IDF + cosine,0.8,0.475,0.872,0.835,0.882
+e5 (dùng nguyên),0.775,0.467,0.871,0.814,0.845
+e5 (tinh chỉnh trên tour),0.675,0.483,0.95,0.832,0.811
+phobert (dùng nguyên),0.8,0.483,0.876,0.831,0.888
+phobert (tinh chỉnh trên tour),0.85,0.525,0.955,0.887,0.91

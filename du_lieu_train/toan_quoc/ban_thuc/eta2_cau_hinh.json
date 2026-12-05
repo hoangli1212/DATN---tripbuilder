@@ -1,0 +1,23 @@
+{
+ "kieu": "pbm",
+ "eta": 2.0,
+ "p_che": 0.2,
+ "p_chot": 0.75,
+ "seed": 0,
+ "so_phien": 775,
+ "theo_nguon": {
+  "tour": 600,
+  "commons": 25,
+  "yfcc": 150
+ },
+ "su_kien": {
+  "bo": 140,
+  "chot": 4723,
+  "doi": 55,
+  "giu": 849,
+  "hien_goi_y_rieng": 4360,
+  "hien_lich_trinh": 9218,
+  "tao_lich": 775,
+  "them": 405
+ }
+}

@@ -1,0 +1,1287 @@
+{
+ "nguon": "HuggingFace MartinDang/travel-dataset-chatbot (cot inputs), loc cau co tu so thich, mau ngau nhien seed 2026",
+ "gan_nhan": "1 nguoi, TRUOC khi chay mo hinh; chia dev (id chan) / test (id le)",
+ "quy_tac": "Chi gan so thich khi nguoi dung the hien MUON lam / xem / tim hieu loai trai nghiem do (ke ca hoi ve mot dia diem cu the thuoc loai do: 'tim hieu ve nha tho X' -> Tam linh). Cau hoi thu tuc (bua an co bao gom, gia, dang ky, an toan, thoi tiet thuan tuy) va hoi thong tin MOT SAN PHAM TOUR (ten tour liet ke dia diem) -> khong co so thich. 'Hoat dong giai tri / vui choi / cong vien giai tri / show' -> Giai tri ve dem (nhom giai tri cua app); qua luu niem / cho / trung tam mua sam -> Mua sam; le hoi / lang co / bao tang / pho nguoi Hoa -> Van hoa & lich su; bien / lan / kayak / nui / rung / dao / hoat dong ngoai troi / mao hiem -> Thien nhien & canh quan.",
+ "cau": [
+  {
+   "id": 0,
+   "cau": "Cảm ơn bạn rất nhiều. Mình cũng muốn biết thêm về các món ăn đặc sản của Hồng Kông nữa.",
+   "so_thich": [
+    "Ẩm thực"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 1,
+   "cau": "Chúng tôi thích bơi lội, lặn biển và khám phá thiên nhiên. Chúng tôi cũng muốn có thời gian thư giãn và nghỉ ngơi.",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 2,
+   "cau": "Xin chào, mình muốn tìm hiểu về những món quà lưu niệm đặc trưng của Tour 5N4Đ: KHÁM PHÁ ĐÀI LOAN RỰC RỠ SẮC MÀU MÙA THU NAM ĐẦU -ĐÀI TRUNG- CAO HÙNG – ĐÀO VIÊN (DVĐL1) này.",
+   "so_thich": [
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 3,
+   "cau": "Nghe có vẻ rất thú vị! Tôi đặc biệt quan tâm đến các hoạt động dưới nước như lặn biển và chèo thuyền kayak.",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 4,
+   "cau": "Tôi vẫn không tin tưởng. Tôi muốn biết loại chỗ ở trên du thuyền như thế nào?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 5,
+   "cau": "Tôi muốn biết có những hoạt động giải trí nào trong tour du lịch này?",
+   "so_thich": [
+    "Giải trí về đêm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 6,
+   "cau": "Tôi muốn biết thông tin về số lượng người tham gia và loại chỗ ở của \\\\\"Wonderland 24H Apartment\\\\\" trong vòng 3 ngày 2 đêm.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 7,
+   "cau": "Tôi đã gửi email nhưng vẫn chưa nhận được phản hồi. Tôi không biết phải làm gì nữa.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 8,
+   "cau": "Tôi muốn mua một món quà lưu niệm thật đặc biệt cho sếp của tôi.",
+   "so_thich": [
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 9,
+   "cau": "Chào bạn, mình muốn tìm hiểu thông tin về tour ẩm thực chay tại Hà Nội, bạn có thể giúp mình được không?",
+   "so_thich": [
+    "Ẩm thực"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 10,
+   "cau": "Tôi muốn biết thêm thông tin về chương trình giảm giá của tour du lịch Côn Đảo 2 ngày 1 đêm.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 11,
+   "cau": "Tuyệt vời! Cảm ơn bạn! Tôi cũng muốn biết thêm về các hoạt động giải trí và mua sắm tại Surya Maha Bungallo.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 12,
+   "cau": "Tôi muốn biết trong gói này có bao gồm bữa ăn không?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 13,
+   "cau": "Tôi muốn biết thêm thông tin về mức độ an toàn của tour du lịch 3 Đảo Phú Quốc: Hòn Móng Tay, Hòn Gầm Ghì Và Hòn Mây Rút của công ty các bạn.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 14,
+   "cau": "Tôi muốn mua một món quà lưu niệm ở Áo để tặng bạn bè. Bạn có thể gợi ý cho tôi một số món quà ý nghĩa không?",
+   "so_thich": [
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 15,
+   "cau": "Tôi muốn tìm tour du lịch nước ngoài có nhiều hoạt động vui chơi giải trí cho trẻ em, ví dụ như công viên giải trí, sở thú, bảo tàng khoa học,...\"",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Văn hóa & lịch sử"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 16,
+   "cau": "Tôi muốn biết giá thuê xe du lịch 29 chỗ đi Lộc An Hồ Tràm là bao nhiêu?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 17,
+   "cau": "Nếu tôi muốn ở thêm một đêm nữa thì có tính thêm phụ phí không?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 18,
+   "cau": "Tôi muốn tìm hiểu thông tin về tour Đông Bắc: Hà Nội - Hà Giang - Lũng Cú - Đồng Văn - Mã Pí Lèng - Mèo Vạc - Cao Bằng - Thác Bản Giốc - Hồ Ba Bể.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 19,
+   "cau": "Tôi thích những nơi có khí hậu mát mẻ và nhiều cảnh đẹp thiên nhiên.",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 20,
+   "cau": "Tôi muốn biết thêm về lịch trình điểm đến của tour du lịch Hồ Chí Minh - Dinh Độc Lập - Bảo Tàng Lịch Sử giá tốt 2023.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 21,
+   "cau": "Xin chào, tôi muốn biết thời gian tự do tham quan trong chuyến du lịch Tây Bắc 7 ngày 6 đêm này.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 22,
+   "cau": "Tôi chỉ muốn trả tối đa 2.000.000 VND cho một đêm.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 23,
+   "cau": "Tôi muốn biết thêm thông tin về các hoạt động giải trí dành cho người lớn tại Premier Residences Emerald Bay Phu Quoc.",
+   "so_thich": [
+    "Giải trí về đêm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 24,
+   "cau": "Mình muốn biết thêm thông tin về lịch trình của tour Pháp - Đức - Thụy Sĩ - Ý: Núi tuyết Titlis, trải nghiệm tàu cao tốc TGV.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 25,
+   "cau": "Vậy nếu tôi muốn mua sắm thì có thể đến những địa điểm nào?",
+   "so_thich": [
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 26,
+   "cau": "Tôi muốn đặt tour du lịch Đà Nẵng - Bà Nà - Hội An - Huế mùa Thu từ Sài Gòn 2023. Làm thế nào để tôi có thể đăng ký?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 27,
+   "cau": "Tôi muốn biết lịch trình tham quan các điểm đến gần bnb+ Tsuruhashi - Hostel trong 3 ngày 2 đêm",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 28,
+   "cau": "Tôi đang quan tâm đến Synsiri 1 Ladprao 130, nhưng tôi sợ rằng mình sẽ không thể ngủ được vì tiếng ồn từ đường phố.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 29,
+   "cau": "Tôi muốn biết thông tin về phương tiện di chuyển của sản phẩm Vũng Tàu - Sắc Màu Biển Xanh",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 30,
+   "cau": "Tôi muốn biết thêm về các bữa ăn trong tour. Chúng tôi có thể lựa chọn món ăn không?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 31,
+   "cau": "Tôi muốn biết về thời tiết lý tưởng để đi rừng Đa Mân.",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 32,
+   "cau": "Mình muốn biết tour du lịch này có bao gồm những bữa ăn nào?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 33,
+   "cau": "Cảm ơn bạn, tôi đã hiểu rõ hơn về lịch trình và phương tiện di chuyển của chuyến đi. Tôi muốn đăng ký tham gia tour này.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 34,
+   "cau": "Tôi muốn mua một số quà lưu niệm từ Bed One Block Hostel, bạn có thể gợi ý cho tôi một số món quà lưu niệm phổ biến không?",
+   "so_thich": [
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 35,
+   "cau": "Này bạn ơi, mình muốn biết thông tin về thời gian của tour du lịch Đồng Bằng Sông Cửu Long này, bạn có thể cho mình biết thêm thông tin được không?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 36,
+   "cau": "Tôi muốn biết thêm thông tin về các hoạt động trong tour du lịch Miền Tây: An Giang - Rạch Giá - Cà Mau - Chinh Phục 2 Khu Vườn Quốc Gia - Bạc Liêu’ - Sóc Trăng - Bản Giao Hưởng Biển Rừng Phương Nam.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 37,
+   "cau": "Tôi muốn biết thêm về bữa ăn được phục vụ trong suốt chuyến đi.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 38,
+   "cau": "Tôi muốn biết thêm thông tin về các hoạt động giải trí và mua sắm trong tour Nghỉ Dưỡng Cam Ranh.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 39,
+   "cau": "Tôi muốn biết thông tin về Các hoạt động giải trí và mua sắm của tour Joglo On The Beach?",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 40,
+   "cau": "Em muốn hỏi thêm về lễ hội Trung thu ở các nước châu Á, được chứ?",
+   "so_thich": [
+    "Văn hóa & lịch sử"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 41,
+   "cau": "Nghe thật tuyệt! Tôi cũng rất muốn tham gia lễ hội Diwali ở London. Bạn có thể chia sẻ thêm thông tin về lễ hội này không?",
+   "so_thich": [
+    "Văn hóa & lịch sử"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 42,
+   "cau": "Có, tôi muốn biết thêm về lịch sử của Chùa hang Ajanta",
+   "so_thich": [
+    "Tâm linh",
+    "Văn hóa & lịch sử"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 43,
+   "cau": "Tôi muốn biết thông tin về dịch vụ ăn uống khi đi du lịch Horizon Suites by CH Homes @ Sepang near by KLIA - KLIA2.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 44,
+   "cau": "Tôi muốn mua một món quà lưu niệm để tặng bạn bè, nhưng tôi không biết nên chọn gì. Các bạn có thể gợi ý cho tôi một số món quà lưu niệm phù hợp không?",
+   "so_thich": [
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 45,
+   "cau": "Tôi muốn biết thông tin về các hoạt động giải trí và mua sắm sản phẩm du lịch tại Nga.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 46,
+   "cau": "Tuyệt quá! Mình muốn biết thêm về các hoạt động giải trí có tại Khu nghỉ dưỡng.",
+   "so_thich": [
+    "Giải trí về đêm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 47,
+   "cau": "Tôi muốn biết thêm thông tin về các hoạt động giải trí và mua sắm tại Hồng Kông.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 48,
+   "cau": "Tôi muốn biết thêm thông tin về vị trí của SaziHome Âu Cơ - Tây Hồ.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 49,
+   "cau": "Tôi muốn biết thêm thông tin về tên tour du lịch Nha Trang - Đà Lạt - Hoa Sơn Điền Trang - Mê Linh Coffee dịp Tết Nguyên Đán 2019.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 50,
+   "cau": "Tôi thực sự muốn mua một món quà lưu niệm độc đáo và ý nghĩa để tặng cho bạn bè và gia đình. Bạn có thể gợi ý cho tôi một số món quà lưu niệm đặc biệt không?",
+   "so_thich": [
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 51,
+   "cau": "Chào bạn, mình muốn tìm hiểu thêm về các hoạt động giải trí và mua sắm tại Paripas Express Patong.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 52,
+   "cau": "Tôi muốn tìm hiểu thêm về nhà thờ Song Vĩnh ở Vũng Tàu.",
+   "so_thich": [
+    "Tâm linh"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 53,
+   "cau": "Vậy thì quá tuyệt vời! Mình có thể thoải mái mang theo đồ ăn vặt và nước uống yêu thích của mình rồi.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 54,
+   "cau": "Tôi rất muốn có thời gian tự do để khám phá Seoul.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 55,
+   "cau": "Tôi chỉ muốn đi 3 ngày 2 đêm thôi.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 56,
+   "cau": "Cảm ơn bạn đã cung cấp cho tôi những thông tin hữu ích. Tôi muốn đăng ký tour này ngay bây giờ.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 57,
+   "cau": "Tôi muốn biết tour này có bao nhiêu ngày và đêm?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 58,
+   "cau": "Tôi muốn biết chương trình giảm giá cho tour du lịch Phú Quốc K/s 5 Sao Thiên Thanh - Tặng Chương trình Ca Nô 3 Đảo 1 ngày từ Sài Gòn 2023",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 59,
+   "cau": "Xin chào, tôi muốn biết thêm thông tin về lịch trình và các hoạt động giải trí, mua sắm trong tour Khám Phá Cái Bè | Vĩnh Long 01 Ngày.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 60,
+   "cau": "Tôi muốn biết thêm thông tin về các món ăn đặc sản của Phú Quốc.",
+   "so_thich": [
+    "Ẩm thực"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 61,
+   "cau": "Tôi muốn tìm hiểu về các hoạt động giải trí và mua sắm trong chuyến du lịch Hội An.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 62,
+   "cau": "Tôi muốn được đảm bảo rằng tôi có thể mang đồ ăn, thức uống của riêng mình vào Đại nhạc hội WonderFest 2023.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 63,
+   "cau": "Được rồi, tôi sẽ cho các bạn số điện thoại của tôi. Nhưng tôi muốn các bạn phải giải quyết vấn đề này trong vòng 24 giờ, nếu không tôi sẽ khiếu nại lên cơ quan chức năng.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 64,
+   "cau": "Tôi muốn biết thời tiết của dịch vụ phà đi đảo Sister's, St. John's, Lazarus & Kusu trong 2 tuần tới.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 65,
+   "cau": "Tôi muốn tìm hiểu thêm về Mức độ an toàn của Interchange Tower Serviced Apartment",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 66,
+   "cau": "Không, tôi chỉ muốn biết về Khu nghỉ dưỡng Naman Retreat Đà Nẵng thôi.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 67,
+   "cau": "Ồ, vậy thì ít quá. Tôi muốn có nhiều thời gian tự do hơn để khám phá.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 68,
+   "cau": "Tôi muốn biết thông tin về lịch trình chi tiết của sản phẩm An Hoa Residence.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 69,
+   "cau": "Mình muốn đăng ký tour này cho 2 người lớn và 1 trẻ em 10 tuổi.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 70,
+   "cau": "Tôi đã từng đến Đà Nẵng vào năm ngoái, nhưng tôi vẫn chưa có cơ hội đến Bà Nà Hills. Tôi muốn biết ở Bà Nà Hills có những hoạt động giải trí nào?",
+   "so_thich": [
+    "Giải trí về đêm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 71,
+   "cau": "Vậy giá đó đã bao gồm ăn sáng chưa?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 72,
+   "cau": "Thật tuyệt vời! Mình rất thích lướt ván diều và lặn biển. Bạn có thể giới thiệu thêm về hoạt động này không?",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 73,
+   "cau": "Tôi thích đi đến những nơi có bãi biển đẹp, có nhiều hoạt động vui chơi giải trí và mua sắm.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm",
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 74,
+   "cau": "Tôi muốn biết những đồ bị cấm mang theo trong tour du lịch Phú Quốc: Thiên đường giải trí VinWonders - Vinpearl Safari - 22 tháng Chạp Tết này.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 75,
+   "cau": "Xin chào, tôi muốn tìm hiểu về tour du lịch Đài Loan: Đào Viên - Công viên Dã Liễu -Tự do khám phá Đài Bắc. Tôi đang đi cùng 2 đứa con nhỏ, vậy thời gian nào phù hợp cho trẻ em?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 76,
+   "cau": "Tôi muốn biết giá cho 2 người lớn và 1 trẻ em cho 3 ngày 2 đêm vào tháng 8.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 77,
+   "cau": "Tôi muốn biết thông tin về các món ăn đặc sản ở Sapa.",
+   "so_thich": [
+    "Ẩm thực"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 78,
+   "cau": "Mình thấy có nhiều hoạt động giải trí và mua sắm trong chương trình tour, mình muốn biết chi tiết hơn về các hoạt động này",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 79,
+   "cau": "Tôi không thích đi theo tour. Tôi muốn tự do khám phá.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 80,
+   "cau": "Tôi muốn biết thêm thông tin về giá tour Khu Nghỉ Dưỡng Premier Residences Phú Quốc Emerald Bay.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 81,
+   "cau": "Mình muốn biết thêm về Làng chài Hàm Ninh và Chợ đêm Dinh Cậu.",
+   "so_thich": [
+    "Mua sắm",
+    "Văn hóa & lịch sử"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 82,
+   "cau": "Tôi muốn biết thời tiết ở ngôi làng cổ Vụ Nguyên như thế nào vào mùa thu.",
+   "so_thich": [
+    "Văn hóa & lịch sử"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 83,
+   "cau": "Ồ, chuyến tham quan Núi Dandenong nghe có vẻ thú vị đấy. Nhưng tôi vẫn muốn ngắm chim cánh cụt. Có cách nào để tôi có thể kết hợp cả hai chuyến tham quan này không?",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 84,
+   "cau": "Cảm ơn bạn đã cung cấp thông tin chi tiết về tour du lịch Phú Quốc - Grand World - Checkin Dòng Sông Venice từ Sài Gòn 2023. Mình rất muốn tham gia tour này. Mình có thể đặt tour ngay bây giờ không?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 85,
+   "cau": "Tôi muốn biết thông tin về các bữa ăn tại đây.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 86,
+   "cau": "Tôi muốn đăng ký tham gia chuyến đi này.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 87,
+   "cau": "Tôi muốn biết thông tin về các dịch vụ giải trí và mua sắm ở Nha Trang.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 88,
+   "cau": "Tôi muốn biết giá tour Tết đầy năng lượng ở Las Vegas",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 89,
+   "cau": "Mình muốn biết tour có bao gồm bữa ăn không?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 90,
+   "cau": "Tôi muốn biết phụ phí cụ thể cho tour riêng 4 ngày 3 đêm, tham quan các điểm đến chính trong lịch trình này.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 91,
+   "cau": "Nếu tôi muốn ở lại lâu hơn ở một đảo nào đó thì có được không?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 92,
+   "cau": "Tôi rất thích chèo thuyền kayak. Bạn có thể gợi ý cho tôi một số địa điểm chèo thuyền kayak đẹp ở Việt Nam không?",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 93,
+   "cau": "Tôi muốn biết thời gian tự do tham quan khi đi du lịch làng cổ Đường Lâm?",
+   "so_thich": [
+    "Văn hóa & lịch sử"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 94,
+   "cau": "Vậy thì còn chần chừ gì nữa! Tôi muốn đăng ký tham gia tour du lịch này ngay bây giờ.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 95,
+   "cau": "Ngoài ra, tôi muốn biết thêm về các hoạt động giải trí và mua sắm ở Ana Mandara Cam Ranh.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 96,
+   "cau": "Ồ, tuyệt quá! Mình thích nhất là được mua sắm.",
+   "so_thich": [
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 97,
+   "cau": "Xin chào, tôi muốn hỏi về thông tin ngôn ngữ chính thức và giao tiếp của tour du lịch khám phá xứ sở nghìn lẻ một đêm Morocco.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 98,
+   "cau": "Tôi muốn biết tiện ích của Tour Câu Mực Đêm Phú Quốc Và Ngắm Hoàng Hôn",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 99,
+   "cau": "Tôi muốn hỏi về chuyến đi Hà Giang 4 ngày 3 đêm, không biết thời gian di chuyển trong từng ngày như thế nào?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 100,
+   "cau": "Tôi muốn biết thêm thông tin về giá tour du lịch Buôn Ma Thuột - Làng Cà Phê Trung Nguyên từ Sài Gòn giá tốt",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 101,
+   "cau": "Vậy giá này đã bao gồm ăn uống chưa?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 102,
+   "cau": "Nhưng tôi lo lắng rằng thời gian tự do tham quan quá ít, tôi muốn có nhiều thời gian hơn để khám phá các địa điểm du lịch.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 103,
+   "cau": "Tôi muốn đặt tour du lịch Miền Trung - Đà Nẵng - Động Phong Nha - Lễ hội pháo hoa quốc tế 4 ngày 2018. Bạn vui lòng hướng dẫn tôi cách đặt tour.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 104,
+   "cau": "Tôi muốn biết tour có bao gồm các bữa ăn không?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 105,
+   "cau": "Thật tuyệt! Mình rất thích ăn dâu Hạ Châu. Mình có thể mua dâu Hạ Châu ở đâu?",
+   "so_thich": [
+    "Ẩm thực"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 106,
+   "cau": "Tôi muốn biết thời gian tự do tham quan của sản phẩm du lịch Cách phục hồi làn da bị cháy nắng sau chuyến du lịch là bao nhiêu?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 107,
+   "cau": "Tôi muốn tìm hiểu thêm về các hoạt động giải trí của sản phẩm du lịch The Garcia Ubud",
+   "so_thich": [
+    "Giải trí về đêm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 108,
+   "cau": "Tôi muốn tìm một món quà phù hợp với mọi lứa tuổi, không quá đắt tiền. Bạn có thể giúp tôi không?",
+   "so_thich": [
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 109,
+   "cau": "Tôi rất thích các hoạt động ngoài trời. Tôi có thể biết thêm về các tour du lịch có sẵn tại khu nghỉ dưỡng không?",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 110,
+   "cau": "Tôi muốn biết thêm thông tin về tour du lịch EXPO 2020 Dubai 5 ngày 5 đêm của công ty các bạn.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 111,
+   "cau": "Tôi muốn đi du lịch, bạn có thể giúp tôi lên lịch trình điểm đến và các hoạt động giải trí và mua sắm được không?",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 112,
+   "cau": "Các con của tôi từ 5 đến 10 tuổi và chúng thích động vật, vui chơi ngoài trời và học hỏi những điều mới.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 113,
+   "cau": "Tôi muốn biết dịch vụ của bên công ty có bao gồm bữa ăn không?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 114,
+   "cau": "Tôi muốn đi một tour nào đó phù hợp với mọi lứa tuổi, giá cả phải chăng.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 115,
+   "cau": "Tôi muốn đăng ký tham gia tour du lịch này.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 116,
+   "cau": "Tôi không muốn đi tour Nha Trang | Đảo Khỉ | Gala Dinner (3N3Đ) nữa.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 117,
+   "cau": "Tôi cảm thấy dũng cảm khi muốn khám phá các hoạt động mạo hiểm tại Phú Quốc, bạn có thể giới thiệu cho tôi một số hoạt động phù hợp không?",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 118,
+   "cau": "Tôi muốn đăng ký tour Trương Gia Giới - Phượng Hoàng Cổ Trấn Tết Âm lịch. Xin cho biết thêm thông tin về thủ tục đăng ký.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 119,
+   "cau": "Tôi muốn biết thêm thông tin về tiện nghi của SaziHome Âu Cơ - Tây Hồ.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 120,
+   "cau": "Tôi muốn biết thông tin về điện áp và ổ cắm của Liên tuyến Đông Tây Hoa Kỳ",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 121,
+   "cau": "Tôi muốn biết thêm thông tin về các dịch vụ ẩm thực tại Bagus Jati Health & Wellbeing Retreat.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 122,
+   "cau": "Xin chào, tôi đang quan tâm đến tour du lịch 69 by Local Collection. Tôi muốn biết thêm thông tin về các hoạt động giải trí tại đây.",
+   "so_thich": [
+    "Giải trí về đêm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 123,
+   "cau": "Tôi muốn tìm một số hoạt động giải trí thú vị gần ILLUME TAIPEI.",
+   "so_thich": [
+    "Giải trí về đêm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 124,
+   "cau": "Tôi không thích biển, tôi muốn đến một nơi nào đó có nhiều núi non.",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 125,
+   "cau": "Tôi muốn mua một món quà lưu niệm đặc biệt để tặng bạn bè.",
+   "so_thich": [
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 126,
+   "cau": "Chào bạn, mình muốn biết thêm thông tin về hoạt động giải trí của sản phẩm du lịch Vé Xem Show Diễn Tinh Hoa Bắc Bộ | Hà Nội, Việt Nam",
+   "so_thich": [
+    "Giải trí về đêm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 127,
+   "cau": "Tôi muốn biết thêm thông tin về ngôn ngữ chính thức và ngôn ngữ giao tiếp của tour du lịch Buôn Ma Thuột - Làng Cà Phê Trung Nguyên từ Sài Gòn giá tốt",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 128,
+   "cau": "Chúng tôi muốn tìm những hoạt động ngoài trời để bọn trẻ có thể đốt cháy năng lượng.",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 129,
+   "cau": "Mình muốn đi biển, nhưng mình không biết bãi biển nào đẹp nhất.",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 130,
+   "cau": "Cảm ơn bạn, thông tin này rất hữu ích. Mình muốn biết thêm về các hoạt động giải trí có sẵn tại mỗi khu nghỉ dưỡng.",
+   "so_thich": [
+    "Giải trí về đêm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 131,
+   "cau": "Tôi muốn đặt tour Du lịch Buôn Ma Thuột - Buôn Đôn - Pleiku - Komtum - Măng Đen [Tết Dương Lịch] cho 2 người lớn và 1 trẻ em.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 132,
+   "cau": "Tôi muốn biết số lượng người tham gia trong tour du lịch Phú Quốc - Thiên đường giải trí VinWonders - Vinpearl Safari - Hòn Thơm Nature Park - Cáp Treo Vượt Biển - Công Viên Nước Aquatopia này là bao nhiêu người?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 133,
+   "cau": "Tôi muốn hỏi về mức độ an toàn của tour Châu Đốc - Núi Cấm - Rừng Tràm Trà Sư - Cần Thơ - Chợ Nổi Cái Răng - Mùng 3 Tết",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 134,
+   "cau": "Tôi muốn hỏi thông tin về tour du lịch Bến Tre - Trà Vinh - Sóc Trăng - Bạc Liêu - Mũi Cà Mau - Hà Tiên - Thất Sơn - An Giang - Long Xuyên - Đồng Tháp Mười",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 135,
+   "cau": "Tôi muốn biết thêm thông tin về đảo Udo.",
+   "so_thich": [
+    "Thiên nhiên & cảnh quan"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 136,
+   "cau": "Cảm ơn bạn đã cung cấp những thông tin hữu ích. Tôi muốn đăng ký tour du lịch này.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 137,
+   "cau": "Tôi muốn biết các hoạt động giải trí ở Greenwich Inn là gì?",
+   "so_thich": [
+    "Giải trí về đêm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 138,
+   "cau": "Tôi muốn biết thêm thông tin về tour du lịch Đài Loan 5 ngày 4 đêm. Vậy tôi có thể liên hệ với ai?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 139,
+   "cau": "Tôi muốn biết thêm về các hoạt động giải trí gần Nhà nghỉ Liên Tho.",
+   "so_thich": [
+    "Giải trí về đêm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 140,
+   "cau": "Tôi không thích tour nào trong số đó cả. Tôi muốn một tour có thời gian 2 ngày 1 đêm thôi.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 141,
+   "cau": "Tôi muốn biết thời gian check-in và check-out của Tokyu Stay Ginza",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 142,
+   "cau": "Tôi không muốn đăng ký nhận bản tin của các bạn! Tôi chỉ muốn thông tin về Tên tour và Các hoạt động giải trí và mua sắm sản phẩm du lịch.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 143,
+   "cau": "Tôi không muốn phải đi đâu xa để mua quà lưu niệm. Tôi muốn mua ngay tại khu nghỉ dưỡng.",
+   "so_thich": [
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 144,
+   "cau": "Tôi muốn tìm hiểu về tour du lịch nước ngoài đến San Francisco, Hoa Kỳ.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 145,
+   "cau": "Cảm ơn bạn đã giải đáp thắc mắc của tôi. Tôi muốn biết thêm về các hoạt động giải trí trong chuyến đi này.",
+   "so_thich": [
+    "Giải trí về đêm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 146,
+   "cau": "Mình muốn tìm hiểu thêm về các loại chỗ nghỉ dành cho mọi lứa tuổi ở đảo Jeju được không?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 147,
+   "cau": "Giá này đã bao gồm ăn uống và đi lại chưa?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 148,
+   "cau": "Tôi đang muốn tìm tour tham quan phố người Hoa ở Sài Gòn. Bạn có thể giúp tôi tìm không?",
+   "so_thich": [
+    "Văn hóa & lịch sử"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 149,
+   "cau": "Tôi muốn đi du lịch đến một nơi có bãi biển đẹp, có nhiều hoạt động giải trí và có nền văn hóa độc đáo.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Thiên nhiên & cảnh quan",
+    "Văn hóa & lịch sử"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 150,
+   "cau": "Cảm ơn bạn đã thông tin về mức độ phù hợp với mọi lứa tuổi của tour. Mình muốn biết thêm về các hoạt động giải trí và mua sắm trong tour này.",
+   "so_thich": [
+    "Giải trí về đêm",
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 151,
+   "cau": "Tôi rất hài lòng với thông tin về tour. Tôi muốn đăng ký tour ngay.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 152,
+   "cau": "Cảm ơn bạn đã cung cấp thông tin về Bảo tàng nước mắm Làng Chài Xưa. Mình rất mong được ghé thăm bảo tàng này khi đến Phan Thiết.",
+   "so_thich": [
+    "Văn hóa & lịch sử"
+   ],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 153,
+   "cau": "Tôi không thích những món quà lưu niệm đó, vậy có món nào khác không?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 154,
+   "cau": "Tôi thấy giá tour Nha Trang - Làng Chài Xưa Mũi Né - Biển Nhũ Tiên - Vinwonders khá cao so với các tour khác, vậy có giảm giá cho đoàn đông người không?",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 155,
+   "cau": "Tôi muốn biết thêm thông tin về các bữa ăn được phục vụ trong suốt chuyến đi.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 156,
+   "cau": "Tôi muốn biết thời gian của tour Du Lịch Bờ Tây Hoa Kỳ: Los Angeles – Universal Studio – Las Vegas – The Grand Canyon – San Francisco",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 157,
+   "cau": "Tôi muốn khiếu nại về thái độ phục vụ của nhân viên tại quầy làm thủ tục check-in.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "test"
+  },
+  {
+   "id": 158,
+   "cau": "Tôi muốn đăng ký tour du lịch Hà Giang này.",
+   "so_thich": [],
+   "khong_thich": [],
+   "tap": "dev"
+  },
+  {
+   "id": 159,
+   "cau": "Tôi muốn biết thêm thông tin về các trung tâm mua sắm ở Kuala Lumpur.",
+   "so_thich": [
+    "Mua sắm"
+   ],
+   "khong_thich": [],
+   "tap": "test"
+  }
+ ]
+}

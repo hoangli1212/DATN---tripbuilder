@@ -1,0 +1,67 @@
+{
+ "vung": "sa_pa",
+ "nguon": {
+  "fansipan": {
+   "url": "https://sunparadiseland.com/SunParadiseLandSaPa/tin-tuc/gia-ve-cap-treo-fansipan-2026-moi-nhat-cap-nhat-chi-tiet-cho-du-khach-17572",
+   "ngay": "2026",
+   "ten": "Giá vé cáp treo Fansipan 2026: người lớn 850.000 đ khứ hồi"
+  },
+  "bs_1": {
+   "url": "https://www.vietnambooking.com/du-lich/faqs-tour/nui-ham-rong-sapa.html",
+   "ngay": "",
+   "ten": "Vietnambooking / MIA.vn: khu du lịch Hàm Rồng 70.000 đ người lớn, 20.000 đ trẻ dưới 1,2 m"
+  },
+  "bs_2": {
+   "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/khu-du-lich-cau-kinh-rong-may",
+   "ngay": "2025",
+   "ten": "Bảng giá Khu du lịch Cầu kính Rồng Mây: 500.000 đ người lớn (gồm thang máy), 300.000 đ trẻ 1–1,4 m; vẫn hoạt động sau 01/10/2026 (Tiền Phong)"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Đỉnh Fansipan",
+   "kl": "giu",
+   "gia": 850000,
+   "n": "fansipan",
+   "ghi": "cáp treo khứ hồi"
+  },
+  {
+   "ten": "Bản Cát Cát",
+   "kl": "trong_ve",
+   "cha": "vé tham quan bản Cát Cát – thác Cát Cát (150.000 đ)"
+  },
+  {
+   "ten": "Thung Lũng Mường Hoa",
+   "kl": "cong_cong",
+   "ghi": "thung lũng xem từ đường; vé bản Lao Chải – Tả Van tính riêng"
+  },
+  {
+   "ten": "Núi Hàm Rồng",
+   "kl": "giu",
+   "gia": 70000,
+   "tre": 20000,
+   "n": "bs_1"
+  },
+  {
+   "ten": "Núi Hoàng Liên Sơn",
+   "kl": "chua_thay_phi",
+   "ghi": "lên đỉnh Fansipan bằng cáp treo tính riêng"
+  },
+  {
+   "ten": "Thác Tiên Sa",
+   "kl": "trong_ve",
+   "cha": "vé tham quan bản Cát Cát – thác Cát Cát (150.000 đ; thác Tiên Sa là tên khác của thác Cát Cát theo Tiền Phong)"
+  },
+  {
+   "ten": "Cầu Kính Rồng Mây",
+   "kl": "doi",
+   "gia": 500000,
+   "tre": 300000,
+   "n": "bs_2"
+  },
+  {
+   "ten": "Vườn Quốc Gia Hoàng Liên Sơn",
+   "kl": "chua_thay_phi"
+  }
+ ]
+}

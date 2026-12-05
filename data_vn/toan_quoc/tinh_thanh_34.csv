@@ -1,0 +1,35 @@
+ma,ten,ten_ngan,lat,lon,ten_cu,vung_gan,km_vung,nguon
+1,Thành phố Hà Nội,Hà Nội,21.0001,105.698,,ha_noi,16,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+4,Tỉnh Cao Bằng,Cao Bằng,22.7456,106.083,,cao_bang,20,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+8,Tỉnh Tuyên Quang,Tuyên Quang,22.4897,105.099,Hà Giang,ha_giang,70,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+11,Tỉnh Điện Biên,Điện Biên,21.4766,103.232,,tay_bac,103,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+12,Tỉnh Lai Châu,Lai Châu,22.3181,103.185,,sa_pa,68,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+14,Tỉnh Sơn La,Sơn La,21.1947,104.069,,moc_chau,53,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+15,Tỉnh Lào Cai,Lào Cai,22.0605,104.347,Yên Bái,tay_bac,37,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+19,Tỉnh Thái Nguyên,Thái Nguyên,22.0239,105.824,Bắc Kạn,cao_bang,84,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+20,Tỉnh Lạng Sơn,Lạng Sơn,21.7736,106.728,,ha_long,97,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+22,Tỉnh Quảng Ninh,Quảng Ninh,21.2642,107.223,,ha_long,39,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+24,Tỉnh Bắc Ninh,Bắc Ninh,21.2428,106.167,Bắc Giang,ha_noi,40,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+25,Tỉnh Phú Thọ,Phú Thọ,20.7065,105.333,Hòa Bình;Vĩnh Phúc,mai_chau,12,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+31,Thành phố Hải Phòng,Hải Phòng,20.8759,106.47,Hải Dương,ha_long,60,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+33,Tỉnh Hưng Yên,Hưng Yên,20.4528,106.463,Thái Bình,ninh_binh,61,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+37,Tỉnh Ninh Bình,Ninh Bình,20.3122,106.046,Hà Nam;Nam Định,ninh_binh,16,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+38,Tỉnh Thanh Hóa,Thanh Hóa,20.0468,105.317,,ninh_binh,67,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+40,Tỉnh Nghệ An,Nghệ An,19.2374,104.944,,ninh_binh,150,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+42,Tỉnh Hà Tĩnh,Hà Tĩnh,18.2912,105.735,,phong_nha,97,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+44,Tỉnh Quảng Trị,Quảng Trị,17.2405,106.527,Quảng Bình,phong_nha,47,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+46,Thành phố Huế,Huế,16.3316,107.517,,hue,17,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+48,Thành phố Đà Nẵng,Đà Nẵng,15.631,107.966,Quảng Nam,da_nang_hoi_an,56,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+51,Tỉnh Quảng Ngãi,Quảng Ngãi,14.7688,108.143,Kon Tum,ly_son,123,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+52,Tỉnh Gia Lai,Gia Lai,13.8902,108.438,Bình Định,quy_nhon,87,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+56,Tỉnh Khánh Hòa,Khánh Hòa,12.069,108.961,Ninh Thuận,nha_trang,32,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+66,Tỉnh Đắk Lắk,Đắk Lắk,12.7067,108.47,Phú Yên,tay_nguyen,46,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+68,Tỉnh Lâm Đồng,Lâm Đồng,11.6739,107.968,Bình Thuận;Đắk Nông,da_lat,59,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+75,Tỉnh Đồng Nai,Đồng Nai,11.4369,107.034,Bình Phước,cat_tien,61,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+79,Thành phố Hồ Chí Minh,Hồ Chí Minh,10.9926,106.638,Bà Rịa - Vũng Tàu;Bình Dương,tphcm,26,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+80,Tỉnh Tây Ninh,Tây Ninh,10.6941,106.123,Long An,my_tho_ben_tre,46,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+82,Tỉnh Đồng Tháp,Đồng Tháp,10.4293,105.999,Tiền Giang,my_tho_ben_tre,41,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+86,Tỉnh Vĩnh Long,Vĩnh Long,9.99545,106.292,Bến Tre;Trà Vinh,my_tho_ben_tre,41,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+91,Tỉnh An Giang,An Giang,10.1791,105.096,Kiên Giang,chau_doc,56,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+92,Thành phố Cần Thơ,Cần Thơ,9.74372,105.757,Hậu Giang;Sóc Trăng,can_tho,32,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025
+96,Tỉnh Cà Mau,Cà Mau,9.1362,105.182,Bạc Liêu,ca_mau,6,vietnamadminunits (MIT) – đơn vị hành chính từ 1/7/2025

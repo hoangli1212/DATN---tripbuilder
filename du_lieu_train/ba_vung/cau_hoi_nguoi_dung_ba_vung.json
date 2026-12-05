@@ -1,0 +1,1045 @@
+[
+{
+"vung": "da_nang_hoi_an",
+"cau": "muốn ngắm tượng Phật Bà cao nhất nhìn ra biển",
+"phu_hop": [
+"Chùa Linh Ứng Bãi Bụt (Sơn Trà)"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "đi cáp treo lên núi chơi khu vui chơi trên mây ở Đà Nẵng",
+"phu_hop": [
+"Sun World Bà Nà Hills",
+"Cầu Vàng (Bà Nà)"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "chụp ảnh cây cầu có đôi bàn tay khổng lồ nâng đỡ",
+"phu_hop": [
+"Cầu Vàng (Bà Nà)"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "tối thứ bảy xem cầu phun lửa phun nước",
+"phu_hop": [
+"Cầu Rồng"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem cây cầu quay giữa đêm cho tàu thuyền đi qua",
+"phu_hop": [
+"Cầu sông Hàn (cầu quay)"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "tắm biển cát trắng nổi tiếng nhất thành phố",
+"phu_hop": [
+"Bãi biển Mỹ Khê",
+"Bãi Biển Thanh Bình",
+"Bãi Tắm Non Nước"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "leo núi đá vôi khám phá hang động có chùa bên trong",
+"phu_hop": [
+"Ngũ Hành Sơn",
+"Động Huyền Không",
+"Chùa Linh Ứng Non Nước"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "mua đồ lưu niệm điêu khắc bằng đá",
+"phu_hop": [
+"Làng đá mỹ nghệ Non Nước"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "chạy xe máy lên rừng ngắm voọc chà vá chân nâu",
+"phu_hop": [
+"Bán đảo Sơn Trà"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "đi đèo ven biển đẹp nhất có cửa ải xưa",
+"phu_hop": [
+"Đèo Hải Vân"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem tượng thần và vũ nữ Chăm Pa bằng sa thạch",
+"phu_hop": [
+"Bảo tàng Điêu khắc Chăm",
+"Thánh địa Mỹ Sơn"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "ghé nhà thờ màu hồng có con gà trên nóc",
+"phu_hop": [
+"Nhà Thờ Chính Tòa Đà Nẵng"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "đi chợ lớn ở trung tâm mua mắm, đặc sản khô về làm quà",
+"phu_hop": [
+"Chợ Hàn",
+"Chợ Cồn - Đà Nẵng"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "ăn vặt bình dân ở khu chợ nhiều món địa phương",
+"phu_hop": [
+"Chợ Cồn - Đà Nẵng",
+"Chợ Hàn"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "dạo chợ đêm ven sông ăn uống mua sắm buổi tối",
+"phu_hop": [
+"Chợ Đêm Sơn Trà",
+"Chợ đêm Helio",
+"Chợ Đêm An Hội"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "chơi khu giải trí trong nhà có trò chơi và chợ đêm",
+"phu_hop": [
+"Helio Center",
+"Chợ đêm Helio"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "tắm suối khoáng nóng và công viên nước trên núi",
+"phu_hop": [
+"Công viên suối khoáng nóng Núi Thần Tài"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "tìm hiểu về quần đảo Hoàng Sa",
+"phu_hop": [
+"Nhà Trưng bày Hoàng Sa"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "tham quan di tích thành cổ chống Pháp bên cửa sông",
+"phu_hop": [
+"Thành Điện Hải"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "ngắm hoàng hôn trên vịnh và câu cá ở bãi biển phía bắc thành phố",
+"phu_hop": [
+"Khu Du Lịch Xuân Thiều",
+"Vịnh Đà Nẵng"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "check in tượng cá hóa rồng phun nước bên sông",
+"phu_hop": [
+"Tượng Cá chép hóa rồng"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "đi bộ qua cây cầu treo dây văng dài nhất ra biển",
+"phu_hop": [
+"Cầu Thuận Phước"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "chụp ảnh ở công viên có mái vòm hình cánh diều bên sông",
+"phu_hop": [
+"Vườn Tượng Apec"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "đi dạo bờ sông ngắm những cây cầu lên đèn về đêm",
+"phu_hop": [
+"Sông Hàn",
+"Cầu Rồng",
+"Cầu Trần Thị Lý",
+"Cầu sông Hàn (cầu quay)"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem tranh nghệ thuật 3D chụp hình ảo diệu",
+"phu_hop": [
+"3D Museum Art in Paradise"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "bảo tàng về lịch sử chiến tranh và quân khu miền Trung",
+"phu_hop": [
+"Đà Nẵng Museum"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "muon len nui di cap treo choi ca ngay",
+"phu_hop": [
+"Sun World Bà Nà Hills",
+"Cầu Vàng (Bà Nà)"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "tam bien va an hai san o bai bien gan trung tam",
+"phu_hop": [
+"Bãi biển Mỹ Khê",
+"Bãi Biển Thanh Bình"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem phao hoa va cau rong phun lua",
+"phu_hop": [
+"Cầu Rồng",
+"Sông Hàn"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "ngắm đầm nước lợ trong xanh dưới chân đèo, ăn hàu",
+"phu_hop": [
+"Đầm Lập An"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "dạo phố cổ đèn lồng vàng ban đêm",
+"phu_hop": [
+"Phố cổ Hội An",
+"Chợ Đêm An Hội"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "chụp ảnh cây cầu cổ có mái ngói do người Nhật xây",
+"phu_hop": [
+"Chùa Cầu (Cầu Nhật Bản)"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "thả đèn hoa đăng trên sông buổi tối",
+"phu_hop": [
+"Sông Thu Bồn",
+"Phố cổ Hội An"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "đi thuyền thúng giữa rừng dừa nước",
+"phu_hop": [
+"Rừng Dừa Bảy Mẫu"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "lặn ngắm san hô ở đảo ngoài khơi",
+"phu_hop": [
+"Cù Lao Chàm",
+"Bãi Chồng"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "tham quan ngôi nhà gỗ cổ hơn 200 năm của thương nhân",
+"phu_hop": [
+"Nhà Cổ Tấn Ký",
+"Nhà cổ Phùng Hưng",
+"Nhà cổ Quân Thắng",
+"Nhà cổ Đức An"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "khám phá khu đền tháp Chăm cổ giữa thung lũng núi",
+"phu_hop": [
+"Thánh địa Mỹ Sơn"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "tắm biển yên tĩnh ít người gần phố cổ",
+"phu_hop": [
+"Biển An Bàng",
+"Biển Cửa Đại"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem hội quán của người Hoa với kiến trúc rực rỡ",
+"phu_hop": [
+"Phúc Kiên Assembly Hall",
+"Chinese Assembly Hall",
+"Trieu Chau Meeting Hall",
+"Quan Cong Temple"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem gốm sứ cổ từ những con tàu buôn đắm",
+"phu_hop": [
+"Bảo tàng Gốm sứ Mậu dịch"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "tìm hiểu văn hóa Sa Huỳnh thời tiền sử",
+"phu_hop": [
+"Bảo tàng Văn hóa Sa Huỳnh"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem show diễn thực cảnh hoành tráng về lịch sử Hội An",
+"phu_hop": [
+"Hoi An memories show"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem xiếc tre biểu diễn nghệ thuật đương đại",
+"phu_hop": [
+"Bamboo Circus"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "chơi công viên giải trí và vườn thú safari cho trẻ em",
+"phu_hop": [
+"Vinwonders Nam Hội An"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "thắp hương ngôi miếu thờ Quan Công trong phố cổ",
+"phu_hop": [
+"Quan Cong Temple"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "đi chợ buổi sáng ở phố cổ ăn cao lầu",
+"phu_hop": [
+"Chợ Hội An"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "viếng ngôi chùa trên đảo nhìn ra biển",
+"phu_hop": [
+"Chùa Hải Tạng"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "ngắm hải đăng ở cửa biển",
+"phu_hop": [
+"Hải đăng Cửa Đại"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "muon xem nha co va hoi quan nguoi hoa",
+"phu_hop": [
+"Phố cổ Hội An",
+"Nhà Cổ Tấn Ký",
+"Phúc Kiên Assembly Hall",
+"Chinese Assembly Hall",
+"Nhà cổ Phùng Hưng"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "di thuyen tren song ngam pho co ve dem",
+"phu_hop": [
+"Sông Thu Bồn",
+"Phố cổ Hội An"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "ra dao lan bien ngam san ho",
+"phu_hop": [
+"Cù Lao Chàm",
+"Bãi Chồng"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "ghe chua tren dinh nui co tuong Phat Thich Ca",
+"phu_hop": [
+"Chùa Linh Ứng Bà Nà"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "mua lồng đèn và đồ thủ công làm quà",
+"phu_hop": [
+"Phố cổ Hội An",
+"Chợ Đêm An Hội",
+"Chợ Hội An"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "đi qua cây cầu dài nối Hội An với biển",
+"phu_hop": [
+"Cầu Cửa Đại"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem các tác phẩm nghệ thuật trang phục dân tộc Việt Nam",
+"phu_hop": [
+"Bảo tàng Nghệ thuật Di sản vô giá"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "dạo công viên quảng trường lớn ven sông Hội An",
+"phu_hop": [
+"Công viên Hội An"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "viếng chùa trong lòng núi đá cẩm thạch",
+"phu_hop": [
+"Chùa Linh Ứng Non Nước",
+"Ngũ Hành Sơn",
+"Động Huyền Không"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "khám phá hang động có ánh sáng chiếu từ trần xuống",
+"phu_hop": [
+"Động Huyền Không",
+"Ngũ Hành Sơn"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "muốn đi nơi lãng mạn có cầu tình yêu và khóa móc",
+"phu_hop": [
+"Cầu Rồng",
+"Tượng Cá chép hóa rồng",
+"Sông Hàn"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "chơi trò mạo hiểm và vườn hoa kiểu Pháp trên đỉnh núi",
+"phu_hop": [
+"Sun World Bà Nà Hills"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "câu mực đêm và ăn hải sản ở làng chài ven biển",
+"phu_hop": [
+"Khu Du Lịch Xuân Thiều",
+"Bãi Biển Thanh Bình",
+"Bán đảo Sơn Trà"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "ngắm toàn cảnh thành phố và cảng từ trên đỉnh núi",
+"phu_hop": [
+"Bán đảo Sơn Trà",
+"Đèo Hải Vân"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem tranh của họa sĩ Đà Nẵng ở bảo tàng mỹ thuật",
+"phu_hop": [
+"Bảo tàng Mỹ thuật Đà Nẵng"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "đi dạo công viên ven biển buổi chiều",
+"phu_hop": [
+"Công Viên Thanh Bình",
+"Bãi Biển Thanh Bình",
+"Bãi biển Mỹ Khê"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "tham quan nhà thờ Tin Lành nhỏ trong phố cổ",
+"phu_hop": [
+"Nhà thờ Tin Lành Hội An"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem tượng đài anh hùng chiến tranh ở Điện Bàn",
+"phu_hop": [
+"Tượng đài Dũng sĩ Điện Ngọc"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "thăm bảo tàng về lịch sử thương cảng Hội An",
+"phu_hop": [
+"Bảo tàng Hội An",
+"Bảo tàng Gốm sứ Mậu dịch"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem biểu diễn bài chòi và ca nhạc dân gian",
+"phu_hop": [
+"Hoi An Traditional Art Performance House",
+"Phố cổ Hội An"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "viếng văn miếu thờ Khổng Tử của người Minh Hương",
+"phu_hop": [
+"Văn chỉ Minh Hương",
+"Minh Huong Communal House"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "ngồi thuyền trên con sông lớn của Quảng Nam về làng gốm",
+"phu_hop": [
+"Sông Thu Bồn"
+],
+"tap": "dev"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "tắm biển ngay dưới chân núi Ngũ Hành Sơn",
+"phu_hop": [
+"Bãi Tắm Non Nước",
+"Ngũ Hành Sơn"
+],
+"tap": "test"
+},
+{
+"vung": "da_nang_hoi_an",
+"cau": "xem bảo tàng về các bài thuốc cổ truyền",
+"phu_hop": [
+"Museum of Traditional Medicine"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "tham quan hoàng cung cũ của triều Nguyễn",
+"phu_hop": [
+"Đại Nội – Kinh thành Huế",
+"Điện Kiến Trung",
+"Thế Miếu",
+"Thái Tổ Miếu (hoàng thành Huế)"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "ngồi thuyền rồng nghe ca Huế trên sông về đêm",
+"phu_hop": [
+"Sông Hương"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "viếng ngôi chùa có tháp bảy tầng bên bờ sông",
+"phu_hop": [
+"Chùa Thiên Mụ"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "xem lăng vua có nội thất khảm sành sứ cầu kỳ",
+"phu_hop": [
+"Lăng Khải Định"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "đi dạo lăng vua có hồ sen và rừng thông thơ mộng",
+"phu_hop": [
+"Lăng Tự Đức",
+"Lăng Minh Mạng"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "tham quan lăng vua có kiến trúc đối xứng hài hòa với thiên nhiên",
+"phu_hop": [
+"Lăng Minh Mạng",
+"Lăng Gia Long"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "đi bộ qua cây cầu sắt nổi tiếng bắc qua sông Hương",
+"phu_hop": [
+"Cầu Trường Tiền"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "mua mè xửng, nón lá ở chợ lớn nhất Huế",
+"phu_hop": [
+"Chợ Đông Ba"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "ngắm hoàng hôn trên đầm phá lớn nhất Đông Nam Á",
+"phu_hop": [
+"Phá Tam Giang"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "leo núi rừng nguyên sinh ngắm thác nước trong vườn quốc gia",
+"phu_hop": [
+"Vườn quốc gia Bạch Mã",
+"Thác Đỗ Quyên (Bạch Mã)"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "tắm biển gần thành phố Huế",
+"phu_hop": [
+"Biển Thuận An"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "nghỉ dưỡng ở vịnh biển đẹp dưới chân đèo Hải Vân",
+"phu_hop": [
+"Vịnh Lăng Cô",
+"Đầm Lập An"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "ngắm sông Hương từ trên đồi thông vắng người",
+"phu_hop": [
+"Đồi Vọng Cảnh"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "xem cây cầu ngói cổ ở làng quê yên bình",
+"phu_hop": [
+"Cầu ngói Thanh Toàn"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "xem đấu trường voi và hổ thời nhà Nguyễn",
+"phu_hop": [
+"Hổ Quyền"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "xem nhà hát cung đình cổ nhất Việt Nam",
+"phu_hop": [
+"Duyệt Thị Đường",
+"Đại Nội – Kinh thành Huế"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "ngắm cổ vật và đồ ngự dụng của vua chúa",
+"phu_hop": [
+"Bảo tàng Mỹ thuật Cung đình Huế"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "viếng ngôi chùa thiền yên tĩnh giữa rừng thông, có tháp mộ thái giám",
+"phu_hop": [
+"Chùa Từ Hiếu"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "tham quan văn miếu thờ Khổng Tử bên sông Hương",
+"phu_hop": [
+"Văn miếu Huế"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "đi thuyền ra đầm nuôi cá, ăn hải sản đầm phá",
+"phu_hop": [
+"Đầm Chuồn",
+"Phá Tam Giang",
+"Đầm Cầu Hai"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "viếng nhà thờ chính tòa kiến trúc hiện đại ở Huế",
+"phu_hop": [
+"Nhà thờ chính tòa Phủ Cam",
+"Nhà thờ Dòng Chúa Cứu Thế, Huế"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "chụp ảnh công viên nước bỏ hoang có con rồng giữa hồ",
+"phu_hop": [
+"Công viên nước Hồ Thủy Tiên"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "tham quan lăng vua đầu tiên triều Nguyễn ở vùng xa",
+"phu_hop": [
+"Lăng Gia Long"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "thăm ngôi chùa cổ gắn với phong trào Phật giáo năm 1963",
+"phu_hop": [
+"Chùa Từ Đàm",
+"Chùa Thiên Mụ"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "đi thuyền lên điện Hòn Chén nghe hát văn",
+"phu_hop": [
+"Hòn Chén Temple"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "xem tháp Chăm cổ ven biển Huế",
+"phu_hop": [
+"Tháp Phú Diên"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "tham quan pháo đài cổ bảo vệ cửa biển",
+"phu_hop": [
+"Trấn Hải Thành"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "đi bộ qua cây cầu bắc qua sông ra cồn giữa dòng",
+"phu_hop": [
+"Cầu Dã Viên",
+"Cồn Dã Viên"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "di thuyen rong tren song nghe ca hue",
+"phu_hop": [
+"Sông Hương"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "tham quan dai noi va ngo mon",
+"phu_hop": [
+"Đại Nội – Kinh thành Huế"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "muon xem lang vua dep nhat hue",
+"phu_hop": [
+"Lăng Khải Định",
+"Lăng Tự Đức",
+"Lăng Minh Mạng"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "di cho mua dac san hue",
+"phu_hop": [
+"Chợ Đông Ba"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "trekking rung bach ma ngam thac",
+"phu_hop": [
+"Vườn quốc gia Bạch Mã",
+"Thác Đỗ Quyên (Bạch Mã)"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "xem nơi thờ các vua Nguyễn trong hoàng thành",
+"phu_hop": [
+"Thế Miếu",
+"Thái Tổ Miếu (hoàng thành Huế)",
+"Đại Nội – Kinh thành Huế"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "ngắm điện vua Khải Định từng ở trong Tử Cấm Thành",
+"phu_hop": [
+"Điện Kiến Trung"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "đến bảo tàng tìm hiểu cuộc đời Bác Hồ ở Huế",
+"phu_hop": [
+"Bảo tàng Hồ Chí Minh",
+"Khu Tưởng Niệm Chủ Tịch Hồ Chí Minh"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "đi dạo công viên ven sông Hương có tượng nghệ thuật",
+"phu_hop": [
+"Công Viên Thương Bạc",
+"Công viên Nguyễn Văn Trỗi",
+"Công Viên 3/2"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "xem lăng của vua trị vì ngắn ngủi bên cạnh lăng Tự Đức",
+"phu_hop": [
+"Lăng Kiến Phúc",
+"Lăng Dục Đức"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "xem tranh của họa sĩ Lê Bá Đảng",
+"phu_hop": [
+"Le Ba Dang Art Museum"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "nhà vườn Huế có cây cảnh và không gian yên tĩnh",
+"phu_hop": [
+"Boi Tran Garden"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "tắm biển và ăn hải sản ở vịnh đẹp phía nam Huế",
+"phu_hop": [
+"Vịnh Lăng Cô"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "chèo kayak trên đầm nước lợ có núi bao quanh",
+"phu_hop": [
+"Đầm Lập An"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "đi chợ đêm ven sông ăn chè Huế",
+"phu_hop": [
+"Chợ Đông Ba",
+"Sông Hương"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "viếng ngôi chùa cổ trên đồi Hàm Long nơi có trường Phật học",
+"phu_hop": [
+"Báo Quốc Pagoda"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "xem lăng Thiệu Trị ít khách du lịch",
+"phu_hop": [
+"Lăng Thiệu Trị"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "ngắm thành quách tường thành cổ và cửa thành",
+"phu_hop": [
+"Đại Nội – Kinh thành Huế",
+"Trấn Hải Thành"
+],
+"tap": "dev"
+},
+{
+"vung": "hue",
+"cau": "xem chùa có tượng Phật Di Lặc và lầu chuông bên sông Đông Ba",
+"phu_hop": [
+"Chùa Diệu Đế"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "nghe nhạc cụ dân tộc và xem múa cung đình ở nhà hát",
+"phu_hop": [
+"Duyệt Thị Đường",
+"Nhà hát Sông Hương"
+],
+"tap": "test"
+},
+{
+"vung": "hue",
+"cau": "đạp xe về làng quê ngắm đồng lúa và cầu ngói",
+"phu_hop": [
+"Cầu ngói Thanh Toàn"
+],
+"tap": "dev"
+}
+]

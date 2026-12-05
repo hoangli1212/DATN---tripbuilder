@@ -1,0 +1,58 @@
+{
+ "ghi": "Đợt 3 (02/12/2026): Côn Đảo (nguồn chỉ ghi tên phố), Châu Đốc, Phan Rang (vùng Ninh Thuận), Tuy Hòa (vùng Phú Yên). Cà Mau, Hà Tiên chưa có nguồn ngoài Foody.",
+ "vung": {"Côn Đảo": ["con_dao", "Côn Đảo"], "Châu Đốc": ["chau_doc", "Châu Đốc"], "Phan Rang": ["ninh_thuan", "Phan Rang"],
+          "Tuy Hòa": ["phu_yen", "Tuy Hòa"]},
+ "trang": {
+  "CD1": "MIA.vn 01/2025: 11 quán ngon Côn Đảo @ https://mia.vn/cam-nang-du-lich/diem-danh-11-quan-ngon-con-dao-chiem-tron-trai-tim-tin-do-an-uong-6955",
+  "CD12": "MIA.vn 01/2025: 11 quán ngon Côn Đảo @ https://mia.vn/cam-nang-du-lich/diem-danh-11-quan-ngon-con-dao-chiem-tron-trai-tim-tin-do-an-uong-6955 | MIA.vn 05/2026: nhà hàng Côn Đảo @ https://mia.vn/cam-nang-du-lich/top-7-nha-hang-con-dao-noi-tieng-ban-khong-nen-bo-qua-6769",
+  "CD2": "MIA.vn 05/2026: nhà hàng Côn Đảo @ https://mia.vn/cam-nang-du-lich/top-7-nha-hang-con-dao-noi-tieng-ban-khong-nen-bo-qua-6769",
+  "CH1": "VinWonders 10/2025: lẩu mắm Châu Đốc @ https://vinwonders.com/vi/wonderpedia/news/lau-mam-chau-doc-an-giang/",
+  "CH2": "VinWonders 09/2025: bún cá Châu Đốc @ https://vinwonders.com/vi/wonderpedia/news/bun-ca-chau-doc-an-giang/",
+  "PR1": "VinWonders 07/2025: ăn vặt Phan Rang @ https://vinwonders.com/vi/wonderpedia/news/an-vat-phan-rang/",
+  "PR2": "Toplist: nhà hàng, quán ăn ngon Ninh Thuận @ https://toplist.vn/top-list/nha-hang-quan-an-ngon-noi-tieng-o-ninh-thuan-39983.htm",
+  "TH1": "MIA.vn 09/2023: quán ngon Phú Yên @ https://mia.vn/cam-nang-du-lich/cung-ghi-chep-lai-top-quan-ngon-o-phu-yen-2057",
+  "TH2": "VinWonders 07/2025: quán ốc Tuy Hòa @ https://vinwonders.com/vi/wonderpedia/news/dat-tui-10-quan-oc-tuy-hoa-ngon/"
+ },
+ "ghi_trang": {"CH2": "Lấy từ phần tóm tắt cuối bài nguồn – nên kiểm lại."},
+ "dong": "
+Q|Côn Đảo|Cơm niêu Sài Gòn Côn Đảo|Cơm niêu||Tô Hiệu|07:00|21:00|||CD1
+Q|Côn Đảo|Bar 200|Món Tây||Nguyễn Văn Linh|17:00|21:00|50000|250000|CD1
+Q|Côn Đảo|Bún riêu Bà 2 Khiêm|Bún riêu cua|22|Nguyễn Huệ|06:00|09:00|20000|35000|CD1
+Q|Côn Đảo|Quán Dê Lang Thang|Dê nướng, hải sản|1A|Võ Thị Sáu|09:00|23:00|||CD1
+Q|Côn Đảo|Quán ăn Gia Đình|Bún bò Huế, lẩu, hải sản nướng||Trần Phú|||||CD1
+Q|Côn Đảo|Quán Hải Sản Sang Tuyền|Hải sản||Nguyễn Huệ|09:00|22:00|50000|500000|CD1
+Q|Côn Đảo|Nhà hàng Thu Ba|Hải sản, ốc vú nàng||Võ Thị Sáu|09:00|23:00|60000|300000|CD12
+Q|Côn Đảo|Nhà hàng Tri Kỷ|Hải sản, cua mặt trăng||Nguyễn Đức Thuận|09:00|23:00|||CD1
+Q|Côn Đảo|Nhà hàng Thanh Bình|Bún bò Huế, cơm hến||Phạm Văn Đồng|06:00|21:00|||CD1
+Q|Côn Đảo|Nhà hàng hải sản Ớt|Hải sản||Nguyễn Đức Thuận|09:00|22:00|||CD2
+Q|Châu Đốc|Lẩu mắm Quê Tui|Lẩu mắm|160|Trưng Nữ Vương|06:30|22:00|280000|280000|CH1
+Q|Châu Đốc|Lẩu mắm Mỹ Huệ|Lẩu mắm|104|Bạch Đằng|07:00|21:00|300000|300000|CH1
+Q|Châu Đốc|Lẩu mắm Bảy Bồng|Lẩu mắm|20|Sương Nguyệt Anh|08:00|20:00|400000|400000|CH1
+Q|Châu Đốc|Quán Ăn Lưu Luyến|Lẩu mắm|135|Trưng Nữ Vương|08:30|21:30|||CH1
+Q|Châu Đốc|Lộc Vừng Quán|Lẩu mắm|175|Trưng Nữ Vương|09:00|23:00|||CH1
+Q|Châu Đốc|Hội Quán Châu Đốc|Lẩu mắm|68|Hoàng Diệu|08:00|22:00|320000|380000|CH1
+Q|Châu Đốc|Bún Cá Bé Hai|Bún cá|185|Trưng Nữ Vương|16:00|22:00|||CH2
+Q|Châu Đốc|Bún cá Cô The|Bún cá|92|Trần Hưng Đạo|07:00|22:00|||CH2
+Q|Châu Đốc|Bún cá Vân|Bún cá|105|Phan Đình Phùng|08:30|18:30|||CH2
+Q|Châu Đốc|Bún cá 4 Lý Thường Kiệt|Bún cá|4|Lý Thường Kiệt|07:00|11:00|||CH2
+Q|Phan Rang|Nhà hàng Four Seasons|Hải sản||16 Tháng 4|06:00|23:00|||PR2
+Q|Phan Rang|Le Napoli|Món Pháp, Ý|03|Nguyễn Thị Minh Khai|10:00|22:00|||PR2
+Q|Phan Rang|Cơm niêu Lộc Ký|Cơm niêu|81|16 Tháng 4|10:00|22:00|||PR2
+Q|Phan Rang|Nhà hàng chay Om Vegetarian|Món chay||Cao Bá Quát|06:00|22:00|||PR2
+Q|Phan Rang|Nhà hàng Hương Việt|Lẩu riêu cua bắp bò|283A|Ngô Gia Tự|09:00|22:00|||PR2
+Q|Phan Rang|Nhà hàng Cừu Ông Vương|Thịt cừu nướng, lẩu cừu|123|Trần Quang Diệu|08:00|22:00|||PR2
+Q|Phan Rang|Cầu Nghiêng Quán|Dông nướng muối ớt||Thống Nhất|||||PR2
+Q|Phan Rang|Quán ốc Thảo|Ốc|29|Nguyễn Trãi|18:00|22:00|15000|50000|PR1
+Q|Phan Rang|Cháo lòng Ngô Quyền|Cháo lòng|21|Ngô Quyền|16:00|20:00|25000|25000|PR1
+Q|Phan Rang|Chả lụi LaGi|Chả lụi||Nguyễn Trực|07:00|22:00|||PR1
+Q|Tuy Hòa|Ốc Ngon 25K|Ốc|74B|Nguyễn Huệ|11:30|23:00|||TH2
+Q|Tuy Hòa|Quán Ốc Nẫu|Ốc|233|Điện Biên Phủ|11:00|23:00|||TH2
+Q|Tuy Hòa|Bò tơ Dì Mai|Bò tơ nướng tảng|350|Trần Hưng Đạo|10:00|22:00|40000|160000|TH1
+Q|Tuy Hòa|Bún sứa Hoàng Linh|Bún sứa|166|Hùng Vương|06:00|22:00|20000|50000|TH1
+Q|Tuy Hòa|Quán Yến|Bánh hỏi lòng heo|118|Hùng Vương|06:00|11:00|15000|33000|TH1
+Q|Tuy Hòa|Bánh xèo Lê Thánh Tôn|Bánh xèo|20|Lê Thánh Tôn|||15000|30000|TH1
+Q|Tuy Hòa|Bánh canh cá lóc Bà Cả|Bánh canh cá lóc|27|Tản Đà|14:00|21:00|15000|20000|TH1
+Q|Tuy Hòa|Nhà hàng Sala Tuy Hòa Beach|Mắt cá ngừ đại dương, lẩu|51|Độc Lập|06:00|23:00|45000|400000|TH1
+Q|Tuy Hòa|Nhà hàng Hoàng Gia|Cua Huỳnh Đế, hải sản|262|Hùng Vương|08:00|22:00|20000|250000|TH1
+"
+}

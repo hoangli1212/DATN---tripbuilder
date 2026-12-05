@@ -1,0 +1,52 @@
+﻿cau_hinh,cach,nhiem_vu,MRR,R@1,R@5,nDCG@5,P@1
+A,1 vector,test_tour,0.4693,0.3239,0.6698,,
+A,1 vector + TF-IDF a=0.8,test_tour,0.6007,0.4434,0.8019,,
+A,1 vector,test_ngoai,0.2605,0.1397,0.3521,,
+A,1 vector + TF-IDF a=0.8,test_ngoai,0.3094,0.1808,0.4315,,
+A,1 vector,user_test,0.6602,,,0.5981,0.5625
+A,1 vector + TF-IDF a=0.7,user_test,0.7788,,,0.7259,0.7
+A,nhieu vector (max),test_tour,0.6503,0.5126,0.8239,,
+A,nhieu vector (max) + TF-IDF a=0.9,test_tour,0.6425,0.478,0.8553,,
+A,nhieu vector (max),test_ngoai,0.3024,0.1726,0.4151,,
+A,nhieu vector (max) + TF-IDF a=0.9,test_ngoai,0.3202,0.1904,0.4521,,
+A,nhieu vector (max),user_test,0.6884,,,0.6358,0.5625
+A,nhieu vector (max) + TF-IDF a=0.8,user_test,0.7542,,,0.7189,0.6625
+B,1 vector,test_tour,0.4933,0.3239,0.6918,,
+B,1 vector + TF-IDF a=0.7,test_tour,0.6496,0.4874,0.8365,,
+B,1 vector,test_ngoai,0.275,0.137,0.3959,,
+B,1 vector + TF-IDF a=0.7,test_ngoai,0.3423,0.2096,0.4671,,
+B,1 vector,user_test,0.724,,,0.6937,0.625
+B,1 vector + TF-IDF a=0.8,user_test,0.7781,,,0.7652,0.6625
+B,nhieu vector (max),test_tour,0.6776,0.5377,0.8459,,
+B,nhieu vector (max) + TF-IDF a=0.8,test_tour,0.6944,0.544,0.9182,,
+B,nhieu vector (max),test_ngoai,0.2795,0.1685,0.3699,,
+B,nhieu vector (max) + TF-IDF a=0.8,test_ngoai,0.3151,0.1986,0.4123,,
+B,nhieu vector (max),user_test,0.6544,,,0.6077,0.5125
+B,nhieu vector (max) + TF-IDF a=0.8,user_test,0.7948,,,0.7417,0.7125
+C,1 vector,test_tour,0.5865,0.4214,0.7893,,
+C,1 vector + TF-IDF a=0.8,test_tour,0.6831,0.5377,0.8585,,
+C,1 vector,test_ngoai,0.333,0.2055,0.463,,
+C,1 vector + TF-IDF a=0.8,test_ngoai,0.3611,0.2301,0.4918,,
+C,1 vector,user_test,0.7234,,,0.685,0.625
+C,1 vector + TF-IDF a=0.8,user_test,0.7972,,,0.7649,0.6875
+C,nhieu vector (max),test_tour,0.7079,0.5818,0.8679,,
+C,nhieu vector (max) + TF-IDF a=0.7,test_tour,0.6953,0.544,0.9119,,
+C,nhieu vector (max),test_ngoai,0.3085,0.2,0.3932,,
+C,nhieu vector (max) + TF-IDF a=0.7,test_ngoai,0.34,0.2233,0.4438,,
+C,nhieu vector (max),user_test,0.6989,,,0.6802,0.575
+C,nhieu vector (max) + TF-IDF a=0.6,user_test,0.7605,,,0.723,0.65
+C+KS,1 vector,test_tour,0.6044,0.456,0.7704,,
+C+KS,1 vector + TF-IDF a=0.7,test_tour,0.6963,0.5566,0.8742,,
+C+KS,1 vector,test_ngoai,0.3336,0.1973,0.4767,,
+C+KS,1 vector + TF-IDF a=0.7,test_ngoai,0.3725,0.237,0.5178,,
+C+KS,1 vector,user_test,0.7336,,,0.6916,0.6375
+C+KS,1 vector + TF-IDF a=0.7,user_test,0.8051,,,0.7718,0.725
+C+KS,nhieu vector (max),test_tour,0.7054,0.5755,0.8648,,
+C+KS,nhieu vector (max) + TF-IDF a=0.7,test_tour,0.7004,0.544,0.9182,,
+C+KS,nhieu vector (max),test_ngoai,0.3002,0.1849,0.389,,
+C+KS,nhieu vector (max) + TF-IDF a=0.7,test_ngoai,0.3423,0.2205,0.4548,,
+C+KS,nhieu vector (max),user_test,0.6535,,,0.6199,0.5125
+C+KS,nhieu vector (max) + TF-IDF a=0.8,user_test,0.7693,,,0.7277,0.675
+TF-IDF,moc,test_tour,0.6325,0.4748,0.8365,,
+TF-IDF,moc,test_ngoai,0.315,0.2068,0.4096,,
+TF-IDF,moc,user_test,0.6775,,,0.6486,0.5625

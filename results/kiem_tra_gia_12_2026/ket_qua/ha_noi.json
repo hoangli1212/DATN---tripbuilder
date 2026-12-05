@@ -1,0 +1,192 @@
+{
+ "vung": "ha_noi",
+ "nguon": {
+  "nhandan": {
+   "url": "https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html",
+   "ngay": "2023-12",
+   "ten": "Mức phí tham quan mới các di tích Hà Nội (Nhân Dân); vẫn áp dụng – Hà Nội miễn phí 17 di tích dịp Tết 2026"
+  },
+  "dth": {
+   "url": "https://vinpearl.com/vi/bao-tang-dan-toc-hoc-viet-nam",
+   "ngay": "",
+   "ten": "Vinpearl: giá vé Bảo tàng Dân tộc học"
+  },
+  "mt": {
+   "url": "https://thoibaotaichinhvietnam.vn/phi-tham-quan-bao-tang-my-thuat-viet-nam-tu-10000-40000-dongluot-59634.html",
+   "ngay": "",
+   "ten": "Thời báo Tài chính: phí tham quan Bảo tàng Mỹ thuật Việt Nam 10.000–40.000 đ"
+  },
+  "cotco": {
+   "url": "https://vinpearl.com/vi/cot-co-ha-noi",
+   "ngay": "",
+   "ten": "Vinpearl: Cột cờ Hà Nội người lớn 20.000 đ"
+  },
+  "coloa": {
+   "url": "https://vinpearl.com/vi/cam-nang-tham-quan-thanh-co-loa",
+   "ngay": "",
+   "ten": "Vinpearl: Cổ Loa người lớn 30.000 đ, học sinh / người già 15.000 đ"
+  },
+  "huong": {
+   "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/du-lich-chua-huong",
+   "ngay": "2026",
+   "ten": "Vietnam Airlines: vé thắng cảnh ~120.000 + đò ~110.000; cáp treo khứ hồi 260.000 (2026)"
+  },
+  "lang": {
+   "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/lich-mo-cua-lang-chu-tich-ho-chi-minh",
+   "ngay": "2025",
+   "ten": "Lăng Chủ tịch Hồ Chí Minh không thu phí"
+  },
+  "bs_7": {
+   "url": "https://dulich.pro.vn/thanh-co-son-tay",
+   "ngay": "2025",
+   "ten": "Dulich.Pro.Vn (2025): thành cổ Sơn Tây không thu vé tham quan"
+  },
+  "bs_8": {
+   "url": "https://mia.vn/cam-nang-du-lich/linh-thieng-de-n-qua-n-tha-nh-tran-giu-phia-bac-thanh-thang-long-12211",
+   "ngay": "",
+   "ten": "MIA.vn: đền Quán Thánh 10.000 đ/người, trẻ em miễn phí"
+  },
+  "bs_9": {
+   "url": "https://dantri.com.vn/giai-tri/rap-xiec-trung-uong-ban-ve-online-gia-100000-200000-dongghe-20260723091746475.htm",
+   "ngay": "2026-07-23",
+   "ten": "Dân trí 07/2026: Rạp Xiếc Trung ương bán vé online 100.000–200.000 đ/ghế tùy vị trí, suất diễn"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Văn Miếu Quốc Tử Giám",
+   "kl": "giu",
+   "gia": 70000,
+   "n": "nhandan"
+  },
+  {
+   "ten": "Hoàng Thành Thăng Long",
+   "kl": "giu",
+   "gia": 100000,
+   "n": "nhandan"
+  },
+  {
+   "ten": "Nhà tù Hỏa Lò",
+   "kl": "giu",
+   "gia": 50000,
+   "n": "nhandan"
+  },
+  {
+   "ten": "Đền Ngọc",
+   "kl": "giu",
+   "gia": 50000,
+   "n": "nhandan",
+   "ghi": "đền Ngọc Sơn"
+  },
+  {
+   "ten": "Bảo Tàng Dân Tộc Học",
+   "kl": "giu",
+   "gia": 40000,
+   "n": "dth"
+  },
+  {
+   "ten": "Bảo tàng Mỹ thuật Việt Nam",
+   "kl": "giu",
+   "gia": 40000,
+   "tre": 10000,
+   "n": "mt"
+  },
+  {
+   "ten": "Cột Cờ Hà Nội",
+   "kl": "doi",
+   "gia": 20000,
+   "n": "cotco"
+  },
+  {
+   "ten": "Cổ Loa",
+   "kl": "doi",
+   "gia": 30000,
+   "n": "coloa"
+  },
+  {
+   "ten": "Động Hương Tích",
+   "kl": "giu",
+   "gia": 230000,
+   "n": "huong",
+   "ghi": "vé thắng cảnh + đò; cáp treo tính riêng"
+  },
+  {
+   "ten": "Lăng Bác",
+   "kl": "mien_phi",
+   "n": "lang"
+  },
+  {
+   "ten": "Phủ Chủ tịch",
+   "kl": "trong_ve",
+   "cha": "Khu di tích Phủ Chủ tịch – Nhà sàn Bác Hồ (40.000 đ)"
+  },
+  {
+   "ten": "Núi Tản Viên",
+   "kl": "trong_ve",
+   "cha": "Vườn quốc gia Ba Vì (60.000 đ)"
+  },
+  {
+   "ten": "Hồ Hoàn Kiếm",
+   "kl": "cong_cong",
+   "ghi": "hồ công cộng; 30.000 đ cũ là vé đền Ngọc Sơn"
+  },
+  {
+   "ten": "Tượng Đài Lý Thái Tổ",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Đài tưởng niệm các Anh hùng liệt sĩ",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Vườn bách thảo Hà Nội",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Vườn Thực Vật Hà Nội",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Thành Cổ Sơn Tây",
+   "kl": "mien_phi",
+   "ghi": "gửi xe 5.000–10.000 đ",
+   "n": "bs_7"
+  },
+  {
+   "ten": "Đền Quán Thánh",
+   "kl": "giu",
+   "gia": 10000,
+   "n": "bs_8"
+  },
+  {
+   "ten": "Núi Hàm Lợn",
+   "kl": "chua_thay_phi",
+   "ghi": "một nguồn nói có thu phí cổng nhưng không ghi số tiền"
+  },
+  {
+   "ten": "Rạp Xiếc Trung Ương",
+   "kl": "giu",
+   "gia": 200000,
+   "ghi": "lấy mức cao của khoảng giá",
+   "n": "bs_9"
+  },
+  {
+   "ten": "Văn miếu Mao Điền",
+   "kl": "chua_thay_phi"
+  },
+  {
+   "ten": "Văn miếu Xích Đằng",
+   "kl": "chua_thay_phi"
+  },
+  {
+   "ten": "Vườn Hồng",
+   "kl": "cong_cong",
+   "ghi": "vườn hoa trong khu đô thị (OSM leisure=garden)"
+  },
+  {
+   "ten": "Thiền Viện Trúc Lâm Tây Thiên",
+   "kl": "cong_cong",
+   "ghi": "thiền viện – nơi thờ tự; cáp treo Tây Thiên khứ hồi khoảng 260.000 đ (giá trong tour) tính riêng"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+[
+ {
+  "buoc": "Bước 0 – Cấu hình",
+  "giay": 0.2,
+  "tham_so": {
+   "python": "3.12.6",
+   "lightgbm": "4.7.0",
+   "mo_hinh": "LGBMRanker (lambdarank)",
+   "luoi": {
+    "num_leaves": [
+     7,
+     15,
+     31
+    ],
+    "learning_rate": [
+     0.05,
+     0.1
+    ],
+    "min_child_samples": [
+     20,
+     50
+    ]
+   },
+   "co_dinh": {
+    "objective": "lambdarank",
+    "n_estimators": 1500,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "verbose": -1
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "dac_trung": [
+    "pho_bien",
+    "pho_bien_thang",
+    "pho_bien_kieu",
+    "chuyen_vung",
+    "cung_nguoi",
+    "kc_vung_truoc",
+    "da_den",
+    "mua_tb_mm",
+    "ngay_mua_lon",
+    "tmax_tb",
+    "ngay_nang_nong",
+    "ngay_ret",
+    "ngay_gio_manh",
+    "mua_lech",
+    "the_bien_dao",
+    "the_nui_deo",
+    "the_thac_hang",
+    "the_song_ho",
+    "the_tam_linh",
+    "the_lich_su",
+    "the_bao_tang",
+    "the_cho",
+    "the_vui_choi",
+    "the_cong_vien",
+    "the_ngam_canh",
+    "the_cong_trinh",
+    "log_so_dia_diem",
+    "log_so_ngay_tour",
+    "co_kieu",
+    "nguon_anh",
+    "thang",
+    "so_vung_truoc"
+   ],
+   "chia": "theo người 60/20/20 (seed 42): train / val (chọn tham số) / test (báo cáo một lần)",
+   "md5": {
+    "chuoi_vung_tripadvisor.csv": "bafa08e3ead4",
+    "hanh_trinh.csv": "f5ffe23112bb",
+    "khi_hau_vung_thang.csv": "11d9ec05a2e8",
+    "vung.csv": "77b74bc2680b"
+   }
+  },
+  "ket_qua": {}
+ },
+ {
+  "buoc": "Bước 1 – Nạp dữ liệu và chia tập",
+  "giay": 0.2,
+  "tham_so": {
+   "nguon": "TripAdvisor (Zenodo 7967494) + ảnh YFCC / Commons",
+   "ung_vien": "33 vùng"
+  },
+  "ket_qua": {
+   "so_lan_chon_vung": 7646,
+   "so_nguoi": 4234,
+   "theo_nguon": {
+    "tripadvisor": 5981,
+    "anh": 1665
+   },
+   "theo_tap": {
+    "A": 4601,
+    "C": 1532,
+    "B": 1513
+   },
+   "co_kieu_chuyen_di": 5111,
+   "lan_chon_co_vung_truoc": 3412
+  }
+ },
+ {
+  "buoc": "Bước 2 – Tạo mẫu",
+  "giay": 10.5,
+  "tham_so": {
+   "moi_mau": "1 lần chọn vùng, xếp hạng 33 vùng",
+   "thong_ke_train": "out-of-fold 5 phần theo người"
+  },
+  "ket_qua": {
+   "so_mau": {
+    "A": 4601,
+    "B": 1513,
+    "C": 1532
+   },
+   "so_dac_trung": 32
+  }
+ },
+ {
+  "buoc": "Bước 3 – Chọn siêu tham số trên B",
+  "giay": 18.7,
+  "tham_so": {
+   "luoi": {
+    "num_leaves": [
+     7,
+     15,
+     31
+    ],
+    "learning_rate": [
+     0.05,
+     0.1
+    ],
+    "min_child_samples": [
+     20,
+     50
+    ]
+   },
+   "tieu_chi": "NDCG@10 (≈ NDCG@5 vì 33 ứng viên) trên B"
+  },
+  "ket_qua": {
+   "chon": {
+    "num_leaves": 7,
+    "learning_rate": 0.1,
+    "min_child_samples": 20
+   },
+   "chenh_lech": 0.0087
+  }
+ },
+ {
+  "buoc": "Bước 4 – Train cuối (3 seed) và đánh giá MỘT LẦN trên C",
+  "giay": 9.9,
+  "tham_so": {
+   "tham_so": {
+    "num_leaves": 7,
+    "learning_rate": 0.1,
+    "min_child_samples": 20
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "ket_qua": {
+   "so_cay": [
+    338,
+    160,
+    172
+   ],
+   "mo_hinh": "D:\\DoAnTotNghiep\\tripbuilder\\models\\lgbm_goi_y_vung.txt"
+  }
+ }
+]

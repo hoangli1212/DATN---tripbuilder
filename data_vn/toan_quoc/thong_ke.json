@@ -1,0 +1,59 @@
+{
+ "bo_tour": "tour_vn2",
+ "vung": 33,
+ "dia_diem": 1301,
+ "dia_diem_theo_nguon": {
+  "tour": 1086,
+  "ba_vung": 149,
+  "wikidata_yfcc": 66
+ },
+ "dia_diem_co_wikidata": 400,
+ "hanh_trinh": 13122,
+ "hanh_trinh_theo_nguon": {
+  "tour": 9476,
+  "yfcc": 2992,
+  "commons": 654
+ },
+ "hanh_trinh_ge2_diem": {
+  "tour": 6213,
+  "yfcc": 880,
+  "commons": 157
+ },
+ "luot_ghe": 30193,
+ "chuyen_diem": 17071,
+ "nguoi_dung_yfcc": 715,
+ "nguoi_dung_commons": 289,
+ "nhom_tour": 2373,
+ "tap_theo_nguon": {
+  "commons": {
+   "A": 392,
+   "C": 131,
+   "B": 131
+  },
+  "tour": {
+   "A": 5685,
+   "B": 1896,
+   "C": 1895
+  },
+  "yfcc": {
+   "A": 1795,
+   "B": 599,
+   "C": 598
+  }
+ },
+ "cau_mo_ta": 24536,
+ "cau_theo_tap": {
+  "train": 14968,
+  "test": 4826,
+  "val": 4742
+ },
+ "tai_lieu": 1149,
+ "chuoi_vung_luot": 7256,
+ "chuoi_vung_nguoi": 3230,
+ "chuoi_vung_nguoi_ge2_vung": 2031,
+ "anh_trong_khung": 98596,
+ "anh_sau_loc": 50601,
+ "anh_gan_dia_diem": 17432,
+ "commons_anh": 4293,
+ "commons_anh_gan_dia_diem": 4053
+}

@@ -1,0 +1,22 @@
+{
+ "ghi": "Đợt 3b (02/12/2026): Phong Nha – nguồn không ghi địa chỉ, chỉ nhận quán TRÙNG TÊN trên OpenStreetMap (Jaccard ≥ 0,8) trong thị trấn.",
+ "cho_phep_khong_pho": true,
+ "vung": {"Phong Nha": ["phong_nha", "Phong Nha"]},
+ "trang": {
+  "PN": "Jungle Boss Tours 2026: quán ăn Phong Nha – Kẻ Bàng @ https://junglebosstours.com/vi/kham-pha/blog-du-lich/quan-an-du-lich-phong-nha-ke-bang | Jungle Boss Tours 2026: Best Restaurants in Phong Nha @ https://junglebosstours.com/explorer/tourism-blog/phong-nha-restaurants",
+  "PN2": "Jungle Boss Tours 2026: Best Restaurants in Phong Nha @ https://junglebosstours.com/explorer/tourism-blog/phong-nha-restaurants"
+ },
+ "dong": "
+Q|Phong Nha|Phong Nha Family Restaurant|Cơm, phở, bánh xèo, món kho niêu|||||||PN
+Q|Phong Nha|The Rice House Phong Nha|Bò lá lốt, cà tím kho tộ|||||||PN
+Q|Phong Nha|Tree House Cafe & Restaurant|Món Á – Âu|||||||PN
+Q|Phong Nha|The Villas Restaurant Phong Nha|Steak, pasta|||||||PN
+Q|Phong Nha|Quán gà nướng Chính Hà|Gà nướng chấm muối chéo|||||||PN
+Q|Phong Nha|Bamboo Chopstick Restaurant|Món Việt, spaghetti|||||||PN
+Q|Phong Nha|Phong Nha Vegan Restaurant|Buffet chay|||||||PN
+Q|Phong Nha|Ganesh Indian Restaurant|Cà ri Ấn Độ|||||||PN
+Q|Phong Nha|Friendly Garden Restaurant|Nem, thịt nướng, bún|||||||PN2
+Q|Phong Nha|Lantern Vietnamese Restaurant|Cà ri, canh kiểu Việt|||||||PN2
+Q|Phong Nha|Drifter's Paradise Pizza|Pizza|||||||PN2
+"
+}

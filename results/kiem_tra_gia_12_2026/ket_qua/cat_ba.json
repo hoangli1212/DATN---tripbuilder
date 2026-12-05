@@ -1,0 +1,35 @@
+{
+ "vung": "cat_ba",
+ "nguon": {
+  "lanha": {
+   "url": "https://mia.vn/cam-nang-du-lich/kham-pha-vinh-lan-ha-noi-tieng-the-gioi-21220",
+   "ngay": "2026",
+   "ten": "Vé tham quan vịnh Lan Hạ 2026 (BQL vịnh Lan Hạ): người lớn 120.000 đ, trẻ em 60.000 đ"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Vịnh Lan Hạ Hải Phòng",
+   "kl": "doi",
+   "gia": 120000,
+   "tre": 60000,
+   "n": "lanha",
+   "ghi": "phí thắng cảnh; tàu / tour tính riêng"
+  },
+  {
+   "ten": "Île des Trois Sommets",
+   "kl": "trong_ve",
+   "cha": "vé tham quan vịnh Lan Hạ (120.000 đ)"
+  },
+  {
+   "ten": "Đảo Khỉ",
+   "kl": "trong_ve",
+   "cha": "vé tham quan vịnh Lan Hạ (120.000 đ)"
+  },
+  {
+   "ten": "Đảo Đầu Bê",
+   "kl": "trong_ve",
+   "cha": "vé tham quan vịnh Lan Hạ (120.000 đ)"
+  }
+ ]
+}

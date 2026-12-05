@@ -1,0 +1,13 @@
+{
+ "a": 0.7,
+ "k": 1,
+ "lam": 0.5,
+ "chon_tren": "val cau mo ta tour ngan (MRR)",
+ "MRR_test": 0.4428,
+ "doi_cau_hinh_app": false,
+ "giu": {
+  "a": 0.7,
+  "k": 3,
+  "lam": 0.0
+ }
+}

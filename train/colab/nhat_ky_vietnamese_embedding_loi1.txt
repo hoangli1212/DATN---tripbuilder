@@ -1,0 +1,126 @@
+
+=== BUOC 1. Kiểm tra GPU + cài thư viện (Runtime > Change runtime type > T4 GPU) ===
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+--- xong (6 s)
+
+=== BUOC 2. Lấy dữ liệu: Google Drive (ưu tiên) hoặc tải file zip lên ===
+['ba_vung-dia-diem.csv', 'cau_hoi_nguoi_dung_ba_vung.json', 'du_lieu_train_cosine.csv']
+--- xong (0 s)
+
+=== BUOC 3. Cấu hình ===
+{'BASE': 'AITeamVN/Vietnamese_Embedding', 'EPOCHS': 4, 'LR': 2e-05, 'BS': 32, 'MAX_LEN': 128, 'THEM_KHACH_SAN': True, 'CAU_MOI_TAI_LIEU': 40, 'SEED': 0, 'KIEN_NHAN': 2, 'TEN_RA': 'mo_hinh_vietnamese_embedding', 'DONG_BANG_EMB': False, 'SO_LOP_TRAIN': 6, 'TACH_TU': False, 'TIEN_TO': False, 'GRAD_CKPT': False}
+--- xong (0 s)
+
+=== BUOC 4. Nạp dữ liệu ===
+dia diem 156 ({'da_nang_hoi_an': np.int64(88), 'hue': np.int64(68)}) | cau train 4911 | val 1009 | test tour 318 | test ngoai 1321 | user dev/test 41/80 | cau khach san 1855
+--- xong (2 s)
+
+=== BUOC 5. Hàm điểm + đánh giá (xếp hạng trong CÙNG VÙNG) ===
+--- xong (0 s)
+
+=== BUOC 6. Tạo bộ ba train (câu đã che tên, câu dương, âm khó cùng vùng) ===
+5758 bo ba train (dia diem 4519, khach san 1239)
+  hoi : hiện nay [địa điểm] nằm trên đường lê trực phường thuận thành thành phố 
+  duong: Tham quan: - Đại Nội: hoàng cung xưa của 13 vị vua triều Nguyễn, tham quan Ngọ Môn, Điện T 
+  am  : Boi Tran Garden. Loại: Bảo tàng & nghệ thuật.
+  hoi : trong quy mô sinh thái cảnh quan trang thông tin mab của unesco mô tả khu dự trữ sinh quyể 
+  duong: Thông tin cùng nguồn cho biết phạm vi tổ chức tham quan gồm các thôn Thanh Tam Đông, Vạn L 
+  am  : Bờ biển Hội An chịu tác động xói lở trong nhiều năm;
+  hoi : the service is ok except in the restaurant were the really didn t like their work and were 
+  duong: If you are travelling on your own or as a young couple, and can handle the heat in the roo 
+  am  : We rented a bike at the port and unfortunatly the wheel broke on the way.
+--- xong (2 s)
+
+=== BUOC 7. Đánh giá mô hình GỐC (chưa tinh chỉnh) để làm mốc ===
+                                   cach         tap       MRR    nDCG@5
+0                              1 vector   test_tour  0.438692       NaN
+1             1 vector + TF-IDF (a=0.4)   test_tour  0.648969       NaN
+2                              1 vector  test_ngoai  0.251977       NaN
+3             1 vector + TF-IDF (a=0.4)  test_ngoai  0.335537       NaN
+4                              1 vector   user_test  0.631695  0.588756
+5             1 vector + TF-IDF (a=0.5)   user_test  0.758104  0.745634
+6                    nhiều vector (max)   test_tour  0.622918       NaN
+7   nhiều vector (max) + TF-IDF (a=0.5)   test_tour  0.671943       NaN
+8                    nhiều vector (max)  test_ngoai  0.273573       NaN
+9   nhiều vector (max) + TF-IDF (a=0.5)  test_ngoai  0.319007       NaN
+10                   nhiều vector (max)   user_test  0.546665  0.528396
+11  nhiều vector (max) + TF-IDF (a=0.6)   user_test  0.771682  0.760580
+--- xong (125 s)
+
+=== BUOC 8. Train (vòng lặp PyTorch tự viết: không phụ thuộc phiên bản trainer của sentence-transformers) ===
+tham so duoc train: 75.6 / 567.8 trieu
+Traceback (most recent call last):
+  File "D:\DoAnTotNghiep\tripbuilder\colab\chay_tung_buoc.py", line 20, in <module>
+    exec(compile(than, f"o:{tieu_de.strip()}", "exec"), g)
+  File "o:8. Train (vòng lặp PyTorch tự viết: không phụ thuộc phiên bản trainer của sentence-transformers)", line 55, in <module>
+  File "o:5. Hàm điểm + đánh giá (xếp hạng trong CÙNG VÙNG)", line 6, in ma_hoa
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\sentence_transformers\SentenceTransformer.py", line 623, in encode
+    out_features = self.forward(features, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\sentence_transformers\SentenceTransformer.py", line 690, in forward
+    input = module(input, **module_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\sentence_transformers\models\Transformer.py", line 393, in forward
+    output_states = self.auto_model(**trans_features, **kwargs, return_dict=False)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\transformers\models\xlm_roberta\modeling_xlm_roberta.py", line 977, in forward
+    encoder_outputs = self.encoder(
+                      ^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\transformers\models\xlm_roberta\modeling_xlm_roberta.py", line 632, in forward
+    layer_outputs = layer_module(
+                    ^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\transformers\models\xlm_roberta\modeling_xlm_roberta.py", line 521, in forward
+    self_attention_outputs = self.attention(
+                             ^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\transformers\models\xlm_roberta\modeling_xlm_roberta.py", line 448, in forward
+    self_outputs = self.self(
+                   ^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\transformers\models\xlm_roberta\modeling_xlm_roberta.py", line 326, in forward
+    query_layer = self.transpose_for_scores(self.query(hidden_states))
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\DoAnTotNghiep\massive_steps\external\venv_sthgcn\Lib\site-packages\torch\nn\modules\linear.py", line 125, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: mat1 and mat2 must have the same dtype, but got Half and Float

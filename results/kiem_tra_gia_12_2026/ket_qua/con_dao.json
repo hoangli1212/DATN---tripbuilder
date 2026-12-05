@@ -1,0 +1,47 @@
+{
+ "vung": "con_dao",
+ "nguon": {
+  "bs_0": {
+   "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/bao-tang-con-dao",
+   "ngay": "",
+   "ten": "Vietnam Airlines: vé 50.000 đ/người/lượt cho 5 điểm (Bảo tàng Côn Đảo, Nhà Chúa Đảo, Trại Phú Hải…)"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Nghĩa Trang Hàng Dương",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Hòn Bà",
+   "kl": "trong_ve",
+   "cha": "Vườn quốc gia Côn Đảo"
+  },
+  {
+   "ten": "Hòn Bảy Cạnh",
+   "kl": "trong_ve",
+   "cha": "Vườn quốc gia Côn Đảo"
+  },
+  {
+   "ten": "Hòn Tre Lớn",
+   "kl": "trong_ve",
+   "cha": "Vườn quốc gia Côn Đảo"
+  },
+  {
+   "ten": "Hòn Trọc",
+   "kl": "trong_ve",
+   "cha": "Vườn quốc gia Côn Đảo"
+  },
+  {
+   "ten": "Hòn Tài Lớn",
+   "kl": "trong_ve",
+   "cha": "Vườn quốc gia Côn Đảo"
+  },
+  {
+   "ten": "Bảo Tàng Côn Đảo",
+   "kl": "giu",
+   "gia": 50000,
+   "n": "bs_0"
+  }
+ ]
+}

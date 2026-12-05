@@ -1,0 +1,80 @@
+{
+ "nguon": {
+  "wikipedia": {
+   "cap_tho": 3636,
+   "loai_nhieu": 220,
+   "giu": 3342
+  },
+  "wikivoyage": {
+   "cap_tho": 119,
+   "loai_nhieu": 5,
+   "giu": 114
+  },
+  "wiki_nhac_ten": {
+   "cap_tho": 1728,
+   "loai_nhieu": 286,
+   "giu": 808
+  },
+  "web_mo_ta": {
+   "cap_tho": 2847,
+   "loai_nhieu": 793,
+   "giu": 2016
+  },
+  "bao": {
+   "cap_tho": 394,
+   "loai_nhieu": 79,
+   "giu": 315
+  },
+  "ivivu_luu_tru": {
+   "cap_tho": 8677,
+   "loai_nhieu": 7661,
+   "giu": 870
+  },
+  "ivivu_tour": {
+   "cap_tho": 7072,
+   "loai_nhieu": 4488,
+   "giu": 864
+  },
+  "tripadvisor": {
+   "cap_tho": 252,
+   "loai_nhieu": 166,
+   "giu": 85
+  },
+  "hienbm": {
+   "cap_tho": 48,
+   "loai_nhieu": 31,
+   "giu": 2
+  }
+ },
+ "bi_cat_vi_vuot_150": 2233,
+ "cau_moi": 6183,
+ "cau_moi_theo_nguon": {
+  "wikipedia": 2531,
+  "web_mo_ta": 1977,
+  "wiki_nhac_ten": 554,
+  "ivivu_tour": 435,
+  "ivivu_luu_tru": 345,
+  "bao": 190,
+  "wikivoyage": 99,
+  "tripadvisor": 50,
+  "hienbm": 2
+ },
+ "cau_moi_theo_tap": {
+  "train": 3947,
+  "test": 1321,
+  "val": 915
+ },
+ "cau_tour_cu": 1954,
+ "tong": 8137,
+ "tong_theo_tap": {
+  "train": 4911,
+  "test": 2203,
+  "val": 1023
+ },
+ "dia_diem": 156,
+ "dia_diem_co_cau": 142,
+ "dia_diem_co_5_cau": 134,
+ "dia_diem_co_20_cau": 104,
+ "dia_diem_mo_rong_co_cau": 51,
+ "wikipedia_bai": 86
+}

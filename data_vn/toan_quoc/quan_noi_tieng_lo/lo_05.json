@@ -1,0 +1,46 @@
+{
+ "ghi": "Đợt 4 (02/12/2026): Cà Mau, Hà Tiên, Mộc Châu, Tây Ninh (chỉ quán trong thành phố Tây Ninh). Mai Châu, Lý Sơn, Khe Sanh, Cát Tiên, Tây Bắc: không có nguồn ghi địa chỉ đủ để định vị.",
+ "vung": {"Cà Mau": ["ca_mau", "Cà Mau"], "Hà Tiên": ["ha_tien", "Hà Tiên"], "Mộc Châu": ["moc_chau", "Mộc Châu"],
+          "Tây Ninh": ["tay_ninh", "Tây Ninh"], "Cao Bằng": ["cao_bang", "Cao Bằng"]},
+ "trang": {
+  "CM1": "MIA.vn 06/2025: quán ăn ngon Cà Mau @ https://mia.vn/cam-nang-du-lich/danh-sach-quan-an-ngon-ca-mau-10057",
+  "HT1": "Mytour 11/2026: 8 địa điểm ẩm thực Hà Tiên @ https://mytour.vn/vi/blog/bai-viet/8-dia-diem-thuong-thuc-am-thuc-tai-ha-tien.html",
+  "MC2": "Toplist: nhà hàng, quán ăn ngon Mộc Châu @ https://toplist.vn/top-list/nha-hang-va-quan-an-ngon-khong-the-bo-qua-khi-den-moc-chau-7392.htm",
+  "MC23": "Toplist: nhà hàng, quán ăn ngon Mộc Châu @ https://toplist.vn/top-list/nha-hang-va-quan-an-ngon-khong-the-bo-qua-khi-den-moc-chau-7392.htm | Mytour 11/2026: địa điểm ăn ngon Mộc Châu @ https://mytour.vn/vi/blog/xep-hang/top-12-dia-diem-an-ngon-tai-phuong-moc-chau-son-la-mytour.html",
+  "MC3": "Mytour 11/2026: địa điểm ăn ngon Mộc Châu @ https://mytour.vn/vi/blog/xep-hang/top-12-dia-diem-an-ngon-tai-phuong-moc-chau-son-la-mytour.html",
+  "TN4": "Toplist: quán bánh canh ngon Tây Ninh @ https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tay-ninh-47514.htm",
+  "CB1": "Toplist 2026: nhà hàng, quán ăn ngon Cao Bằng @ https://toplist.vn/top-list/nha-hang-quan-an-ngon-nhat-cao-bang-43541.htm"
+ },
+ "ghi_trang": {"CB1": "Nguồn không ghi món; món lấy theo tên quán."},
+ "dong": "
+Q|Cà Mau|Hủ tiếu mực A Vòi|Hủ tiếu mực|52|Lý Thường Kiệt|06:30|23:00|||CM1
+Q|Cà Mau|Nem nướng Thanh Hương|Nem nướng|112|Bùi Thị Trường|08:30|22:00|||CM1
+Q|Cà Mau|Quán Cây Sứ|Bún nước lèo|49|Châu Văn Đặng|06:00|22:00|||CM1
+Q|Cà Mau|Bánh tầm cay Lan|Bánh tầm cay||Bùi Thị Xuân|06:00|23:00|20000|20000|CM1
+Q|Cà Mau|Lẩu mắm Đồng Quê|Lẩu mắm|91A|Tôn Đức Thắng|07:00|22:00|||CM1
+Q|Cà Mau|Bánh khọt Cô 3 Phượng|Bánh khọt|37B|Nguyễn Hữu Lễ|07:00|21:00|||CM1
+Q|Cà Mau|Quán ốc Cô Ba|Ốc, hải sản|135|Nguyễn Tất Thành|16:00|01:00|30000|50000|CM1
+Q|Cà Mau|Quán nhậu Bốn Phương|Chuột đồng nướng|102|Quốc lộ 1A|07:00|22:00|||CM1
+Q|Cà Mau|Nhà hàng Hoàng Hổ|Hải sản, gà nướng lá chuối|255|Trần Hưng Đạo|08:30|22:30|||CM1
+Q|Cà Mau|Nhà hàng Tân Tân|Gà nướng, mực trứng chiên nước mắm|153|Nguyễn Đình Chiểu|08:00|22:00|||CM1
+Q|Hà Tiên|Quán cơm Hiền|Cơm, lẩu hải sản|07|Quốc lộ 80|06:00|21:00|||HT1
+Q|Hà Tiên|Quán Cây Bàng|Gỏi cá trích|273|Quốc lộ 80|11:00|22:00|||HT1
+Q|Hà Tiên|Hải Sản 5 Lửa|Cua cà ri, hàu nướng|36|Đặng Thùy Trâm|11:00|23:30|||HT1
+Q|Hà Tiên|Quán Ốc Lượm|Ốc, sò huyết|60/1|Mạc Cửu|17:00|23:00|||HT1
+Q|Hà Tiên|Nhà hàng Xuân Thạnh|Hủ tiếu, cơm gà, lẩu hải sản|20|Trần Hầu|06:00|21:00|||HT1
+Q|Mộc Châu|Quán cá hồi Vườn Đào|Cá hồi||Quốc lộ 6|06:00|23:00|||MC23
+Q|Mộc Châu|Nhà hàng Đông Hải|Bê chao, nướng, lẩu|316|Trần Huy Liệu|06:00|22:00|||MC23
+Q|Mộc Châu|Trịnh Hậu Quán|Lẩu riêu cua, lẩu bò||Nguyễn Lương Bằng|||||MC23
+Q|Mộc Châu|Nhà hàng Xuân Dung BBQ|Lẩu, nướng|333|Lê Thanh Nghị|17:00|00:00|||MC2
+Q|Mộc Châu|Nhà hàng Tuân Gù|Gà nướng lu, lợn mẹt|336|Nguyễn Lương Bằng|09:00|23:00|||MC23
+Q|Mộc Châu|Nhà hàng cá hồi 64|Cá hồi, bê chao||Quốc lộ 6|07:00|22:00|||MC23
+Q|Mộc Châu|Nhà hàng 75 – Trâu Tây Bắc|Nộm trâu, trâu xào|359|Hoàng Quốc Việt|06:00|23:00|||MC3
+Q|Mộc Châu|Nhà hàng Hoa Mộc Châu|Gà nướng, bê chao|86|Hoàng Quốc Việt|08:00|23:00|||MC3
+Q|Tây Ninh|Gia Gia Food|Bánh canh cua|5|Nam Kỳ Khởi Nghĩa|11:00|21:00|||TN4
+Q|Tây Ninh|Hủ tiếu bánh canh Sơn Ka 3|Bánh canh Trảng Bàng|59|Nguyễn Trãi|14:00|23:00|||TN4
+Q|Tây Ninh|Bánh canh Trảng Bàng Út Thiên|Bánh canh Trảng Bàng|88|Nguyễn Đình Chiểu|11:00|22:00|||TN4
+Q|Cao Bằng|Nhà hàng Huy Linh (Vua Vịt Trời)|Vịt trời|08|Ngọc Xuân|08:00|22:00|||CB1
+Q|Cao Bằng|Á Đông BBQ Cao Bằng|Đồ nướng|018|Phố Cũ|07:00|22:00|||CB1
+Q|Cao Bằng|Lẩu Phố|Lẩu|15|Kim Đồng|10:00|23:30|||CB1
+"
+}

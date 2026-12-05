@@ -1,0 +1,70 @@
+{
+ "vung": "phu_yen",
+ "nguon": {
+  "bs_0": {
+   "url": "https://vneconomy.vn/phu-yen-tang-gia-ve-tham-quan-ganh-da-dia-bai-mon-mui-dien.htm",
+   "ngay": "2023",
+   "ten": "VnEconomy: Nghị quyết 19/2023/NQ-HĐND Phú Yên – vé Gành Đá Đĩa 40.000 đ/người (gồm bảo hiểm)"
+  },
+  "bs_1": {
+   "url": "https://vneconomy.vn/phu-yen-tang-gia-ve-tham-quan-ganh-da-dia-bai-mon-mui-dien.htm",
+   "ngay": "2023",
+   "ten": "VnEconomy: Nghị quyết 19/2023/NQ-HĐND Phú Yên – vé danh thắng Bãi Môn – Mũi Điện 30.000 đ/người/lần"
+  },
+  "bs_2": {
+   "url": "https://vinpearl.com/vi/thap-nhan-phu-yen-dak-lak",
+   "ngay": "",
+   "ten": "Vinpearl / MIA.vn: tháp Nhạn miễn phí tham quan, mở 6:30–23:00"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Hòn Bịp",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Chùa",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Nưa",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Yến",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Ghềnh Đá Đĩa",
+   "kl": "doi",
+   "gia": 40000,
+   "tre": 10000,
+   "n": "bs_0"
+  },
+  {
+   "ten": "Mũi Điện",
+   "kl": "doi",
+   "gia": 30000,
+   "n": "bs_1"
+  },
+  {
+   "ten": "Bãi Môn",
+   "kl": "trong_ve",
+   "cha": "vé danh thắng Bãi Môn – Mũi Điện (30.000 đ)"
+  },
+  {
+   "ten": "Tháp Nhạn",
+   "kl": "mien_phi",
+   "n": "bs_2"
+  },
+  {
+   "ten": "Hòn Ông",
+   "kl": "chua_thay_phi",
+   "ghi": "đảo đi bằng tàu của resort, tính riêng"
+  }
+ ]
+}

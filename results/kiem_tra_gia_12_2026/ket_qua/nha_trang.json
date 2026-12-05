@@ -1,0 +1,109 @@
+{
+ "vung": "nha_trang",
+ "nguon": {
+  "ponagar": {
+   "url": "https://www.finhay.com.vn/cac-diem-tham-quan-tai-nha-trang-dep",
+   "ngay": "2026",
+   "ten": "Finhay (cập nhật 2026): Tháp Bà Ponagar 30.000 đ/người"
+  },
+  "honmun": {
+   "url": "https://mia.vn/cam-nang-du-lich/cap-nhat-gia-ve-cac-diem-tham-quan-co-thu-phi-o-nha-trang-1084",
+   "ngay": "",
+   "ten": "MIA.vn: Hòn Mun vé vào khu bảo tồn 22.000 đ/người lớn (chưa gồm tàu)"
+  },
+  "bs_2": {
+   "url": "https://vinwonders.com/vi/wonderpedia/news/thuy-cung-tri-nguyen-kinh-nghiem-kham-pha-chi-tiet/",
+   "ngay": "2026",
+   "ten": "Vinwonders (bảng giá 2026): Thủy cung Trí Nguyên trên Hòn Miễu 170.000 đ người lớn, 85.000 đ trẻ em"
+  },
+  "bs_3": {
+   "url": "https://vinpearl.com/vi/cap-nhat-cac-tour-nha-trang-hap-dan-gia-tot-nhieu-uu-dai",
+   "ngay": "",
+   "ten": "Vinpearl: tour biển đảo Nha Trang từ 600.000 đ/người"
+  },
+  "bs_4": {
+   "url": "https://mia.vn/cam-nang-du-lich/cap-nhat-gia-ve-cac-diem-tham-quan-co-thu-phi-o-nha-trang-1084",
+   "ngay": "2025-03-11",
+   "ten": "MIA.vn 03/2025: vé tham quan Hòn Tằm 360.000 đ người lớn, trẻ dưới 1 m miễn phí"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Tháp Bà Ponagar",
+   "kl": "giu",
+   "gia": 30000,
+   "n": "ponagar"
+  },
+  {
+   "ten": "Hòn Mun",
+   "kl": "doi",
+   "gia": 22000,
+   "tre": 12000,
+   "n": "honmun",
+   "ghi": "vé vào khu bảo tồn biển, chưa gồm tàu"
+  },
+  {
+   "ten": "Hòn Một",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Lớn",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Hèo",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Sam",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Thị",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Dốc Lết",
+   "kl": "cong_cong",
+   "ghi": "bãi biển công cộng"
+  },
+  {
+   "ten": "Hòn Miễu",
+   "kl": "doi",
+   "gia": 170000,
+   "tre": 85000,
+   "ghi": "tàu / ca-nô ra đảo từ ~150.000 đ tính riêng",
+   "n": "bs_2"
+  },
+  {
+   "ten": "Hòn Tre",
+   "kl": "trong_ve",
+   "cha": "VinWonders Nha Trang (đảo Hòn Tre)"
+  },
+  {
+   "ten": "Vịnh Nha Trang",
+   "kl": "giu",
+   "gia": 600000,
+   "ghi": "đây là giá tour 3–4 đảo, vịnh không bán vé",
+   "n": "bs_3"
+  },
+  {
+   "ten": "Hòn Tằm",
+   "kl": "doi",
+   "gia": 360000,
+   "tre": 250000,
+   "ghi": "gói tắm bùn + ăn trưa đến khoảng 1.040.000 đ (Vinpearl)",
+   "n": "bs_4"
+  },
+  {
+   "ten": "Hòn Nội",
+   "kl": "chua_thay_phi",
+   "ghi": "đảo nhỏ ngoài khơi Cam Lâm (Wikidata Q32199869), không phải đảo Yến; tàu tính riêng"
+  }
+ ]
+}

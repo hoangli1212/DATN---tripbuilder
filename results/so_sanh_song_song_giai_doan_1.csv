@@ -1,0 +1,11 @@
+﻿ho,bien_the,tham_so,seed,so_cay,giay,NDCG10_B
+XGBoost,day du,"{'max_depth': 4, 'learning_rate': 0.05}",0,227,39.9,0.6353
+XGBoost,day du,"{'max_depth': 4, 'learning_rate': 0.1}",0,168,32.2,0.6366
+XGBoost,day du,"{'max_depth': 6, 'learning_rate': 0.05}",0,149,31.8,0.6352
+XGBoost,day du,"{'max_depth': 6, 'learning_rate': 0.1}",0,83,22.3,0.6366
+XGBoost,day du,"{'max_depth': 8, 'learning_rate': 0.05}",0,57,20.1,0.6256
+XGBoost,day du,"{'max_depth': 8, 'learning_rate': 0.1}",0,19,14.1,0.6217
+CatBoost,day du,"{'depth': 6, 'learning_rate': 0.05}",0,127,95.4,0.6315
+CatBoost,day du,"{'depth': 6, 'learning_rate': 0.1}",0,111,85.5,0.6337
+CatBoost,day du,"{'depth': 8, 'learning_rate': 0.05}",0,161,118.1,0.635
+CatBoost,day du,"{'depth': 8, 'learning_rate': 0.1}",0,53,59.7,0.6338

@@ -1,0 +1,652 @@
+﻿ma_dd,ten,vung,nguon_tim_thay,wikidata,osm,lat_moi,lon_moi,vung_moi,cach_cu_km,de_xuat
+150,Tháp Bà,Nha Trang,,,,,,,,khong_thay
+156,Chợ Nổi Cái Răng,Cần Thơ,wikidata;osm,Q10748803,way/1455066447 amenity=marketplace,10.005,105.746,Cần Thơ,0.0,xac_nhan
+157,Bến Ninh Kiều,Cần Thơ,,,,,,,,khong_thay
+159,Suối Lê Nin,Cao Bằng,osm,,way/1376476251 waterway=stream,22.9735651,106.0491481,Cao Bằng,1.1,xac_nhan
+161,Phố Biển Nha Trang,Nha Trang,,,,,,,,khong_thay
+164,Đền Ngọc,Hà Nội,wikidata;osm,Q3517494,way/178995262 amenity=place_of_worship,21.030694444444446,105.85239166666666,Hà Nội,6.8,sua
+172,Chợ Đầm,Nha Trang,,,,,,,,khong_thay
+174,Nhà Thờ Chánh Tòa,Nha Trang,,,,,,,,khong_thay
+178,Thung Lũng Mường Hoa,Sa Pa,,,,,,,,khong_thay
+180,Bãi Cháy,Hạ Long,wikidata;osm,Q5004916,relation/19272137 boundary=administrative,20.96583333,107.03472222,Hạ Long,0.0,xac_nhan
+181,Đèo Thung Khe,Mai Châu,,,,,,,,khong_thay
+183,Đèo Ô Quy Hồ,Sa Pa,wikidata,Q10840552,,22.353333333333,103.76444444444,Sa Pa,2.2,sua
+184,Sông Tiền,Mỹ Tho - Bến Tre,wikidata,Q2784618,,10.310277777778,106.44111111111,Mỹ Tho - Bến Tre,8.9,sua
+185,Đồi Cát Bay,Phan Thiết,,,,,,,,khong_thay
+188,Sông Hậu,Cần Thơ,wikidata;osm,Q978743,relation/9733186 waterway=river,9.5166666666667,106.21666666667,Cần Thơ,75.1,sua
+192,Rừng Tràm Trà Sư,Châu Đốc,wikidata;osm,Q16480259,way/170193928 natural=wetland,10.585556,105.058611,Châu Đốc,14.9,sua
+193,Cao Nguyên Đá Đồng Văn,Hà Giang,wikidata,Q10744325,,23.192222222222224,105.19694444444444,Hà Giang,35.3,sua
+195,Chợ Đêm Nha Trang,Nha Trang,,,,,,,,khong_thay
+200,Tịnh Xá Ngọc Hòa,Quy Nhơn,osm,,node/5336909223 amenity=place_of_worship,13.8863064,109.2906604,Quy Nhơn,14.0,sua
+202,Nghĩa Trang Hàng Dương,Côn Đảo,wikidata,Q5962923,,8.694444444444445,106.6138888888889,Côn Đảo,0.2,xac_nhan
+203,Chợ Tình Sapa,Sa Pa,,,,,,,,khong_thay
+208,Bãi Tắm Hoàng Hậu,Quy Nhơn,osm,,node/1636134720 tourism=viewpoint,13.742535,109.215564,Quy Nhơn,1.4,xac_nhan
+209,Bò Sữa Long Thành,TP.HCM,,,,,,,,khong_thay
+210,Sông Son,Phong Nha,wikidata;osm,Q7560599,relation/19776560 waterway=river,17.716666666667,106.41666666667,Phong Nha,21.1,sua
+213,Đèo Mã Pì Lèng,Hà Giang,wikidata,Q6949928,,23.24,105.4,Hà Giang,8.5,sua
+216,Hang Luồn,Hạ Long,osm,,way/350288583 natural=water,20.8516806,107.096706,Cát Bà,0.3,xac_nhan
+217,Cầu Kính Rồng Mây,Sa Pa,osm,,node/11377886669 tourism=attraction,22.3727007,103.7572886,Sa Pa,0.4,xac_nhan
+218,Đồi Chè Cầu Đất,Đà Lạt,osm,,node/6546337786 tourism=artwork,11.8777526,108.5603366,Đà Lạt,0.0,xac_nhan
+220,Mũi Điện,Phú Yên,wikidata;osm,Q10796335,node/1336487731 natural=cape,12.89649,109.45696,Phú Yên,26.7,sua
+221,Đèo Đá Trắng,Mai Châu,,,,,,,,khong_thay
+224,Nhà Thờ Tắc Sậy,Cà Mau,,,,,,,,khong_thay
+226,Thác Dải Yếm,Mộc Châu,osm,,node/4958586922 waterway=waterfall,20.817975,104.591686,Mộc Châu,0.6,xac_nhan
+227,Phong Nha Kẻ Bàng,Phong Nha,wikidata,Q23513,,17.533333333333,106.15,Phong Nha,18.6,sua
+229,Bãi Nhát,Côn Đảo,,,,,,,,khong_thay
+232,Chợ Đêm Phú Quốc,Phú Quốc,osm,,node/13706395650 historic=city_gate,10.3255207,103.8575543,Phú Quốc,16.5,sua
+233,Vinpearl Safari Phú Quốc,Phú Quốc,osm,,way/753491820 tourism=zoo,10.3393964,103.8950113,Phú Quốc,0.5,xac_nhan
+235,Pác Bó,Cao Bằng,wikidata;osm,Q7263979,way/1368088426 place=square,22.978,106.054,Cao Bằng,0.0,xac_nhan
+240,Vườn Nho,TP.HCM,,,,,,,,khong_thay
+241,Viện Hải Dương Học,Nha Trang,,,,,,,,khong_thay
+243,Đông Nam,Ninh Bình,wikidata;osm,Q8079935,node/9833977849 place=village,19.743888888889,105.71888888889,Ninh Bình,9.4,sua
+246,Sông Tiền,Cần Thơ,wikidata;osm,Q2784618,way/857523801 waterway=river,10.310277777778,106.44111111111,Mỹ Tho - Bến Tre,52.0,sua
+248,Thác Dray Nur,Tây Nguyên,osm,,node/5744397029 waterway=waterfall,12.5405291,107.8904044,Tây Nguyên,0.1,xac_nhan
+249,Công Viên Phù Đổng,Nha Trang,,,,,,,,khong_thay
+250,Thiền Viện Trúc Lâm,Cần Thơ,osm,,node/4709395094 amenity=place_of_worship,9.9896795,105.7037191,Cần Thơ,8.5,sua
+251,Bàu Trúc,Ninh Thuận,,,,,,,,khong_thay
+252,Chùa Hộ Quốc,Phú Quốc,,,,,,,,khong_thay
+254,Chợ Cốc Lếu,Sa Pa,,,,,,,,khong_thay
+255,Nam Cát Tiên,Cát Tiên,wikidata;osm,Q1995483,node/12777622721 place=village,11.41389,107.44583,Cát Tiên,1.4,xac_nhan
+256,Làng Hoa Vạn Thành,Đà Lạt,,,,,,,,khong_thay
+261,Tháp Chàm,Ninh Thuận,wikidata,Q1069757,,11.601827,108.946528,Ninh Thuận,1.4,xac_nhan
+262,Thác Tiên Sa,Sa Pa,,,,,,,,khong_thay
+263,Cu Chi Tunnels,TP.HCM,wikidata,Q192721,,11.061,106.526,TP.HCM,36.8,sua
+268,Hang Múa,Ninh Bình,wikidata;osm,Q112004414,node/9942272682 natural=cave_entrance,20.23218,105.94085,Ninh Bình,4.3,sua
+271,Làng Cà Phê Trung Nguyên,Tây Nguyên,wikidata,Q10787424,,12.6909,108.0447,Tây Nguyên,2.1,sua
+273,Dốc Lết,Nha Trang,,,,,,,,khong_thay
+274,Ba Ngòi,Nha Trang,wikidata;osm,Q10736933,relation/16139323 boundary=administrative,11.91611111,109.1188889,Nha Trang,0.0,xac_nhan
+275,Đồi Mộng Mơ,Đà Lạt,wikidata;osm,Q10841894,way/473551454 leisure=resort,11.97858056,108.4449194,Đà Lạt,4.2,sua
+277,Sunset Sanato,Phú Quốc,,,,,,,,khong_thay
+278,Mũi Né Phan Thiết,Phan Thiết,,,,,,,,khong_thay
+279,Miếu Bà Chúa Xứ,TP.HCM,,,,,,,,khong_thay
+280,Thung Lũng Mai Châu,Mai Châu,,,,,,,,khong_thay
+282,Làng Chài Hàm Ninh,Phú Quốc,,,,,,,,khong_thay
+283,Vũng Chùa Đảo Yến,Phong Nha,,,,,,,,khong_thay
+284,Quần Thể Danh Thắng Tràng An,Ninh Bình,wikidata,Q10810559,,20.2557,105.9156,Ninh Bình,0.5,xac_nhan
+285,Tượng Đài Mẹ Suốt,Phong Nha,osm,,node/8716478190 tourism=artwork,17.4654591,106.6271418,Phong Nha,0.0,xac_nhan
+288,Thung Lũng Mận Nà Ka,Mộc Châu,,,,,,,,khong_thay
+289,Thác Pongour,Đà Lạt,wikidata;osm,Q10825668,node/11964064649 waterway=waterfall,11.6875,108.265,Đà Lạt,33.6,sua
+290,Chùa Một Mái,Hạ Long,,,,,,,,khong_thay
+291,Đèo Khau Phạ,Tây Bắc,wikidata,Q6400989,,21.775,104.271667,Tây Bắc,0.0,xac_nhan
+292,Chùa Sắc Tứ Khải Đoan,Tây Nguyên,,,,,,,,khong_thay
+293,Chùa Khmer,Cần Thơ,,,,,,,,khong_thay
+295,Làng Du Lịch Mỹ Khánh,Cần Thơ,,,,,,,,khong_thay
+296,Cầu Cần Thơ,Cần Thơ,wikidata,Q1151193,,10.035,105.8125,Cần Thơ,3.4,sua
+297,Phố Cổ Hoa Lư,Ninh Bình,osm,,node/14178043098 tourism=guest_house,20.2628483,105.9663084,Ninh Bình,0.3,xac_nhan
+300,Chùa Đất Sét,Cần Thơ,,,,,,,,khong_thay
+301,Chùa Thanh Lương,Phú Yên,osm,,way/903827683 amenity=place_of_worship,13.1816945,109.2957709,Phú Yên,56.0,sua
+305,Chùa Tam Chúc,Ninh Bình,osm,,node/6707397287 amenity=place_of_worship,20.5641197,105.8196687,Ninh Bình,1.9,xac_nhan
+307,Chợ Đêm Sapa,Sa Pa,,,,,,,,khong_thay
+310,Chùa Bà,Tây Ninh,wikidata,Q1063916,,10.75291,106.66117,TP.HCM,86.9,sua
+311,Đỉnh Núi Fansipan,Sa Pa,,,,,,,,khong_thay
+313,Vinwonders Nha Trang,Nha Trang,osm,,way/1353575545 tourism=theme_park,12.2173958,109.2412179,Nha Trang,0.1,xac_nhan
+314,Cồn Thới Sơn,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+316,Chùa Gò,Tây Ninh,,,,,,,,khong_thay
+321,Khu Du Lịch Mỹ Khánh,Cần Thơ,,,,,,,,khong_thay
+322,Đảo Điệp Sơn,Phú Yên,,,,,,,,khong_thay
+323,Hồ Cốc,TP.HCM,,,,,,,,khong_thay
+325,Nhà Thờ Con Gà,Đà Lạt,wikidata,Q10800904,,11.936524,108.437674,Đà Lạt,0.0,xac_nhan
+327,Núi Hoàng Liên Sơn,Sa Pa,osm,,node/4889677915 place=locality,22.5583067,103.4105348,Sa Pa,50.7,sua
+329,Sông Hồng,Hà Nội,osm,,way/470770722 waterway=river,21.1410043,105.7150009,Hà Nội,19.5,sua
+330,Địa Trung Hải Phú Quốc,Phú Quốc,,,,,,,,khong_thay
+331,Buôn Jun,Tây Nguyên,osm,,relation/21174171 boundary=administrative,13.0571247,108.3608996,Tây Nguyên,74.3,sua
+332,Làng Chài Mũi Né,Phan Thiết,,,,,,,,khong_thay
+333,Chùa Linh Phong,Quy Nhơn,,,,,,,,khong_thay
+334,Bikini Beach,Phan Thiết,osm,,node/10285606509 tourism=attraction,10.8507611,108.0458677,Phan Thiết,0.1,xac_nhan
+335,Suối Hoa Lan,Nha Trang,,,,,,,,khong_thay
+336,Lào Cai Sapa,Sa Pa,,,,,,,,khong_thay
+337,Cồn Lân,Mỹ Tho - Bến Tre,wikidata;osm,Q16480765,way/26753391 place=island,10.33236111111111,106.33013888888888,Mỹ Tho - Bến Tre,3.6,sua
+338,Cầu Kính Tình Yêu,Mộc Châu,,,,,,,,khong_thay
+339,Thiền Viện Trúc Lâm,Hà Nội,,,,,,,,khong_thay
+342,Làng Gốm,TP.HCM,,,,,,,,khong_thay
+344,Cầu Rạch Miễu,Cần Thơ,wikidata,Q2684873,,10.337,106.344,Mỹ Tho - Bến Tre,45.9,sua
+345,Bãi Nồm,Nha Trang,,,,,,,,khong_thay
+346,Notre Dame,TP.HCM,,,,,,,,khong_thay
+347,Hồ Bơi,TP.HCM,osm,,way/338920137 leisure=swimming_pool,10.8071088,106.8437524,TP.HCM,10.9,sua
+349,Phố Sơn,Hà Nội,,,,,,,,khong_thay
+350,Đèo Cao Bắc,Cao Bằng,wikidata,Q32607035,,22.556111111111,106.08305555556,Cao Bằng,7.4,sua
+351,Quảng Trường Quy Nhơn,Quy Nhơn,,,,,,,,khong_thay
+352,Khu Du Lịch Con Sẻ Tre,Nha Trang,,,,,,,,khong_thay
+355,Dragon Park,Hạ Long,wikidata,Q28449757,,20.955479,107.049652,Hạ Long,0.2,xac_nhan
+356,Bờ Kè Hàm Tiến,Phan Thiết,,,,,,,,khong_thay
+358,Miếu Bà Chúa Xứ,Cần Thơ,,,,,,,,khong_thay
+359,Tòa Thánh Cao Đài,Tây Ninh,,,,,,,,khong_thay
+360,Vinwonders Phú Quốc,Phú Quốc,osm,,way/660104575 tourism=theme_park,10.3384012,103.8546749,Phú Quốc,17.8,sua
+362,Suối Tiên,TP.HCM,wikidata;osm,Q2930683,node/12487574493 place=village,10.863885,106.802173,TP.HCM,15.4,sua
+363,Bãi Đá Ông Địa,Phan Thiết,,,,,,,,khong_thay
+364,Vịnh Cam Ranh,Nha Trang,wikidata;osm,Q11072051,relation/16028844 natural=bay,11.998153,109.219372,Nha Trang,3.4,sua
+365,Mũi Gành Dầu,Phú Quốc,wikidata,Q32493534,,10.375833333333,103.83888888889,Phú Quốc,23.7,sua
+366,Vườn Nho Ninh Thuận,Ninh Thuận,,,,,,,,khong_thay
+367,Đỉnh Fansipan,Sa Pa,,,,,,,,khong_thay
+375,Sông Đồng Nai,Cát Tiên,wikidata;osm,Q2330067,relation/11322123 waterway=river,10.93028,106.82389,TP.HCM,0.0,xac_nhan
+378,Mekong River,Mỹ Tho - Bến Tre,wikidata;osm,Q8177459,node/6308020516 tourism=guest_house,10.242323,106.633923,Mỹ Tho - Bến Tre,30.6,sua
+380,Thiền Viện Trúc Lâm Chánh Giác,Mỹ Tho - Bến Tre,osm,,node/6275850985 amenity=place_of_worship,10.5436476,106.1659021,Mỹ Tho - Bến Tre,28.1,sua
+381,Làng Chài Xưa,Phan Thiết,,,,,,,,khong_thay
+382,Fansipan Nóc Nhà Đông Dương,Sa Pa,,,,,,,,khong_thay
+383,Hồ Kỳ Lân,Ninh Bình,,,,,,,,khong_thay
+386,Vườn Dâu Tây,Đà Lạt,,,,,,,,khong_thay
+387,Thiền Viện Trúc Lâm Yên Tử,Hạ Long,wikidata,Q10825222,,21.1096,106.7295,Hạ Long,0.1,xac_nhan
+388,Thác Bạc,Sa Pa,osm,,node/13043101392 waterway=waterfall,22.3632406,103.7768287,Sa Pa,0.0,xac_nhan
+389,Rạp Xiếc Trung Ương,Hà Nội,osm,,way/242518341 amenity=theatre,21.0167259,105.8424195,Hà Nội,2.3,sua
+391,Dinh Hoàng A Tưởng,Sa Pa,,,,,,,,khong_thay
+392,Vườn Hoa,TP.HCM,wikidata;osm,Q10752055,way/1234939217 leisure=garden,10.774722222222,106.69305555556,TP.HCM,4.7,sua
+393,Tháp Trầm Hương,Nha Trang,,,,,,,,khong_thay
+394,Chùa Ông,Cần Thơ,osm,,node/1924771927 amenity=place_of_worship,10.0341631,105.7885335,Cần Thơ,32.1,sua
+395,Tượng Phật Thích Ca Mâu Ni,Mỹ Tho - Bến Tre,osm,,node/10885932956 tourism=artwork,10.7423277,106.6164822,TP.HCM,11.8,sua
+397,Thiên Trù,Ninh Bình,,,,,,,,khong_thay
+398,Núi Nhạn,Phú Yên,osm,,way/151580703 natural=wood,13.0815792,109.3010002,Phú Yên,6.4,sua
+399,Cây Cô Đơn,Hà Nội,osm,,node/10945713074 natural=tree,21.0577392,105.8190858,Hà Nội,0.0,xac_nhan
+400,Cổng Trời Ô Quy Hồ,Sa Pa,,,,,,,,khong_thay
+402,Chùa Ba Vàng,Hạ Long,osm,,way/500948968 amenity=place_of_worship,21.0685509,106.7642261,Hạ Long,4.5,sua
+403,Sông Ngô Đồng,Ninh Bình,wikidata,Q32247370,,20.183333333333,106.36666666667,Ninh Bình,45.0,sua
+404,Thành Công,TP.HCM,,,,,,,,khong_thay
+405,Vườn Trái Cây Mỹ Khánh,Cần Thơ,,,,,,,,khong_thay
+407,Đền Hùng,Hà Nội,wikidata,Q5964889,,21.365533,105.324627,Hà Nội,13.0,sua
+411,Typhoon Water Park,Hạ Long,,,,,,,,khong_thay
+413,Chùa Từ Vân,Nha Trang,,,,,,,,khong_thay
+417,Long Hải,Vũng Tàu,wikidata;osm,Q2202392,relation/5485503 boundary=administrative,10.383333333333,107.23333333333,Vũng Tàu,5.0,sua
+419,Chùa Chén Kiểu,Cần Thơ,,,,,,,,khong_thay
+420,Chợ Đêm Tuy Hòa,Phú Yên,,,,,,,,khong_thay
+424,Chùa Khải Đoan,Tây Nguyên,osm,,way/241740050 amenity=place_of_worship,12.6820008,108.038859,Tây Nguyên,4.0,sua
+425,Chợ Đêm Cà Mau,Cà Mau,,,,,,,,khong_thay
+426,Tượng Phật Di Lặc,Tây Ninh,osm,,node/10733449241 tourism=artwork,10.874989,106.6465031,TP.HCM,10.2,sua
+427,Đền Đôi Cô,Hà Nội,,,,,,,,khong_thay
+429,Đồi Cát Quang Phú,Phong Nha,,,,,,,,khong_thay
+430,Đèo Prenn,Đà Lạt,wikidata,Q10840550,,11.905358,108.448124,Đà Lạt,2.7,sua
+431,Thác Dray Sap,Tây Nguyên,osm,,node/8620572905 waterway=waterfall,12.5378544,107.8901678,Tây Nguyên,24.1,sua
+432,Hoa Lư Ninh Bình,Ninh Bình,,,,,,,,khong_thay
+434,Bãi Trứng,Quy Nhơn,,,,,,,,khong_thay
+435,Hồ Suối Chiếu,Hà Nội,,,,,,,,khong_thay
+438,Chợ Phiên Bắc Hà,Sa Pa,,,,,,,,khong_thay
+440,Sun World Hon Thom Nature Park,Phú Quốc,,,,,,,,khong_thay
+442,Sun World Ha Long Park,Hạ Long,,,,,,,,khong_thay
+443,Chùa Vạn Linh,TP.HCM,osm,,node/11123151698 amenity=place_of_worship,10.9189405,106.8240791,TP.HCM,26.4,sua
+446,Núi Tao Phùng,Vũng Tàu,,,,,,,,khong_thay
+453,Kênh Vĩnh Tế,Châu Đốc,wikidata;osm,Q7945033,relation/17903396 waterway=canal,10.57,104.926,Châu Đốc,15.9,sua
+454,Chùa Bà,Mỹ Tho - Bến Tre,wikidata,Q1063916,,10.75291,106.66117,TP.HCM,53.9,sua
+456,Red River Delta,Hà Nội,wikidata,Q342451,,21.033333333333,105.85,Hà Nội,1.1,xac_nhan
+458,Vườn Hồng,Hà Nội,osm,,way/1224486078 leisure=garden,20.9878472,105.9430486,Hà Nội,15.2,sua
+459,Hòn Giao,Nha Trang,wikidata;osm,Q31655570,node/11806600533 natural=peak,12.217777777778,108.72222222222,Đà Lạt,21.0,sua
+460,Mango Beach,Phan Thiết,,,,,,,,khong_thay
+461,Bến Phà Cô Bắc,Cần Thơ,,,,,,,,khong_thay
+469,Khu Du Lịch Bãi Dài,Nha Trang,,,,,,,,khong_thay
+473,Thành Cổ Đồng Hới,Phong Nha,,,,,,,,khong_thay
+474,Làng Nổi Tân Lập,Mỹ Tho - Bến Tre,osm,,node/4459410991 tourism=artwork,10.7119374,105.9893237,Mỹ Tho - Bến Tre,23.2,sua
+476,Miếu Hoàng Tử Cải,Côn Đảo,osm,,node/7023471965 amenity=place_of_worship,8.7301002,106.6241477,Côn Đảo,0.5,xac_nhan
+478,Kcn Thăng Long,Hà Nội,,,,,,,,khong_thay
+479,Chùa Linh Ứng,TP.HCM,,,,,,,,khong_thay
+481,An Thới Phú Quốc,Phú Quốc,,,,,,,,khong_thay
+482,An Chấn,Phú Yên,wikidata,Q10733139,,13.18361111,109.2752778,Phú Yên,0.0,xac_nhan
+484,Sông Chày Hang Tối,Phong Nha,,,,,,,,khong_thay
+485,Dốc Mộng Cầm,Quy Nhơn,,,,,,,,khong_thay
+486,Đền Trình,Hà Nội,,,,,,,,khong_thay
+487,Cột Cờ Hà Nội,Hà Nội,wikidata;osm,Q864752,way/184959290 man_made=tower,21.032558,105.839772,Hà Nội,1.1,xac_nhan
+488,Núi Phụng Hoàng,Đà Lạt,,,,,,,,khong_thay
+489,Thiền Viện Trúc Lâm Giác Tâm,Hạ Long,,,,,,,,khong_thay
+490,Sông Đà,Mai Châu,wikidata;osm,Q1922260,way/1455137444 waterway=river,21.22695833,105.34771944,Hà Nội,0.0,xac_nhan
+491,Nhà Lớn,Vũng Tàu,osm,,way/614449966 tourism=museum,10.4543214,107.0962087,Vũng Tàu,0.1,xac_nhan
+493,Phật Thích Ca,TP.HCM,osm,,node/10885935314 tourism=artwork,10.7453895,106.6173468,TP.HCM,21.6,sua
+494,Mộc Châu Sơn La,Mộc Châu,osm,,node/369503485 place=city,20.8449866,104.6409869,Mộc Châu,2.6,sua
+495,Lăng Ông Nam Hải,Nha Trang,,,,,,,,khong_thay
+497,Nhà Thờ Song Vĩnh,Vũng Tàu,,,,,,,,khong_thay
+498,Núi Sam,TP.HCM,,,,,,,,khong_thay
+499,Miếu Bà Chúa Xứ,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+500,Vườn Chim Thung Nham,Ninh Bình,,,,,,,,khong_thay
+501,Rừng Lá Phong,Đà Lạt,,,,,,,,khong_thay
+502,Hồ Xuân Hương,TP.HCM,,,,,,,,khong_thay
+503,Cam Hải Đông,Nha Trang,wikidata,Q10744000,,12.00167,109.22333,Nha Trang,0.0,xac_nhan
+504,Địa Đạo Củ Chi,TP.HCM,wikidata;osm,Q192721,node/1388480068 tourism=attraction,11.061,106.526,TP.HCM,37.3,sua
+505,Điện Gió Ninh Thuận,Ninh Thuận,,,,,,,,khong_thay
+506,Chùa Bửu Lâm,TP.HCM,,,,,,,,khong_thay
+507,Chùa Pháp Bảo,TP.HCM,,,,,,,,khong_thay
+508,Nha Trang Xinh Đẹp,Nha Trang,,,,,,,,khong_thay
+510,Hang Câu,Lý Sơn,,,,,,,,khong_thay
+511,Chùa Bảo Lâm,Phú Yên,,,,,,,,khong_thay
+513,Nam Kỳ Lục Tỉnh,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+517,Bản Thuôn,Cao Bằng,,,,,,,,khong_thay
+518,Cầu Ca,Hà Nội,,,,,,,,khong_thay
+521,Cánh Đồng Hoa,TP.HCM,,,,,,,,khong_thay
+523,Bãi Đá Trứng,Quy Nhơn,,,,,,,,khong_thay
+524,Đồi Cát Trắng,Phan Thiết,,,,,,,,khong_thay
+526,Đảo Khỉ,Cát Bà,osm,,node/13388093801 tourism=viewpoint,20.7310677,107.0792337,Cát Bà,0.0,xac_nhan
+527,Tháp Tam Thắng,Vũng Tàu,osm,,node/13131302680 man_made=tower,10.3456066,107.0974283,Vũng Tàu,1.2,xac_nhan
+528,Phật Giáo Việt Nam,Hà Nội,,,,,,,,khong_thay
+529,Chùa Linh Ẩn,Đà Lạt,,,,,,,,khong_thay
+530,Phù Dung Cổ Tự,Hà Tiên,osm,,node/2326969092 tourism=museum,10.388533,104.4827743,Hà Tiên,0.5,xac_nhan
+532,Động Hương Tích,Hà Nội,wikidata;osm,Q10842290,node/2089305122 natural=cave_entrance,20.61305556,105.7344444,Ninh Bình,0.9,xac_nhan
+534,Mộ Thầy,Phan Thiết,,,,,,,,khong_thay
+536,Đền Hạ,Hà Nội,wikidata;osm,Q2817231,node/11395352270 amenity=place_of_worship,21.0123,105.857,Hà Nội,12.1,sua
+537,Làng Chài Nhơn Lý,Quy Nhơn,,,,,,,,khong_thay
+538,Phố Điện Biên Phủ,Hà Nội,,,,,,,,khong_thay
+540,Làng Gốm Bát Tràng,Hà Nội,,,,,,,,khong_thay
+541,Vườn Cây,Hà Nội,osm,,node/14236212867 leisure=garden,20.5826918,106.2432249,Ninh Bình,66.4,sua
+542,Hồ Trên Mây,Đà Lạt,,,,,,,,khong_thay
+543,Làng Việt,Nha Trang,,,,,,,,khong_thay
+544,Hồ Thủy Liêm,Châu Đốc,,,,,,,,khong_thay
+545,Núi Minh Đạm,Vũng Tàu,wikidata,Q139907477,,10.41,107.25916666666667,Vũng Tàu,1.3,xac_nhan
+546,Chùa Phật Ngọc Xá Lợi,Cần Thơ,,,,,,,,khong_thay
+547,Đèo Mã Phục,Cao Bằng,wikidata,Q32607641,,22.733333333333,106.31666666667,Cao Bằng,2.5,sua
+548,Cánh Đồng Sen,TP.HCM,,,,,,,,khong_thay
+550,Sông Nước Miền Tây,TP.HCM,,,,,,,,khong_thay
+551,Bản Cát Cát Sapa,Sa Pa,,,,,,,,khong_thay
+553,Thác Cam Ly,Đà Lạt,osm,,node/4097464935 waterway=waterfall,11.9418516,108.4204763,Đà Lạt,0.1,xac_nhan
+556,Hải Đăng,Vũng Tàu,wikidata;osm,Q16480605,node/2519565047 place=neighbourhood,10.3341143,107.0776611,Vũng Tàu,4.3,sua
+557,Đảo Bé An Bình,Lý Sơn,,,,,,,,khong_thay
+558,Rừng Hoa Đà Lạt,Đà Lạt,,,,,,,,khong_thay
+559,Hanna Beach,Phan Thiết,,,,,,,,khong_thay
+560,Cổ Thạch,Ninh Thuận,osm,,node/4249974605 amenity=place_of_worship,11.1794741,108.7158355,Ninh Thuận,0.4,xac_nhan
+561,Suối Mơ,Cát Tiên,osm,,way/1195398460 leisure=park,11.2290561,107.4432339,Cát Tiên,9.4,sua
+563,Chợ Đồng Hới,Phong Nha,osm,,way/87200797 amenity=marketplace,17.46404,106.6272722,Phong Nha,3.1,sua
+564,Bình An,TP.HCM,wikidata;osm,Q2258061,relation/19898397 boundary=administrative,10.90611111111111,106.80194444444444,TP.HCM,20.0,sua
+565,Đền Trần,Ninh Bình,wikidata,Q111495941,,21.02232404317485,105.901363426984,Hà Nội,136.3,sua
+566,Vinpearl Land Phú Quốc,Phú Quốc,,,,,,,,khong_thay
+568,Bãi Biển Kỳ Co,Quy Nhơn,,,,,,,,khong_thay
+570,Đèo Khau Phạ,Hà Nội,,,,,,,,khong_thay
+571,Đền Bến Dược,TP.HCM,osm,,way/627398358 amenity=place_of_worship,11.1463728,106.459399,Tây Ninh,29.8,sua
+572,Suối Khoáng Nóng Trạm Tấu,Hà Nội,,,,,,,,khong_thay
+573,Circus Land,Phan Thiết,,,,,,,,khong_thay
+574,Quảng Trường Hùng Vương,Mỹ Tho - Bến Tre,osm,,node/9572070953 place=square,10.3811968,106.366003,Mỹ Tho - Bến Tre,0.7,xac_nhan
+575,Chợ Đêm Hà Tiên,Hà Tiên,,,,,,,,khong_thay
+576,Cột Cờ Lũng Pô,Sa Pa,,,,,,,,khong_thay
+577,Sông Nước Miền Tây,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+579,Chùa Tây An Cổ Tự,Châu Đốc,,,,,,,,khong_thay
+581,Động Phong Nha Kẻ Bàng,Phong Nha,wikidata,Q23513,,17.533333333333,106.15,Phong Nha,0.0,xac_nhan
+582,Chợ Hải Sản,Hà Nội,,,,,,,,khong_thay
+583,Chùa Thiên Hưng,TP.HCM,,,,,,,,khong_thay
+584,Vườn Cam,Hà Nội,,,,,,,,khong_thay
+585,Làng Rừng,Cà Mau,,,,,,,,khong_thay
+587,Tuy Hòa Phú Yên,Phú Yên,,,,,,,,khong_thay
+588,Chợ Phiên,Ninh Bình,,,,,,,,khong_thay
+589,Nhà Thờ Đá Phát Diệm,Ninh Bình,osm,,way/297876180 amenity=place_of_worship,20.0934254,106.0788552,Ninh Bình,0.2,xac_nhan
+590,Mắt Thần Núi,Cao Bằng,,,,,,,,khong_thay
+592,Chợ Tình,Hà Nội,,,,,,,,khong_thay
+593,Biển Nhật Lệ,Phong Nha,,,,,,,,khong_thay
+594,Chợ Cán Cấu,Sa Pa,osm,,node/1754984136 amenity=marketplace,22.6173391,104.3005947,Sa Pa,4.0,sua
+595,Chợ Nổi Cái Bè,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+597,Bản Tả Van Sapa,Sa Pa,,,,,,,,khong_thay
+598,Dinh Thầy Thím,Phan Thiết,osm,,way/1188468178 amenity=place_of_worship,10.7235005,107.8447271,Phan Thiết,10.8,sua
+599,Khu Du Lịch Madagui,TP.HCM,,,,,,,,khong_thay
+600,Nhà Lưu Niệm Bác Hồ,Hà Nội,,,,,,,,khong_thay
+601,Chùa Bánh Xèo,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+603,Suối Thanh Long,Hà Tiên,,,,,,,,khong_thay
+605,Bến Nghé Quận 1,TP.HCM,,,,,,,,khong_thay
+607,Tu Viện Bát Nhã,Vũng Tàu,,,,,,,,khong_thay
+608,Hồ Tà Đùng,Đà Lạt,,,,,,,,khong_thay
+609,Chánh Điện,TP.HCM,,,,,,,,khong_thay
+610,Đồi Cỏ Hồng,Đà Lạt,,,,,,,,khong_thay
+612,Khu Du Lịch Kỳ Co,Quy Nhơn,,,,,,,,khong_thay
+613,Chợ Buôn Ma Thuột,Tây Nguyên,,,,,,,,khong_thay
+615,Đồi Vọng Cảnh,Đà Lạt,,,,,,,,khong_thay
+618,Bến Phà Gót,Cát Bà,,,,,,,,khong_thay
+619,Khu Du Lịch Sinh Thái Hầm Hô,Quy Nhơn,,,,,,,,khong_thay
+620,Chợ Tịnh Biên,Châu Đốc,,,,,,,,khong_thay
+621,Sông Nhật Lệ,Phong Nha,wikidata;osm,Q2299182,way/252871715 waterway=river,17.483055555556,106.62888888889,Phong Nha,0.8,xac_nhan
+622,Đồi Mimosa,Đà Lạt,,,,,,,,khong_thay
+623,Đèo Ngang,Phong Nha,wikidata,Q1924257,,17.956111111111,106.46777777778,Phong Nha,0.7,xac_nhan
+625,Tháp Văn Xương,Hà Nội,,,,,,,,khong_thay
+627,Sông Vàm Cỏ Đông,Mỹ Tho - Bến Tre,wikidata;osm,Q7944088,relation/9101841 waterway=river,10.50587,106.55846,Mỹ Tho - Bến Tre,8.5,sua
+628,Chợ Đêm Cần Thơ,Cần Thơ,osm,,way/696794568 amenity=marketplace,10.0322506,105.7873829,Cần Thơ,0.0,xac_nhan
+629,Đảo Bình Lập,Ninh Thuận,,,,,,,,khong_thay
+630,Wonderland Water Park,Phan Thiết,,,,,,,,khong_thay
+634,Trạm Tấu Yên Bái,Tây Bắc,,,,,,,,khong_thay
+636,Đền Sóc,Hà Nội,,,,,,,,khong_thay
+637,Bãi Bà Bóng,Ninh Thuận,,,,,,,,khong_thay
+638,Chùa Bái Đính Tràng An,Ninh Bình,,,,,,,,khong_thay
+639,Việt Phủ Thành Chương,Hà Nội,,,,,,,,khong_thay
+640,Phố Biển,Phan Thiết,,,,,,,,khong_thay
+641,Phố Thị,Hà Nội,,,,,,,,khong_thay
+642,Long Điền Sơn,Tây Ninh,,,,,,,,khong_thay
+643,Khu Du Lịch Sinh Thái,Tây Nguyên,,,,,,,,khong_thay
+650,Sông Hồng,Ninh Bình,osm,,way/471490816 waterway=river,20.6201607,106.1297617,Ninh Bình,21.4,sua
+651,Bãi Sao Phú Quốc,Phú Quốc,osm,,way/152287771 natural=beach,10.052473,104.0351928,Phú Quốc,18.2,sua
+652,Chợ Sa Pa,Sa Pa,osm,,node/4811351954 amenity=marketplace,22.338292,103.8519846,Sa Pa,1.2,xac_nhan
+654,Sông Bạch Đằng,Hạ Long,wikidata;osm,Q4838688,way/236773769 waterway=river,20.8442,106.6317,Cát Bà,0.0,xac_nhan
+655,Phật Pháp,Hà Nội,,,,,,,,khong_thay
+657,Thành Công,Hà Nội,wikidata;osm,Q10825539,relation/19526291 boundary=administrative,21.02138889,105.8138889,Hà Nội,3.0,sua
+658,Hoa Lu Tam Coc,Ninh Bình,,,,,,,,khong_thay
+661,Đền Độc Cước,Ninh Bình,osm,,way/647769578 building=temple,19.7295199,105.9002485,Ninh Bình,21.6,sua
+662,Phố Hoa Đà Lạt,Đà Lạt,,,,,,,,khong_thay
+663,Cầu Tân Vũ Lạch Huyện,Cát Bà,,,,,,,,khong_thay
+664,Sống Lưng Khủng Long,Mộc Châu,,,,,,,,khong_thay
+666,Đà Lạt Thành Phố Ngàn Hoa,Đà Lạt,,,,,,,,khong_thay
+668,Xứ Nẫu,Quy Nhơn,,,,,,,,khong_thay
+669,Suối Mơ,TP.HCM,,,,,,,,khong_thay
+670,Vườn Hoa,Hà Nội,osm,,way/786580801 leisure=park,20.9717257,105.7812447,Hà Nội,16.4,sua
+671,Núi Mắt Thần,Cao Bằng,,,,,,,,khong_thay
+672,Grand World Phú Quốc Thành Phố Không Ngủ,Phú Quốc,,,,,,,,khong_thay
+673,Phủ Lý Hà Nam,Ninh Bình,,,,,,,,khong_thay
+674,Biệt Điện Trần Lệ Xuân,Đà Lạt,,,,,,,,khong_thay
+675,Du Thuyền Ambassador,Hạ Long,,,,,,,,khong_thay
+678,Phố Đi Bộ Kim Đồng,Cao Bằng,,,,,,,,khong_thay
+679,Đền Cô Chín,Hà Nội,,,,,,,,khong_thay
+682,Cầu Ngắm Biển Hồ Tràm,Vũng Tàu,,,,,,,,khong_thay
+685,Đền Vua Hùng,Mỹ Tho - Bến Tre,osm,,way/263505858 amenity=place_of_worship,10.7872424,106.7057088,TP.HCM,13.8,sua
+687,Vinh Long Can Thơ,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+689,Làng Chài Nhơn Hải,Quy Nhơn,,,,,,,,khong_thay
+691,Âm Linh Tự,Lý Sơn,,,,,,,,khong_thay
+692,Tam Bảo,TP.HCM,,,,,,,,khong_thay
+693,Bảo Tàng Dân Tộc Đắk Lắk,Tây Nguyên,,,,,,,,khong_thay
+696,Tranh Cát Phi Long,Phan Thiết,,,,,,,,khong_thay
+697,Đài Trang,TP.HCM,,,,,,,,khong_thay
+699,Biển Cà Ná,Ninh Thuận,,,,,,,,khong_thay
+700,Làng Cổ Đường Lâm,Hà Nội,,,,,,,,khong_thay
+701,Hang Rái Vĩnh Hy,Ninh Thuận,,,,,,,,khong_thay
+702,Chợ Long Hoa,Tây Ninh,osm,,way/665852194 amenity=marketplace,11.2829768,106.129714,Tây Ninh,4.0,sua
+703,Đảo Hải Tặc,Hà Tiên,,,,,,,,khong_thay
+704,Khu Du Lịch Lang Biang,Đà Lạt,,,,,,,,khong_thay
+705,Làng Chăm Đa Phước,Châu Đốc,wikidata,Q1625936,,10.7499158,105.1213117,Châu Đốc,2.9,sua
+706,Công Viên Suối Mơ,TP.HCM,,,,,,,,khong_thay
+707,Vườn Hoa Thành Phố Đà Lạt,Đà Lạt,osm,,node/11916349146 leisure=park,11.9502809,108.4499447,Đà Lạt,1.4,xac_nhan
+708,Động Người Xưa,Ninh Bình,osm,,node/1725481657 natural=cave_entrance,20.2936157,105.6683722,Ninh Bình,31.8,sua
+709,Hang Tiên,Phong Nha,osm,,node/4609976291 tourism=alpine_hut,17.7614039,106.1191171,Phong Nha,2.0,xac_nhan
+711,Đền Thờ Tây Sơn Tam Kiệt,Quy Nhơn,,,,,,,,khong_thay
+712,Khu Du Lịch Tam Chúc,Ninh Bình,,,,,,,,khong_thay
+713,Đảo San Hô,Nha Trang,,,,,,,,khong_thay
+714,Đền Hùng Cần Thơ,Cần Thơ,,,,,,,,khong_thay
+716,Thiền Viện Đông Lai,Châu Đốc,,,,,,,,khong_thay
+717,Chùa Bửu Lâm,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+718,Du Lịch Phan Thiết Mũi Né,Phan Thiết,,,,,,,,khong_thay
+720,Phố Hiến,Ninh Bình,wikidata;osm,Q10807145,relation/19463171 boundary=administrative,20.640897915313623,106.05691751466271,Ninh Bình,0.9,xac_nhan
+721,Bảo Tàng Văn Hóa Dân Tộc Khmer,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+722,Bé Thảo,TP.HCM,,,,,,,,khong_thay
+726,Lâm Viên Núi Cấm,Châu Đốc,osm,,way/1189688534 leisure=park,10.4973361,105.0200646,Châu Đốc,1.2,xac_nhan
+728,Dinh Cô Long Hải,TP.HCM,,,,,,,,khong_thay
+730,Làng Hoa Sa Đéc,Cần Thơ,,,,,,,,khong_thay
+731,Chùa Phước Hải,Vũng Tàu,osm,,way/757223925 amenity=place_of_worship,10.3784636,106.8805057,Vũng Tàu,19.0,sua
+732,Khu Du Lịch Hồ Mây,Vũng Tàu,,,,,,,,khong_thay
+733,Biển Nhơn Lý,Quy Nhơn,,,,,,,,khong_thay
+734,Hùng Long Tự,Phú Quốc,,,,,,,,khong_thay
+736,Bến Tàu Phan Thiết,Phan Thiết,,,,,,,,khong_thay
+737,Tượng Phật Quan Thế Âm Bồ Tát,Tây Ninh,,,,,,,,khong_thay
+740,Novadreams Royal Garden,Đà Lạt,,,,,,,,khong_thay
+741,Chùa Tây Thiên,Hà Nội,,,,,,,,khong_thay
+742,Chùa Thiên Trúc,Hạ Long,,,,,,,,khong_thay
+746,Ttc World Tà Cú,Phan Thiết,,,,,,,,khong_thay
+747,Sam Mountain,Châu Đốc,,,,,,,,khong_thay
+748,Rừng Sác,TP.HCM,,,,,,,,khong_thay
+749,Cát Cò 2,Cát Bà,,,,,,,,khong_thay
+751,Thác Giang Điền,TP.HCM,osm,,node/9216777055 waterway=waterfall,10.9141723,106.9936506,TP.HCM,37.3,sua
+752,Bến Tàu Hà Tiên,Hà Tiên,,,,,,,,khong_thay
+753,Thiền Viện Thiên Hưng,Quy Nhơn,osm,,node/10780143806 amenity=place_of_worship,13.9544348,109.238832,Quy Nhơn,22.1,sua
+754,Thành Công,Nha Trang,osm,,way/503726841 tourism=hotel,12.2531041,109.1954383,Nha Trang,2.6,sua
+756,Vườn Hồng,Đà Lạt,osm,,node/6546368130 tourism=chalet,11.9281218,108.4405808,Đà Lạt,0.5,xac_nhan
+757,Mekong River,Cần Thơ,osm,,node/6308020516 tourism=guest_house,10.2635154,105.9615744,Cần Thơ,3.6,sua
+758,Đèo Đại Ninh,Phan Thiết,,,,,,,,khong_thay
+759,Bãi Biển Dốc Lết,Nha Trang,osm,,way/753496272 natural=beach,12.5593789,109.231646,Nha Trang,2.9,sua
+764,Công Viên Địa Chất Non Nước Cao Bằng,Cao Bằng,,,,,,,,khong_thay
+765,Hòn Thơm Phú Quốc,Phú Quốc,osm,,way/10703551 place=island,9.9542801,104.0176176,Phú Quốc,28.6,sua
+767,Pu Luong Nature Reserve,Mai Châu,,,,,,,,khong_thay
+769,Đại Nam Văn Hiến,TP.HCM,wikidata;osm,Q8079949,way/147614676 tourism=theme_park,11.043333333333333,106.6325,TP.HCM,31.1,sua
+771,Bãi Biển Vũng Tàu,Vũng Tàu,,,,,,,,khong_thay
+772,Miếu Bà Chúa Xứ Bàu Mướp,Châu Đốc,,,,,,,,khong_thay
+775,Cá Sấu Hoa Cà,TP.HCM,,,,,,,,khong_thay
+776,Đầm Sen,TP.HCM,wikidata,Q2056423,,10.76611,106.63806,TP.HCM,0.9,xac_nhan
+777,Tu Viện Phước Hải,Vũng Tàu,,,,,,,,khong_thay
+779,Mai Châu Hòa Bình,Mai Châu,,,,,,,,khong_thay
+780,Chợ Đêm Quy Nhơn,Quy Nhơn,,,,,,,,khong_thay
+781,Hầm Vang Đà Lạt,Đà Lạt,,,,,,,,khong_thay
+783,Vườn Quốc Gia Cúc Phương,Ninh Bình,wikidata;osm,Q478280,relation/15882261 leisure=nature_reserve,20.31666667,105.60833333,Ninh Bình,14.6,sua
+784,Vườn Tiêu Khu Tượng,Phú Quốc,,,,,,,,khong_thay
+785,Chùa Di Đà,TP.HCM,,,,,,,,khong_thay
+786,Bãi Biển Quy Nhơn,Quy Nhơn,,,,,,,,khong_thay
+787,Tịnh Xá Ngọc Chơn,TP.HCM,,,,,,,,khong_thay
+788,Cầu Đi Bộ Cần Thơ,Cần Thơ,,,,,,,,khong_thay
+790,Hang Tám Cô,Phong Nha,osm,,node/5353612634 historic=memorial,17.5026045,106.2603225,Phong Nha,0.2,xac_nhan
+791,Làng Cafe,Hà Nội,,,,,,,,khong_thay
+792,Sông Đà,TP.HCM,,,,,,,,khong_thay
+793,Viện Sinh Học Đà Lạt,Đà Lạt,,,,,,,,khong_thay
+794,Vườn Nho Phan Rang,Ninh Thuận,,,,,,,,khong_thay
+795,Núi Tà Pạ,Châu Đốc,osm,,node/11816341860 natural=peak,10.4072869,104.9747836,Châu Đốc,3.0,sua
+796,Army Museum,Hà Nội,,,,,,,,khong_thay
+797,Phố Trà,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+798,Chùa Từ Vân,TP.HCM,osm,,node/980137444 amenity=place_of_worship,10.5232076,106.4514825,Mỹ Tho - Bến Tre,39.9,sua
+799,Chùa Pháp Bảo,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+800,Vườn Quýt Hồng Lai Vung,Cần Thơ,,,,,,,,khong_thay
+802,Hồ Tràm Beach,Vũng Tàu,wikidata;osm,Q117325650,node/13097094297 tourism=hotel,10.470109,107.399533,Vũng Tàu,4.0,sua
+803,Công Viên Nước Hòn Thơm Phú Quốc,Phú Quốc,,,,,,,,khong_thay
+806,Mỹ Tho Tiền Giang,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+811,Khu Du Lịch Biển Đông,Vũng Tàu,,,,,,,,khong_thay
+812,Chùa Vĩnh Nghiêm,Hà Nội,wikidata;osm,Q10748589,way/1567975861 amenity=place_of_worship,21.21472222,106.3236111,Hà Nội,16.5,sua
+813,Trùng Khánh Cao Bằng,Cao Bằng,,,,,,,,khong_thay
+814,Happy Beach,Nha Trang,,,,,,,,khong_thay
+815,Phước Hải,TP.HCM,wikidata;osm,Q6121304,relation/19350699 boundary=administrative,10.791666666667,106.69777777778,TP.HCM,5.0,sua
+816,Làng Vũ Đại,Hà Nội,,,,,,,,khong_thay
+818,Thành Nam,Cát Tiên,osm,,node/452094087 tourism=hotel,10.8514251,106.609459,TP.HCM,19.9,sua
+819,Vàm Nao,Châu Đốc,wikidata;osm,Q7912901,way/1154895610 waterway=river,10.5411,105.327,Châu Đốc,1.4,xac_nhan
+820,Sông Dinh,Vũng Tàu,wikidata;osm,Q5278303,way/1162257392 waterway=river,10.415,107.12222222222,Vũng Tàu,9.9,sua
+823,Tượng Phật Bà Quan Âm,Đà Lạt,,,,,,,,khong_thay
+824,Chợ Phan Thiết,Phan Thiết,osm,,way/541543889 amenity=marketplace,10.9260205,108.0968427,Phan Thiết,0.8,xac_nhan
+825,Trại Giam Phú Hải,Côn Đảo,,,,,,,,khong_thay
+827,Núi Đá Voi,Tây Nguyên,,,,,,,,khong_thay
+828,Quần Đảo Hải Tặc,Hà Tiên,wikidata;osm,Q1592071,relation/16694482 place=archipelago,10.295277777778,104.32638888889,Hà Tiên,2.5,sua
+829,Đại Bảo Tháp Kinh Luân,Đà Lạt,,,,,,,,khong_thay
+832,Chùa Địa Tạng,TP.HCM,,,,,,,,khong_thay
+833,Trần Khánh Dư,Hà Nội,,,,,,,,khong_thay
+834,Tea Bobla Waterfall,Đà Lạt,,,,,,,,khong_thay
+835,Chùa Thiên Ân,TP.HCM,osm,,node/9587016888 amenity=place_of_worship,10.7517854,106.6720686,TP.HCM,5.5,sua
+836,Đại Đạo Tam Kỳ Phổ Độ,Tây Ninh,,,,,,,,khong_thay
+837,Chùa Phước Kiển,Cần Thơ,,,,,,,,khong_thay
+839,Sông Hàm Luông,TP.HCM,,,,,,,,khong_thay
+840,Bãi Đất Đỏ,Phú Quốc,,,,,,,,khong_thay
+843,Viện Bảo Tàng,Tây Nguyên,,,,,,,,khong_thay
+846,Vườn Sinh Thái,Cần Thơ,osm,,node/11617175975 tourism=attraction,9.978128,105.7396373,Cần Thơ,0.0,xac_nhan
+848,A Di Đà Phật,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+850,Chùa Vạn Phước,Mỹ Tho - Bến Tre,osm,,way/744585760 amenity=place_of_worship,10.5699974,107.158575,Vũng Tàu,59.0,sua
+851,Chùa Viên Minh,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+853,Vườn Sen Đá,Đà Lạt,,,,,,,,khong_thay
+854,Vườn Bí Ngô Khổng Lồ,Đà Lạt,,,,,,,,khong_thay
+858,Côn Sơn Kiếp Bạc,Hà Nội,,,,,,,,khong_thay
+859,Chùa Phước Bảo,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+860,Đảo Yến Hòn Nội,Nha Trang,,,,,,,,khong_thay
+862,Bãi Biển Mũi Né Phan Thiết,Phan Thiết,,,,,,,,khong_thay
+863,Kiến An Cung,Cần Thơ,osm,,node/7003724699 tourism=artwork,10.2945905,105.767124,Cần Thơ,0.0,xac_nhan
+865,Chợ Trung Tâm,Hà Nội,osm,,way/1185901824 amenity=marketplace,21.1384412,105.8456094,Hà Nội,50.4,sua
+866,Đặc Sản Miền Tây,TP.HCM,,,,,,,,khong_thay
+867,Robinson Beach,Nha Trang,,,,,,,,khong_thay
+868,Linh Sơn Cổ Tự,TP.HCM,osm,,way/746366643 amenity=place_of_worship,10.516967,107.0872042,Vũng Tàu,67.9,sua
+870,Bản Lướt,Mộc Châu,,,,,,,,khong_thay
+872,Chợ Quê,TP.HCM,,,,,,,,khong_thay
+873,Bến Xe Miền Tây,TP.HCM,wikidata,Q10743463,,10.741037,106.61898,TP.HCM,0.0,xac_nhan
+874,Đông Phong,Hà Nội,wikidata;osm,Q10840814,node/11091482361 place=village,21.19055556,106.0177778,Hà Nội,27.8,sua
+876,Bãi Biển Cổ Thạch,Ninh Thuận,,,,,,,,khong_thay
+878,Chùa Khánh Lâm,Hà Nội,osm,,node/14075994109 man_made=tower,21.171757,105.9934653,Hà Nội,34.4,sua
+879,Đèo An Khê,Quy Nhơn,,,,,,,,khong_thay
+880,Bến Tàu,Côn Đảo,,,,,,,,khong_thay
+881,Cát Hải Hải Phòng,Cát Bà,,,,,,,,khong_thay
+883,Bảo Tàng Cội Nguồn,Phú Quốc,,,,,,,,khong_thay
+884,Đèo Cù Hin,Nha Trang,,,,,,,,khong_thay
+885,Trung Tâm Hành Hương,Châu Đốc,,,,,,,,khong_thay
+887,Đài Truyền Hình Tp Hcm,TP.HCM,,,,,,,,khong_thay
+888,Khu Du Lịch Bàu Trắng,Phan Thiết,,,,,,,,khong_thay
+890,Khu Đô Thị Pháp Vân Tứ Hiệp,Hà Nội,,,,,,,,khong_thay
+891,Hoàng Mai Hà Nội,Hà Nội,,,,,,,,khong_thay
+892,Hà Nội Hà Nội,Hà Nội,,,,,,,,khong_thay
+894,Chùa Tam Chúc Hà Nam,Hà Nội,,,,,,,,khong_thay
+896,Vườn Châu Âu,Hà Nội,,,,,,,,khong_thay
+900,Chùa Non Nước,Hà Nội,,,,,,,,khong_thay
+902,Bãi Đá Bảy Màu,Ninh Thuận,osm,,node/4920678825 tourism=artwork,11.1739446,108.7108057,Ninh Thuận,0.8,xac_nhan
+903,Hoàng Su Phì Hà Giang,Hà Giang,,,,,,,,khong_thay
+905,Bến Phà Cái Viềng,Cát Bà,,,,,,,,khong_thay
+907,Du Lịch Cần Giờ,Vũng Tàu,,,,,,,,khong_thay
+908,Khu Du Lịch Suối Tiên,Phan Thiết,,,,,,,,khong_thay
+910,Langfarm Center Nông Trại Cổ Tích,Đà Lạt,,,,,,,,khong_thay
+911,Địa Tạng Phi Lai Tự,Ninh Bình,,,,,,,,khong_thay
+913,Cam Ranh Bay,Nha Trang,wikidata,Q11072051,,11.998153,109.219372,Nha Trang,6.6,sua
+915,Chợ Nổi Miền Tây,Cần Thơ,,,,,,,,khong_thay
+917,Chùa Lò Gạch,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+918,Bảo Tàng Dừa Sáp Trà Vinh,Cần Thơ,,,,,,,,khong_thay
+925,Thung Lũng Tình Yêu,Hà Nội,,,,,,,,khong_thay
+926,Bãi Biển Hải Tiến,Ninh Bình,,,,,,,,khong_thay
+927,Chùa Bửu Quang,Phan Thiết,,,,,,,,khong_thay
+929,Núi Cô Tô,Châu Đốc,osm,,node/4784823323 natural=peak,10.3772256,104.9927928,Châu Đốc,1.9,xac_nhan
+930,Suối Cá Thần,Ninh Bình,,,,,,,,khong_thay
+931,Bãi Sao Biển,Phú Quốc,,,,,,,,khong_thay
+932,Cam Cao Phong,Hà Nội,,,,,,,,khong_thay
+933,Khu Du Lịch Mũi Nai,Hà Tiên,,,,,,,,khong_thay
+934,Đầm Sen,Hà Nội,,,,,,,,khong_thay
+935,Đồi Cừu Vũng Tàu,Vũng Tàu,,,,,,,,khong_thay
+937,Làng Hành Hương Yên Tử,Hạ Long,,,,,,,,khong_thay
+938,Suối Tre,Cát Tiên,wikidata;osm,Q2792957,node/6979575387 place=village,10.95638889,107.205,Cát Tiên,1.3,xac_nhan
+939,Khu Du Lịch Sinh Thái Thác Giang Điền,TP.HCM,,,,,,,,khong_thay
+940,Vịnh Lan Hạ Hải Phòng,Hạ Long,osm,,node/4858968321 natural=bay,20.7515722,107.1042778,Cát Bà,6.1,sua
+941,Phố Biển,Vũng Tàu,,,,,,,,khong_thay
+942,Đồi Cát Mũi Né,Phan Thiết,osm,,way/1453744510 natural=dune,10.949071,108.2953639,Phan Thiết,20.7,sua
+943,Chiềng Khoa,Mộc Châu,wikidata;osm,Q10747248,node/5592850623 waterway=waterfall,20.83055556,104.8216667,Mộc Châu,0.0,xac_nhan
+945,Rừng Núi Tây Bắc,Hà Nội,,,,,,,,khong_thay
+946,Sa Pa Lào Cai,Sa Pa,,,,,,,,khong_thay
+947,Cao Dai Temple,TP.HCM,wikidata,Q10825817,,10.754568,106.67954,TP.HCM,2.4,sua
+949,Sơn Trạch,Phong Nha,,,,,,,,khong_thay
+951,Chùa Phổ Hiền,TP.HCM,osm,,node/9587171496 man_made=tower,10.8462811,106.784436,TP.HCM,0.0,xac_nhan
+953,Hương Sen,TP.HCM,wikidata,Q117326285,,10.775752,106.682555,TP.HCM,17.9,sua
+956,Phố Phan Đình Phùng,Hà Nội,,,,,,,,khong_thay
+960,Pháp Viện Minh Đăng Quang,TP.HCM,osm,,node/4603007782 amenity=place_of_worship,10.8026983,106.7512806,TP.HCM,0.0,xac_nhan
+961,Phương Đông,Ninh Bình,wikidata;osm,Q10842065,node/11939981099 place=quarter,20.64055611111111,105.92388944444444,Ninh Bình,39.1,sua
+963,Mt Fansipan,Sa Pa,,,,,,,,khong_thay
+964,Chùa Ông,Mỹ Tho - Bến Tre,osm,,way/306551279 amenity=place_of_worship,10.8523199,106.7551301,TP.HCM,69.2,sua
+966,Đồng Tháp Mười,Mỹ Tho - Bến Tre,wikidata,Q8079972,,10.605486,105.831668,Cần Thơ,8.5,sua
+970,Viet Hai Village,Cát Bà,osm,,relation/20405629 place=village,20.8002104,107.0408001,Cát Bà,34.8,sua
+973,Phở Hà Nội,Hà Nội,,,,,,,,khong_thay
+974,Bến Cảng Bãi Vòng,Phú Quốc,,,,,,,,khong_thay
+975,Khu Du Lịch Sinh Thái,Cần Thơ,,,,,,,,khong_thay
+977,Chùa Thiên Khánh,Mỹ Tho - Bến Tre,,,,,,,,khong_thay
+979,Chợ Phú Quý,TP.HCM,,,,,,,,khong_thay
+980,Đảo Quan Lạn,Hạ Long,wikidata,Q32039061,,20.8843046,107.5143937,Cát Bà,3.4,sua
+982,Di Tích Nhà Tù Phú Quốc,Phú Quốc,,,,,,,,khong_thay
+983,Sông Nước Miền Tây,Hà Nội,,,,,,,,khong_thay
+984,Cánh Đồng Tà Pạ,Châu Đốc,,,,,,,,khong_thay
+985,Cat Ba National Park,Cát Bà,,,,,,,,khong_thay
+987,Sapa Mù Sương,Sa Pa,,,,,,,,khong_thay
+989,Thiền Viện Thường Chiếu,TP.HCM,osm,,way/410990541 leisure=park,10.6841664,107.0264405,Vũng Tàu,23.6,sua
+990,Chùa Niết Bàn,TP.HCM,osm,,node/9587329640 amenity=place_of_worship,10.7585542,106.7016367,TP.HCM,0.6,xac_nhan
+993,Bản Hồ,Sa Pa,wikidata;osm,Q10743168,node/2587552089 place=village,22.21111111,103.93,Sa Pa,0.0,xac_nhan
+998,Phù Cát Bình Định,Quy Nhơn,,,,,,,,khong_thay
+999,Biển Hồ Cốc,Vũng Tàu,osm,,node/1276258120 tourism=viewpoint,10.498524,107.4708041,Vũng Tàu,0.2,xac_nhan
+1000,Trảng Bàng Tây Ninh,Tây Ninh,osm,,node/6236212974 place=city,11.0302011,106.3584931,Tây Ninh,0.1,xac_nhan
+1001,Vườn Cò Bằng Lăng,Cần Thơ,,,,,,,,khong_thay
+1004,Làng Tí Hon,TP.HCM,,,,,,,,khong_thay
+1005,Khu Du Lịch The Bcr,TP.HCM,,,,,,,,khong_thay
+1010,Đảo Gò Găng,Vũng Tàu,wikidata,Q16481029,,10.438240854892907,107.12903539526451,Vũng Tàu,1.9,xac_nhan
+1011,Red River Vietnam,Hà Nội,,,,,,,,khong_thay
+1013,Eo Gió Beach,Quy Nhơn,,,,,,,,khong_thay
+1014,Nguyễn Thiên Thuật,TP.HCM,wikidata,Q113561030,,10.7682,106.6788,TP.HCM,0.1,xac_nhan
+1015,Bản Nhùng,Hà Giang,wikidata,Q10743185,,22.70611111,104.7527778,Hà Giang,0.0,xac_nhan
+1019,White Sand Dunes,Phan Thiết,,,,,,,,khong_thay
+1021,Chợ Hạ Long,Hạ Long,osm,,way/686444566 amenity=marketplace,21.0812942,107.4378655,Hạ Long,0.0,xac_nhan
+1022,Đền Cô Tiên,Ninh Bình,osm,,way/647769570 building=temple,19.7246111,105.88654,Ninh Bình,0.0,xac_nhan
+1023,Biển Bảo Ninh,Phong Nha,osm,,way/1050169472 tourism=hotel,17.4618459,106.6453429,Phong Nha,1.7,xac_nhan
+1025,Bai Dinh Pagoda,Ninh Bình,osm,,node/11101746405 amenity=place_of_worship,20.2752292,105.8654697,Ninh Bình,0.6,xac_nhan
+1029,Coco Beach Camp,Phan Thiết,osm,,node/4483745589 tourism=camp_site,10.6320892,107.7258456,Phan Thiết,2.1,sua
+1033,Dong Van Karst Plateau Geopark,Hà Giang,,,,,,,,khong_thay
+1035,Bãi Biển Tuy Hòa,Phú Yên,,,,,,,,khong_thay
+1037,Paradise Cave,Phong Nha,,,,,,,,khong_thay
+1039,Làng Du Lịch Ông Đề,Cần Thơ,,,,,,,,khong_thay
+1042,Bản Khoang,Sa Pa,,,,,,,,khong_thay
+1047,Nông Sản,TP.HCM,,,,,,,,khong_thay
+1051,Vinpearl Land,Phan Thiết,,,,,,,,khong_thay
+1052,Lăng Lê Văn Duyệt,TP.HCM,wikidata,Q7818628,,10.8019,106.697,TP.HCM,1.2,xac_nhan
+1054,Bình Kiến,Phú Yên,wikidata;osm,Q10742436,relation/19392120 boundary=administrative,13.12277778,109.2819444,Phú Yên,0.0,xac_nhan
+1055,Thủ Dầu Một Bình Dương,Cát Tiên,,,,,,,,khong_thay
+1057,Cầu Gỗ Ông Cọp,Phú Yên,,,,,,,,khong_thay
+1058,Chùa Bàu Sen,Vũng Tàu,osm,,way/690984666 amenity=place_of_worship,10.4755576,107.2187041,Vũng Tàu,9.6,sua
+1061,Đầm Cùng,Cà Mau,,,,,,,,khong_thay
+1062,Đồi Cát Quảng Bình,Phong Nha,,,,,,,,khong_thay
+1066,Cố Viên Lầu,Ninh Bình,,,,,,,,khong_thay
+1067,Đền Bà Chúa Thác Bờ,Hà Nội,,,,,,,,khong_thay
+1068,Kim Ngân,TP.HCM,,,,,,,,khong_thay
+1070,Dinh Bảo Đại Ii,Đà Lạt,,,,,,,,khong_thay
+1073,Nha Trang Thành Phố Biển,Nha Trang,,,,,,,,khong_thay
+1074,Vũng Tàu Thành Phố Biển,Vũng Tàu,,,,,,,,khong_thay
+1075,Bãi Biển Lagi,Phan Thiết,,,,,,,,khong_thay
+1076,Núi Tô,Hà Tiên,wikidata,Q2051288,,10.400833333333,105.00722222222,Châu Đốc,0.2,xac_nhan
+1079,Khu Du Lịch Tam Chúc Ba Sao,Hà Nội,,,,,,,,khong_thay
+1080,Núi Sam Châu Đốc An Giang,Châu Đốc,osm,,way/582186971 natural=wood,10.6758122,105.0769105,Châu Đốc,0.2,xac_nhan
+1082,Luna Coffee,Hà Nội,,,,,,,,khong_thay
+1083,Cầu Hữu Nghị,Cần Thơ,,,,,,,,khong_thay
+1084,Lưu Xá,Hà Nội,wikidata;osm,Q6706057,node/11342673170 place=village,21.562222222222,105.84722222222,Hà Nội,2.0,sua
+1085,Đỉnh Pha Luông,Mộc Châu,,,,,,,,khong_thay
+1086,Đền Thờ Mẫu,Ninh Bình,osm,,way/1223749451 amenity=place_of_worship,21.0272908,105.9583814,Hà Nội,52.5,sua
+1091,Thành Cổ Xương Giang,Hà Nội,,,,,,,,khong_thay
+1092,Vườn Nhà,TP.HCM,,,,,,,,khong_thay
+1094,Cam Ranh Khánh Hoà,Nha Trang,osm,,node/1754728286 place=city,11.9166696,109.14861,Nha Trang,12.4,sua
+1095,Sun Moon,Hà Nội,,,,,,,,khong_thay
+1096,Bãi Tắm Mũi Nai,Châu Đốc,,,,,,,,khong_thay
+1097,Núi Ba Vì,Hà Nội,wikidata,Q4837081,,21.05833333,105.36638889,Hà Nội,16.8,sua
+1098,Vườn Mận,Cần Thơ,osm,,node/5346561555 leisure=park,10.0176477,105.7339623,Cần Thơ,6.8,sua
+1099,Chùa Hải Đức,Nha Trang,,,,,,,,khong_thay
+1100,Đảo Bích Đầm,Nha Trang,,,,,,,,khong_thay
+1103,Đèo Phượng Hoàng,Nha Trang,wikidata,Q32607796,,12.554166666667,108.89861111111,Nha Trang,2.0,sua
+1105,Thánh Thất Cao Đài,TP.HCM,osm,,way/1144380330 amenity=place_of_worship,10.9071462,106.7683824,TP.HCM,13.3,sua
+1107,Dinh Bà Phú Quốc,Phú Quốc,,,,,,,,khong_thay
+1108,Vườn Thực Vật Hà Nội,Hà Nội,osm,,way/483273181 natural=wood,21.0586661,105.7550488,Hà Nội,0.0,xac_nhan
+1109,Làng Đá Cổ Khuổi Ky,Cao Bằng,,,,,,,,khong_thay
+1110,Tuyệt Tình Cốc,Hạ Long,osm,,node/5285124521 tourism=attraction,21.000758,106.5715604,Hạ Long,0.8,xac_nhan
+1114,Chùa Trà,Cát Tiên,osm,,node/10857155408 tourism=artwork,11.5738731,107.8171831,Cát Tiên,0.0,xac_nhan
+1115,Làng Cù Lần,Đà Lạt,osm,,way/1509937793 leisure=park,12.0265094,108.3626621,Đà Lạt,14.0,sua
+1116,Phố Hoa,TP.HCM,osm,,relation/20058957 boundary=administrative,10.8917675,106.6987298,TP.HCM,13.3,sua
+1117,Bãi Biển Tuần Châu,Hạ Long,,,,,,,,khong_thay
+1122,Khách Sạn Hà Nội,Hà Nội,osm,,way/874492976 tourism=hotel,21.0275345,105.8215643,Hà Nội,3.7,sua
+1124,Sun World Sầm Sơn,Ninh Bình,,,,,,,,khong_thay
+1127,Đình Kim,Hà Nội,wikidata,Q10840590,,21.010764592908338,105.8382712842465,Hà Nội,0.0,xac_nhan
+1128,Bảo Tàng Vũ Khí,Vũng Tàu,osm,,node/5606336362 tourism=museum,10.3511342,107.0748,Vũng Tàu,1.3,xac_nhan
+1129,Liên Hoa,TP.HCM,,,,,,,,khong_thay
+1130,Phố Hàng Mã,Hà Nội,,,,,,,,khong_thay
+1132,Bãi Dài Phú Quốc,Phú Quốc,osm,,way/451452488 natural=beach,10.3359331,103.8490737,Phú Quốc,0.0,xac_nhan
+1135,Hồ Gươm Hồ Hoàn Kiếm,Ninh Bình,,,,,,,,khong_thay
+1137,Sài Gòn Ngày Nay,TP.HCM,,,,,,,,khong_thay
+1138,Phú Yên Vùng Đất Hoa Vàng Cỏ Xanh,Phú Yên,,,,,,,,khong_thay
+1140,Thác Tình Yêu,Sa Pa,osm,,node/2440165325 waterway=waterfall,22.3473362,103.7724285,Sa Pa,0.7,xac_nhan
+1141,Làng Tre Việt,Nha Trang,,,,,,,,khong_thay
+1142,Tà Năng Phan Dũng,Đà Lạt,,,,,,,,khong_thay
+1143,Vườn Ánh Sáng Lumiere,Đà Lạt,,,,,,,,khong_thay
+1144,Chùa Tây Tạng,TP.HCM,,,,,,,,khong_thay
+1145,Thanh Vân Đắc Độ,Sa Pa,,,,,,,,khong_thay
+1146,Quốc Lộ 50,TP.HCM,,,,,,,,khong_thay
+1149,Chùa Linh Phước,TP.HCM,osm,,way/503561771 amenity=place_of_worship,10.8822875,106.7669363,TP.HCM,17.4,sua
+1151,Đức Mẹ Tà Pao,Cát Tiên,osm,,node/4201689590 tourism=artwork,11.1378275,107.730719,Cát Tiên,0.0,xac_nhan
+1152,Làng Cổ Đường Lâm Sơn Tây,Hà Nội,,,,,,,,khong_thay
+1155,Làng Cổ Tích,Đà Lạt,osm,,node/13072770501 tourism=attraction,11.9485347,108.4029778,Đà Lạt,0.0,xac_nhan
+1156,Tượng Đài Chiến Thắng Núi Bà,Quy Nhơn,,,,,,,,khong_thay
+1157,Bánh Xe Bầu Trời Sky Wheel,Nha Trang,,,,,,,,khong_thay
+1161,Vườn Hoa Bích Câu,Đà Lạt,,,,,,,,khong_thay
+1163,Lý Hòa,Phong Nha,,,,,,,,khong_thay
+1164,Trúc Lâm Tịnh Viện,Nha Trang,,,,,,,,khong_thay
+1169,Chè Thái Nguyên,Hà Nội,,,,,,,,khong_thay
+1170,Thiền Viện Trúc Lâm Tây Thiên,Hà Nội,osm,,node/1758562897 amenity=place_of_worship,21.4661928,105.5862312,Hà Nội,18.3,sua
+1171,Cầu Mây,Hà Nội,,,,,,,,khong_thay
+1172,Chùa Phật Quang,TP.HCM,osm,,way/682250585 amenity=place_of_worship,10.7535227,106.6953624,TP.HCM,3.7,sua
+1173,The Florest Hoa Trong Rừng,Đà Lạt,,,,,,,,khong_thay
+1174,Quản Bạ Hà Giang,Hà Giang,,,,,,,,khong_thay
+1175,Đảo Rều,Hạ Long,,,,,,,,khong_thay
+1176,Chùa Đồng Yên Tử,Hạ Long,osm,,way/1020461299 amenity=place_of_worship,21.1608162,106.7148951,Hạ Long,35.1,sua
+1177,Chùa Linh Tiên,TP.HCM,,,,,,,,khong_thay
+1181,Hòn Nội,Nha Trang,wikidata;osm,Q32199869,way/141722677 place=islet,12.03899,109.32332,Nha Trang,21.6,sua
+1184,Chùa Hang Châu Đốc,Châu Đốc,osm,,way/1189409894 amenity=place_of_worship,10.6769381,105.0731646,Châu Đốc,0.0,xac_nhan
+1187,Vinpearl Resort,Hà Nội,,,,,,,,khong_thay
+1189,Hương Biển,TP.HCM,,,,,,,,khong_thay
+1191,Sun World Ba Den Mountain,Tây Ninh,,,,,,,,khong_thay
+1193,Chùa Gò Kén Thiền Lâm Cổ Tự,Tây Ninh,,,,,,,,khong_thay
+1197,Cảng Sài Gòn,TP.HCM,wikidata,Q1076388,,10.6475,106.745,TP.HCM,19.5,sua
+1199,Chùa Long Sơn,Cần Thơ,osm,,way/1189393346 amenity=place_of_worship,10.6729575,105.0775149,Châu Đốc,75.6,sua
+1200,Quảng Trường Hùng Vương,Hà Nội,osm,,way/1455430656 place=square,21.3130709,105.3939481,Hà Nội,0.0,xac_nhan
+1201,Bảo Tàng Trà Long Đỉnh,Đà Lạt,,,,,,,,khong_thay
+1202,Chợ Cần Thạnh,Vũng Tàu,,,,,,,,khong_thay
+1206,Đảo Rùa,Hà Nội,osm,,way/9566428 place=islet,21.0278627,105.852292,Hà Nội,0.0,xac_nhan
+1207,Bảo Tàng Không Gian Văn Hóa Mường,Mai Châu,,,,,,,,khong_thay
+1208,Sầm Sơn Thanh Hóa,Ninh Bình,,,,,,,,khong_thay
+1209,Cửa Lò Nghệ An,Hà Nội,,,,,,,,khong_thay
+1210,Flc Sầm Sơn Beach Golf Resort,Ninh Bình,,,,,,,,khong_thay
+1214,Viên Sơn,Hà Nội,wikidata;osm,Q10832738,node/12154565360 place=village,21.139444444444,105.515,Hà Nội,0.0,xac_nhan
+1215,Nhà Thờ Huyện Sĩ,TP.HCM,osm,,way/907280822 amenity=place_of_worship,10.7686091,106.6889567,TP.HCM,0.0,xac_nhan
+1219,Bản Mù,Mộc Châu,wikidata;osm,Q10743178,node/5744843249 place=village,21.41472222,104.455,Tây Bắc,0.0,xac_nhan
+1220,Chùa Bích Nam,Quy Nhơn,,,,,,,,khong_thay
+1221,An Nhơn Bình Định,Quy Nhơn,,,,,,,,khong_thay
+1222,Tây Sơn Bình Định,Quy Nhơn,,,,,,,,khong_thay
+1223,Cảng Bến Đầm,Vũng Tàu,,,,,,,,khong_thay
+1225,Thác Gia Long,Tây Nguyên,osm,,node/8620572874 waterway=waterfall,12.5283265,107.9148227,Tây Nguyên,4.3,sua
+1228,Gành Dầu Phú Quốc,Phú Quốc,osm,,node/13305912478 place=quarter,10.3707684,103.8447154,Phú Quốc,0.6,xac_nhan
+1229,Suối Moọc Sông Chày Hang Tối,Phong Nha,,,,,,,,khong_thay
+1230,Chùa Keo Thái Bình,Ninh Bình,osm,,node/4225615789 amenity=place_of_worship,20.3912788,106.3018694,Ninh Bình,3.5,sua
+1231,Bãi Tắm An Hải,Côn Đảo,,,,,,,,khong_thay
+1232,Đồi Chè Ô Long Sapa,Sa Pa,,,,,,,,khong_thay
+1233,Chợ Tình,TP.HCM,,,,,,,,khong_thay
+1234,Thạch Sơn Thần,Hà Giang,osm,,node/4427130789 tourism=viewpoint,23.0256542,104.9706573,Hà Giang,21.4,sua

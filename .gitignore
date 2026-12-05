@@ -1,0 +1,45 @@
+# ---- Moi truong / build (tao lai duoc: cai_dat.bat, npm install, npm run build)
+.venv/
+__pycache__/
+*.pyc
+web/frontend/node_modules/
+web/frontend/dist/
+catboost_info/
+checkpoints/
+
+# ---- Du lieu nguoi dung + bi mat cua app (tai khoan, phien dang nhap, anh nhat ky, sao luu CSDL, nhat ky chay)
+#      app tu tao lai thu muc khi chay (web/backend/dich_vu.py)
+ung_dung/du_lieu_app/
+*.db
+!du_lieu_train/**/*.db
+*.log
+.env
+.env.*
+.claude/settings.local.json
+
+# ---- Mo hinh qua lon cho GitHub (> 100 MB/tep) - xem README, muc "Mo hinh khong co trong repo"
+models/nhung_v3_e5_toan_quoc/
+models/nhung_phobert_ba_vung_v2/
+models/tim_kiem_chung_cat.joblib
+
+# ---- San pham thi nghiem do an (app khong dung; giu tren may de chay lai so sanh trong train/huong2_cosine)
+models/nhung_v3_gte_toan_quoc/
+models/nhung_v3_halong_toan_quoc/
+models/nhung_v3_phobert_A_toan_quoc/
+models/nhung_v3_dvt_toan_quoc/
+models/nhung_v3_bkai_toan_quoc/
+models/ban_22_dac_trung/
+models/ban_truoc_tu_tuc/
+results/_diem_vong3/
+results/_diem_cosine/
+results/_chung_cat_giao_vien.npz
+ung_dung/_sao_luu_phobert_20261117/
+
+# ---- Bao cao: chi day ban hien tai
+bao_cao/ban_truoc_*/
+~$*
+
+# ---- Du lieu tour goc (nguyen van lich trinh tu trang cong ty du lich - khong cong bo lai); thu thap lai bang thu_thap/
+data_tour/
+# ---- Cache anh thu nho (thu_thap/anh_nhan_dien.py tai lai khi chay)
+data_vn/toan_quoc/_anh_nhan_dien_cache/

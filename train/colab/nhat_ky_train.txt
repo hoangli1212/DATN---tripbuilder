@@ -1,0 +1,99 @@
+
+=== BUOC 1. Kiểm tra GPU + cài thư viện (Runtime > Change runtime type > T4 GPU) ===
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+--- xong (16 s)
+
+=== BUOC 2. Lấy dữ liệu: Google Drive (ưu tiên) hoặc tải file zip lên ===
+['ba_vung-dia-diem.csv', 'cau_hoi_nguoi_dung_ba_vung.json', 'du_lieu_train_cosine.csv']
+--- xong (0 s)
+
+=== BUOC 3. Cấu hình ===
+{'BASE': 'bkai-foundation-models/vietnamese-bi-encoder', 'EPOCHS': 6, 'LR': 2e-05, 'BS': 32, 'MAX_LEN': 128, 'THEM_KHACH_SAN': True, 'CAU_MOI_TAI_LIEU': 40, 'SEED': 0}
+--- xong (0 s)
+
+=== BUOC 4. Nạp dữ liệu ===
+dia diem 156 ({'da_nang_hoi_an': np.int64(88), 'hue': np.int64(68)}) | cau train 4911 | val 1009 | test tour 318 | test ngoai 1321 | user dev/test 41/80 | cau khach san 1855
+--- xong (7 s)
+
+=== BUOC 5. Hàm điểm + đánh giá (xếp hạng trong CÙNG VÙNG) ===
+--- xong (1 s)
+
+=== BUOC 6. Tạo bộ ba train (câu đã che tên, câu dương, âm khó cùng vùng) ===
+5758 bo ba train (dia diem 4519, khach san 1239)
+  hoi : hiện nay [địa điểm] nằm trên đường lê trực phường thuận thành thành phố 
+  duong: Tham quan: - Đại Nội: hoàng cung xưa của 13 vị vua triều Nguyễn, tham quan Ngọ Môn, Điện T 
+  am  : Boi Tran Garden. Loại: Bảo tàng & nghệ thuật.
+  hoi : trong quy mô sinh thái cảnh quan trang thông tin mab của unesco mô tả khu dự trữ sinh quyể 
+  duong: Thông tin cùng nguồn cho biết phạm vi tổ chức tham quan gồm các thôn Thanh Tam Đông, Vạn L 
+  am  : Bờ biển Hội An chịu tác động xói lở trong nhiều năm;
+  hoi : the service is ok except in the restaurant were the really didn t like their work and were 
+  duong: If you are travelling on your own or as a young couple, and can handle the heat in the roo 
+  am  : We rented a bike at the port and unfortunatly the wheel broke on the way.
+--- xong (3 s)
+
+=== BUOC 7. Đánh giá mô hình GỐC (chưa tinh chỉnh) để làm mốc ===
+                                   cach         tap       MRR    nDCG@5
+0                              1 vector   test_tour  0.430280       NaN
+1             1 vector + TF-IDF (a=0.6)   test_tour  0.613679       NaN
+2                              1 vector  test_ngoai  0.258938       NaN
+3             1 vector + TF-IDF (a=0.6)  test_ngoai  0.325098       NaN
+4                              1 vector   user_test  0.679833  0.637372
+5             1 vector + TF-IDF (a=0.7)   user_test  0.802897  0.760304
+6                    nhiều vector (max)   test_tour  0.629741       NaN
+7   nhiều vector (max) + TF-IDF (a=0.6)   test_tour  0.682924       NaN
+8                    nhiều vector (max)  test_ngoai  0.265549       NaN
+9   nhiều vector (max) + TF-IDF (a=0.6)  test_ngoai  0.315541       NaN
+10                   nhiều vector (max)   user_test  0.604338  0.609560
+11  nhiều vector (max) + TF-IDF (a=0.8)   user_test  0.782619  0.754139
+--- xong (96 s)
+
+=== BUOC 8. Train (vòng lặp PyTorch tự viết: không phụ thuộc phiên bản trainer của sentence-transformers) ===
+epoch 1: loss 3.3218 | val MRR 0.3485
+epoch 2: loss 2.4586 | val MRR 0.3519
+epoch 3: loss 1.9796 | val MRR 0.3670
+epoch 4: loss 1.6226 | val MRR 0.3718
+epoch 5: loss 1.3890 | val MRR 0.3741
+epoch 6: loss 1.2645 | val MRR 0.3760
+chon epoch 6 (val MRR 0.3760) -> D:\DoAnTotNghiep\tripbuilder\colab\mo_hinh_cosine
+--- xong (7363 s)
+
+=== BUOC 9. Đánh giá mô hình đã train + bảng so sánh ===
+         mo_hinh                                cach  nDCG@5   P@1   MRR
+          TF-IDF                                 mốc   0.694 0.562 0.700
+gốc (chưa train)                            1 vector   0.637 0.562 0.680
+gốc (chưa train)           1 vector + TF-IDF (a=0.7)   0.760 0.700 0.803
+gốc (chưa train)                  nhiều vector (max)   0.610 0.412 0.604
+gốc (chưa train) nhiều vector (max) + TF-IDF (a=0.8)   0.754 0.675 0.783
+        đã train                            1 vector   0.697 0.638 0.743
+        đã train           1 vector + TF-IDF (a=0.7)   0.804 0.700 0.805
+        đã train                  nhiều vector (max)   0.638 0.512 0.660
+        đã train nhiều vector (max) + TF-IDF (a=0.8)   0.739 0.650 0.759
+         mo_hinh                                cach        tap   MRR   R@1   R@5
+          TF-IDF                                 mốc  test_tour 0.644 0.494 0.840
+          TF-IDF                                 mốc test_ngoai 0.306 0.203 0.408
+gốc (chưa train)                            1 vector  test_tour 0.430 0.258 0.651
+gốc (chưa train)           1 vector + TF-IDF (a=0.6)  test_tour 0.614 0.450 0.843
+gốc (chưa train)                            1 vector test_ngoai 0.259 0.147 0.344
+gốc (chưa train)           1 vector + TF-IDF (a=0.6) test_ngoai 0.325 0.204 0.435
+gốc (chưa train)                  nhiều vector (max)  test_tour 0.630 0.500 0.796
+gốc (chưa train) nhiều vector (max) + TF-IDF (a=0.6)  test_tour 0.683 0.535 0.871
+gốc (chưa train)                  nhiều vector (max) test_ngoai 0.266 0.171 0.332
+gốc (chưa train) nhiều vector (max) + TF-IDF (a=0.6) test_ngoai 0.316 0.208 0.412
+        đã train                            1 vector  test_tour 0.581 0.431 0.780
+        đã train           1 vector + TF-IDF (a=0.7)  test_tour 0.680 0.538 0.874
+        đã train                            1 vector test_ngoai 0.316 0.173 0.455
+        đã train           1 vector + TF-IDF (a=0.7) test_ngoai 0.360 0.227 0.500
+        đã train                  nhiều vector (max)  test_tour 0.653 0.503 0.846
+        đã train nhiều vector (max) + TF-IDF (a=0.7)  test_tour 0.694 0.541 0.887
+        đã train                  nhiều vector (max) test_ngoai 0.303 0.185 0.422
+        đã train nhiều vector (max) + TF-IDF (a=0.7) test_ngoai 0.335 0.215 0.449
+--- xong (76 s)
+
+=== BUOC 10. Thử một câu ===
+[('Sông Hương', 2.95), ('Chùa Thiên Mụ', 2.75), ('Đồi Vọng Cảnh', 2.03), ('Cầu Trường Tiền', 1.35), ('Chùa Từ Đàm', 1.29)]
+[('Nhà cổ Phùng Hưng', 3.82), ('Sông Thu Bồn', 2.44), ('Phúc Kiên Assembly Hall', 2.31), ('Chợ Đêm An Hội', 2.15), ('Chùa Cầu (Cầu Nhật Bản)', 2.06)]
+--- xong (5 s)
+
+=== BUOC 11. Tải mô hình về máy (đặt vào tripbuilder/models/ rồi trỏ tao_vector_ung_dung.py tới thư mục đó) ===
+chay tren may ca nhan: mo hinh da o D:\DoAnTotNghiep\tripbuilder\colab\mo_hinh_cosine
+--- xong (0 s)

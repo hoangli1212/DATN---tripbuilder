@@ -1,0 +1,68 @@
+vung,ten,clus,nhom,lat,lon,phut,mo,dong,nghi,gia_ve,muc_tin_cay,ghi_chu,nguon
+ha_noi,Lăng Chủ tịch Hồ Chí Minh,37,Di tích lịch sử,21.0368,105.8346,45,07:30,10:30,T2;T6,0,chưa xác minh,"Miễn phí. Chỉ viếng buổi sáng; nghỉ T2, T6 và đợt tu bổ định kỳ (thường quanh tháng 9–11) — kiểm tra Ban Quản lý Lăng trước khi đi",
+ha_noi,Chùa Một Cột – Nhà sàn Bác Hồ,0;288,"Đền, chùa & nhà thờ",21.0359,105.8336,40,07:30,17:00,,0,chưa xác minh,"Chùa Một Cột miễn phí; khu Nhà sàn có thể thu phí riêng",
+ha_noi,Văn Miếu – Quốc Tử Giám,32;52,Di tích lịch sử,21.0277,105.8355,60,08:00,17:00,,70000,báo chí,"Mức phí theo nghị quyết HĐND TP Hà Nội (khóa XVI, kỳ họp 14)",https://doanhnghiephoinhap.vn/cac-di-tich-lich-su-danh-lam-thang-canh-tai-ha-noi-dong-loat-tang-phi-38789.html
+ha_noi,Hoàng thành Thăng Long,200,Di tích lịch sử,21.0352,105.8403,75,08:00,17:00,T2,100000,báo chí,"Một số nguồn ghi mở cả tuần, nguồn khác ghi nghỉ T2",https://www.greensm.com/vn-vi/news/ve-hoang-thanh-thang-long
+ha_noi,Nhà tù Hỏa Lò,170,Bảo tàng & nghệ thuật,21.0253,105.8465,60,08:00,17:00,,50000,báo chí,,https://doanhnghiephoinhap.vn/cac-di-tich-lich-su-danh-lam-thang-canh-tai-ha-noi-dong-loat-tang-phi-38789.html
+ha_noi,Hồ Gươm – Đền Ngọc Sơn,20;29;54,"Công viên, hồ & cảnh quan",21.0307,105.8523,50,07:00,18:00,,50000,báo chí,Đi dạo quanh hồ miễn phí; phí là vé vào đền Ngọc Sơn,https://doanhnghiephoinhap.vn/cac-di-tich-lich-su-danh-lam-thang-canh-tai-ha-noi-dong-loat-tang-phi-38789.html
+ha_noi,Phố cổ Hà Nội (36 phố phường),25,Chợ & mua sắm,21.0340,105.8500,90,00:00,23:59,,0,ước lượng,Đi dạo tự do; phố đi bộ tối T6–CN,
+ha_noi,Chợ Đồng Xuân,,Chợ & mua sắm,21.0379,105.8490,45,06:00,18:00,,0,ước lượng,Không có trong dữ liệu tour (không có điểm mô hình),
+ha_noi,Chùa Trấn Quốc,61,"Đền, chùa & nhà thờ",21.0480,105.8368,30,07:30,18:00,,0,chưa xác minh,Miễn phí,
+ha_noi,Hồ Tây (đường Thanh Niên),62;238;291,"Công viên, hồ & cảnh quan",21.0455,105.8385,45,00:00,23:59,,0,ước lượng,Đi dạo tự do,
+ha_noi,Đền Quán Thánh,290,"Đền, chùa & nhà thờ",21.0430,105.8361,20,08:00,17:00,,10000,báo chí,,https://doanhnghiephoinhap.vn/cac-di-tich-lich-su-danh-lam-thang-canh-tai-ha-noi-dong-loat-tang-phi-38789.html
+ha_noi,Nhà hát Lớn Hà Nội,229,Bảo tàng & nghệ thuật,21.0242,105.8578,20,00:00,23:59,,0,ước lượng,Ngắm kiến trúc bên ngoài; xem biểu diễn tính phí riêng,
+ha_noi,Bảo tàng Hà Nội,262,Bảo tàng & nghệ thuật,21.0100,105.7864,60,08:00,17:00,T2,0,chưa xác minh,Phí vào cửa chưa xác minh,
+ha_noi,Bảo tàng Dân tộc học Việt Nam,,Bảo tàng & nghệ thuật,21.0404,105.7988,90,08:30,17:30,T2,40000,chưa xác minh,Không có trong dữ liệu tour; giá vé theo các nguồn du lịch,
+ha_noi,Công viên Thống Nhất,169,"Công viên, hồ & cảnh quan",21.0163,105.8445,30,05:00,22:00,,0,ước lượng,,
+da_nang_hoi_an,Bán đảo Sơn Trà,4,Thiên nhiên,16.1186,108.2750,90,06:00,18:00,,0,ước lượng,Đi xe máy/ô tô lên đỉnh Bàn Cờ; miễn phí,
+da_nang_hoi_an,Chùa Linh Ứng Bãi Bụt,1;143;14,"Đền, chùa & nhà thờ",16.1003,108.2775,45,06:00,18:00,,0,chưa xác minh,Miễn phí,
+da_nang_hoi_an,Sun World Bà Nà Hills – Cầu Vàng,8;7;34,Vui chơi giải trí,15.9969,107.9973,300,08:00,17:30,,950000,ước lượng thận trọng,"Nguồn đại lý chỉ nêu giá khách nội tỉnh 550–650 nghìn; khách ngoài tỉnh thường cao hơn — dùng mức thận trọng, kiểm tra trang Sun World",https://sunparadiseland.com/SunParadiseLandDaNang/tin-tuc/gia-ve-ba-na-hills-mua-thu-2026-cap-nhat-muc-gia-va-kinh-nghiem-tiet-kiem-27387
+da_nang_hoi_an,Ngũ Hành Sơn – làng đá Non Nước,60;286,Thiên nhiên,16.0040,108.2630,90,07:00,17:30,,40000,trang du lịch,Vé Thủy Sơn; thang máy tính riêng,https://www.vietnambooking.com/du-lich/blog-du-lich/ngu-hanh-son-da-nang.html
+da_nang_hoi_an,Cầu Rồng,11,"Quảng trường, phố & công trình",16.0611,108.2276,20,00:00,23:59,,0,ước lượng,Phun lửa/nước 21:00 T7–CN,
+da_nang_hoi_an,Sông Hàn – cầu sông Hàn,9;58,"Công viên, hồ & cảnh quan",16.0721,108.2267,30,00:00,23:59,,0,ước lượng,,
+da_nang_hoi_an,Tượng Cá chép hóa rồng,45,"Quảng trường, phố & công trình",16.0629,108.2298,15,00:00,23:59,,0,ước lượng,,
+da_nang_hoi_an,Chợ Hàn,86,Chợ & mua sắm,16.0681,108.2244,45,06:00,19:00,,0,ước lượng,,
+da_nang_hoi_an,Công viên APEC,87,"Công viên, hồ & cảnh quan",16.0586,108.2233,20,00:00,23:59,,0,ước lượng,,
+da_nang_hoi_an,Bãi biển Mỹ Khê,,Thiên nhiên,16.0615,108.2463,90,05:00,20:00,,0,ước lượng,Không có trong dữ liệu tour,
+da_nang_hoi_an,Đèo Hải Vân,80,Thiên nhiên,16.2000,108.1333,60,06:00,18:00,,0,ước lượng,Cách trung tâm ~25 km,
+da_nang_hoi_an,Phố cổ Hội An,5,Di tích lịch sử,15.8770,108.3280,120,00:00,23:59,,80000,trang du lịch,"Vé tham quan (khách nội địa 80 nghìn, quốc tế 120 nghìn); đi dạo không bắt buộc vé",https://mia.vn/cam-nang-du-lich/gia-ve-tham-quan-pho-co-hoi-an-21234
+da_nang_hoi_an,Chùa Cầu,6,Di tích lịch sử,15.8771,108.3262,20,07:00,21:30,,0,trang du lịch,Đã gồm trong vé phố cổ,https://mia.vn/cam-nang-du-lich/gia-ve-tham-quan-pho-co-hoi-an-21234
+da_nang_hoi_an,Nhà cổ Tấn Ký,83,Di tích lịch sử,15.8764,108.3277,20,08:00,18:00,,0,trang du lịch,Đã gồm trong vé phố cổ,https://mia.vn/cam-nang-du-lich/gia-ve-tham-quan-pho-co-hoi-an-21234
+da_nang_hoi_an,Rừng dừa Bảy Mẫu,49,Thiên nhiên,15.8767,108.3741,90,07:00,17:00,,150000,chưa xác minh,Ước lượng giá thuyền thúng/người,
+hue,Đại Nội Huế,10;47;89;15,Di tích lịch sử,16.4698,107.5773,150,08:00,17:30,,200000,chưa xác minh,"Giá vé lẻ không đổi từ 2026 (giá cụ thể theo các nguồn trước đó); vé gộp 4 điểm 530 nghìn",https://baovanhoa.vn/van-hoa/mo-rong-doi-tuong-mien-giam-phi-tham-quan-di-tich-hue-tu-nam-2026-193079.html
+hue,Chùa Thiên Mụ,19;283,"Đền, chùa & nhà thờ",16.4536,107.5448,45,07:00,18:00,,0,chưa xác minh,Miễn phí,
+hue,Lăng Khải Định,43,Di tích lịch sử,16.3992,107.5905,60,07:00,17:30,,150000,chưa xác minh,"Giờ mở cửa mùa đông 7:00–17:30 (16/10–15/3)",https://vinpearl.com/vi/lang-khai-dinh-hue-dinh-cao-kien-truc-lang-tam-thoi-nguyen
+hue,Lăng Tự Đức,294,Di tích lịch sử,16.4340,107.5638,60,07:00,17:30,,150000,chưa xác minh,,
+hue,Lăng Minh Mạng,820,Di tích lịch sử,16.3876,107.5698,60,07:00,17:30,,150000,chưa xác minh,,
+hue,Sông Hương (thuyền rồng),17;173,Thiên nhiên,16.4697,107.5895,60,08:00,21:00,,100000,chưa xác minh,Ước lượng giá thuyền/người,
+hue,Chợ Đông Ba,168,Chợ & mua sắm,16.4725,107.5886,45,06:00,19:00,,0,ước lượng,,
+hue,Chùa Từ Hiếu,271,"Đền, chùa & nhà thờ",16.4389,107.5721,30,07:00,17:00,,0,chưa xác minh,Miễn phí,
+hue,Cầu Trường Tiền,388;452,"Quảng trường, phố & công trình",16.4677,107.5902,20,00:00,23:59,,0,ước lượng,,
+hue,Phá Tam Giang,325,Thiên nhiên,16.6001,107.5099,90,06:00,18:00,,0,ước lượng,Cách trung tâm ~20 km,
+nha_trang,Tháp Bà Ponagar,3,Di tích lịch sử,12.2657,109.1961,45,06:00,17:30,,22000,trang du lịch,,https://mia.vn/cam-nang-du-lich/cap-nhat-gia-ve-cac-diem-tham-quan-co-thu-phi-o-nha-trang-1084
+nha_trang,Chùa Long Sơn,21,"Đền, chùa & nhà thờ",12.2516,109.1807,45,07:00,17:00,,0,chưa xác minh,Miễn phí,
+nha_trang,Nhà thờ Núi,27,"Đền, chùa & nhà thờ",12.2468,109.1882,30,08:00,16:30,,0,chưa xác minh,Miễn phí; giờ mở cửa ngoài giờ lễ,
+nha_trang,Viện Hải dương học,132,Bảo tàng & nghệ thuật,12.2075,109.2148,60,06:00,18:00,,40000,trang du lịch (có thể cũ),,https://vinpearl.com/vi/dia-diem-du-lich-nha-trang-dep-noi-tieng
+nha_trang,VinWonders Nha Trang,130;142,Vui chơi giải trí,12.2170,109.2409,360,08:30,20:00,,950000,trang du lịch (chưa rõ gói),Gồm cáp treo/tàu ra đảo,https://mia.vn/cam-nang-du-lich/cap-nhat-gia-ve-cac-diem-tham-quan-co-thu-phi-o-nha-trang-1084
+nha_trang,Chợ Đầm,135,Chợ & mua sắm,12.2547,109.1910,60,05:00,18:30,,0,ước lượng,,
+nha_trang,Chợ đêm Nha Trang,98,Chợ & mua sắm,12.2395,109.1955,60,18:00,23:00,,0,ước lượng,,
+nha_trang,Công viên Phù Đổng – biển Trần Phú,128;35,"Công viên, hồ & cảnh quan",12.2294,109.1995,45,00:00,23:59,,0,ước lượng,,
+nha_trang,Hòn Mun (lặn ngắm san hô),207,Thiên nhiên,12.1668,109.3037,180,08:00,16:00,,400000,chưa xác minh,Ước lượng giá tour tàu ghép/người,
+nha_trang,Hòn Miễu – thủy cung Trí Nguyên,117,Thiên nhiên,12.1833,109.2333,120,08:00,16:30,,150000,chưa xác minh,Ước lượng giá tàu + vé,
+nha_trang,Bảo tàng Alexandre Yersin,572,Bảo tàng & nghệ thuật,12.2507,109.1960,45,08:00,16:30,CN,30000,chưa xác minh,,
+nha_trang,Dốc Lết,69,Thiên nhiên,12.5538,109.2307,180,06:00,18:00,,0,ước lượng,Cách trung tâm ~40 km,
+phu_quoc,Grand World Phú Quốc,16,Vui chơi giải trí,10.3343,103.8909,180,09:00,23:59,,0,mô tả tour,Vào cổng miễn phí theo chính sách hiện hành (mô tả tour Hoàng Việt 2026); show tính phí riêng,https://hoangviettravel.vn
+phu_quoc,Sun World Hòn Thơm (cáp treo vượt biển),23;214,Vui chơi giải trí,10.0277,104.0074,300,09:00,17:00,,850000,trang du lịch (03/2026),Giá niêm yết người lớn gồm cáp treo khứ hồi,https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/cap-nhat-gia-ve-sun-world-hon-thom-moi-va-day-du-nhat-2026-18758
+phu_quoc,Vinpearl Safari Phú Quốc,41,Vui chơi giải trí,10.3371,103.8913,240,09:00,16:00,,850000,trang chính chủ (01/2026),,https://vinpearl.com/vi/moi-nhat-gia-ve-vinpearl-safari-phu-quoc-va-uu-dai-hap-dan
+phu_quoc,VinWonders Phú Quốc,184,Vui chơi giải trí,10.3365,103.8556,300,09:00,19:30,,950000,trang chính chủ (2026),,https://vinwonders.com/vi/wonderpedia/phu-quoc/
+phu_quoc,Dinh Cậu,30,"Đền, chùa & nhà thờ",10.2172,103.9564,30,06:00,18:00,,0,chưa xác minh,Miễn phí,
+phu_quoc,Chợ đêm Phú Quốc,101;102,Chợ & mua sắm,10.2170,103.9608,90,17:00,23:00,,0,ước lượng,,
+phu_quoc,Bãi Sao,51,Thiên nhiên,10.0573,104.0364,150,06:00,18:00,,0,ước lượng,,
+phu_quoc,Sunset Sanato,73,Vui chơi giải trí,10.1513,103.9740,90,09:00,19:00,,200000,chưa xác minh,Ước lượng phí vào cổng,
+phu_quoc,Chùa Hộ Quốc,88,"Đền, chùa & nhà thờ",10.1104,104.0284,45,06:00,18:00,,0,chưa xác minh,Miễn phí,
+phu_quoc,Di tích Nhà tù Phú Quốc,100,Di tích lịch sử,10.0558,104.0357,60,07:30,17:00,,0,chưa xác minh,Miễn phí (chưa xác minh),
+phu_quoc,Làng chài Hàm Ninh,192,Thiên nhiên,10.1810,104.0496,60,06:00,20:00,,0,ước lượng,,
+phu_quoc,Đền thờ Nguyễn Trung Trực,227,"Đền, chùa & nhà thờ",10.3737,103.8428,30,06:00,18:00,,0,chưa xác minh,,
+phu_quoc,Khu du lịch Suối Tranh,336,Thiên nhiên,10.1767,104.0125,90,07:00,17:00,,10000,chưa xác minh,,
+phu_quoc,Mũi Gành Dầu,137,Thiên nhiên,10.3740,103.8370,45,06:00,18:30,,0,ước lượng,,
+sa_pa,Cáp treo Fansipan (đi từ ga tàu Mường Hoa),320;265;590,Vui chơi giải trí,22.3339,103.8403,300,07:30,17:30,,800000,trang du lịch,"Khứ hồi người lớn ngày thường 800 nghìn, T7 & lễ 850 nghìn; toạ độ = ga tàu Mường Hoa ở trung tâm Sa Pa",https://www.vietnamtourism.com/vi/fansipan-cap-treo-hay-trekking-len-mai-nha-ong-duong

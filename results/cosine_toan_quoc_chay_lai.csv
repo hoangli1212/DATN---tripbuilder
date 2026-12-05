@@ -1,0 +1,15 @@
+﻿cau_hinh,cach,nhiem_vu,MRR,R@1,R@5,nDCG@5,P@1
+A,1 vector,test_tour,0.4399,0.2727,0.6381,,
+A,1 vector + TF-IDF a=0.5,test_tour,0.6531,0.4967,0.861,,
+A,1 vector,test_ngoai,0.4399,0.2727,0.6381,,
+A,1 vector + TF-IDF a=0.5,test_ngoai,0.6531,0.4967,0.861,,
+A,1 vector,user_test,0.5835,,,0.5512,0.45
+A,1 vector + TF-IDF a=0.8,user_test,0.6653,,,0.6158,0.55
+A,nhieu vector (max),test_tour,0.652,0.5099,0.8316,,
+A,nhieu vector (max) + TF-IDF a=0.8,test_tour,0.6961,0.5506,0.8811,,
+A,nhieu vector (max),test_ngoai,0.652,0.5099,0.8316,,
+A,nhieu vector (max) + TF-IDF a=0.8,test_ngoai,0.6961,0.5506,0.8811,,
+A,nhieu vector (max),user_test,0.5886,,,0.5569,0.4375
+A,nhieu vector (max) + TF-IDF a=0.8,user_test,0.6474,,,0.6076,0.5125
+TF-IDF,moc,test_tour,0.641,0.4873,0.842,,
+TF-IDF,moc,user_test,0.5268,,,0.4984,0.3875

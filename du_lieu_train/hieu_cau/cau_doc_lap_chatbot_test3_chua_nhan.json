@@ -1,0 +1,482 @@
+[
+{
+"id": 0,
+"cau": "Xin chào, mình muốn tìm hiểu về tour tham quan công viên khoa học công nghệ ở Penang, Malaysia."
+},
+{
+"id": 1,
+"cau": "Tôi muốn tìm loại chỗ ở có hồ bơi riêng và tầm nhìn ra biển."
+},
+{
+"id": 2,
+"cau": "Xin chào, tôi muốn hỏi về thông tin thời gian di chuyển đến Hồ Tà Đùng, Đắk Nông."
+},
+{
+"id": 3,
+"cau": "Tôi muốn biết thêm thông tin về ẩm thực trong tour này"
+},
+{
+"id": 4,
+"cau": "Con tôi năm nay 10 tuổi và bé rất thích các hoạt động ngoài trời và khám phá thiên nhiên."
+},
+{
+"id": 5,
+"cau": "Mình muốn biết thêm về phụ phí cho bữa ăn và vé vào cổng các điểm tham quan."
+},
+{
+"id": 6,
+"cau": "Tôi muốn biết thời gian tự do tham quan tại Đồi Cát Vàng là bao lâu?"
+},
+{
+"id": 7,
+"cau": "Chào bạn, mình muốn biết lịch trình của tour Hà Nội | Đảo Ngọc Cát Bà | Team Building | Gala Dinner (2N1Đ) cụ thể như thế nào?"
+},
+{
+"id": 8,
+"cau": "Tôi muốn biết các hoạt động giải trí và mua sắm gần Prince Smart Inn Ebisu?"
+},
+{
+"id": 9,
+"cau": "Tôi muốn biết về loại hình du lịch kết hợp nghỉ dưỡng và khám phá của sản phẩm này"
+},
+{
+"id": 10,
+"cau": "Chúng tôi muốn đi vào ngày 1 tháng 3 năm 2023 và ở lại trong 3 đêm."
+},
+{
+"id": 11,
+"cau": "Tôi muốn biết thêm thông tin về bữa ăn được phục vụ tại Ara Inn Bed and Breakfast by ecommerceloka."
+},
+{
+"id": 12,
+"cau": "Tôi muốn biết giá tour Phú Quốc - Thiên đường giải trí VinWonders - Vinpearl Safari là bao nhiêu?"
+},
+{
+"id": 13,
+"cau": "Tôi muốn biết thêm thông tin về các hoạt động giải trí dành cho trẻ em trong tour du lịch Israel."
+},
+{
+"id": 14,
+"cau": "Tôi muốn biết thông tin chi tiết về các loại vé vui chơi tại Splash Out Langkawi"
+},
+{
+"id": 15,
+"cau": "Tôi muốn biết chuyến đi Quảng Bình - Trekking Tú Làn có những ngôn ngữ giao tiếp nào?"
+},
+{
+"id": 16,
+"cau": "Chào bạn, mình muốn biết có hoạt động phù hợp cho trẻ em trong tour du lịch Hà Nội - Đền Đô - Yên Tử - Vịnh Hạ Long - Sapa không?"
+},
+{
+"id": 17,
+"cau": "Tôi muốn biết thêm thông tin về các điều kiện khác khi đăng ký tour."
+},
+{
+"id": 18,
+"cau": "Tôi muốn biết thông tin về các hoạt động giải trí và mua sắm."
+},
+{
+"id": 19,
+"cau": "Tôi muốn biết số lượng người tối đa có thể tham gia tour Trekking 2N2Đ: Khám Phá Tà Đùng là bao nhiêu?"
+},
+{
+"id": 20,
+"cau": "Tôi muốn biết chi tiết hơn về thời gian di chuyển của từng chặng trong tour Đất Mũi | Cà Mau | Bạc Liêu | Sóc Trăng | Cần Thơ 3N3Đ"
+},
+{
+"id": 21,
+"cau": "Tôi muốn biết giá của lịch trình du lịch Hồ Chi Minh - Dinh Độc Lập - Bảo tàng lịch sử 2022 là bao nhiêu?"
+},
+{
+"id": 22,
+"cau": "Tôi muốn biết thêm thông tin về thủ tục đăng ký tour du lịch này."
+},
+{
+"id": 23,
+"cau": "Tôi muốn biết xem ở đó có những hoạt động giải trí nào, có những khu mua sắm nào gần đó không?"
+},
+{
+"id": 24,
+"cau": "Tôi muốn đi đến Công Viên Giải Trí Genting SkyWorlds Theme Park, nhưng tôi không biết phương tiện di chuyển nào là tốt nhất."
+},
+{
+"id": 25,
+"cau": "Tôi muốn biết về chợ đêm Helio."
+},
+{
+"id": 26,
+"cau": "Tôi muốn biết chương trình giảm giá của sản phẩm Vũng Tàu - Sắc Màu Biển Xanh"
+},
+{
+"id": 27,
+"cau": "Tôi muốn biết thêm thông tin về điểm tham quan Đồi Săn Mây trong tour này."
+},
+{
+"id": 28,
+"cau": "Tôi đang quan tâm đến tour du lịch Nha Trang - Làng Chài Xưa Mũi Né - Biển Nhũ Tiên - Vinwonders, cho tôi biết mức độ an toàn của tour này như thế nào?"
+},
+{
+"id": 29,
+"cau": "Mình muốn mua một món quà lưu niệm độc đáo để tặng bạn bè, bạn có thể gợi ý cho mình một vài món không?"
+},
+{
+"id": 30,
+"cau": "Mình muốn biết thêm thông tin về các hoạt động trong tour khám phá 3 đảo tại Phú Quốc"
+},
+{
+"id": 31,
+"cau": "Mình muốn biết thời gian mở cửa của Hồ Đăk Ke."
+},
+{
+"id": 32,
+"cau": "Tôi muốn biết thêm về giá tour và các ưu đãi khi đăng ký tour này"
+},
+{
+"id": 33,
+"cau": "Xin chào, tôi muốn biết lịch trình chi tiết của tour du lịch Hà Giang - Đồng Văn - Cao Bằng - Bản Giốc - Lạng Sơn [Tết Dương Lịch]?"
+},
+{
+"id": 34,
+"cau": "Tôi muốn biết tour Phú Quốc - Thiên đường giải trí VinWonders - Vinpearl Safari - Hòn Thơm Nature Park - Cáp Treo Vượt Biển - Công Viên Nước Aquatopia có dành cho người già không?"
+},
+{
+"id": 35,
+"cau": "Mình rất muốn đi tour này nhưng giá tour hơi cao so với khả năng chi trả của mình. Có cách nào để giảm giá tour không?"
+},
+{
+"id": 36,
+"cau": "Tôi muốn biết tour có các hoạt động vui chơi, giải trí nào?"
+},
+{
+"id": 37,
+"cau": "Tôi muốn biết thông tin về sức khỏe và y tế của sản phẩm du lịch Du lịch BRAZIL - ARGENTINA [RIO DE JANEIRO - SUGARLOAF - COPACABANA - IGUAZU - BUENOS AIRES - ESTANCIA] CÙNG KHÁM PHÁ MIỀN ĐẤT CỦA NHỮNG VŨ ĐIỆU SAMBA"
+},
+{
+"id": 38,
+"cau": "Tuyệt quá! Mình muốn đặt tour khám phá Vịnh Hạ Long. Bạn có thể hướng dẫn mình cách đặt tour không?"
+},
+{
+"id": 39,
+"cau": "Tôi muốn biết lịch trình chuyến du lịch Đài Loan mùa Đông 5 ngày 5 đêm từ Tp.HCM giá tốt 2020"
+},
+{
+"id": 40,
+"cau": "Xin chào, tôi muốn biết về các hoạt động giải trí và mua sắm gần Pratunam City Inn."
+},
+{
+"id": 41,
+"cau": "Tôi muốn biết các hoạt động phù hợp cho trẻ em ở changsiamhostel"
+},
+{
+"id": 42,
+"cau": "Tôi muốn biết thêm thông tin về các hoạt động giải trí trên du thuyền trong chuyến đi."
+},
+{
+"id": 43,
+"cau": "Tôi muốn biết thêm thông tin về các hoạt động giải trí tại Lata Lama"
+},
+{
+"id": 44,
+"cau": "Tôi thích những nơi yên tĩnh và gần gũi với thiên nhiên. Ngân sách của tôi khoảng 1 triệu đồng một đêm."
+},
+{
+"id": 45,
+"cau": "Tôi thấy giá cả khá là phải chăng, tôi muốn biết thêm thông tin về sản phẩm này"
+},
+{
+"id": 46,
+"cau": "Cảm ơn bạn. Tôi cũng muốn biết thêm về những đồ vật bị cấm mang theo khi nhập cảnh vào Hồng Kông. Bạn có thể cung cấp cho tôi danh sách cụ thể không?"
+},
+{
+"id": 47,
+"cau": "Tôi muốn biết giá vé cho tour lặn biển."
+},
+{
+"id": 48,
+"cau": "Tôi muốn biết rõ hơn về các điểm tham quan trong sản phẩm du lịch tham quan vườn trái cây Miền Tây: Cần Thơ - Cà Mau - Đất Mũi - Bạc Liêu - Sóc Trăng"
+},
+{
+"id": 49,
+"cau": "Tôi muốn biết lịch trình chi tiết của tour du lịch Cần Thơ, Hà Nội, Sapa, Fansipan 3 ngày 2 đêm."
+},
+{
+"id": 50,
+"cau": "Tôi muốn biết thêm thông tin về tour du lịch Phú Quốc 3 ngày 2 đêm."
+},
+{
+"id": 51,
+"cau": "Xin chào, tôi muốn hỏi về thông tin sức khỏe và y tế của Du thuyền Azalea."
+},
+{
+"id": 52,
+"cau": "Tôi muốn biết thông tin về các điểm tham quan trong tour du lịch Hồ Tràm | Hồ Cốc | KDL Suối Nước Nóng | Gala Dinner (2N1Đ)."
+},
+{
+"id": 53,
+"cau": "Mình rất muốn đi tour này, nhưng mình có một chút lo lắng về việc mua sắm. Cho mình hỏi có những điểm mua sắm nào trong tour không?"
+},
+{
+"id": 54,
+"cau": "Tôi muốn biết các hoạt động giải trí và mua sắm tại Lucentia Residence at BBCC Lalaport Kuala Lumpur by Veedu Hauz."
+},
+{
+"id": 55,
+"cau": "Tôi muốn biết lịch trình chi tiết của tour 4 đảo Nam Phú Quốc - 1 ngày."
+},
+{
+"id": 56,
+"cau": "Tôi muốn mua quà lưu niệm khi tham gia tour Nam Du - Hòn Sơn 3N3Đ: Biển Đảo Trong Xanh - Thiên Nhiên Hoang Sơ thì có thể mua ở đâu?"
+},
+{
+"id": 57,
+"cau": "Xin chào, tôi muốn biết thêm thông tin về các hoạt động phù hợp cho trẻ em trong lễ hội Floriade Festival."
+},
+{
+"id": 58,
+"cau": "Vậy thì mình muốn đặt tour Ninh Thuận 2N2Đ: HCM - Ninh Chữ - Vịnh Vĩnh Hy - Hang Rái cho 2 người lớn và 1 trẻ em 5 tuổi."
+},
+{
+"id": 59,
+"cau": "Tuyệt quá! Tôi rất thích điều này. Ngoài bữa sáng, trong tour này còn có những bữa ăn nào khác không?"
+},
+{
+"id": 60,
+"cau": "Tôi không muốn đi tour theo lịch trình có sẵn mà muốn tự do khám phá thì có được không?"
+},
+{
+"id": 61,
+"cau": "Xin chào, tôi muốn biết ngôn ngữ chính thức và giao tiếp của tour Miền Tây: Cần Thơ - Cà Mau - Đất Mũi - Bạc Liêu - Sóc Trăng - tham quan vườn trái cây"
+},
+{
+"id": 62,
+"cau": "Tôi muốn biết thêm thông tin về chương trình tour Đà Lạt | Chèo Sup Hồ Tuyền Lâm | KDL Fresh Garden Đà Lạt."
+},
+{
+"id": 63,
+"cau": "Tuyệt quá, mình rất thích không gian sạch sẽ và thoải mái. Vậy ở Backpack Station - Hostel có những hoạt động giải trí nào không?"
+},
+{
+"id": 64,
+"cau": "Tôi muốn tìm một nơi yên tĩnh, gần biển và có hồ bơi."
+},
+{
+"id": 65,
+"cau": "Tôi muốn biết thêm thông tin về dịch vụ của tour du lịch Đài Loan: Cao Hùng - Đài Nam - Trải nghiệm hái trái cây theo mùa - Phố cổ An Bình - Đài Trung - Đài Bắc - Long Sơn Tự."
+},
+{
+"id": 66,
+"cau": "Chào bạn, mình muốn đặt tour Châu Đốc | Rừng Tràm Trà Sư | Cần Thơ | Căn Nhà Màu Tím cho 2 người lớn và 1 trẻ em (6 tuổi)."
+},
+{
+"id": 67,
+"cau": "Tôi muốn biết thêm thông tin về bữa ăn trong tour Du thuyền La Regina Classic"
+},
+{
+"id": 68,
+"cau": "Tôi muốn biết thêm về các hoạt động giải trí và mua sắm sản phẩm du lịch này"
+},
+{
+"id": 69,
+"cau": "Tôi không thích đi theo tour. Tôi muốn tự do khám phá Đài Loan theo cách của riêng mình. Vậy tôi có thể đặt tour riêng không?"
+},
+{
+"id": 70,
+"cau": "Wow, nghe thật tuyệt! Tôi cũng muốn biết thêm về các điểm mua sắm trong tour."
+},
+{
+"id": 71,
+"cau": "Tôi muốn biết thêm thông tin về dịch vụ cho thuê xe máy tại Căn hộ dịch vụ Aurora."
+},
+{
+"id": 72,
+"cau": "Tôi đang muốn đi du lịch đến 10 cảnh đẹp huyễn hoặc như dải ngân hà ngay trên Trái Đất. Bạn có thể giới thiệu phương tiện di chuyển nào phù hợp không?"
+},
+{
+"id": 73,
+"cau": "Vậy có khu nghỉ dưỡng nào khác phù hợp hơn với sở thích của chúng tôi không?"
+},
+{
+"id": 74,
+"cau": "Tôi muốn biết thêm thông tin về giá tour du lịch Biển Ninh Chữ | Vịnh Vĩnh Hy | Hang Rái."
+},
+{
+"id": 75,
+"cau": "Mình rất thích chương trình du lịch kết hợp từ thiện của Vietravel. Mình muốn đăng ký tham gia tour du lịch đến Hoàng Su Phì vào tháng 9. Bạn có thể giúp mình không?"
+},
+{
+"id": 76,
+"cau": "Tôi muốn tìm hiểu thêm về phụ phí của Khu nghỉ dưỡng Le Palmier Hồ Tràm."
+},
+{
+"id": 77,
+"cau": "Tôi muốn biết thông tin về mua sắm ở đây nữa."
+},
+{
+"id": 78,
+"cau": "Có, mình muốn đăng ký tour này. Bạn vui lòng cho mình biết thêm thông tin về lịch trình và giá cả của tour."
+},
+{
+"id": 79,
+"cau": "Tôi muốn biết thêm thông tin về các hoạt động giải trí và mua sắm sản phẩm du lịch khi đi tour Can ho 57 m2 - 1 phong ngu, 1 phong tam rieng o bai bien Jomtien."
+},
+{
+"id": 80,
+"cau": "Tôi muốn biết thêm thông tin về các điểm tham quan trong tour Đà Nẵng - Phố cổ Hội An - KDL Bà Nà - Cầu Vàng - Vườn Tượng Apec - Cầu Tình yêu."
+},
+{
+"id": 81,
+"cau": "Tôi muốn biết về sức khỏe và y tế tại JIMBARAN 12 RESIDENCE."
+},
+{
+"id": 82,
+"cau": "Tôi không muốn trả nhiều tiền như vậy cho một chuyến đi. Tôi chỉ muốn có một kỳ nghỉ giá cả phải chăng."
+},
+{
+"id": 83,
+"cau": "Tôi muốn hỏi về sản phẩm du lịch Phú Quốc - Thiên đường giải trí VinWonders - Vinpearl Safari - Hòn Thơm Nature Park - Cáp Treo Vượt Biển - Công Viên Nước Aquatopia (Nhóm Gia Đình từ 4-6 khách) này"
+},
+{
+"id": 84,
+"cau": "Chào bạn! Mình muốn biết về các hoạt động giải trí và mua sắm trong tour du lịch The Printing House Poshtel này được không?"
+},
+{
+"id": 85,
+"cau": "Tôi muốn đặt tour du lịch Côn Đảo xem rùa đẻ trứng."
+},
+{
+"id": 86,
+"cau": "Tôi muốn biết lịch trình chi tiết của dịch vụ Gặp gỡ & Hỗ trợ VIP Quayside tại sân bay Changi"
+},
+{
+"id": 87,
+"cau": "Tôi đang muốn tìm một công viên giải trí phù hợp với mọi lứa tuổi để có thể vui chơi cùng với gia đình mình. Các bạn có thể giới thiệu cho tôi một số công viên phù hợp không?"
+},
+{
+"id": 88,
+"cau": "Tôi đang muốn tìm hiểu về lịch trình chi tiết của gói dịch vụ khám phá đảo tư nhân tại Langkawi Paradise 101. Bạn có thể cung cấp thông tin cho tôi không?"
+},
+{
+"id": 89,
+"cau": "Bé nhà tôi rất thích khám phá những địa điểm mới, tìm hiểu về các nền văn hóa khác nhau và tham gia các hoạt động ngoài trời. Bé cũng rất thích động vật và thiên nhiên."
+},
+{
+"id": 90,
+"cau": "Tuyệt vời! Tôi rất thích bơi lội. Hồ bơi ở khu nghỉ dưỡng có đẹp không?"
+},
+{
+"id": 91,
+"cau": "Xin chào, tôi muốn tìm hiểu thêm thông tin về chuyến du lịch Phú Quốc khám phá 4 làng chài nổi tiếng đẹp tựa thiên đường."
+},
+{
+"id": 92,
+"cau": "Tôi muốn biết thông tin về chương trình khuyến mãi của tour du lịch Tết Dương lịch - Phú Quốc - Thiên Đường Nghỉ Dưỡng từ Sài Gòn 2021"
+},
+{
+"id": 93,
+"cau": "Tôi muốn tìm hiểu về tour du lịch Tây Tạng: Khám phá vùng đất huyền bí: Lhasa - Shigatse - Yamdrok. Có thông tin về mức độ phù hợp với mọi lứa tuổi không?"
+},
+{
+"id": 94,
+"cau": "Tôi muốn biết chi tiết về giá tour và các dịch vụ bao gồm trong tour du lịch Phan Thiết khám phá đảo Phú Quý."
+},
+{
+"id": 95,
+"cau": "Tôi muốn biết thêm về hoạt động tắm biển Sầm Sơn."
+},
+{
+"id": 96,
+"cau": "Có vẻ như tôi không có nhiều thời gian tự do để khám phá các địa điểm tham quan. Tôi muốn có nhiều thời gian hơn để thư giãn và tận hưởng kỳ nghỉ của mình."
+},
+{
+"id": 97,
+"cau": "Tôi muốn biết các dịch vụ có trong chuyến du lịch núi Phú Sĩ bao gồm những gì?"
+},
+{
+"id": 98,
+"cau": "Tôi muốn biết có hoạt động vui chơi nào phù hợp cho trẻ em vào buổi tối tại Swiss Garden Residence Kuala Lumpur không?"
+},
+{
+"id": 99,
+"cau": "Tôi hơi thất vọng vì không có thời gian tự do tham quan cụ thể. Tôi muốn biết chính xác thời gian tôi có thể dành để khám phá các điểm tham quan đó."
+},
+{
+"id": 100,
+"cau": "Tôi muốn đặt tour du lịch nghỉ dưỡng tại Nha Trang."
+},
+{
+"id": 101,
+"cau": "Tôi muốn biết thêm về các bữa ăn được phục vụ trong tour này."
+},
+{
+"id": 102,
+"cau": "Tôi muốn hỏi về mức độ an toàn khi tham gia tour du lịch nghỉ dưỡng sang trọng cùng du thuyền MSC Opera: Dubai - Oman - Khasab - Muscat - Abu Dhabi - Đảo Sir Bani Yas - Dubai | Tối Mùng 1 Tết."
+},
+{
+"id": 103,
+"cau": "Tôi muốn biết thông tin về phương tiện di chuyển của tour Du Lịch DUBAI - ABU DHABI [TÒA THÁP BURJ KHALIFA - CAFÉ BĂNG - SA MẠC SAFARI]."
+},
+{
+"id": 104,
+"cau": "Tuyệt quá, mình rất thích bơi lội và các hoạt động thể thao dưới nước. Vậy khu nghỉ dưỡng này có tổ chức các hoạt động đó không?"
+},
+{
+"id": 105,
+"cau": "Tôi không quan tâm đến những tiện nghi đó. Tôi chỉ cần một nơi để ngủ qua đêm thôi."
+},
+{
+"id": 106,
+"cau": "Tôi muốn biết các món ăn đặc sản của Đà Lạt."
+},
+{
+"id": 107,
+"cau": "Tôi thấy bữa ăn cho tour du lịch Đảo Bình Ba 2N2Đ từ Sài Gòn chỉ có 02 bữa sáng, 02 bữa trưa, 01 bữa tối. Thật sự là quá ít và không đủ. Tôi muốn biết có thể trả thêm tiền để có thêm bữa ăn không?"
+},
+{
+"id": 108,
+"cau": "Cảm ơn bạn đã cung cấp thông tin cho mình. Mình muốn biết thêm về lịch trình cụ thể của tour \\\\\"Liên tuyến Đông Tây Hoa Kỳ: New York - Philadelphia - Washington DC - Las Vegas - Grand Canyon - Los Angeles\\\\\"."
+},
+{
+"id": 109,
+"cau": "Xin chào, tôi muốn biết giá của vé tham gia tour du ngoạn trên du thuyền Wonderful Pearl."
+},
+{
+"id": 110,
+"cau": "Tôi muốn biết thêm về Loại chỗ ở của Vé từ Hồng Kông đi Hà Nội"
+},
+{
+"id": 111,
+"cau": "Tôi muốn biết về thông tin sức khỏe và y tế của tour du lịch khám phá Srilanka - về với thiên nhiên hoang dã."
+},
+{
+"id": 112,
+"cau": "Tôi muốn biết thêm về các tiện nghi của căn hộ này."
+},
+{
+"id": 113,
+"cau": "Tôi muốn biết lịch trình chi tiết của tour chèo ván đứng SUP trong thời gian Bình minh/Hoàng hôn tại Bãi biển Tanjung Aru."
+},
+{
+"id": 114,
+"cau": "Chào bạn, cho mình hỏi thêm một chút về tour Phú Quốc - Thiên đường giải trí VinWonders - Vinpearl Safari được không ạ? Mình muốn biết thêm về các hoạt động vui chơi giải trí trong tour này."
+},
+{
+"id": 115,
+"cau": "Tôi muốn biết phụ phí phát sinh trong tour Du lịch Tết Nguyên Đán - Tour Hà Nội - Đền Đồ - Yên Tử - Vịnh Hạ Long - Sapa từ Sài Gòn 2023 là gì?"
+},
+{
+"id": 116,
+"cau": "Tôi muốn đi du lịch theo loại hình nghỉ dưỡng."
+},
+{
+"id": 117,
+"cau": "Tôi không thích ăn xôi xéo. Tôi muốn tìm một món ăn khác."
+},
+{
+"id": 118,
+"cau": "Tôi muốn biết dịch vụ bao gồm của Khu nghỉ dưỡng Intourco Vũng Tàu"
+},
+{
+"id": 119,
+"cau": "Tôi không muốn đi máy bay thẳng Hồ Chí Minh đi Sydney/ Melbourne nữa, bạn có thông tin về các đường bay khác không?"
+}
+]

@@ -1,0 +1,45 @@
+﻿vung,ten,muc,so_tour,so_anh,wikidata,osm,ket_qua
+ha_long,Phi Long Thần Tốc,chi_hanh_vi,0,4,,way/1252774078 tourism=attraction (0.0 km),xac_nhan
+ha_noi,Nhà thờ Lớn,chi_hanh_vi,2,64,,way/28912942 amenity=place_of_worship (0.0 km),xac_nhan
+ha_noi,Đài tưởng niệm các Anh hùng liệt sĩ,overture_hv,0,7,,relation/17877970 historic=monument (0.0 km),xac_nhan
+nha_trang,Cầu Trần Phú,chi_hanh_vi,2,4,Q32253700 (1.9 km),way/1423622839 man_made=bridge (1.9 km),xac_nhan
+phan_thiet,Lâu đài Rượu Vang,chi_hanh_vi,1,0,,way/218688456 historic=castle (0.0 km),xac_nhan
+phu_quoc,Thị trấn Địa Trung Hải (Sunset Town),chi_hanh_vi,30,1,,,khong_thay
+tphcm,Địa đạo Củ Chi,overture_hv,64,3,Q192721 (0.0 km),node/1388480068 tourism=attraction (0.4 km),xac_nhan
+tphcm,Bảo tàng Chứng tích chiến tranh,chi_hanh_vi,26,51,Q703871 (0.0 km),way/186249226 tourism=museum (0.0 km),xac_nhan
+cat_ba,Thung lũng hoa Cát Bà,chi_overture,0,0,,,khong_thay
+cat_ba,Bãi Biển Cát Cò Đảo Cát Bà,chi_overture,0,0,,way/409741434 natural=beach (0.1 km),xac_nhan
+cat_ba,Bãi tắm Tùng Thu,chi_overture,0,0,,,khong_thay
+cat_ba,Bãi Xuân Đám,chi_overture,0,0,,,khong_thay
+da_nang_hoi_an,Biển Thống Nhất,chi_overture,0,0,,,khong_thay
+da_nang_hoi_an,Mân Thái Beach - Chợ Cá Gỗ,chi_overture,0,0,,,khong_thay
+ha_giang,Cây cô đơn Hà Giang,chi_overture,0,0,,,khong_thay
+ha_giang,Dong van Karst Plateau Geopark,chi_overture,0,0,,,khong_thay
+ha_giang,ĐỀN MẪU CẤM SƠN Linh TỪ HÀ Giang,chi_overture,0,0,,,khong_thay
+ha_long,Bãi Biển Hùng Thắng,overture_hv,4,0,,,khong_thay
+ha_long,Đảo Tuần Châu,overture_hv,2,0,Q7857335 (0.5 km),relation/19465350 place=island (1.3 km),xac_nhan
+ha_noi,Chùa Bà Đá,overture_hv,4,0,,way/701605967 amenity=place_of_worship (0.1 km),xac_nhan
+ha_noi,Empty Wall Gallery,overture_hv,2,0,,,khong_thay
+ha_noi,Dòng Mến Thánh Giá Hà Nội,chi_overture,1,0,,,khong_thay
+ha_tien,Khu Du Lịch Mũi Nai - Hà Tiên,chi_overture,1,0,,,khong_thay
+mai_chau,Đèo Đá Trắng,overture_hv,2,0,,,khong_thay
+mai_chau,Đảo Dừa Hòa Bình,chi_overture,1,0,,,khong_thay
+mai_chau,Bản Lác,chi_overture,0,0,,node/3778314444 place=hamlet (0.1 km),xac_nhan
+mai_chau,Đền Thác Bờ - Văn bia Lê Lợi,chi_overture,0,0,,,khong_thay
+mai_chau,Sân Cột Cờ Đỉnh Đèo Thung Khe,chi_overture,0,0,,,khong_thay
+moc_chau,Di Tích Lưu Niệm Trung Đoàn 52 Tây Tiến,chi_overture,0,0,,,khong_thay
+moc_chau,Thác Nàng Tiên,chi_overture,0,0,,,khong_thay
+moc_chau,Chợ đêm,chi_overture,0,0,,node/13461821525 amenity=marketplace (26.9 km),lech
+nha_trang,Soi Beach,overture_hv,2,0,,,khong_thay
+nha_trang,Fun island Nha Trang - Green Oasis,chi_overture,1,0,,,khong_thay
+ninh_binh,Trang An Garden,overture_hv,3,0,,,khong_thay
+ninh_binh,Di Sản Tràng An - Ninh Bình,overture_hv,2,0,,,khong_thay
+phan_thiet,Muine Beach - Vietnam,chi_overture,1,0,,node/10675017405 leisure=resort (4.5 km),lech
+phan_thiet,Wonderhill Phan Thiết,chi_overture,1,0,,,khong_thay
+phu_quoc,Long Beach,overture_hv,3,0,,,khong_thay
+quy_nhon,Hải Giang Merry Land Quy Nhơn,chi_overture,1,0,,,khong_thay
+sa_pa,Thác Bạc Sa Pa Lào Cai,chi_overture,1,0,,node/13043101392 waterway=waterfall (0.3 km),xac_nhan
+tay_ninh,Thánh Thất Cao Đài Bàu Năng,chi_overture,0,0,,,khong_thay
+tay_ninh,Phật Nằm Núi Bà,chi_overture,0,0,,,khong_thay
+vung_tau,Bãi Tắm Long Cung,overture_hv,2,0,,node/7113815247 natural=beach (0.1 km),xac_nhan
+vung_tau,Biển Long Hải Bà Rịa Vũng Tàu,chi_overture,0,0,,,khong_thay

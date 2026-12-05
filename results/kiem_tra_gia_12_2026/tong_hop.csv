@@ -1,0 +1,841 @@
+﻿vung,ten,ten_hien_thi,nhom,gia_cu,trang_thai_cu,ket_luan,gia_moi,gia_tre,nguon_url,ngay_nguon,ghi_chu
+ca_mau,Bán đảo Cà Mau,Bán đảo Cà Mau,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"vùng địa lý, không bán vé"
+ca_mau,Vườn Quốc Gia U Minh Hạ,Vườn Quốc Gia U Minh Hạ,Thiên nhiên,60000,chua_co_nguon,doi,10000,,https://vuonqgumh.camau.gov.vn/wps/portal/?1dmy&page=tct.chitiet&urile=wcm:path:/vqgumhlibrary/tttdtvqgmcm/dlst/tuan56,,vỏ lãi tham quan rừng 300.000 đ/chuyến (tối đa 8 người)
+ca_mau,Vườn Quốc Gia U Minh Thượng,Vườn Quốc Gia U Minh Thượng,Thiên nhiên,10000,con_han,giu_san,,,,,
+ca_mau,Đầm Thị Tường,Đầm Thị Tường,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ca_mau,Nhà thờ Tắc Sậy (Mộ Cha Diệp),Nhà thờ Tắc Sậy (Mộ Cha Diệp),"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+can_tho,Chợ Cần Thơ,Chợ Cần Thơ,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+can_tho,Chợ Nổi Cái Răng,Chợ Nổi Cái Răng,Chợ & mua sắm,100000,qua_han,chua_thay_phi,,,,,chợ không bán vé; thuê thuyền tính riêng
+can_tho,Chợ Đêm Cần Thơ,Chợ Đêm Cần Thơ,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+can_tho,Vườn Mận,Vườn Mận,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,công viên (OSM leisure=park)
+can_tho,Vườn Sinh Thái,Vườn Sinh Thái,"Công viên, hồ & cảnh quan",0,chua_co_nguon,chua_thay_phi,,,,,"tên chung trên OSM, không xác định được khu vườn cụ thể"
+can_tho,Kiến An Cung,Kiến An Cung,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+can_tho,Nhà Cổ Bình Thủy,Nhà Cổ Bình Thủy,Di tích lịch sử,15000,con_han,giu_san,,,,,
+can_tho,Bến Ninh Kiều,Bến Ninh Kiều,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+can_tho,Cầu Cần Thơ,Cầu Cần Thơ,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+can_tho,Cầu Mỹ Thuận,Cầu Mỹ Thuận,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+can_tho,Cầu Quang Trung,Cầu Quang Trung,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+can_tho,Làng du lịch Mỹ Khánh,Làng du lịch Mỹ Khánh,"Quảng trường, phố & công trình",0,chua_co_nguon,doi,99000,,https://www.finhay.com.vn/cam-nang-du-lich-can-tho,2026,chưa gồm trò chơi bên trong
+can_tho,Cồn Lân,Cồn Lân,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+can_tho,Cồn Sơn,Cồn Sơn,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+can_tho,Sông Hậu,Sông Hậu,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+can_tho,Chùa Bửu Sơn,Chùa Bửu Sơn,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+can_tho,Chùa Dơi,Chùa Dơi,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+can_tho,Chùa Ông,Chùa Ông,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+can_tho,Chùa Đất Sét,Chùa Đất Sét,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+can_tho,Thiền Viện Trúc Lâm,Thiền Viện Trúc Lâm,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+can_tho,Wat Pătum Wôngsa Som Rông,Wat Pătum Wôngsa Som Rông,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+can_tho,Đình Bình Thủy,Đình Bình Thủy,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+cao_bang,Hồ Thang Hen,Hồ Thang Hen,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+cao_bang,Pác Bó,Pác Bó,Di tích lịch sử,25000,qua_han,giu,25000,,https://intour.vn/kinh-nghiem-du-lich/update-bang-gia-ve-cac-diem-tham-quan-tai-cao-bang-moi-nhat-1621.html,,"Intour: bảng giá vé tham quan Cao Bằng – Pác Bó 25.000 đ người lớn, trẻ dưới 1,2 m miễn phí"
+cao_bang,Suối Lê Nin,Suối Lê Nin,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,Khu di tích Pác Bó
+cao_bang,Thác Bản Giốc,Thác Bản Giốc,Thiên nhiên,40000,qua_han,doi,45000,,https://www.vietnamtourism.com/vi/cao-bang-en-thac-ban-gioc-cam-nang-du-lich-ay-u-cho-nam-2026,2026,Cẩm nang thác Bản Giốc 2026: vé vào cửa 45.000 đ
+cao_bang,Đèo Cao Bắc,Đèo Cao Bắc,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+cao_bang,Đèo Mã Phục,Đèo Mã Phục,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+cao_bang,Động Ngườm Ngao,Động Ngườm Ngao,Thiên nhiên,40000,qua_han,giu,40000,20000,https://dulich.pro.vn/tour-du-lich-thac-ban-gioc,2026,"Dulich.Pro.Vn (review 2026): động Ngườm Ngao 40.000 đ người lớn, 20.000 đ trẻ em"
+cat_ba,Bãi Biển Cát Cò Đảo Cát Bà,Bãi Biển Cát Cò Đảo Cát Bà,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+cat_ba,Hang Quân Y,Hang Quân Y,Thiên nhiên,80000,con_han,giu_san,,,,,
+cat_ba,Vườn Quốc Gia Cát Bà,Vườn Quốc Gia Cát Bà,Thiên nhiên,160000,con_han,giu_san,,,,,
+cat_ba,Vịnh Lan Hạ Hải Phòng,Vịnh Lan Hạ Hải Phòng,Thiên nhiên,0,chua_co_nguon,doi,120000,60000,https://mia.vn/cam-nang-du-lich/kham-pha-vinh-lan-ha-noi-tieng-the-gioi-21220,2026,phí thắng cảnh; tàu / tour tính riêng
+cat_ba,Île des Trois Sommets,Île des Trois Sommets,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,vé tham quan vịnh Lan Hạ (120.000 đ)
+cat_ba,Đảo Khỉ,Đảo Khỉ,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,vé tham quan vịnh Lan Hạ (120.000 đ)
+cat_ba,Đảo Đầu Bê,Đảo Đầu Bê,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,vé tham quan vịnh Lan Hạ (120.000 đ)
+cat_ba,Động Trung Trang,Động Trung Trang,Thiên nhiên,120000,con_han,giu_san,,,,,
+cat_tien,Hồ Trị An,Hồ Trị An,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+cat_tien,Đức Mẹ Núi Cúi,Đức Mẹ Núi Cúi,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+cat_tien,Biển Lạc,Biển Lạc,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+cat_tien,Núi Chứa Chan,Núi Chứa Chan,Thiên nhiên,200000,con_han,giu_san,,,,,
+cat_tien,Suối Mơ,Suối Mơ,Thiên nhiên,0,chua_co_nguon,doi,70000,,https://www.foody.vn/dong-nai/suoi-mo-park,,"Foody: khu du lịch Suối Mơ (Tân Phú, Đồng Nai) 70.000 đ người lớn, ngày thường rẻ hơn cuối tuần"
+cat_tien,Suối Tre,Suối Tre,Thiên nhiên,0,chua_co_nguon,chua_thay_phi,,,,,hồ đập Suối Tre (Long Khánh)
+cat_tien,Thác Bobla,Thác Bobla,Thiên nhiên,35000,chua_co_nguon,doi,180000,,https://vietnamcoracle.com/?p=10017,,"nguồn là phản hồi của khách, cần kiểm lại"
+cat_tien,Thác Đambri,Thác Đambri,Thiên nhiên,35000,chua_co_nguon,doi,200000,100000,https://mia.vn/cam-nang-du-lich/thac-dambri-lac-vao-chon-bong-lai-giua-nui-rung-cao-nguyen-lam-dong-1345,,"MIA.vn: thác Đambri 200.000 đ người lớn, 100.000 đ trẻ em (gồm tiện ích, dịch vụ trong khu)"
+cat_tien,Vườn Quốc Gia Nam Cát Tiên,Vườn Quốc Gia Nam Cát Tiên,Thiên nhiên,60000,con_han,giu_san,,,,,
+cat_tien,Chùa Di Đà,Chùa Di Đà,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+cat_tien,Chùa Linh Quy Pháp Ấn,Chùa Linh Quy Pháp Ấn,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+cat_tien,Chùa Trà,Chùa Trà,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+cat_tien,Đức Mẹ Tà Pao,Đức Mẹ Tà Pao,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+chau_doc,Chợ Châu Đốc,Chợ Châu Đốc,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+chau_doc,Hồ Tà Pạ,Hồ Tà Pạ,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+chau_doc,Nhà Mồ Ba Chúc,Nhà Mồ Ba Chúc,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+chau_doc,Thiên Cấm Sơn,Thiên Cấm Sơn,Di tích lịch sử,50000,chua_co_nguon,trong_ve,,,,,Lâm viên Núi Cấm
+chau_doc,Làng Chăm Đa Phước,Làng Chăm Đa Phước,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+chau_doc,Thất Sơn,Thất Sơn,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+chau_doc,Cù Lao Giêng,Cù Lao Giêng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+chau_doc,Kênh Vĩnh Tế,Kênh Vĩnh Tế,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+chau_doc,Núi Cô Tô,Núi Cô Tô,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+chau_doc,Núi Sam,Núi Sam,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+chau_doc,Núi Tà Pạ,Núi Tà Pạ,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+chau_doc,Rừng Tràm Trà Sư,Rừng Tràm Trà Sư,Thiên nhiên,150000,qua_han,doi,120000,,https://mia.vn/cam-nang-du-lich/bo-tui-kinh-nghiem-di-rung-tram-tra-su-day-du-va-chi-tiet-nhat-8664,2026,xuồng máy / xuồng chèo ~60.000 đ mỗi lượt tính riêng
+chau_doc,Vàm Nao,Vàm Nao,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+chau_doc,Vườn quốc gia Tràm Chim,Vườn quốc gia Tràm Chim,Thiên nhiên,20000,con_han,giu_san,,,,,
+chau_doc,Lâm Viên Núi Cấm,Lâm Viên Núi Cấm,Vui chơi giải trí,340000,con_han,giu_san,,,,,
+chau_doc,Chùa Hang Châu Đốc,Chùa Hang Châu Đốc,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+chau_doc,Chùa Long Sơn,Chùa Long Sơn,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+chau_doc,Chùa Tà Pạ,Chùa Tà Pạ,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+chau_doc,Chùa Tây An,Chùa Tây An,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+chau_doc,Miếu Bà Chúa Xứ Núi Sam,Miếu Bà Chúa Xứ Núi Sam,"Đền, chùa & nhà thờ",40000,qua_han,cong_cong,,,,,"miếu thờ, không bán vé; 40.000 đ cũ không có nguồn trong nước"
+con_dao,Bảo Tàng Côn Đảo,Bảo Tàng Côn Đảo,Bảo tàng & nghệ thuật,50000,qua_han,giu,50000,,https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/bao-tang-con-dao,,"Vietnam Airlines: vé 50.000 đ/người/lượt cho 5 điểm (Bảo tàng Côn Đảo, Nhà Chúa Đảo, Trại Phú Hải…)"
+con_dao,Nghĩa Trang Hàng Dương,Nghĩa Trang Hàng Dương,Di tích lịch sử,0,chua_co_nguon,cong_cong,,,,,
+con_dao,Trại Phú Tường,Trại Phú Tường,Di tích lịch sử,50000,con_han,giu_san,,,,,
+con_dao,Cầu Tàu 914,Cầu Tàu 914,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+con_dao,Bãi Nhát,Bãi Nhát,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+con_dao,Bãi Đầm Trầu,Bãi Đầm Trầu,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+con_dao,Hòn Bà,Hòn Bà,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,Vườn quốc gia Côn Đảo
+con_dao,Hòn Bảy Cạnh,Hòn Bảy Cạnh,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,Vườn quốc gia Côn Đảo
+con_dao,Hòn Tre Lớn,Hòn Tre Lớn,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,Vườn quốc gia Côn Đảo
+con_dao,Hòn Trọc,Hòn Trọc,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,Vườn quốc gia Côn Đảo
+con_dao,Hòn Tài Lớn,Hòn Tài Lớn,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,Vườn quốc gia Côn Đảo
+con_dao,Vườn Quốc Gia Côn Đảo,Vườn Quốc Gia Côn Đảo,Thiên nhiên,60000,con_han,giu_san,,,,,
+con_dao,Vịnh Đầm Tre,Vịnh Đầm Tre,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+con_dao,Miếu Hoàng Tử Cải,Miếu Hoàng Tử Cải,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+con_dao,Vân Sơn Tự,Vân Sơn Tự,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+da_lat,Bảo Tàng Lâm Đồng,Bảo Tàng Lâm Đồng,Bảo tàng & nghệ thuật,10000,con_han,giu_san,,,,,
+da_lat,Chợ Đà Lạt,Chợ Đà Lạt,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+da_lat,Chợ Đêm Đà Lạt,Chợ Đêm Đà Lạt,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+da_lat,Hồ Than Thở,Hồ Than Thở,"Công viên, hồ & cảnh quan",0,chua_co_nguon,doi,20000,10000,https://vinpearl.com/vi/ho-than-tho-da-lat,,"Vinpearl / MIA.vn: Hồ Than Thở 20.000 đ người lớn, 10.000 đ trẻ em, gồm đồi thông Hai Mộ"
+da_lat,Hồ Tuyền Lâm,Hồ Tuyền Lâm,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+da_lat,Hồ Xuân Hương,Hồ Xuân Hương,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+da_lat,Hồ Đankia,Hồ Đankia,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+da_lat,Vườn Hoa Thành Phố Đà Lạt,Vườn Hoa Thành Phố Đà Lạt,"Công viên, hồ & cảnh quan",0,chua_co_nguon,doi,40000,20000,https://vinwonders.com/vi/bai-viet-du-lich/vuon-hoa-thanh-pho-da-lat/,2026,"Vinwonders (giá 2026): Vườn hoa thành phố Đà Lạt 40.000 đ người lớn, 20.000 đ trẻ em"
+da_lat,Dinh Bảo Đại 1,Dinh Bảo Đại 1,Di tích lịch sử,90000,con_han,giu_san,,,,,
+da_lat,Làng Cù Lần,Làng Cù Lần,"Quảng trường, phố & công trình",0,chua_co_nguon,doi,100000,,https://mia.vn/cam-nang-du-lich/lang-cu-lan-da-lat-16228,,MIA.vn / Vinwonders: Làng Cù Lần 100.000 đ/người tại cổng
+da_lat,Làng Cổ Tích,Làng Cổ Tích,"Quảng trường, phố & công trình",0,chua_co_nguon,doi,90000,40000,https://mia.vn/cam-nang-du-lich/bo-tui-kinh-nghiem-vui-choi-tai-dalat-fairytale-land-chi-tiet-nhat-1665,2026-07-23,"MIA.vn 07/2026: Dalat Fairytale Land (Làng Cổ Tích, 81D Hoàng Văn Thụ) vé vào cổng người lớn 90.000 đ, trẻ 1,2–1,4 m 40.000 đ"
+da_lat,Quảng Trường Lâm Viên,Quảng Trường Lâm Viên,"Quảng trường, phố & công trình",0,qua_han,cong_cong,,,,,
+da_lat,Hòn Bà,Hòn Bà,Thiên nhiên,0,chua_co_nguon,chua_thay_phi,,,,,"núi Hòn Bà (Wikidata Q31644742), khác khu bảo tồn Hòn Bà ở Khánh Hòa"
+da_lat,Hòn Giao,Hòn Giao,Thiên nhiên,0,chua_co_nguon,chua_thay_phi,,,,,"leo đỉnh Hòn Giao thường đi theo tour, phí tour tính riêng"
+da_lat,Núi Langbiang,Núi Langbiang,Thiên nhiên,170000,qua_han,doi,50000,25000,https://www.vietnamtourism.com/vi/nui-lang-biang-gan-da-lat-truyen-thuyet-di-bo-hay-di-jeep,2026-11,xe jeep lên đồi Radar ~120.000 đ/người tính riêng
+da_lat,Thung Lũng Tình Yêu,Thung Lũng Tình Yêu,Thiên nhiên,0,chua_co_nguon,doi,100000,,https://www.vietnamairlines.com/at/vi/plan-book/travel/travel-guide/thung-lung-tinh-yeu,2025,mức thấp nhất của bảng 100.000–510.000 đ (2025)
+da_lat,Thác Cam Ly,Thác Cam Ly,Thiên nhiên,20000,con_han,giu_san,,,,,
+da_lat,Thác Datanla,Thác Datanla,Thiên nhiên,30000,qua_han,doi,50000,,https://www.vietnamtourism.com/vi/nhung-ieu-nen-lam-o-a-lat-thac-nuoc-nong-trai-va-crazy-house,,vé vào cửa; máng trượt tính riêng
+da_lat,Thác Pongour,Thác Pongour,Thiên nhiên,20000,qua_han,giu,20000,,https://www.vietnamtourism.com/vi/nhung-ieu-nen-lam-o-a-lat-thac-nuoc-nong-trai-va-crazy-house,,"Vietnamtourism: Datanla vé vào cửa 50.000 đ, Pongour ~20.000 đ"
+da_lat,Thác Prenn,Thác Prenn,Thiên nhiên,250000,con_han,giu_san,,,,,
+da_lat,Thác Voi,Thác Voi,Thiên nhiên,20000,con_han,giu_san,,,,,
+da_lat,Vườn quốc gia Bidoup Núi Bà,Vườn quốc gia Bidoup Núi Bà,Thiên nhiên,20000,con_han,giu_san,,,,,
+da_lat,Đèo Prenn,Đèo Prenn,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+da_lat,Đồi Chè Cầu Đất,Đồi Chè Cầu Đất,Thiên nhiên,0,chua_co_nguon,doi,90000,,https://mia.vn/cam-nang-du-lich/kham-pha-cau-dat-farm-14120,,"MIA.vn: Cầu Đất Farm 90.000 đ/vé người lớn, trẻ dưới 1,2 m miễn phí"
+da_lat,Đồi Cù,Đồi Cù,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+da_lat,Đồi Mộng Mơ,Đồi Mộng Mơ,Thiên nhiên,0,chua_co_nguon,doi,50000,25000,https://www.vietnambooking.com/du-lich/blog-du-lich/cap-nhat-bang-gia-cac-diem-tham-quan-o-da-lat-nam-2023.html,2024,"gói kèm xe điện, pedalo… 250.000 đ"
+da_lat,Chùa Linh Phong,Chùa Linh Phong,"Đền, chùa & nhà thờ",0,qua_han,cong_cong,,,,,
+da_lat,Chùa Linh Phước,Chùa Linh Phước,"Đền, chùa & nhà thờ",0,qua_han,cong_cong,,,,,
+da_lat,Chùa Linh Sơn (Đà Lạt),Chùa Linh Sơn (Đà Lạt),"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+da_lat,Chùa Tàu,Chùa Tàu,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+da_lat,Chùa Vạn Đức,Chùa Vạn Đức,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+da_lat,Nhà Thờ Cam Ly,Nhà Thờ Cam Ly,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+da_lat,Nhà Thờ Con Gà,Nhà Thờ Con Gà,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+da_lat,Nhà Thờ Domaine De Marie,Nhà Thờ Domaine De Marie,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+da_lat,Thiền Viện Trúc Lâm Đà Lạt,Thiền Viện Trúc Lâm Đà Lạt,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+da_lat,Thiền Viện Vạn Hạnh,Thiền Viện Vạn Hạnh,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,3D Museum Art in Paradise,Bảo tàng tranh 3D Art in Paradise,Bảo tàng & nghệ thuật,200000,con_han,giu_san,,,,,
+da_nang_hoi_an,Bảo tàng Gốm sứ Mậu dịch,Bảo tàng Gốm sứ Mậu dịch,Bảo tàng & nghệ thuật,24000,con_han,giu_san,,,,,
+da_nang_hoi_an,Bảo tàng Hội An,Bảo tàng Hội An,Bảo tàng & nghệ thuật,30000,chua_co_nguon,doi,24000,,https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026,2026,1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)
+da_nang_hoi_an,Bảo tàng Mỹ thuật Đà Nẵng,Bảo tàng Mỹ thuật Đà Nẵng,Bảo tàng & nghệ thuật,40000,con_han,giu_san,,,,,
+da_nang_hoi_an,Bảo tàng Nghệ thuật Di sản vô giá,Bảo tàng Nghệ thuật Di sản vô giá,Bảo tàng & nghệ thuật,30000,chua_co_nguon,mien_phi,,,https://www.rehahnphotographer.com/precious-heritage-museum,,Trang chính thức Réhahn: Precious Heritage Museum (26 Phan Bội Châu) miễn phí hoàn toàn
+da_nang_hoi_an,Bảo tàng Phật Giáo (Buddhist Museum),Bảo tàng Phật giáo Hội An,Bảo tàng & nghệ thuật,0,con_han,giu_san,,,,,
+da_nang_hoi_an,Bảo tàng Văn hóa Sa Huỳnh,Bảo tàng Văn hóa Sa Huỳnh,Bảo tàng & nghệ thuật,24000,con_han,giu_san,,,,,
+da_nang_hoi_an,Bảo tàng Điêu khắc Chăm,Bảo tàng Điêu khắc Chăm,Bảo tàng & nghệ thuật,60000,con_han,giu_san,,,,,
+da_nang_hoi_an,CSO Gallery Hoi An,CSO Gallery Hoi An,Bảo tàng & nghệ thuật,30000,chua_co_nguon,chua_thay_phi,,,,,
+da_nang_hoi_an,Hoi An Traditional Art Performance House,Nhà biểu diễn Nghệ thuật Cổ truyền Hội An,Bảo tàng & nghệ thuật,24000,con_han,giu_san,,,,,
+da_nang_hoi_an,Museum of Folk Culture,Bảo tàng Văn hóa Dân gian Hội An,Bảo tàng & nghệ thuật,24000,con_han,giu_san,,,,,
+da_nang_hoi_an,Museum of Traditional Medicine,Bảo tàng Y học Cổ truyền Hội An,Bảo tàng & nghệ thuật,30000,chua_co_nguon,doi,24000,,https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026,2026,1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)
+da_nang_hoi_an,Nhà Trưng bày Hoàng Sa,Nhà Trưng bày Hoàng Sa,Bảo tàng & nghệ thuật,0,con_han,giu_san,,,,,
+da_nang_hoi_an,Nhà cổ Phùng Hưng,Nhà cổ Phùng Hưng,Bảo tàng & nghệ thuật,24000,con_han,giu_san,,,,,
+da_nang_hoi_an,Nhà cổ Đức An,Nhà cổ Đức An,Bảo tàng & nghệ thuật,24000,con_han,giu_san,,,,,
+da_nang_hoi_an,Phúc Kiên Assembly Hall,Hội quán Phúc Kiến,Bảo tàng & nghệ thuật,24000,con_han,giu_san,,,,,
+da_nang_hoi_an,Đà Nẵng Museum,Bảo tàng Đà Nẵng - Cơ sở 1,Bảo tàng & nghệ thuật,50000,con_han,giu_san,,,,,
+da_nang_hoi_an,Chợ Cồn - Đà Nẵng,Chợ Cồn - Đà Nẵng,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Chợ Hàn,Chợ Hàn,Chợ & mua sắm,0,con_han,giu_san,,,,,
+da_nang_hoi_an,Chợ Hội An,Chợ Hội An,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Chợ Thanh Bình - Đà Nẵng,Chợ Thanh Bình - Đà Nẵng,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Chợ Tân Hiệp,Chợ Tân Hiệp,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,"Chợ hoà Mỹ,quận Liên Chiểu,tp Đà Nẵng","Chợ hoà Mỹ,quận Liên Chiểu,tp Đà Nẵng",Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Chợ Đêm An Hội,Chợ Đêm An Hội,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Chợ Đêm Sơn Trà,Chợ Đêm Sơn Trà,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Chợ đêm Helio,Chợ đêm Helio,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Chợ đêm Hòa Khánh,Chợ đêm Hòa Khánh,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Chợ đêm Lê Duẩn,Chợ đêm Lê Duẩn,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Làng đá mỹ nghệ Non Nước,Làng đá mỹ nghệ Non Nước,Chợ & mua sắm,40000,chua_co_nguon,cong_cong,,,,,"làng nghề, cửa hàng; 40.000 đ cũ là vé Ngũ Hành Sơn"
+da_nang_hoi_an,Công Viên Hồ Nghinh,Công Viên Hồ Nghinh,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Công Viên Thanh Bình,Công Viên Thanh Bình,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Công viên Hội An,Công viên Hội An,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Vườn Tượng Apec,Vườn Tượng Apec,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Chùa Cầu (Cầu Nhật Bản),Chùa Cầu (Cầu Nhật Bản),Di tích lịch sử,0,chua_co_nguon,doi,24000,,https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026,2026,1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)
+da_nang_hoi_an,Cây Đa Đại Thụ Cay Da Dai Thu,Cây Đa Đại Thụ Cay Da Dai Thu,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+da_nang_hoi_an,Hải đăng Cửa Đại,Hải đăng Cửa Đại,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+da_nang_hoi_an,Nhà Cổ Tấn Ký,Nhà Cổ Tấn Ký,Di tích lịch sử,0,chua_co_nguon,doi,24000,,https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026,2026,1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)
+da_nang_hoi_an,Nhà cổ Quân Thắng,Nhà cổ Quân Thắng,Di tích lịch sử,24000,con_han,giu_san,,,,,
+da_nang_hoi_an,Thành Điện Hải,Thành Điện Hải,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+da_nang_hoi_an,Thánh địa Mỹ Sơn,Thánh địa Mỹ Sơn,Di tích lịch sử,100000,con_han,giu_san,,,,,
+da_nang_hoi_an,Tượng đài Dũng sĩ Điện Ngọc,Tượng đài Dũng sĩ Điện Ngọc,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+da_nang_hoi_an,Cầu Câu Lâu,Cầu Câu Lâu,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Cầu Cửa Đại,Cầu Cửa Đại,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Cầu Lăng Cô,Cầu Lăng Cô,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Cầu Nguyễn Văn Trỗi,Cầu Nguyễn Văn Trỗi,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Cầu Rồng,Cầu Rồng,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Cầu Thuận Phước,Cầu Thuận Phước,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Cầu Tiên Sơn,Cầu Tiên Sơn,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Cầu Trần Thị Lý,Cầu Trần Thị Lý,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Cầu Vàng (Bà Nà),Cầu Vàng (Bà Nà),"Quảng trường, phố & công trình",0,chua_co_nguon,trong_ve,,,,,Sun World Bà Nà Hills
+da_nang_hoi_an,Cầu sông Hàn (cầu quay),Cầu sông Hàn (cầu quay),"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Phố cổ Hội An,Phố cổ Hội An,"Quảng trường, phố & công trình",80000,con_han,giu_san,,,,,
+da_nang_hoi_an,Tượng Cá chép hóa rồng,Tượng Cá chép hóa rồng,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Biển An Bàng,Biển An Bàng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Biển Cửa Đại,Biển Cửa Đại,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Bán đảo Sơn Trà,Bán đảo Sơn Trà,Thiên nhiên,0,con_han,giu_san,,,,,
+da_nang_hoi_an,Bãi Biển BÌNH MINH,Bãi Biển BÌNH MINH,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Bãi Biển Thanh Bình,Bãi Biển Thanh Bình,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Bãi Chồng,Bãi Chồng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Bãi Tắm Non Nước,Bãi Tắm Non Nước,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Bãi biển Mỹ Khê,Bãi biển Mỹ Khê,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Cù Lao Chàm,Cù Lao Chàm,Thiên nhiên,400000,con_han,giu_san,,,,,
+da_nang_hoi_an,Ngũ Hành Sơn,Ngũ Hành Sơn,Thiên nhiên,70000,con_han,giu_san,,,,,
+da_nang_hoi_an,Rừng Dừa Bảy Mẫu,Rừng Dừa Bảy Mẫu,Thiên nhiên,200000,con_han,giu_san,,,,,
+da_nang_hoi_an,Sông Hàn,Sông Hàn,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Sông Thu Bồn,Sông Thu Bồn,Thiên nhiên,150000,con_han,giu_san,,,,,
+da_nang_hoi_an,Vịnh Đà Nẵng,Vịnh Đà Nẵng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Đèo Hải Vân,Đèo Hải Vân,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Động Huyền Không,Động Huyền Không,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,Ngũ Hành Sơn (núi Thủy Sơn)
+da_nang_hoi_an,Bamboo Circus,Bamboo Circus,Vui chơi giải trí,700000,con_han,giu_san,,,,,
+da_nang_hoi_an,Công viên suối khoáng nóng Núi Thần Tài,Công viên suối khoáng nóng Núi Thần Tài,Vui chơi giải trí,430000,con_han,giu_san,,,,,
+da_nang_hoi_an,Hoi An memories show,Show Ký ức Hội An,Vui chơi giải trí,480000,con_han,giu_san,,,,,
+da_nang_hoi_an,Khu Du Lịch Xuân Thiều,Khu Du Lịch Xuân Thiều,Vui chơi giải trí,200000,chua_co_nguon,cong_cong,,,,,"bãi biển Xuân Thiều (Liên Chiểu) – bãi công cộng; SUP, kayak, phao kéo tính riêng"
+da_nang_hoi_an,Sun World Bà Nà Hills,Sun World Bà Nà Hills,Vui chơi giải trí,1000000,con_han,giu_san,,,,,
+da_nang_hoi_an,Vinwonders Nam Hội An,Vinwonders Nam Hội An,Vui chơi giải trí,650000,con_han,giu_san,,,,,
+da_nang_hoi_an,Cam Pho Communal House,Đình Cẩm Phô,"Đền, chùa & nhà thờ",0,chua_co_nguon,doi,24000,,https://quangnamtourism.com.vn/gia-ve-pho-co-hoi-an/,2026-01-20,1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)
+da_nang_hoi_an,Chinese Assembly Hall,Hội quán Trung Hoa (Ngũ Bang),"Đền, chùa & nhà thờ",0,chua_co_nguon,doi,24000,,https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026,2026,1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)
+da_nang_hoi_an,Chùa Hải Tạng,Chùa Hải Tạng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Chùa Linh Ứng Bà Nà,Chùa Linh Ứng Bà Nà,"Đền, chùa & nhà thờ",0,chua_co_nguon,trong_ve,,,,,Sun World Bà Nà Hills
+da_nang_hoi_an,Chùa Linh Ứng Bãi Bụt (Sơn Trà),Chùa Linh Ứng Bãi Bụt (Sơn Trà),"Đền, chùa & nhà thờ",0,con_han,giu_san,,,,,
+da_nang_hoi_an,Chùa Linh Ứng Non Nước,Chùa Linh Ứng Non Nước,"Đền, chùa & nhà thờ",0,con_han,giu_san,,,,,
+da_nang_hoi_an,Minh Huong Communal House,Đình Minh Hương,"Đền, chùa & nhà thờ",0,chua_co_nguon,doi,24000,,https://quangnamtourism.com.vn/gia-ve-pho-co-hoi-an/,2026-01-20,1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)
+da_nang_hoi_an,Nhà Thờ Chính Tòa Đà Nẵng,Nhà Thờ Chính Tòa Đà Nẵng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Nhà thờ Tin Lành Hội An,Nhà thờ Tin Lành Hội An,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+da_nang_hoi_an,Quan Cong Temple,Quan Công Miếu (Chùa Ông),"Đền, chùa & nhà thờ",0,chua_co_nguon,doi,24000,,https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026,2026,1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)
+da_nang_hoi_an,Trieu Chau Meeting Hall,Hội quán Triều Châu,"Đền, chùa & nhà thờ",0,chua_co_nguon,doi,24000,,https://danangfantasticity.com/en/tin-tuc/cap-nhat-ve-tham-quan-khu-pho-co-hoi-an-2026,2026,1 điểm của vé phố cổ 5 điểm – tính như các điểm phố cổ khác trong app (24.000 đ/điểm)
+da_nang_hoi_an,Văn chỉ Minh Hương,Văn chỉ Minh Hương,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,"nơi thờ tự, không có trong danh sách điểm của vé phố cổ"
+ha_giang,Km0 Hà Giang,Km0 Hà Giang,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+ha_giang,Nhà Của Pao,Nhà Của Pao,Di tích lịch sử,50000,chua_co_nguon,chua_thay_phi,,,,,
+ha_giang,Bản Nhùng,Bản Nhùng,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_giang,Tây Côn Lĩnh,Tây Côn Lĩnh,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_giang,Cao Nguyên Đá Đồng Văn,Cao Nguyên Đá Đồng Văn,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"vùng cao nguyên, không bán vé"
+ha_giang,Hang Lùng Khúy,Hang Lùng Khúy,Thiên nhiên,30000,con_han,giu_san,,,,,
+ha_giang,Thạch Sơn Thần,Thạch Sơn Thần,Thiên nhiên,0,chua_co_nguon,chua_thay_phi,,,,,điểm ngắm cảnh núi đá ở Quản Bạ
+ha_giang,Vườn quốc gia Du Già,Vườn quốc gia Du Già,Thiên nhiên,60000,chua_co_nguon,chua_thay_phi,,,,,
+ha_giang,Đèo Mã Pì Lèng,Đèo Mã Pì Lèng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ha_long,Bảo Tàng Quảng Ninh,Bảo Tàng Quảng Ninh,Bảo tàng & nghệ thuật,30000,chua_co_nguon,doi,40000,10000,https://mia.vn/cam-nang-du-lich/bao-tang-quang-ninh-ha-long-18837,2026,"MIA.vn (2026): Bảo tàng Quảng Ninh người lớn 40.000 đ, học sinh – sinh viên 20.000 đ, trẻ từ 1,2 m 10.000 đ"
+ha_long,Nhà Hát Lớn Hải Phòng,Nhà Hát Lớn Hải Phòng,Bảo tàng & nghệ thuật,30000,chua_co_nguon,chua_thay_phi,,,,,
+ha_long,Chợ Cái Dăm,Chợ Cái Dăm,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+ha_long,Chợ Hạ Long,Chợ Hạ Long,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+ha_long,Dragon Park,Công viên Rồng Hạ Long,"Công viên, hồ & cảnh quan",0,chua_co_nguon,doi,150000,,https://vtcnews.vn/cong-vien-rong-sun-world-ha-long-mo-cua-tro-lai-gia-ve-chi-150-000-dong-ar1007257.html,2026-03-12,"VTC News 12/03/2026: Công viên Rồng Sun World Hạ Long mở lại, vé 150.000 đ/người, trẻ dưới 1 m miễn phí"
+ha_long,Tuyệt Tình Cốc,Tuyệt Tình Cốc,Di tích lịch sử,50000,chua_co_nguon,chua_thay_phi,,,,,
+ha_long,Bạch Đằng Giang,Bạch Đằng Giang,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_long,Cao Lương,Cao Lương,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_long,Cầu Bãi Cháy,Cầu Bãi Cháy,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_long,Cầu Bạch Đằng,Cầu Bạch Đằng,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_long,Cầu Tình Yêu,Cầu Tình Yêu,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_long,Phi Long Thần Tốc,Phi Long Thần Tốc,"Quảng trường, phố & công trình",0,chua_co_nguon,trong_ve,,,,,Công viên Rồng Hạ Long (150.000 đ)
+ha_long,Bãi Biển Hùng Thắng,Bãi Biển Hùng Thắng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ha_long,Bãi Biển Đồ Sơn,Bãi Biển Đồ Sơn,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ha_long,Hang Luồn,Hang Luồn,Thiên nhiên,290000,con_han,giu_san,,,,,
+ha_long,Hang Sửng Sốt,Hang Sửng Sốt,Thiên nhiên,510000,con_han,giu_san,,,,,
+ha_long,Hòn Dáu,Hòn Dáu,Thiên nhiên,0,chua_co_nguon,chua_thay_phi,,,,,đảo có hải đăng ngoài Đồ Sơn – tàu ra đảo tính riêng
+ha_long,Hòn Gà Chọi,Hòn Gà Chọi,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,vé tham quan vịnh Hạ Long
+ha_long,Hòn Vạy Trong,Hòn Vạy Trong,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,vé tham quan vịnh Hạ Long
+ha_long,Khu dự trữ sinh quyển châu thổ sông Hồng,Khu dự trữ sinh quyển châu thổ sông Hồng,Thiên nhiên,60000,chua_co_nguon,chua_thay_phi,,,,,
+ha_long,Núi Yên Tử,Núi Yên Tử,Thiên nhiên,350000,con_han,doi,390000,,https://congly.vn/mien-phi-cap-treo-len-yen-tu-vao-ngay-van-hoa-viet-nam-24-11-547725.html,2026-11,Báo chí 11/2026: cáp treo Yên Tử khứ hồi cả 2 tuyến (Giải Oan – Hoa Yên – chùa Đồng) 390.000 đ/người; phí tham quan Yên Tử 0 đ 2026–2028 (NQ 101/2026/NQ-HĐND)
+ha_long,Sông Bạch Đằng,Sông Bạch Đằng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ha_long,Vườn quốc gia Bái Tử Long,Vườn quốc gia Bái Tử Long,Thiên nhiên,60000,chua_co_nguon,chua_thay_phi,,,,,
+ha_long,Vườn quốc gia Cát Bà,Vườn quốc gia Cát Bà,Thiên nhiên,160000,con_han,giu_san,,,,,
+ha_long,Vịnh Bái Tử Long,Vịnh Bái Tử Long,Thiên nhiên,0,chua_co_nguon,khong_ro,,,,,tham quan bằng tàu / tour
+ha_long,Vịnh Hạ Long,Vịnh Hạ Long,Thiên nhiên,290000,qua_han,giu,290000,,https://junglebosstours.com/vi/kham-pha/blog-du-lich/vinh-ha-long,,phí theo Nghị quyết 51/2025/NQ-HĐND Quảng Ninh; tàu tính riêng
+ha_long,Île des Merveilles,Île des Merveilles,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,vé tham quan vịnh Hạ Long
+ha_long,Đảo Ti Tốp,Đảo Ti Tốp,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,vé tham quan vịnh Hạ Long
+ha_long,Đảo Tuần Châu,Đảo Tuần Châu,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ha_long,Vinwonders Vũ Yên,Vinwonders Vũ Yên,Vui chơi giải trí,650000,con_han,giu_san,,,,,
+ha_long,Chùa Ba Vàng,Chùa Ba Vàng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_long,Chùa Giải Oan,Chùa Giải Oan,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_long,Chùa Hoa Yên,Chùa Hoa Yên,"Đền, chùa & nhà thờ",280000,qua_han,doi,320000,,https://congly.vn/mien-phi-cap-treo-len-yen-tu-vao-ngay-van-hoa-viet-nam-24-11-547725.html,2026-11,giá là cáp treo lên chùa
+ha_long,Chùa Đồng,Chùa Đồng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_long,Thiền Viện Trúc Lâm Yên Tử,Thiền Viện Trúc Lâm Yên Tử,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Bảo Tàng Dân Tộc Học,Bảo Tàng Dân Tộc Học,Bảo tàng & nghệ thuật,40000,qua_han,giu,40000,,https://vinpearl.com/vi/bao-tang-dan-toc-hoc-viet-nam,,Vinpearl: giá vé Bảo tàng Dân tộc học
+ha_noi,Bảo tàng Cách mạng Việt Nam,Bảo tàng Cách mạng Việt Nam,Bảo tàng & nghệ thuật,40000,con_han,giu_san,,,,,
+ha_noi,Bảo tàng Hà Nội,Bảo tàng Hà Nội,Bảo tàng & nghệ thuật,30000,con_han,giu_san,,,,,
+ha_noi,Bảo tàng Mỹ thuật Việt Nam,Bảo tàng Mỹ thuật Việt Nam,Bảo tàng & nghệ thuật,40000,qua_han,giu,40000,10000,https://thoibaotaichinhvietnam.vn/phi-tham-quan-bao-tang-my-thuat-viet-nam-tu-10000-40000-dongluot-59634.html,,Thời báo Tài chính: phí tham quan Bảo tàng Mỹ thuật Việt Nam 10.000–40.000 đ
+ha_noi,Bảo tàng Phụ nữ Việt Nam,Bảo tàng Phụ nữ Việt Nam,Bảo tàng & nghệ thuật,40000,con_han,giu_san,,,,,
+ha_noi,Nhà Hát Lớn Hà Nội,Nhà Hát Lớn Hà Nội,Bảo tàng & nghệ thuật,0,con_han,giu_san,,,,,
+ha_noi,Chợ Trung Tâm,Chợ Trung Tâm,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chợ Đồng Xuân,Chợ Đồng Xuân,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Phố Tạ Hiện,Phố Tạ Hiện,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Công Viên Hòa Bình,Công Viên Hòa Bình,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Hồ Bảy Mẫu,Hồ Bảy Mẫu,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Hồ Hữu Tiệp,Hồ Hữu Tiệp,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Hồ Thiền Quang,Hồ Thiền Quang,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Hồ Trúc Bạch,Hồ Trúc Bạch,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Hồ Tây,Hồ Tây,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Hồ Văn,Hồ Văn,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Hồ Đại Lải,Hồ Đại Lải,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Hồ Đồng Quan,Hồ Đồng Quan,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Vườn Hồng,Vườn Hồng,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,vườn hoa trong khu đô thị (OSM leisure=garden)
+ha_noi,Vườn Thực Vật Hà Nội,Vườn Thực Vật Hà Nội,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Vườn bách thảo Hà Nội,Vườn bách thảo Hà Nội,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Cây Cô Đơn,Cây Cô Đơn,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+ha_noi,Công Viên Thống Nhất,Công Viên Thống Nhất,Di tích lịch sử,0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Cột Cờ Hà Nội,Cột Cờ Hà Nội,Di tích lịch sử,50000,chua_co_nguon,doi,20000,,https://vinpearl.com/vi/cot-co-ha-noi,,Vinpearl: Cột cờ Hà Nội người lớn 20.000 đ
+ha_noi,Hoàng Thành Thăng Long,Hoàng Thành Thăng Long,Di tích lịch sử,100000,qua_han,giu,100000,,https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html,2023-12,Mức phí tham quan mới các di tích Hà Nội (Nhân Dân); vẫn áp dụng – Hà Nội miễn phí 17 di tích dịp Tết 2026
+ha_noi,Lăng Bác,Lăng Bác,Di tích lịch sử,0,qua_han,mien_phi,,,https://thuvienphapluat.vn/hoi-dap-phap-luat/lich-mo-cua-lang-chu-tich-ho-chi-minh,2025,Lăng Chủ tịch Hồ Chí Minh không thu phí
+ha_noi,Lăng Ngô Quyền,Lăng Ngô Quyền,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+ha_noi,Nhà Sàn Bác Hồ,Nhà Sàn Bác Hồ,Di tích lịch sử,40000,con_han,giu_san,,,,,
+ha_noi,Nhà tù Hỏa Lò,Nhà tù Hỏa Lò,Di tích lịch sử,50000,qua_han,giu,50000,,https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html,2023-12,Mức phí tham quan mới các di tích Hà Nội (Nhân Dân); vẫn áp dụng – Hà Nội miễn phí 17 di tích dịp Tết 2026
+ha_noi,Phủ Chủ tịch,Phủ Chủ tịch,Di tích lịch sử,0,chua_co_nguon,trong_ve,,,,,Khu di tích Phủ Chủ tịch – Nhà sàn Bác Hồ (40.000 đ)
+ha_noi,Thành Cổ Sơn Tây,Thành Cổ Sơn Tây,Di tích lịch sử,50000,chua_co_nguon,mien_phi,,,https://dulich.pro.vn/thanh-co-son-tay,2025,gửi xe 5.000–10.000 đ
+ha_noi,Tượng Đài Lý Thái Tổ,Tượng Đài Lý Thái Tổ,Di tích lịch sử,0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Văn Miếu Quốc Tử Giám,Văn Miếu Quốc Tử Giám,Di tích lịch sử,70000,qua_han,giu,70000,,https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html,2023-12,Mức phí tham quan mới các di tích Hà Nội (Nhân Dân); vẫn áp dụng – Hà Nội miễn phí 17 di tích dịp Tết 2026
+ha_noi,Văn miếu Mao Điền,Văn miếu Mao Điền,Di tích lịch sử,50000,chua_co_nguon,chua_thay_phi,,,,,
+ha_noi,Văn miếu Xích Đằng,Văn miếu Xích Đằng,Di tích lịch sử,50000,chua_co_nguon,chua_thay_phi,,,,,
+ha_noi,Ô Quan Chưởng,Ô Quan Chưởng,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+ha_noi,Điện Kính Thiên,Điện Kính Thiên,Di tích lịch sử,100000,con_han,giu_san,,,,,
+ha_noi,Đài tưởng niệm các Anh hùng liệt sĩ,Đài tưởng niệm các Anh hùng liệt sĩ,Di tích lịch sử,0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Cầu Giấy,Cầu Giấy,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Cầu Long Biên,Cầu Long Biên,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Cầu Thê Húc,Cầu Thê Húc,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Cầu vượt Daewoo,Cầu vượt Daewoo,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Cổ Loa,Cổ Loa,"Quảng trường, phố & công trình",0,chua_co_nguon,doi,30000,,https://vinpearl.com/vi/cam-nang-tham-quan-thanh-co-loa,,"Vinpearl: Cổ Loa người lớn 30.000 đ, học sinh / người già 15.000 đ"
+ha_noi,Quảng Trường Hùng Vương,Quảng Trường Hùng Vương,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Hồ Hoàn Kiếm,Hồ Hoàn Kiếm,Thiên nhiên,30000,qua_han,cong_cong,,,,,hồ công cộng; 30.000 đ cũ là vé đền Ngọc Sơn
+ha_noi,Núi Hàm Lợn,Núi Hàm Lợn,Thiên nhiên,170000,chua_co_nguon,chua_thay_phi,,,,,một nguồn nói có thu phí cổng nhưng không ghi số tiền
+ha_noi,Núi Tản Viên,Núi Tản Viên,Thiên nhiên,170000,chua_co_nguon,trong_ve,,,,,Vườn quốc gia Ba Vì (60.000 đ)
+ha_noi,Sông Hồng,Sông Hồng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Vườn Quốc Gia Ba Vì,Vườn Quốc Gia Ba Vì,Thiên nhiên,60000,con_han,giu_san,,,,,
+ha_noi,Đảo Rùa,Đảo Rùa,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Động Hương Tích,Động Hương Tích,Thiên nhiên,230000,qua_han,giu,230000,,https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/du-lich-chua-huong,2026,vé thắng cảnh + đò; cáp treo tính riêng
+ha_noi,Rạp Xiếc Trung Ương,Rạp Xiếc Trung Ương,Vui chơi giải trí,200000,chua_co_nguon,giu,200000,,https://dantri.com.vn/giai-tri/rap-xiec-trung-uong-ban-ve-online-gia-100000-200000-dongghe-20260723091746475.htm,2026-07-23,lấy mức cao của khoảng giá
+ha_noi,Chùa Bà Đá,Chùa Bà Đá,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Bút Tháp,Chùa Bút Tháp,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Côn Sơn,Chùa Côn Sơn,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Dâu,Chùa Dâu,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Dạm,Chùa Dạm,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Hàm Long,Chùa Hàm Long,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Hòe Nhai,Chùa Hòe Nhai,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Khánh Lâm,Chùa Khánh Lâm,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Kim Liên,Chùa Kim Liên,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Mía,Chùa Mía,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Một Cột,Chùa Một Cột,"Đền, chùa & nhà thờ",0,qua_han,cong_cong,,,,,
+ha_noi,Chùa Phật Tích,Chùa Phật Tích,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Tam Thanh,Chùa Tam Thanh,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Trấn Quốc,Chùa Trấn Quốc,"Đền, chùa & nhà thờ",0,qua_han,cong_cong,,,,,
+ha_noi,Chùa Tây Phương,Chùa Tây Phương,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Chùa Vĩnh Nghiêm,Chùa Vĩnh Nghiêm,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Hội thánh Tin Lành Thành phố Hà Nội,Hội thánh Tin Lành Thành phố Hà Nội,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Nhà Thờ Đá Tam Đảo,Nhà Thờ Đá Tam Đảo,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Nhà thờ Cửa Bắc,Nhà thờ Cửa Bắc,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Nhà thờ Lớn,Nhà thờ Lớn,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Thiên Phúc tự,Thiên Phúc tự,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Thiền Viện Trúc Lâm Tây Thiên,Thiền Viện Trúc Lâm Tây Thiên,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,thiền viện – nơi thờ tự; cáp treo Tây Thiên khứ hồi khoảng 260.000 đ (giá trong tour) tính riêng
+ha_noi,Viên Sơn,Viên Sơn,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đình Kim,Đình Kim,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Bà Chúa,Đền Bà Chúa,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Bạch Mã,Đền Bạch Mã,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Hùng,Đền Hùng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Hạ,Đền Hạ,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Lý Quốc Sư,Đền Lý Quốc Sư,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Ngọc,Đền Ngọc,"Đền, chùa & nhà thờ",50000,qua_han,giu,50000,,https://nhandan.vn/ocop/infographic-muc-phi-tham-quan-moi-cac-danh-lam-thang-canh-di-tich-lich-su-cua-ha-noi-post786339.html,2023-12,đền Ngọc Sơn
+ha_noi,Đền Quán Thánh,Đền Quán Thánh,"Đền, chùa & nhà thờ",10000,qua_han,giu,10000,,https://mia.vn/cam-nang-du-lich/linh-thieng-de-n-qua-n-tha-nh-tran-giu-phia-bac-thanh-thang-long-12211,,"MIA.vn: đền Quán Thánh 10.000 đ/người, trẻ em miễn phí"
+ha_noi,Đền Sòng,Đền Sòng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Sơn Hải,Đền Sơn Hải,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Thượng,Đền Thượng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Thờ Mẫu,Đền Thờ Mẫu,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Trần,Đền Trần,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Voi Phục,Đền Voi Phục,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Và,Đền Và,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_noi,Đền Đô,Đền Đô,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ha_tien,Phù Dung Cổ Tự,Phù Dung Cổ Tự,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+ha_tien,Quần Đảo Hải Tặc,Quần Đảo Hải Tặc,Di tích lịch sử,50000,chua_co_nguon,cong_cong,,,,,"quần đảo, đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Cầu Tô Châu,Cầu Tô Châu,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ha_tien,Hòn Bờ Đập,Hòn Bờ Đập,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Hòn Một,Hòn Một,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Hòn Ngang,Hòn Ngang,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Hòn Thơm Một,Hòn Thơm Một,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Hòn Tre Vinh,Hòn Tre Vinh,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Hòn Đá Lửa,Hòn Đá Lửa,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Hòn Đước,Hòn Đước,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Hòn Đầm Dương,Hòn Đầm Dương,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Hòn Đầm Giếng,Hòn Đầm Giếng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Hòn Đốc,Hòn Đốc,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Hòn Đụng,Hòn Đụng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Núi Đá Dựng,Núi Đá Dựng,Thiên nhiên,170000,chua_co_nguon,chua_thay_phi,,,,,
+ha_tien,Quần đảo Bà Lụa,Quần đảo Bà Lụa,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"quần đảo, đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+ha_tien,Thạch Động,Thạch Động,Thiên nhiên,0,chua_co_nguon,doi,20000,,https://vinpearl.com/vi/thach-dong-ha-tien-dia-diem-du-lich-bi-an-noi-tieng,,Vinpearl / Trung tâm xúc tiến du lịch Hà Tiên: vé vào khu di tích Thạch Động 20.000 đ
+ha_tien,Chùa Hang Hòn Phụ Tử,Chùa Hang Hòn Phụ Tử,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+hue,Boi Tran Garden,Nhà vườn Bội Trân,Bảo tàng & nghệ thuật,30000,chua_co_nguon,chua_thay_phi,,,,,
+hue,Bảo tàng Hồ Chí Minh,Bảo tàng Hồ Chí Minh,Bảo tàng & nghệ thuật,0,con_han,giu_san,,,,,
+hue,Bảo tàng Lịch sử Thừa Thiên Huế,Bảo tàng Lịch sử Thừa Thiên Huế,Bảo tàng & nghệ thuật,30000,con_han,giu_san,,,,,
+hue,Bảo tàng Mỹ thuật Cung đình Huế,Bảo tàng Mỹ thuật Cung đình Huế,Bảo tàng & nghệ thuật,50000,con_han,giu,50000,,https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html,2026-01-04,Bảo tàng Cổ vật Cung đình Huế
+hue,Le Ba Dang Art Museum,Không gian Nghệ thuật Lê Bá Đảng,Bảo tàng & nghệ thuật,30000,chua_co_nguon,giu,30000,,https://mytour.vn/vi/blog/bai-viet/explore-the-beauty-of-3-exquisite-art-museums-in-hue.html,,Mytour: Trung tâm nghệ thuật Lê Bá Đảng (15 Lê Lợi) 30.000 đ; vé chung với Điềm Phùng Thị 50.000 đ
+hue,Nhà trưng bày nông cụ,Nhà trưng bày nông cụ,Bảo tàng & nghệ thuật,30000,chua_co_nguon,chua_thay_phi,,,,,
+hue,Trung tâm Nghệ thuật Điềm Phùng Thị,Trung tâm Nghệ thuật Điềm Phùng Thị,Bảo tàng & nghệ thuật,30000,chua_co_nguon,giu,30000,20000,https://thuathienhue.gov.vn/Visitor/Visitor-detail/tid/Hue-Museums/newsid/2C577A6F-2EE8-4825-9CCF-B01C00A5A2E9/cid/13F65AE6-650B-4AB3-8564-C2F011F387FA,,"Cổng thông tin Thừa Thiên Huế – Hue Museums: Điềm Phùng Thị 30.000 đ người lớn, 20.000 đ trẻ em"
+hue,Chợ Phú Bình,Chợ Phú Bình,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+hue,Chợ Thuận Hòa,Chợ Thuận Hòa,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+hue,Chợ Đông Ba,Chợ Đông Ba,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+hue,Công Viên 3/2,Công Viên 3/2,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+hue,Công Viên Thương Bạc,Công Viên Thương Bạc,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+hue,Công viên Nguyễn Văn Trỗi,Công viên Nguyễn Văn Trỗi,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+hue,Công viên nước Hồ Thủy Tiên,Công viên nước Hồ Thủy Tiên,"Công viên, hồ & cảnh quan",0,chua_co_nguon,mien_phi,,,https://nguoiquansat.vn/viet-nam-co-mot-cong-vien-rong-50ha-tung-bi-bo-hoang-gan-2-thap-ky-duoc-bao-chi-quoc-te-nhieu-lan-nhac-ten-khung-canh-hau-tan-the-hut-du-khach-den-tham-quan-308951.html,2026-08-07,"Người Quan Sát 08/2026: công viên hồ Thủy Tiên chỉnh trang xong giai đoạn 1, mở cửa miễn phí cho người dân và du khách"
+hue,Cầu ngói Thanh Toàn,Cầu ngói Thanh Toàn,Di tích lịch sử,20000,con_han,giu_san,,,,,
+hue,Duyệt Thị Đường,Duyệt Thị Đường,Di tích lịch sử,200000,con_han,giu_san,,,,,
+hue,Hổ Quyền,Hổ Quyền,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+hue,Khu Tưởng Niệm Chủ Tịch Hồ Chí Minh,Khu Tưởng Niệm Chủ Tịch Hồ Chí Minh,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+hue,Không Gian Văn Hóa Vọng Lục Bộ Huế,Không Gian Văn Hóa Vọng Lục Bộ Huế,Di tích lịch sử,50000,chua_co_nguon,mien_phi,,,https://www.foody.vn/hue/vong-luc-bo,,đồ uống tính riêng
+hue,Lăng Dục Đức,Lăng Dục Đức,Di tích lịch sử,50000,con_han,giu,50000,,https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html,2026-01-04,Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026)
+hue,Lăng Gia Long,Lăng Gia Long,Di tích lịch sử,150000,con_han,giu,150000,0,https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html,2026-01-04,Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026)
+hue,Lăng Khải Định,Lăng Khải Định,Di tích lịch sử,150000,con_han,giu,150000,30000,https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html,2026-01-04,Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026)
+hue,Lăng Kiến Phúc,Lăng Kiến Phúc,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+hue,Lăng Minh Mạng,Lăng Minh Mạng,Di tích lịch sử,150000,con_han,giu,150000,30000,https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html,2026-01-04,Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026)
+hue,Lăng Thiệu Trị,Lăng Thiệu Trị,Di tích lịch sử,50000,con_han,giu,50000,,https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html,2026-01-04,Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026)
+hue,Lăng Tự Đức,Lăng Tự Đức,Di tích lịch sử,150000,con_han,giu,150000,30000,https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html,2026-01-04,Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026)
+hue,Tháp Phú Diên,Tháp Phú Diên,Di tích lịch sử,50000,chua_co_nguon,mien_phi,,,https://mia.vn/cam-nang-du-lich/thap-cham-phu-dien-thap-co-phong-cach-cham-nam-duoi-muc-nuoc-bien-2541,,nhà bảo vệ tháp có lúc khóa
+hue,Trấn Hải Thành,Trấn Hải Thành,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+hue,Đại Nội – Kinh thành Huế,Đại Nội – Kinh thành Huế,Di tích lịch sử,200000,con_han,giu,200000,40000,https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html,2026-01-04,Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026)
+hue,Cầu Chợ Dinh,Cầu Chợ Dinh,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+hue,Cầu Dã Viên,Cầu Dã Viên,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+hue,Cầu Hữu Trạch,Cầu Hữu Trạch,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+hue,Cầu Nguyễn Hoàng,Cầu Nguyễn Hoàng,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+hue,Cầu Phú Xuân,Cầu Phú Xuân,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+hue,Cầu Tam Giang,Cầu Tam Giang,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+hue,Cầu Thuận An,Cầu Thuận An,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+hue,Cầu Trường Tiền,Cầu Trường Tiền,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+hue,Cầu Tuần,Cầu Tuần,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+hue,Cầu Tư Hiền,Cầu Tư Hiền,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+hue,Cầu Vĩ Dạ,Cầu Vĩ Dạ,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+hue,Nhà hát Sông Hương,Nhà hát Sông Hương,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,công trình kiến trúc xem từ bên ngoài; vé xem biểu diễn theo suất diễn tính riêng
+hue,Thế Miếu,Thế Miếu,"Quảng trường, phố & công trình",0,chua_co_nguon,trong_ve,,,,,Đại Nội (200.000 đ)
+hue,Biển Thuận An,Biển Thuận An,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+hue,Cồn Dã Viên,Cồn Dã Viên,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+hue,Phá Tam Giang,Phá Tam Giang,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+hue,Sông Hương,Sông Hương,Thiên nhiên,0,con_han,giu_san,,,,,
+hue,Thung lũng A Sầu,Thung lũng A Sầu,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+hue,Thác Đỗ Quyên (Bạch Mã),Thác Đỗ Quyên (Bạch Mã),Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,Vườn quốc gia Bạch Mã (65.000 đ)
+hue,Vườn quốc gia Bạch Mã,Vườn quốc gia Bạch Mã,Thiên nhiên,0,chua_co_nguon,doi,65000,25000,https://junglebosstours.com/vi/kham-pha/blog-du-lich/vuon-quoc-gia-bach-ma,2026,Kinh nghiệm khám phá Vườn Quốc gia Bạch Mã năm 2026
+hue,Vịnh Lăng Cô,Vịnh Lăng Cô,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+hue,Vọng Hải Đài (Bạch Mã),Vọng Hải Đài (Bạch Mã),Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,Vườn quốc gia Bạch Mã (65.000 đ)
+hue,Đầm Chuồn,Đầm Chuồn,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+hue,Đầm Cầu Hai,Đầm Cầu Hai,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+hue,Đầm Lập An,Đầm Lập An,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+hue,Đồi Vọng Cảnh,Đồi Vọng Cảnh,Thiên nhiên,0,con_han,giu_san,,,,,
+hue,Báo Quốc Pagoda,Chùa Báo Quốc,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+hue,Chùa Diệu Đế,Chùa Diệu Đế,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+hue,Chùa Phổ Lại,Chùa Phổ Lại,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+hue,Chùa Quốc Ân,Chùa Quốc Ân,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+hue,Chùa Thiên Mụ,Chùa Thiên Mụ,"Đền, chùa & nhà thờ",0,con_han,giu_san,,,,,
+hue,Chùa Thánh Duyên,Chùa Thánh Duyên,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+hue,Chùa Từ Hiếu,Chùa Từ Hiếu,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+hue,Chùa Từ Đàm,Chùa Từ Đàm,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+hue,Hòn Chén Temple,Điện Hòn Chén,"Đền, chùa & nhà thờ",50000,con_han,giu,50000,,https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html,2026-01-04,Nghị quyết 55/2025/NQ-HĐND TP Huế (hiệu lực 04/01/2026)
+hue,"Nhà thờ Dòng Chúa Cứu Thế, Huế","Nhà thờ Dòng Chúa Cứu Thế, Huế","Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+hue,Nhà thờ chính tòa Phủ Cam,Nhà thờ chính tòa Phủ Cam,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+hue,Thái Tổ Miếu (hoàng thành Huế),Thái Tổ Miếu (hoàng thành Huế),"Đền, chùa & nhà thờ",0,chua_co_nguon,trong_ve,,,,,Đại Nội (200.000 đ)
+hue,Văn miếu Huế,Văn miếu Huế,"Đền, chùa & nhà thờ",0,chua_co_nguon,mien_phi,,,https://luatvietnam.vn/thue/nghi-quyet-55-2025-nq-hdnd-hue-quy-dinh-muc-thu-che-do-thu-nop-quan-ly-va-su-dung-phi-tham-quan-di-tich-hue-423033-d2.html,2026-01-04,không có trong biểu phí tham quan di tích Huế
+hue,Điện Kiến Trung,Điện Kiến Trung,"Đền, chùa & nhà thờ",0,chua_co_nguon,trong_ve,,,,,Đại Nội (200.000 đ)
+ly_son,Đảo Bé,Đảo Bé,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ly_son,Chùa Hang,Chùa Hang,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ly_son,Chùa Đục,Chùa Đục,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+mai_chau,Bản Lác,Bản Lác,Di tích lịch sử,50000,chua_co_nguon,cong_cong,,,,,"bản làng, không bán vé"
+mai_chau,Cột Cờ Mai Châu,Cột Cờ Mai Châu,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+mai_chau,Tượng Đài Bác Hồ,Tượng Đài Bác Hồ,Di tích lịch sử,0,chua_co_nguon,cong_cong,,,,,
+mai_chau,Núi Sau,Núi Sau,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+mai_chau,Suối Cá Thần Cẩm Lương,Suối Cá Thần Cẩm Lương,Thiên nhiên,0,chua_co_nguon,doi,20000,10000,https://vinpearl.com/vi/du-lich-suoi-ca-than-thanh-hoa-hanh-trinh-ly-ky-kham-pha-bi-an-tu-nhien,,xe điện ~27.000 đ khứ hồi
+mai_chau,Sông Đà,Sông Đà,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+mai_chau,Đèo Thung Khe,Đèo Thung Khe,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+mai_chau,Chùa Phật Quang,Chùa Phật Quang,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+moc_chau,Bản Mù,Bản Mù,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+moc_chau,Thác Dải Yếm,Thác Dải Yếm,Thiên nhiên,150000,qua_han,doi,50000,,https://mia.vn/cam-nang-du-lich/mach-ban-nhung-kinh-nghiem-di-thac-dai-yem-moc-chau-chi-tiet-4038,,cầu kính 100.000 đ tính riêng
+moc_chau,Vườn quốc gia Xuân Sơn,Vườn quốc gia Xuân Sơn,Thiên nhiên,60000,chua_co_nguon,chua_thay_phi,,,,,
+my_tho_ben_tre,Công Viên Vĩnh Tràng,Công Viên Vĩnh Tràng,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Cầu Cổ Chiên,Cầu Cổ Chiên,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Cầu Quay,Cầu Quay,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Cầu Rạch Miễu,Cầu Rạch Miễu,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Làng Nổi Tân Lập,Làng Nổi Tân Lập,"Quảng trường, phố & công trình",0,chua_co_nguon,doi,70000,,https://mia.vn/cam-nang-du-lich/lang-noi-tan-lap-doa-hoa-dai-giua-song-nuoc-dong-thap-muoi-12193,2026,"xuồng ba lá 80.000 đ, vỏ lãi 90.000 đ tính riêng"
+my_tho_ben_tre,Quảng Trường Hùng Vương,Quảng Trường Hùng Vương,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Cù Lao An Bình,Cù Lao An Bình,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Cú Lao Tân Nong,Cú Lao Tân Nong,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Cồn Lân,Cồn Lân,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Cồn Phụng,Cồn Phụng,Thiên nhiên,0,chua_co_nguon,doi,150000,,https://mia.vn/cam-nang-du-lich/khu-du-lich-con-phung-12810,,"MIA.vn: Cồn Phụng nhóm 3–9 khách 150.000 đ/người (nhóm 1–3 người 600.000 đ/nhóm, nhóm trên 20 người 85.000 đ/người)"
+my_tho_ben_tre,Sông Tiền,Sông Tiền,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Sông Vàm Cỏ Đông,Sông Vàm Cỏ Đông,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Chùa Phật Ân,Chùa Phật Ân,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Chùa Phổ Đức,Chùa Phổ Đức,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Chùa Từ Vân,Chùa Từ Vân,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Chùa Vĩnh Tràng,Chùa Vĩnh Tràng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Chùa Âng,Chùa Âng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Nhà thờ chính tòa Mỹ Tho,Nhà thờ chính tòa Mỹ Tho,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+my_tho_ben_tre,Thiền Viện Trúc Lâm Chánh Giác,Thiền Viện Trúc Lâm Chánh Giác,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+nha_trang,Bảo Tàng Alexandre Yersin,Bảo Tàng Alexandre Yersin,Bảo tàng & nghệ thuật,26000,con_han,giu_san,,,,,
+nha_trang,Chợ Đêm Nha Trang,Chợ Đêm Nha Trang,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+nha_trang,Chợ Đầm,Chợ Đầm,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+nha_trang,Khu Tưởng Niệm Chiến Sĩ Gạc Ma,Khu Tưởng Niệm Chiến Sĩ Gạc Ma,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+nha_trang,Tháp Bà Ponagar,Tháp Bà Ponagar,Di tích lịch sử,30000,qua_han,giu,30000,,https://www.finhay.com.vn/cac-diem-tham-quan-tai-nha-trang-dep,2026,Finhay (cập nhật 2026): Tháp Bà Ponagar 30.000 đ/người
+nha_trang,Tháp Trầm Hương,Tháp Trầm Hương,Di tích lịch sử,0,con_han,giu_san,,,,,
+nha_trang,Viện Hải Dương Học,Viện Hải Dương Học,Di tích lịch sử,40000,con_han,giu_san,,,,,
+nha_trang,Cầu Trần Phú,Cầu Trần Phú,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+nha_trang,Cầu Xóm Bóng,Cầu Xóm Bóng,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+nha_trang,Bãi biển Nha Trang,Bãi biển Nha Trang,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+nha_trang,Dốc Lết,Dốc Lết,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,bãi biển công cộng
+nha_trang,Hòn Hèo,Hòn Hèo,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+nha_trang,Hòn Lớn,Hòn Lớn,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+nha_trang,Hòn Miễu,Hòn Miễu,Thiên nhiên,0,chua_co_nguon,doi,170000,85000,https://vinwonders.com/vi/wonderpedia/news/thuy-cung-tri-nguyen-kinh-nghiem-kham-pha-chi-tiet/,2026,tàu / ca-nô ra đảo từ ~150.000 đ tính riêng
+nha_trang,Hòn Mun,Hòn Mun,Thiên nhiên,0,chua_co_nguon,doi,22000,12000,https://mia.vn/cam-nang-du-lich/cap-nhat-gia-ve-cac-diem-tham-quan-co-thu-phi-o-nha-trang-1084,,"vé vào khu bảo tồn biển, chưa gồm tàu"
+nha_trang,Hòn Một,Hòn Một,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+nha_trang,Hòn Nội,Hòn Nội,Thiên nhiên,0,chua_co_nguon,chua_thay_phi,,,,,"đảo nhỏ ngoài khơi Cam Lâm (Wikidata Q32199869), không phải đảo Yến; tàu tính riêng"
+nha_trang,Hòn Sam,Hòn Sam,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+nha_trang,Hòn Thị,Hòn Thị,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+nha_trang,Hòn Tre,Hòn Tre,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,VinWonders Nha Trang (đảo Hòn Tre)
+nha_trang,Hòn Tằm,Hòn Tằm,Thiên nhiên,0,chua_co_nguon,doi,360000,250000,https://mia.vn/cam-nang-du-lich/cap-nhat-gia-ve-cac-diem-tham-quan-co-thu-phi-o-nha-trang-1084,2025-03-11,gói tắm bùn + ăn trưa đến khoảng 1.040.000 đ (Vinpearl)
+nha_trang,Thác Yang Bay,Thác Yang Bay,Thiên nhiên,200000,con_han,giu_san,,,,,
+nha_trang,Vịnh Cam Ranh,Vịnh Cam Ranh,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+nha_trang,Vịnh Nha Trang,Vịnh Nha Trang,Thiên nhiên,600000,qua_han,giu,600000,,https://vinpearl.com/vi/cap-nhat-cac-tour-nha-trang-hap-dan-gia-tot-nhieu-uu-dai,,"đây là giá tour 3–4 đảo, vịnh không bán vé"
+nha_trang,Đèo Phượng Hoàng,Đèo Phượng Hoàng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+nha_trang,Đảo Bình Ba,Đảo Bình Ba,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+nha_trang,Khu Du Lịch Con Sẻ Tre,Khu Du Lịch Con Sẻ Tre,Vui chơi giải trí,40000,con_han,giu_san,,,,,
+nha_trang,Vinwonders Nha Trang,Vinwonders Nha Trang,Vui chơi giải trí,1050000,con_han,giu_san,,,,,
+nha_trang,Chùa Long Sơn,Chùa Long Sơn,"Đền, chùa & nhà thờ",0,qua_han,cong_cong,,,,,
+nha_trang,Chùa Lộc Thọ,Chùa Lộc Thọ,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+nha_trang,Chùa Từ Vân (chùa ốc Cam Ranh),Chùa Từ Vân (chùa ốc Cam Ranh),"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+nha_trang,Nhà Thờ Chánh Tòa,Nhà Thờ Chánh Tòa,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Phố Hiến,Phố Hiến,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Hoa Lư Ninh Bình,Hoa Lư Ninh Bình,Di tích lịch sử,20000,con_han,giu_san,,,,,
+ninh_binh,Lam Kinh,Lam Kinh,Di tích lịch sử,0,chua_co_nguon,doi,30000,15000,https://nhandan.vn/thanh-hoa-khong-thu-phi-trong-giu-phuong-tien-cua-nguoi-den-tham-quan-thanh-nha-ho-lam-kinh-den-ba-trieu-den-nua-am-tien-post944878.html,2026-02,"miễn phí dịp Tết, lễ hội Lam Kinh, 23–24/11"
+ninh_binh,Quần Thể Danh Thắng Tràng An,Quần Thể Danh Thắng Tràng An,Di tích lịch sử,300000,qua_han,giu,300000,150000,https://cafef.vn/tu-hom-nay-trang-an-tam-dung-tuyen-tham-quan-nay-du-khach-chu-y-188260731122241394.chn,2026-07-31,"CafeF 07/2026: Tràng An 300.000 đ/người lớn (trên 1,3 m), 150.000 đ trẻ em, gồm đò"
+ninh_binh,Tam Cốc -Bích Động,Tam Cốc -Bích Động,Di tích lịch sử,120000,con_han,giu_san,,,,,
+ninh_binh,Thành Nhà Hồ,Thành Nhà Hồ,Di tích lịch sử,50000,chua_co_nguon,doi,40000,20000,https://nhandan.vn/thanh-hoa-khong-thu-phi-trong-giu-phuong-tien-cua-nguoi-den-tham-quan-thanh-nha-ho-lam-kinh-den-ba-trieu-den-nua-am-tien-post944878.html,2026-02,"miễn phí dịp Tết, 23–24/11"
+ninh_binh,Tháp Phổ Minh,Tháp Phổ Minh,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+ninh_binh,Trang An Scenic Landscap Complex,Trang An Scenic Landscap Complex,Di tích lịch sử,300000,con_han,giu_san,,,,,
+ninh_binh,Đàn Kính Thiên,Đàn Kính Thiên,Di tích lịch sử,50000,chua_co_nguon,chua_thay_phi,,,,,
+ninh_binh,Bãi Biển Sầm Sơn,Bãi Biển Sầm Sơn,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Hang Múa,Hang Múa,Thiên nhiên,100000,qua_han,doi,150000,,https://sunparadiseland.com/SunParadiseLandHaNam/tin-tuc/gia-ve-hang-mua-bao-nhieu-cap-nhat-moi-nhat-va-kinh-nghiem-di-27632,2026-04-01,Hang Múa 150.000 đ từ 01/04/2026 (Sun Paradise Land; Vietnamtourism 10/2026 cùng mức)
+ninh_binh,Khu bảo tồn thiên nhiên đất ngập nước Vân Long,Khu bảo tồn thiên nhiên đất ngập nước Vân Long,Thiên nhiên,80000,con_han,giu_san,,,,,
+ninh_binh,Núi Trường Lệ,Núi Trường Lệ,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+ninh_binh,Núi Đông,Núi Đông,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+ninh_binh,Sông Hồng,Sông Hồng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Sông Ngô Đồng,Sông Ngô Đồng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Vườn quốc gia Cúc Phương,Vườn quốc gia Cúc Phương,Thiên nhiên,60000,chua_co_nguon,giu,60000,,https://www.vietnamtourism.com/vi/vuon-quoc-gia-cuc-phuong-khu-bao-ton-thien-nhien-lau-oi-nhat,2026-10-09,"Vietnamtourism (09/10/2026): vé vào vườn 60.000 đ, trẻ dưới 1,2 m miễn phí, gồm Trung tâm Linh trưởng và Rùa"
+ninh_binh,Động Am Tiên,Động Am Tiên,Thiên nhiên,50000,con_han,giu_san,,,,,
+ninh_binh,Động Người Xưa,Động Người Xưa,Thiên nhiên,125000,chua_co_nguon,trong_ve,,,,,Vườn quốc gia Cúc Phương
+ninh_binh,Động Tam Cốc,Động Tam Cốc,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+ninh_binh,Chùa Bái Đính,Chùa Bái Đính,"Đền, chùa & nhà thờ",15000,qua_han,mien_phi,,,https://www.vietnamtourism.com/vi/chua-bai-inh-cam-nang-ay-u-ve-quan-the-chua-lon-nhat-viet,2026,xe điện ~30.000 đ/chiều tính riêng
+ninh_binh,Chùa Bích Động,Chùa Bích Động,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Chùa Giải Oan,Chùa Giải Oan,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Chùa Keo Thái Bình,Chùa Keo Thái Bình,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Chùa Tam Chúc,Chùa Tam Chúc,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Nhà Thờ Đá Phát Diệm,Nhà Thờ Đá Phát Diệm,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Vương Cung Thánh Đường Phú Nhai,Vương Cung Thánh Đường Phú Nhai,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Đền Cô Tiên,Đền Cô Tiên,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Đền Trình,Đền Trình,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ninh_binh,Đền Vua Lê,Đền Vua Lê,"Đền, chùa & nhà thờ",0,chua_co_nguon,trong_ve,,,,,Cố đô Hoa Lư (20.000 đ)
+ninh_binh,Đền Vua Đinh Tiên Hoàng,Đền Vua Đinh Tiên Hoàng,"Đền, chùa & nhà thờ",0,chua_co_nguon,trong_ve,,,,,Cố đô Hoa Lư (20.000 đ)
+ninh_binh,Đền Độc Cước,Đền Độc Cước,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+ninh_thuan,Bảo Tàng Ninh Thuận,Bảo Tàng Ninh Thuận,Bảo tàng & nghệ thuật,30000,chua_co_nguon,doi,15000,7000,https://vinpearl.com/vi/bao-tang-ninh-thuan-khanh-hoa,,"Vinpearl: Bảo tàng Ninh Thuận người lớn 15.000 đ, trẻ em 7.000 đ"
+ninh_thuan,Cổ Thạch,Cổ Thạch,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+ninh_thuan,Ninh Chữ,Ninh Chữ,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+ninh_thuan,Tháp Chàm,Tháp Chàm,Di tích lịch sử,30000,chua_co_nguon,chua_thay_phi,,,,,
+ninh_thuan,Tháp Pô Klong Garai,Tháp Pô Klong Garai,Di tích lịch sử,30000,chua_co_nguon,doi,20000,10000,https://newlifetravel.vn/thap-po-klong-garai/,2026,xe điện 25.000 đ khứ hồi tính riêng
+ninh_thuan,Cà Ná,Cà Ná,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ninh_thuan,Làng Gốm Bàu Trúc,Làng Gốm Bàu Trúc,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+ninh_thuan,Bãi Cà Tiên,Bãi Cà Tiên,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ninh_thuan,Bãi Đá Bảy Màu,Bãi Đá Bảy Màu,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ninh_thuan,Vườn Quốc Gia Núi Chúa,Vườn Quốc Gia Núi Chúa,Thiên nhiên,50000,con_han,giu_san,,,,,
+ninh_thuan,Vịnh Cam Ranh,Vịnh Cam Ranh,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ninh_thuan,Vịnh Phan Rang,Vịnh Phan Rang,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ninh_thuan,Vịnh Vĩnh Hy,Vịnh Vĩnh Hy,Thiên nhiên,200000,qua_han,doi,80000,,https://vinwonders.com/vi/bai-viet-du-lich/kham-pha-vinh-vinh-hy/,,"ca-nô + tắm, lặn 150.000–200.000 đ"
+ninh_thuan,Đảo Bình Hưng,Đảo Bình Hưng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ninh_thuan,Đầm Nại,Đầm Nại,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+ninh_thuan,Trùng Sơn Cổ Tự,Trùng Sơn Cổ Tự,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+phan_thiet,Chợ Phan Thiết,Chợ Phan Thiết,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+phan_thiet,Di Tích Trường Dục Thanh,Di Tích Trường Dục Thanh,Di tích lịch sử,50000,chua_co_nguon,mien_phi,,,https://mia.vn/cam-nang-du-lich/khu-di-tich-truong-duc-thanh-18852,,MIA.vn: khu di tích Trường Dục Thanh miễn phí tham quan
+phan_thiet,Dinh Thầy Thím,Dinh Thầy Thím,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+phan_thiet,Lâu đài Rượu Vang,Lâu đài Rượu Vang,Di tích lịch sử,100000,con_han,giu_san,,,,,
+phan_thiet,Làng Chài Mũi Né,Làng Chài Mũi Né,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+phan_thiet,Làng Chài Xưa,Làng Chài Xưa,"Quảng trường, phố & công trình",0,chua_co_nguon,doi,100000,,https://vinwonders.com/vi/wonderpedia/news/lang-chai-phan-thiet/,,"Vinwonders: bảo tàng Làng Chài Xưa 100.000 đ/người, trẻ dưới 1 m miễn phí"
+phan_thiet,Bikini Beach,Bikini Beach,Thiên nhiên,0,chua_co_nguon,mien_phi,,,https://mia.vn/cam-nang-du-lich/check-in-bikini-beach-phan-thiet-16820,2024-12-31,"công viên nước Wonderland, Circus Land trong khu bán vé riêng"
+phan_thiet,Bãi Đá Ông Địa,Bãi Đá Ông Địa,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phan_thiet,Hòn Lao,Hòn Lao,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng"
+phan_thiet,Núi Tà Cú,Núi Tà Cú,Thiên nhiên,170000,chua_co_nguon,chua_thay_phi,,,,,cáp treo tính riêng
+phan_thiet,Vịnh Phan Thiết,Vịnh Phan Thiết,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phan_thiet,Đồi Cát Bay Mũi Né,Đồi Cát Bay Mũi Né,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,đồi cát công cộng; thuê xe địa hình tính riêng
+phan_thiet,Chùa Pháp Hội,Chùa Pháp Hội,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+phan_thiet,Chùa Thiện Quang,Chùa Thiện Quang,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+phan_thiet,Tháp Po Sah Inư,Tháp Po Sah Inư,"Đền, chùa & nhà thờ",15000,con_han,giu_san,,,,,
+phong_nha,Chợ Đồng Hới,Chợ Đồng Hới,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+phong_nha,Tượng Đài Mẹ Suốt,Tượng Đài Mẹ Suốt,Di tích lịch sử,0,chua_co_nguon,cong_cong,,,,,
+phong_nha,Vũng Chùa Đảo Yến,Vũng Chùa Đảo Yến,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+phong_nha,Cầu Nhật Lệ,Cầu Nhật Lệ,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+phong_nha,Quảng Trường Hồ Chí Minh,Quảng Trường Hồ Chí Minh,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+phong_nha,Đá Nhảy,Đá Nhảy,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+phong_nha,Hang Thiên Đường,Hang Thiên Đường,Thiên nhiên,270000,qua_han,doi,250000,,https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh,2026,Động Thiên Đường: giá vé 2026 – 250.000 đ/người
+phong_nha,Hang Tiên,Hang Tiên,Thiên nhiên,125000,chua_co_nguon,doi,2000000,,https://vinpearl.com/en/hang-tien-cave-quang-binh,,"giá tour, có thể đã thay đổi"
+phong_nha,Hang Tám Cô,Hang Tám Cô,Thiên nhiên,125000,chua_co_nguon,mien_phi,,,https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/eight-ladies-cave,,"Vietnam Airlines: di tích tưởng niệm, không bán vé (khách có thể đóng góp tùy tâm)"
+phong_nha,Sông Nhật Lệ,Sông Nhật Lệ,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phong_nha,Sông Son,Sông Son,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phong_nha,Đèo Ngang,Đèo Ngang,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phong_nha,Động Phong Nha,Động Phong Nha,Thiên nhiên,150000,qua_han,giu,150000,,https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac,2026,vé vào động; thuyền 550.000 đ/thuyền tính riêng
+phong_nha,Chùa Hoằng Phúc,Chùa Hoằng Phúc,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+phong_nha,Nhà Thờ Tam Tòa,Nhà Thờ Tam Tòa,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+phu_quoc,Chợ Đêm Dinh Cậu,Chợ Đêm Dinh Cậu,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+phu_quoc,Chợ Đêm Phú Quốc,Chợ Đêm Phú Quốc,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+phu_quoc,Di Tích Lịch Sử Nhà Tù Phú Quốc,Di Tích Lịch Sử Nhà Tù Phú Quốc,Di tích lịch sử,0,con_han,giu_san,,,,,
+phu_quoc,Dinh Cậu,Dinh Cậu,Di tích lịch sử,0,qua_han,cong_cong,,,,,"đền thờ, không bán vé"
+phu_quoc,Thị trấn Địa Trung Hải (Sunset Town),Thị trấn Địa Trung Hải (Sunset Town),Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+phu_quoc,Grand World,Grand World,"Quảng trường, phố & công trình",0,qua_han,cong_cong,,,,,
+phu_quoc,Làng Chài Hàm Ninh,Làng Chài Hàm Ninh,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+phu_quoc,Bãi Dài Phú Quốc,Bãi Dài Phú Quốc,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phu_quoc,Bãi Khem,Bãi Khem,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phu_quoc,Bãi Sao,Bãi Sao,Thiên nhiên,0,qua_han,cong_cong,,,,,
+phu_quoc,Bãi Vòng,Bãi Vòng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phu_quoc,Bãi Ông Lang,Bãi Ông Lang,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phu_quoc,Hòn Dừa,Hòn Dừa,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+phu_quoc,Hòn Gầm Ghì,Hòn Gầm Ghì,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+phu_quoc,Hòn Mây Rút,Hòn Mây Rút,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+phu_quoc,Hòn Móng Tay,Hòn Móng Tay,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+phu_quoc,Hòn Một,Hòn Một,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+phu_quoc,Hòn Rỏi,Hòn Rỏi,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+phu_quoc,Hòn Thơm,Hòn Thơm,Thiên nhiên,850000,qua_han,giu,850000,700000,https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/ve-cap-treo-hon-thom-30-4-2026-gia-bao-nhieu-17408,2026-04,vé cáp treo khứ hồi
+phu_quoc,Long Beach,Bãi biển Bãi Trường,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phu_quoc,Mũi Gành Dầu,Mũi Gành Dầu,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phu_quoc,Núi Hàm Ninh,Núi Hàm Ninh,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+phu_quoc,Sunset Sanato,Sunset Sanato,Thiên nhiên,0,chua_co_nguon,doi,100000,,https://mia.vn/cam-nang-du-lich/bai-bien-sunset-sanato-21449,,"MIA.vn: Sunset Sanato 100.000 đ/lượt (từ 1,3 m), người có hộ khẩu Kiên Giang miễn phí"
+phu_quoc,Vườn quốc gia Phú Quốc,Vườn quốc gia Phú Quốc,Thiên nhiên,60000,chua_co_nguon,mien_phi,,,https://vinpearl.com/vi/vuon-quoc-gia-phu-quoc,,Vinpearl: vào Vườn quốc gia Phú Quốc miễn phí
+phu_quoc,Khu Du Lịch Suối Tranh,Khu Du Lịch Suối Tranh,Vui chơi giải trí,30000,con_han,giu_san,,,,,
+phu_quoc,Vinpearl Safari Phú Quốc,Vinpearl Safari Phú Quốc,Vui chơi giải trí,850000,qua_han,giu,850000,650000,https://vinpearl.com/vi/moi-nhat-gia-ve-vinpearl-safari-phu-quoc-va-uu-dai-hap-dan,2026-01-07,"Vinpearl: Vinpearl Safari 850.000 đ người lớn, 650.000 đ trẻ em (điều chỉnh từ 07/01/2026)"
+phu_quoc,Vinwonders Phú Quốc,Vinwonders Phú Quốc,Vui chơi giải trí,950000,con_han,giu_san,,,,,
+phu_quoc,Chùa Hộ Quốc,Chùa Hộ Quốc,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+phu_quoc,Sùng Hưng Cổ Tự,Sùng Hưng Cổ Tự,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+phu_quoc,Đình Thần Nguyễn Trung Trực,Đình Thần Nguyễn Trung Trực,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+phu_yen,Tháp Nhạn,Tháp Nhạn,Di tích lịch sử,30000,chua_co_nguon,mien_phi,,,https://vinpearl.com/vi/thap-nhan-phu-yen-dak-lak,,"Vinpearl / MIA.vn: tháp Nhạn miễn phí tham quan, mở 6:30–23:00"
+phu_yen,Đập Tam Giang,Đập Tam Giang,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+phu_yen,Cầu Đà Rằng,Cầu Đà Rằng,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+phu_yen,Vũng Rô,Vũng Rô,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+phu_yen,Bãi Môn,Bãi Môn,Thiên nhiên,0,chua_co_nguon,trong_ve,,,,,vé danh thắng Bãi Môn – Mũi Điện (30.000 đ)
+phu_yen,Bãi Xép,Bãi Xép,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phu_yen,Ghềnh Đá Đĩa,Ghềnh Đá Đĩa,Thiên nhiên,0,chua_co_nguon,doi,40000,10000,https://vneconomy.vn/phu-yen-tang-gia-ve-tham-quan-ganh-da-dia-bai-mon-mui-dien.htm,2023,VnEconomy: Nghị quyết 19/2023/NQ-HĐND Phú Yên – vé Gành Đá Đĩa 40.000 đ/người (gồm bảo hiểm)
+phu_yen,Hòn Bịp,Hòn Bịp,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+phu_yen,Hòn Chùa,Hòn Chùa,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+phu_yen,Hòn Nưa,Hòn Nưa,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+phu_yen,Hòn Yến,Hòn Yến,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,"đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+phu_yen,Hòn Ông,Hòn Ông,Thiên nhiên,160000,qua_han,chua_thay_phi,,,,,"đảo đi bằng tàu của resort, tính riêng"
+phu_yen,Mũi Điện,Mũi Điện,Thiên nhiên,0,chua_co_nguon,doi,30000,,https://vneconomy.vn/phu-yen-tang-gia-ve-tham-quan-ganh-da-dia-bai-mon-mui-dien.htm,2023,VnEconomy: Nghị quyết 19/2023/NQ-HĐND Phú Yên – vé danh thắng Bãi Môn – Mũi Điện 30.000 đ/người/lần
+phu_yen,Núi Nhạn,Núi Nhạn,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+phu_yen,Núi Đá Bia,Núi Đá Bia,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+phu_yen,Vịnh Vân Phong,Vịnh Vân Phong,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phu_yen,Đèo Cả,Đèo Cả,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phu_yen,Đầm Ô Loan,Đầm Ô Loan,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+phu_yen,Chùa Thanh Lương,Chùa Thanh Lương,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+phu_yen,Nhà Thờ Mằng Lăng,Nhà Thờ Mằng Lăng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+quy_nhon,Bảo Tàng Bình Định,Bảo Tàng Bình Định,Bảo tàng & nghệ thuật,30000,chua_co_nguon,doi,10000,,https://intour.vn/kinh-nghiem-du-lich/update-bang-gia-ve-cac-diem-tham-quan-tai-binh-dinh-moi-nhat-1665.html,,"Intour: bảng giá vé tham quan Bình Định – Bảo tàng tổng hợp Bình Định 10.000 đ (trang ghi 2026, có thể đăng từ trước)"
+quy_nhon,Tháp Bánh Ít,Tháp Bánh Ít,Di tích lịch sử,15000,con_han,giu_san,,,,,
+quy_nhon,Tháp Dương Long,Tháp Dương Long,Di tích lịch sử,30000,chua_co_nguon,doi,15000,,https://intour.vn/kinh-nghiem-du-lich/update-bang-gia-ve-cac-diem-tham-quan-tai-binh-dinh-moi-nhat-1665.html,,"Intour: bảng giá vé tham quan Bình Định – Tháp Dương Long 15.000 đ (trang ghi 2026, có thể đăng từ trước)"
+quy_nhon,Tháp Đôi,Tháp Đôi,Di tích lịch sử,20000,qua_han,giu,20000,,https://intour.vn/kinh-nghiem-du-lich/update-bang-gia-ve-cac-diem-tham-quan-tai-binh-dinh-moi-nhat-1665.html,,Intour: bảng giá vé tham quan Bình Định – Tháp Đôi 20.000 đ (trang ghi 2026)
+quy_nhon,Tượng Đài Nguyễn Sinh Sắc Nguyễn Tất Thành,Tượng Đài Nguyễn Sinh Sắc Nguyễn Tất Thành,Di tích lịch sử,0,chua_co_nguon,cong_cong,,,,,
+quy_nhon,Cầu Thị Nại,Cầu Thị Nại,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+quy_nhon,Đồ Bàn,Đồ Bàn,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+quy_nhon,Bãi Kỳ Co,Bãi Kỳ Co,Thiên nhiên,0,chua_co_nguon,doi,60000,,https://mia.vn/cam-nang-du-lich/review-quy-nhon-tron-bo-19089,,vé vào bãi; ca-nô tính riêng
+quy_nhon,Bãi Tắm Hoàng Hậu,Bãi Tắm Hoàng Hậu,Thiên nhiên,0,qua_han,trong_ve,,,,,Khu du lịch Ghềnh Ráng
+quy_nhon,Cù Lao Xanh,Cù Lao Xanh,Thiên nhiên,0,chua_co_nguon,mien_phi,,,https://www.vietnamairlines.com/at/vi/plan-book/travel/travel-guide/cu-lao-xanh,,tàu / tour tính riêng
+quy_nhon,Hòn Khô,Hòn Khô,Thiên nhiên,0,chua_co_nguon,doi,80000,,https://mia.vn/cam-nang-du-lich/review-quy-nhon-tron-bo-19089,,vé lên đảo; ca-nô tính riêng
+quy_nhon,Núi Bà,Núi Bà,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+quy_nhon,Núi Xuân Vân,Núi Xuân Vân,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+quy_nhon,Núi Ông,Núi Ông,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+quy_nhon,Đầm Thị Nại,Đầm Thị Nại,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+quy_nhon,Khu Du Lịch Ghềnh Ráng,Khu Du Lịch Ghềnh Ráng,Vui chơi giải trí,0,qua_han,mien_phi,,,https://www.vietnamairlines.com/at/vi/plan-book/travel/travel-guide/ghenh-rang-tien-sa,,thăm mộ Hàn Mặc Tử 10.000 đ
+quy_nhon,Chùa Long Khánh,Chùa Long Khánh,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+quy_nhon,Chùa Thiên Hưng,Chùa Thiên Hưng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+quy_nhon,Chùa Ông Núi,Chùa Ông Núi,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+quy_nhon,Nhà thờ chính tòa Qui Nhơn,Nhà thờ chính tòa Qui Nhơn,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+quy_nhon,Thiền Viện Thiên Hưng,Thiền Viện Thiên Hưng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+quy_nhon,Tiểu Chủng Viện Làng Sông,Tiểu Chủng Viện Làng Sông,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+quy_nhon,Tịnh Xá Ngọc Hòa,Tịnh Xá Ngọc Hòa,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+sa_pa,Chợ Bắc Hà,Chợ Bắc Hà,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+sa_pa,Chợ Cán Cấu,Chợ Cán Cấu,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+sa_pa,Chợ Cốc Lếu,Chợ Cốc Lếu,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+sa_pa,Chợ Sa Pa,Chợ Sa Pa,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+sa_pa,Bãi đá cổ Chapa,Bãi đá cổ Chapa,Di tích lịch sử,0,chua_co_nguon,cong_cong,,,,,
+sa_pa,Dinh Hoàng A Tưởng,Dinh Hoàng A Tưởng,Di tích lịch sử,30000,con_han,giu_san,,,,,
+sa_pa,Bản Cát Cát,Bản Cát Cát,"Quảng trường, phố & công trình",0,chua_co_nguon,trong_ve,,,,,vé tham quan bản Cát Cát – thác Cát Cát (150.000 đ)
+sa_pa,Bản Hồ,Bản Hồ,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+sa_pa,Cầu Kính Rồng Mây,Cầu Kính Rồng Mây,"Quảng trường, phố & công trình",0,chua_co_nguon,doi,500000,300000,https://junglebosstours.com/vi/kham-pha/blog-du-lich/khu-du-lich-cau-kinh-rong-may,2025,"Bảng giá Khu du lịch Cầu kính Rồng Mây: 500.000 đ người lớn (gồm thang máy), 300.000 đ trẻ 1–1,4 m; vẫn hoạt động sau 01/10/2026 (Tiền Phong)"
+sa_pa,Núi Hoàng Liên Sơn,Núi Hoàng Liên Sơn,Thiên nhiên,170000,chua_co_nguon,chua_thay_phi,,,,,lên đỉnh Fansipan bằng cáp treo tính riêng
+sa_pa,Núi Hàm Rồng,Núi Hàm Rồng,Thiên nhiên,70000,qua_han,giu,70000,20000,https://www.vietnambooking.com/du-lich/faqs-tour/nui-ham-rong-sapa.html,,"Vietnambooking / MIA.vn: khu du lịch Hàm Rồng 70.000 đ người lớn, 20.000 đ trẻ dưới 1,2 m"
+sa_pa,Thung Lũng Mường Hoa,Thung Lũng Mường Hoa,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,thung lũng xem từ đường; vé bản Lao Chải – Tả Van tính riêng
+sa_pa,Thác Bạc,Thác Bạc,Thiên nhiên,20000,con_han,giu_san,,,,,
+sa_pa,Thác Cát Cát,Thác Cát Cát,Thiên nhiên,150000,con_han,giu_san,,,,,
+sa_pa,Thác Tiên Sa,Thác Tiên Sa,Thiên nhiên,250000,qua_han,trong_ve,,,,,vé tham quan bản Cát Cát – thác Cát Cát (150.000 đ; thác Tiên Sa là tên khác của thác Cát Cát theo Tiền Phong)
+sa_pa,Thác Tình Yêu,Thác Tình Yêu,Thiên nhiên,70000,con_han,giu_san,,,,,
+sa_pa,Vườn Quốc Gia Hoàng Liên Sơn,Vườn Quốc Gia Hoàng Liên Sơn,Thiên nhiên,60000,chua_co_nguon,chua_thay_phi,,,,,
+sa_pa,Đèo Ô Quy Hồ,Đèo Ô Quy Hồ,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+sa_pa,Đỉnh Fansipan,Đỉnh Fansipan,Thiên nhiên,850000,qua_han,giu,850000,,https://sunparadiseland.com/SunParadiseLandSaPa/tin-tuc/gia-ve-cap-treo-fansipan-2026-moi-nhat-cap-nhat-chi-tiet-cho-du-khach-17572,2026,cáp treo khứ hồi
+sa_pa,Nhà Thờ Đá Sapa,Nhà Thờ Đá Sapa,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+sa_pa,Đền Bắc Hà,Đền Bắc Hà,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+sa_pa,Đền Mẫu,Đền Mẫu,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tay_bac,Nhà Tù Sơn La,Nhà Tù Sơn La,Di tích lịch sử,30000,con_han,giu_san,,,,,
+tay_bac,Cầu Pá Uôn,Cầu Pá Uôn,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tay_bac,Núi Phu Luông,Núi Phu Luông,Thiên nhiên,170000,chua_co_nguon,chua_thay_phi,,,,,
+tay_bac,Đèo Khau Phạ,Đèo Khau Phạ,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+tay_bac,Đền Bảo Hà,Đền Bảo Hà,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tay_nguyen,Bảo Tàng Thế Giới Cà Phê,Bảo Tàng Thế Giới Cà Phê,Bảo tàng & nghệ thuật,70000,con_han,giu_san,,,,,
+tay_nguyen,Bảo Tàng Đắk Lắk,Bảo Tàng Đắk Lắk,Bảo tàng & nghệ thuật,30000,con_han,giu_san,,,,,
+tay_nguyen,Hồ Lắk,Hồ Lắk,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+tay_nguyen,Buôn Jun,Buôn Jun,"Quảng trường, phố & công trình",0,chua_co_nguon,mien_phi,,,https://www.vietnambooking.com/du-lich/blog-du-lich/ho-lak.html,,thuyền độc mộc 80.000–150.000 đ/30 phút tính riêng
+tay_nguyen,Chư Yang Sin,Chư Yang Sin,"Quảng trường, phố & công trình",0,chua_co_nguon,doi,25000,,https://mia.vn/cam-nang-du-lich/hoa-minh-cung-thien-nhien-voi-vuon-quoc-gia-chu-yang-sin-5512,2024-12,BQL khuyến cáo không trekking tự phát
+tay_nguyen,Làng Cà Phê Trung Nguyên,Làng Cà Phê Trung Nguyên,"Quảng trường, phố & công trình",0,chua_co_nguon,mien_phi,,,https://mia.vn/cam-nang-du-lich/tham-khao-muc-gia-ve-tham-quan-lang-ca-phe-trung-nguyen-cung-miavn-5668,,MIA.vn: Làng cà phê Trung Nguyên miễn phí vào cổng
+tay_nguyen,Nâm Nung,Nâm Nung,"Quảng trường, phố & công trình",0,chua_co_nguon,chua_thay_phi,,,,,"khu bảo tồn thiên nhiên, chưa thấy dịch vụ tham quan có thu phí"
+tay_nguyen,Thác Dray Nur,Thác Dray Nur,Thiên nhiên,30000,con_han,giu_san,,,,,
+tay_nguyen,Thác Dray Sap,Thác Dray Sap,Thiên nhiên,40000,con_han,giu_san,,,,,
+tay_nguyen,Thác Gia Long,Thác Gia Long,Thiên nhiên,40000,con_han,giu_san,,,,,
+tay_nguyen,Vườn Quốc Gia Yok Đôn,Vườn Quốc Gia Yok Đôn,Thiên nhiên,60000,con_han,giu_san,,,,,
+tay_nguyen,Chùa Sắc Tứ Khải Đoan,Chùa Sắc Tứ Khải Đoan,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tay_nguyen,Nhà thờ chính tòa Ban Mê Thuột,Nhà thờ chính tòa Ban Mê Thuột,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tay_ninh,Chợ Long Hoa,Chợ Long Hoa,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+tay_ninh,Hồ Dầu Tiếng,Hồ Dầu Tiếng,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+tay_ninh,Đình Hiệp Ninh,Đình Hiệp Ninh,Di tích lịch sử,0,chua_co_nguon,cong_cong,,,,,
+tay_ninh,Núi Bà Đen,Núi Bà Đen,Thiên nhiên,10000,con_han,giu_san,,,,,
+tay_ninh,Vườn quốc gia Lò Gò-Xa Mát,Vườn quốc gia Lò Gò-Xa Mát,Thiên nhiên,60000,chua_co_nguon,mien_phi,,,https://sunworld.vn/vi/ba-den/an-choi/vuon-quoc-gia-lo-go-xa-mat,,thuê ghe tham quan tính riêng
+tay_ninh,Tòa Thánh Tây Ninh,Tòa Thánh Tây Ninh,"Đền, chùa & nhà thờ",0,qua_han,cong_cong,,,,,
+tay_ninh,Đền Bến Dược,Đền Bến Dược,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Bảo tàng Chứng tích chiến tranh,Bảo tàng Chứng tích chiến tranh,Bảo tàng & nghệ thuật,40000,qua_han,giu,40000,,https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-van-hanh-he-thong-ban-ve-truc-tuyen-post838106.html,2026-02,"SGGP: Bảo tàng Chứng tích chiến tranh bán vé trực tuyến, 40.000 đ/lượt"
+tphcm,Bảo tàng Lịch sử Thành phố Hồ Chí Minh,Bảo tàng Lịch sử Thành phố Hồ Chí Minh,Bảo tàng & nghệ thuật,30000,con_han,giu_san,,,,,
+tphcm,Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ,Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ,Bảo tàng & nghệ thuật,30000,chua_co_nguon,mien_phi,,,https://mia.vn/cam-nang-du-lich/bao-tang-luc-luong-vu-trang-mien-dong-nam-bo-18234,,khách nước ngoài 40.000 đ; chụp ảnh 10.000 đ
+tphcm,Bò Sữa Long Thành,Bò Sữa Long Thành,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,https://www.foody.vn/dong-nai/tram-dung-chan-bo-sua-long-thanh,,"trạm dừng chân bán sữa, khô bò ven đường – tiền mua hàng tính riêng"
+tphcm,Chợ An Đông,Chợ An Đông,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chợ Bình Tây,Chợ Bình Tây,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chợ Bến Thành,Chợ Bến Thành,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chợ Dân Sinh,Chợ Dân Sinh,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chợ Kim Biên,Chợ Kim Biên,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chợ Thiếc,Chợ Thiếc,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chợ Thái Bình,Chợ Thái Bình,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chợ Tân Định,Chợ Tân Định,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+tphcm,Crescent Mall,Crescent Mall,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+tphcm,Phố Đi Bộ Nguyễn Huệ,Phố Đi Bộ Nguyễn Huệ,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+tphcm,Công viên 30/4,Công viên 30/4,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Công viên Chi Lăng,Công viên Chi Lăng,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Công viên Hoàng Văn Thụ,Công viên Hoàng Văn Thụ,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Công viên Lê Văn Tám,Công viên Lê Văn Tám,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Hồ Bán Nguyệt,Hồ Bán Nguyệt,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Hồ Con Rùa,Hồ Con Rùa,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Bến Bạch Đằng,Bến Bạch Đằng,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+tphcm,Dinh Thống Đốc Nam Kỳ,Dinh Thống Đốc Nam Kỳ,Di tích lịch sử,50000,chua_co_nguon,doi,30000,,https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh,,"Vietnam Airlines / Thư viện Pháp luật: Bảo tàng TP.HCM (65 Lý Tự Trọng, dinh Gia Long) 30.000 đ, học sinh – sinh viên giảm 50%"
+tphcm,Dinh Độc Lập,Dinh Độc Lập,Di tích lịch sử,40000,qua_han,doi,80000,,https://dinhdoclap.gov.vn/en/?p=346,2026-05-01,"Trang chính thức Dinh Độc Lập: vé tham quan (Dinh + trưng bày) 80.000 đ, áp dụng từ 01/05/2026"
+tphcm,F5E Fighter Aircraft Monument,F5E Fighter Aircraft Monument,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+tphcm,Lăng Lê Văn Duyệt,Lăng Lê Văn Duyệt,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+tphcm,Tượng Phật Di Lặc,Tượng Phật Di Lặc,Di tích lịch sử,0,chua_co_nguon,cong_cong,,,,,tượng Phật ngoài trời (OSM tourism=artwork) – nơi thờ tự
+tphcm,Tượng Phật Thích Ca Mâu Ni,Tượng Phật Thích Ca Mâu Ni,Di tích lịch sử,0,chua_co_nguon,cong_cong,,,,,tượng Phật ngoài trời (OSM tourism=artwork) – nơi thờ tự
+tphcm,Văn Miếu Trấn Biên,Văn Miếu Trấn Biên,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+tphcm,Địa đạo Củ Chi,Địa đạo Củ Chi,Di tích lịch sử,35000,con_han,giu_san,,,,,
+tphcm,Bitexco Financial Tower,Tháp Tài chính Bitexco,"Quảng trường, phố & công trình",0,chua_co_nguon,doi,240000,,https://www.vietnamtourism.com/vi/thap-bitexco-va-saigon-skydeck-lich-su-tam-nhin-ve-va-danh,2026-10,đài quan sát Saigon Skydeck tầng 49
+tphcm,Cầu Ba Son,Cầu Ba Son,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu Bùi Hữu Nghĩa,Cầu Bùi Hữu Nghĩa,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu Calmette,Cầu Calmette,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu Kiệu,Cầu Kiệu,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu Kênh Tẻ,Cầu Kênh Tẻ,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu Mống,Cầu Mống,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu Phú Mỹ,Cầu Phú Mỹ,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu Sài Gòn,Cầu Sài Gòn,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu Thủ Thiêm,Cầu Thủ Thiêm,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu vượt Lăng Cha Cả,Cầu vượt Lăng Cha Cả,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu vượt vòng xoay Cây Gõ,Cầu vượt vòng xoay Cây Gõ,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu Ánh Sao,Cầu Ánh Sao,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu Ông Lãnh,Cầu Ông Lãnh,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Cầu Điện Biên Phủ,Cầu Điện Biên Phủ,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Diamond Plaza,Diamond Plaza,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Ngã sáu Cộng Hòa,Ngã sáu Cộng Hòa,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Thảo Cầm Viên Sài Gòn,Thảo Cầm Viên Sài Gòn,"Quảng trường, phố & công trình",0,chua_co_nguon,doi,60000,40000,https://vinpearl.com/vi/tron-bo-kinh-nghiem-di-thao-cam-vien-sieu-thu-vi-danh-cho-ban,2026,"Thảo Cầm Viên: người lớn (từ 1,3 m) 60.000 đ, trẻ em 40.000 đ"
+tphcm,Đường Bùi Viện,Đường Bùi Viện,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Suối Tiên,Suối Tiên,Thiên nhiên,0,chua_co_nguon,doi,180000,90000,https://mia.vn/cam-nang-du-lich/cong-vien-van-hoa-suoi-tien-12467,,"MIA.vn / GreenSM (bảng giá 2025): vé cổng + xe lửa Suối Tiên 180.000 đ người lớn, 90.000–100.000 đ trẻ em"
+tphcm,Thác Giang Điền,Thác Giang Điền,Thiên nhiên,80000,con_han,giu_san,,,,,
+tphcm,Đầm Sen,Đầm Sen,Thiên nhiên,0,chua_co_nguon,doi,300000,,https://mia.vn/cam-nang-du-lich/dam-sen-kho-13079,2026-01,"MIA.vn: CVVH Đầm Sen người lớn 300.000 đ mua tại cổng (01/2026, chưa đối chiếu trang chính thức)"
+tphcm,Đại Nam Văn Hiến,Đại Nam Văn Hiến,Vui chơi giải trí,100000,con_han,giu_san,,,,,
+tphcm,Chùa Bà,Chùa Bà,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Bồ Đề Đạo Tràng,Chùa Bồ Đề Đạo Tràng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Bửu Long,Chùa Bửu Long,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Bửu Quang,Chùa Bửu Quang,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Giác Lâm,Chùa Giác Lâm,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Hoằng Pháp,Chùa Hoằng Pháp,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Huyền Trang,Chùa Huyền Trang,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Linh Phước,Chùa Linh Phước,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Minh Đức,Chùa Minh Đức,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Một Cột,Chùa Một Cột,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Niết Bàn,Chùa Niết Bàn,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Phước Hải,Chùa Phước Hải,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Phật Quang,Chùa Phật Quang,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Phổ Hiền,Chùa Phổ Hiền,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Quán Thế Âm,Chùa Quán Thế Âm,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Tam Bửu,Chùa Tam Bửu,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Thiên Ân,Chùa Thiên Ân,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Thiền Lâm,Chùa Thiền Lâm,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Thích Ca,Chùa Thích Ca,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Từ Quang,Chùa Từ Quang,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Vân Sơn,Chùa Vân Sơn,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Vĩnh Nghiêm,Chùa Vĩnh Nghiêm,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Vạn Linh,Chùa Vạn Linh,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Vạn Phật,Chùa Vạn Phật,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Xá Lợi,Chùa Xá Lợi,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Ông,Chùa Ông,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Đại Giác,Chùa Đại Giác,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Chùa Ấn Quang,Chùa Ấn Quang,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Hội quán Quỳnh Phủ,Hội quán Quỳnh Phủ,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Hội quán Ôn Lăng,Hội quán Ôn Lăng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Nhà Thờ Cha Tam,Nhà Thờ Cha Tam,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Nhà Thờ Huyện Sĩ,Nhà Thờ Huyện Sĩ,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Nhà Thờ Đức Bà,Nhà Thờ Đức Bà,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Nhà thờ Thánh Jeanne d'Arc,Nhà thờ Thánh Jeanne d'Arc,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Nhà thờ Tân Định,Nhà thờ Tân Định,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Pháp Viện Minh Đăng Quang,Pháp Viện Minh Đăng Quang,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Phước Hải,Phước Hải,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Phật Thích Ca,Phật Thích Ca,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Thánh Thất Cao Đài,Thánh Thất Cao Đài,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Thánh thất Sài Gòn,Thánh thất Sài Gòn,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Việt Nam Quốc Tự,Việt Nam Quốc Tự,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Đình Phú Thạnh,Đình Phú Thạnh,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Đình Xuân Hòa,Đình Xuân Hòa,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Đền Bà Ấn (Thành phố Hồ Chí Minh),Đền Bà Ấn (Thành phố Hồ Chí Minh),"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Đền Sri Thenday Yutthapani,Đền Sri Thenday Yutthapani,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Đền Subramaniam Swamy,Đền Subramaniam Swamy,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Đền Vua Hùng,Đền Vua Hùng,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+tphcm,Đền thờ Trần Hưng Đạo (Thành phố Hồ Chí Minh),Đền thờ Trần Hưng Đạo (Thành phố Hồ Chí Minh),"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Bạch Dinh,Bạch Dinh,Bảo tàng & nghệ thuật,5000,con_han,giu_san,,,,,
+vung_tau,Bảo Tàng Bà Rịa Vũng Tàu,Bảo Tàng Bà Rịa Vũng Tàu,Bảo tàng & nghệ thuật,40000,con_han,giu_san,,,,,
+vung_tau,Bảo Tàng Vũ Khí,Bảo Tàng Vũ Khí,Bảo tàng & nghệ thuật,70000,con_han,giu_san,,,,,
+vung_tau,Chợ Bà Rịa,Chợ Bà Rịa,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Chợ Xóm Lưới,Chợ Xóm Lưới,Chợ & mua sắm,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Hồ Cốc,Hồ Cốc,"Công viên, hồ & cảnh quan",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Hải Đăng,Hải Đăng,Di tích lịch sử,0,con_han,giu_san,,,,,
+vung_tau,Lăng Ông Thuỷ Tướng,Lăng Ông Thuỷ Tướng,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+vung_tau,Nhà Lớn,Nhà Lớn,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+vung_tau,Tháp Tam Thắng,Tháp Tam Thắng,Di tích lịch sử,0,khong_ban_ve,giu_san,,,,,
+vung_tau,Tượng Chúa Kitô Vua,Tượng Chúa Kitô Vua,Di tích lịch sử,0,chua_co_nguon,cong_cong,,,,,"nơi tôn giáo, không bán vé"
+vung_tau,Cát Lở,Cát Lở,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Long Sơn,Long Sơn,"Quảng trường, phố & công trình",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Biển Hồ Cốc,Biển Hồ Cốc,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Bãi Dâu,Bãi Dâu,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Bãi Sau,Bãi Sau,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Bãi Thùy Vân,Bãi Thùy Vân,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Bãi Trước (Vũng Tàu),Bãi Trước (Vũng Tàu),Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Bãi Tắm Long Cung,Bãi Tắm Long Cung,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Cù lao Tào,Cù lao Tào,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Hòn Bà,Hòn Bà,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Mũi Nghinh Phong,Mũi Nghinh Phong,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Núi Minh Đạm,Núi Minh Đạm,Thiên nhiên,0,khong_ban_ve,giu_san,,,,,
+vung_tau,Núi Thị Vải,Núi Thị Vải,Thiên nhiên,170000,chua_co_nguon,chua_thay_phi,,,,,
+vung_tau,Rừng Ngập Mặn Cần Giờ,Rừng Ngập Mặn Cần Giờ,Thiên nhiên,0,chua_co_nguon,doi,60000,,https://www.laiangift.com/cap-nhat-gia-ve-tham-quan-du-lich-can-gio-2025.html,2025-05,"trại cá sấu, đầm dơi… và đảo Khỉ bán vé riêng"
+vung_tau,Sông Dinh,Sông Dinh,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Đảo Gò Găng,Đảo Gò Găng,Thiên nhiên,0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Công Viên Nước Vũng Tàu,Công Viên Nước Vũng Tàu,Vui chơi giải trí,0,chua_co_nguon,doi,199000,150000,https://sunparadiseland.com/SunParadiseLandVungTau/tin-tuc/ve-sun-world-vung-tau-gia-ve-uu-dai-va-cach-mua-moi-nhat-26049,2026-08-19,"cuối tuần, lễ 300.000 đ (trẻ 250.000 đ)"
+vung_tau,Chùa Bàu Sen,Chùa Bàu Sen,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Chùa Bồ Đề,Chùa Bồ Đề,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Chùa Phước Hải,Chùa Phước Hải,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Chùa Vạn Phước,Chùa Vạn Phước,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Linh Sơn Cổ Tự,Linh Sơn Cổ Tự,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Miếu Ngũ Hành,Miếu Ngũ Hành,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Niết Bàn Tịnh Xá,Niết Bàn Tịnh Xá,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Thiền Viện Chơn Không,Thiền Viện Chơn Không,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Thiền Viện Thường Chiếu,Thiền Viện Thường Chiếu,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Thiền Viện Trúc Lâm Chân Nguyên,Thiền Viện Trúc Lâm Chân Nguyên,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Thích Ca Phật Đài,Thích Ca Phật Đài,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Tịnh Xá Ngọc Hải,Tịnh Xá Ngọc Hải,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Đình Thần Thắng Tam,Đình Thần Thắng Tam,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,
+vung_tau,Đền Dinh Cô,Đền Dinh Cô,"Đền, chùa & nhà thờ",0,chua_co_nguon,cong_cong,,,,,

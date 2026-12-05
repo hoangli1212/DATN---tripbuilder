@@ -1,0 +1,30 @@
+{
+ "ghi": "Đợt 5 (03/12/2026): bổ sung vùng yếu – Huế (bỏ 5 quán trùng 44 quán cũ) và Hạ Long (Bãi Cháy). Ninh Bình chỉ có Foody, không thêm.",
+ "vung": {"Huế": ["hue", "Huế"], "Hạ Long": ["ha_long", "Hạ Long"]},
+ "trang": {
+  "HU1": "VinWonders 07/2025: 21 quán ăn ngon ở Huế @ https://vinwonders.com/vi/bai-viet-du-lich/luu-ngay-21-quan-an-ngon-o-hue/",
+  "HU2": "VinWonders 07/2025: quán ăn trưa ở Huế @ https://vinwonders.com/vi/wonderpedia/news/an-trua-o-hue-co-gi-ngon/",
+  "HU12": "VinWonders 07/2025: 21 quán ăn ngon ở Huế @ https://vinwonders.com/vi/bai-viet-du-lich/luu-ngay-21-quan-an-ngon-o-hue/ | VinWonders 07/2025: quán ăn trưa ở Huế @ https://vinwonders.com/vi/wonderpedia/news/an-trua-o-hue-co-gi-ngon/",
+  "HL1": "Mytour 11/2026: 12 quán ăn ngon Bãi Cháy @ https://mytour.vn/vi/blog/bai-viet/trai-nghiem-voi-12-quan-an-ngon-tai-bai-chay-quang-ninh.html",
+  "HL123": "Mytour 11/2026: 12 quán ăn ngon Bãi Cháy @ https://mytour.vn/vi/blog/bai-viet/trai-nghiem-voi-12-quan-an-ngon-tai-bai-chay-quang-ninh.html | Sun Paradise Land 10/2026: ăn tối ở Bãi Cháy @ https://sunparadiseland.com/SunParadiseLandQuangNinh/tin-tuc/an-toi-o-bai-chay-5-nha-hang-quan-an-ngon-view-dep-dang-thu-33402 | Sun Paradise Land 07/2026: hải sản Bãi Cháy @ https://sunparadiseland.com/SunParadiseLandQuangNinh/tin-tuc/nha-hang-hai-san-ngon-o-bai-chay-nen-thu-33758"
+ },
+ "dong": "
+Q|Huế|Quán Thúy – bánh canh Nam Phổ|Bánh canh Nam Phổ|16|Phạm Hồng Thái|12:00|19:00|15000|20000|HU12
+Q|Huế|Hủ tiếu Nam Vang Trần Phú|Hủ tiếu Nam Vang|151|Trần Phú|06:00|13:00|15000|30000|HU2
+Q|Huế|Cơm Âm Phủ|Cơm Âm Phủ|35|Nguyễn Thái Học|05:00|22:00|25000|35000|HU12
+Q|Huế|Bún bò O Cương Chú Điệp|Bún bò Huế|6|Trần Thúc Nhẫn|06:30|11:00|15000|30000|HU2
+Q|Huế|Bánh canh Bà Đợi|Bánh canh|75|Nguyễn Trãi|07:00|22:00|20000|33000|HU2
+Q|Huế|Cơm chay Liên Hoa|Cơm chay|81|Lê Quý Đôn|07:00|22:00|15000|55000|HU12
+Q|Huế|Niêu Deli|Cơm niêu|50A|Hùng Vương|10:00|21:00|35000|120000|HU2
+Q|Huế|Huế 1986's Bistro & Cafe|Món Huế|2|Võ Thị Sáu|08:00|21:00|17000|70000|HU2
+Q|Huế|Cơm niêu Khải Hoàn|Cơm niêu|90|Lê Lợi|10:00|23:30|||HU2
+Q|Huế|Nhà hàng chay Bồ Đề|Món chay|11|Lê Lợi|05:00|22:00|15000|55000|HU2
+Q|Huế|Cơm niêu Cá Bống|Cơm niêu|39|Nguyễn Thái Học|10:00|22:00|10000|50000|HU2
+Q|Hạ Long|Cua Vàng|Lẩu cua, cua hấp bia|32|Phan Chu Trinh|08:00|22:00|50000|300000|HL123
+Q|Hạ Long|Queen Hạ Long|Sam biển, hải sản|424|Hạ Long|||200000|350000|HL1
+Q|Hạ Long|Siêu thị ốc Kim Quy|Ốc|660|Hạ Long|08:00|22:00|30000|150000|HL1
+Q|Hạ Long|Hồng Hạnh 3|Hải sản|50|Hạ Long|10:00|22:00|200000|350000|HL123
+Q|Hạ Long|Miến ngan Cô Thủy|Miến ngan|233|Hạ Long|18:00|01:30|25000|40000|HL1
+Q|Hạ Long|Bánh mì Thúy Thùy|Bánh mì|420|Cái Dăm|06:00|22:00|6000|30000|HL1
+"
+}

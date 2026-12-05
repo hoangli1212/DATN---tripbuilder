@@ -1,0 +1,3854 @@
+[
+{
+"k": 0,
+"ma_dd": 0,
+"ten": "Chùa Linh Ứng Bà Nà",
+"vung": "da_nang_hoi_an",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 15.997146,
+"lon": 107.994034
+},
+{
+"k": 13,
+"ma_dd": 11,
+"ten": "Tượng Cá chép hóa rồng",
+"vung": "da_nang_hoi_an",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 16.062948,
+"lon": 108.22983
+},
+{
+"k": 14,
+"ma_dd": 12,
+"ten": "Rừng Dừa Bảy Mẫu",
+"vung": "da_nang_hoi_an",
+"nhom": "Thiên nhiên",
+"lat": 15.879199,
+"lon": 108.368774
+},
+{
+"k": 16,
+"ma_dd": 14,
+"ten": "Làng đá mỹ nghệ Non Nước",
+"vung": "da_nang_hoi_an",
+"nhom": "Chợ & mua sắm",
+"lat": 16.002891,
+"lon": 108.263291
+},
+{
+"k": 18,
+"ma_dd": 16,
+"ten": "Nhà Cổ Tấn Ký",
+"vung": "da_nang_hoi_an",
+"nhom": "Di tích lịch sử",
+"lat": 15.876445,
+"lon": 108.327713
+},
+{
+"k": 20,
+"ma_dd": 18,
+"ten": "Vườn Tượng Apec",
+"vung": "da_nang_hoi_an",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 16.058639,
+"lon": 108.223274
+},
+{
+"k": 24,
+"ma_dd": 22,
+"ten": "Chùa Hải Tạng",
+"vung": "da_nang_hoi_an",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 15.960698,
+"lon": 108.506561
+},
+{
+"k": 30,
+"ma_dd": 28,
+"ten": "Biển Cửa Đại",
+"vung": "da_nang_hoi_an",
+"nhom": "Thiên nhiên",
+"lat": 15.897548,
+"lon": 108.366173
+},
+{
+"k": 31,
+"ma_dd": 29,
+"ten": "Điện Kiến Trung",
+"vung": "hue",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 16.470639,
+"lon": 107.576279
+},
+{
+"k": 32,
+"ma_dd": 30,
+"ten": "Khu Du Lịch Xuân Thiều",
+"vung": "da_nang_hoi_an",
+"nhom": "Vui chơi giải trí",
+"lat": 16.080787,
+"lon": 108.166679
+},
+{
+"k": 35,
+"ma_dd": 33,
+"ten": "Vịnh Lăng Cô",
+"vung": "hue",
+"nhom": "Thiên nhiên",
+"lat": 16.25222,
+"lon": 108.07444
+},
+{
+"k": 38,
+"ma_dd": 36,
+"ten": "Bãi Biển Thanh Bình",
+"vung": "da_nang_hoi_an",
+"nhom": "Thiên nhiên",
+"lat": 16.081557,
+"lon": 108.215096
+},
+{
+"k": 41,
+"ma_dd": 39,
+"ten": "Động Huyền Không",
+"vung": "da_nang_hoi_an",
+"nhom": "Thiên nhiên",
+"lat": 16.004107,
+"lon": 108.262657
+},
+{
+"k": 43,
+"ma_dd": 41,
+"ten": "Chợ Tân Hiệp",
+"vung": "da_nang_hoi_an",
+"nhom": "Chợ & mua sắm",
+"lat": 15.957749,
+"lon": 108.506485
+},
+{
+"k": 44,
+"ma_dd": 42,
+"ten": "Vinwonders Nam Hội An",
+"vung": "da_nang_hoi_an",
+"nhom": "Vui chơi giải trí",
+"lat": 15.7888,
+"lon": 108.4108
+},
+{
+"k": 45,
+"ma_dd": 43,
+"ten": "Công viên suối khoáng nóng Núi Thần Tài",
+"vung": "da_nang_hoi_an",
+"nhom": "Vui chơi giải trí",
+"lat": 15.96901,
+"lon": 108.01895
+},
+{
+"k": 49,
+"ma_dd": 47,
+"ten": "Đồi Vọng Cảnh",
+"vung": "hue",
+"nhom": "Thiên nhiên",
+"lat": 16.42872,
+"lon": 107.564293
+},
+{
+"k": 53,
+"ma_dd": 51,
+"ten": "Biển Thuận An",
+"vung": "hue",
+"nhom": "Thiên nhiên",
+"lat": 16.557055,
+"lon": 107.658104
+},
+{
+"k": 56,
+"ma_dd": 54,
+"ten": "Bãi Chồng",
+"vung": "da_nang_hoi_an",
+"nhom": "Thiên nhiên",
+"lat": 15.959531,
+"lon": 108.512123
+},
+{
+"k": 58,
+"ma_dd": 56,
+"ten": "Đầm Chuồn",
+"vung": "hue",
+"nhom": "Thiên nhiên",
+"lat": 16.518184,
+"lon": 107.644501
+},
+{
+"k": 64,
+"ma_dd": 62,
+"ten": "Nhà thờ Tin Lành Hội An",
+"vung": "da_nang_hoi_an",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 15.87875,
+"lon": 108.323321
+},
+{
+"k": 73,
+"ma_dd": 71,
+"ten": "Cầu Hữu Trạch",
+"vung": "hue",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 16.3825,
+"lon": 107.569167
+},
+{
+"k": 78,
+"ma_dd": 75,
+"ten": "Hòn Chén Temple",
+"vung": "hue",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 16.4201,
+"lon": 107.5621
+},
+{
+"k": 90,
+"ma_dd": 87,
+"ten": "Bãi Tắm Non Nước",
+"vung": "da_nang_hoi_an",
+"nhom": "Thiên nhiên",
+"lat": 16.007222,
+"lon": 108.268056
+},
+{
+"k": 91,
+"ma_dd": 88,
+"ten": "Chùa Linh Ứng Non Nước",
+"vung": "da_nang_hoi_an",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 16.004096,
+"lon": 108.264305
+},
+{
+"k": 97,
+"ma_dd": 92,
+"ten": "Nhà cổ Quân Thắng",
+"vung": "da_nang_hoi_an",
+"nhom": "Di tích lịch sử",
+"lat": 15.877093,
+"lon": 108.329147
+},
+{
+"k": 99,
+"ma_dd": -1,
+"ten": "Văn chỉ Minh Hương",
+"vung": "da_nang_hoi_an",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 15.878715,
+"lon": 108.330476
+},
+{
+"k": 100,
+"ma_dd": 94,
+"ten": "Nhà cổ Đức An",
+"vung": "da_nang_hoi_an",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 15.877053,
+"lon": 108.327358
+},
+{
+"k": 101,
+"ma_dd": 95,
+"ten": "Phúc Kiên Assembly Hall",
+"vung": "da_nang_hoi_an",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 15.877681,
+"lon": 108.330574
+},
+{
+"k": 102,
+"ma_dd": 96,
+"ten": "3D Museum Art in Paradise",
+"vung": "da_nang_hoi_an",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 16.095435,
+"lon": 108.243126
+},
+{
+"k": 104,
+"ma_dd": 98,
+"ten": "Cây Đa Đại Thụ Cay Da Dai Thu",
+"vung": "da_nang_hoi_an",
+"nhom": "Di tích lịch sử",
+"lat": 16.122497,
+"lon": 108.331741
+},
+{
+"k": 105,
+"ma_dd": 99,
+"ten": "Museum of Traditional Medicine",
+"vung": "da_nang_hoi_an",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 15.876669,
+"lon": 108.329849
+},
+{
+"k": 107,
+"ma_dd": 101,
+"ten": "Bảo tàng Phật Giáo (Buddhist Museum)",
+"vung": "da_nang_hoi_an",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 15.998955,
+"lon": 108.255508
+},
+{
+"k": 108,
+"ma_dd": 102,
+"ten": "CSO Gallery Hoi An",
+"vung": "da_nang_hoi_an",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 15.885594,
+"lon": 108.350433
+},
+{
+"k": 109,
+"ma_dd": 103,
+"ten": "Chợ đêm Lê Duẩn",
+"vung": "da_nang_hoi_an",
+"nhom": "Chợ & mua sắm",
+"lat": 16.070697,
+"lon": 108.215088
+},
+{
+"k": 110,
+"ma_dd": 104,
+"ten": "Tượng đài Dũng sĩ Điện Ngọc",
+"vung": "da_nang_hoi_an",
+"nhom": "Di tích lịch sử",
+"lat": 15.955787,
+"lon": 108.25528
+},
+{
+"k": 111,
+"ma_dd": 105,
+"ten": "Chợ Hội An",
+"vung": "da_nang_hoi_an",
+"nhom": "Chợ & mua sắm",
+"lat": 15.877277,
+"lon": 108.331238
+},
+{
+"k": 112,
+"ma_dd": 106,
+"ten": "Cầu Lăng Cô",
+"vung": "da_nang_hoi_an",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 16.225982,
+"lon": 108.083267
+},
+{
+"k": 113,
+"ma_dd": 107,
+"ten": "Chợ Cồn - Đà Nẵng",
+"vung": "da_nang_hoi_an",
+"nhom": "Chợ & mua sắm",
+"lat": 16.067517,
+"lon": 108.214539
+},
+{
+"k": 114,
+"ma_dd": 108,
+"ten": "Vọng Hải Đài (Bạch Mã)",
+"vung": "hue",
+"nhom": "Thiên nhiên",
+"lat": 16.199565,
+"lon": 107.857536
+},
+{
+"k": 115,
+"ma_dd": 109,
+"ten": "Bảo tàng Mỹ thuật Đà Nẵng",
+"vung": "da_nang_hoi_an",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 16.071185,
+"lon": 108.217842
+},
+{
+"k": 116,
+"ma_dd": 110,
+"ten": "Công Viên Thanh Bình",
+"vung": "da_nang_hoi_an",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 16.079591,
+"lon": 108.21183
+},
+{
+"k": 117,
+"ma_dd": 111,
+"ten": "Công Viên Hồ Nghinh",
+"vung": "da_nang_hoi_an",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 16.0762,
+"lon": 108.242409
+},
+{
+"k": 118,
+"ma_dd": 112,
+"ten": "Hải đăng Cửa Đại",
+"vung": "da_nang_hoi_an",
+"nhom": "Di tích lịch sử",
+"lat": 15.87628,
+"lon": 108.389175
+},
+{
+"k": 119,
+"ma_dd": 113,
+"ten": "Chợ Thanh Bình - Đà Nẵng",
+"vung": "da_nang_hoi_an",
+"nhom": "Chợ & mua sắm",
+"lat": 16.076747,
+"lon": 108.211479
+},
+{
+"k": 120,
+"ma_dd": 114,
+"ten": "Chợ đêm Hòa Khánh",
+"vung": "da_nang_hoi_an",
+"nhom": "Chợ & mua sắm",
+"lat": 16.068942,
+"lon": 108.1502
+},
+{
+"k": 121,
+"ma_dd": 115,
+"ten": "Đà Nẵng Museum",
+"vung": "da_nang_hoi_an",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 16.07455,
+"lon": 108.223969
+},
+{
+"k": 122,
+"ma_dd": 116,
+"ten": "Bãi Biển BÌNH MINH",
+"vung": "da_nang_hoi_an",
+"nhom": "Thiên nhiên",
+"lat": 15.778163,
+"lon": 108.430946
+},
+{
+"k": 123,
+"ma_dd": 117,
+"ten": "Nhà Trưng bày Hoàng Sa",
+"vung": "da_nang_hoi_an",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 16.093467,
+"lon": 108.251328
+},
+{
+"k": 124,
+"ma_dd": 118,
+"ten": "Chợ hoà Mỹ,quận Liên Chiểu,tp Đà Nẵng",
+"vung": "da_nang_hoi_an",
+"nhom": "Chợ & mua sắm",
+"lat": 16.058433,
+"lon": 108.169724
+},
+{
+"k": 126,
+"ma_dd": 120,
+"ten": "Cam Pho Communal House",
+"vung": "da_nang_hoi_an",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 15.8782,
+"lon": 108.3242
+},
+{
+"k": 129,
+"ma_dd": 123,
+"ten": "Hoi An Traditional Art Performance House",
+"vung": "da_nang_hoi_an",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 15.87637,
+"lon": 108.32816
+},
+{
+"k": 136,
+"ma_dd": 130,
+"ten": "Cầu Vĩ Dạ",
+"vung": "hue",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 16.471486,
+"lon": 107.599892
+},
+{
+"k": 137,
+"ma_dd": 131,
+"ten": "Chợ Thuận Hòa",
+"vung": "hue",
+"nhom": "Chợ & mua sắm",
+"lat": 16.468186,
+"lon": 107.574257
+},
+{
+"k": 138,
+"ma_dd": 132,
+"ten": "Boi Tran Garden",
+"vung": "hue",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 16.407073,
+"lon": 107.585251
+},
+{
+"k": 139,
+"ma_dd": 133,
+"ten": "Le Ba Dang Art Museum",
+"vung": "hue",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 16.465371,
+"lon": 107.587975
+},
+{
+"k": 140,
+"ma_dd": 134,
+"ten": "Công Viên 3/2",
+"vung": "hue",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 16.468719,
+"lon": 107.591507
+},
+{
+"k": 141,
+"ma_dd": 135,
+"ten": "Trung tâm Nghệ thuật Điềm Phùng Thị",
+"vung": "hue",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 16.466971,
+"lon": 107.589554
+},
+{
+"k": 142,
+"ma_dd": 136,
+"ten": "Duyệt Thị Đường",
+"vung": "hue",
+"nhom": "Di tích lịch sử",
+"lat": 16.470183,
+"lon": 107.578331
+},
+{
+"k": 143,
+"ma_dd": 137,
+"ten": "Công Viên Thương Bạc",
+"vung": "hue",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 16.468459,
+"lon": 107.585854
+},
+{
+"k": 144,
+"ma_dd": 138,
+"ten": "Công viên Nguyễn Văn Trỗi",
+"vung": "hue",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 16.472034,
+"lon": 107.581573
+},
+{
+"k": 145,
+"ma_dd": 139,
+"ten": "Chợ Phú Bình",
+"vung": "hue",
+"nhom": "Chợ & mua sắm",
+"lat": 16.487859,
+"lon": 107.578377
+},
+{
+"k": 146,
+"ma_dd": 140,
+"ten": "Nhà trưng bày nông cụ",
+"vung": "hue",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 16.46676,
+"lon": 107.642128
+},
+{
+"k": 147,
+"ma_dd": 141,
+"ten": "Khu Tưởng Niệm Chủ Tịch Hồ Chí Minh",
+"vung": "hue",
+"nhom": "Di tích lịch sử",
+"lat": 16.475402,
+"lon": 107.58075
+},
+{
+"k": 148,
+"ma_dd": 142,
+"ten": "Không Gian Văn Hóa Vọng Lục Bộ Huế",
+"vung": "hue",
+"nhom": "Di tích lịch sử",
+"lat": 16.473102,
+"lon": 107.580811
+},
+{
+"k": 149,
+"ma_dd": 143,
+"ten": "Hổ Quyền",
+"vung": "hue",
+"nhom": "Di tích lịch sử",
+"lat": 16.448492,
+"lon": 107.554558
+},
+{
+"k": 152,
+"ma_dd": -1,
+"ten": "Bảo tàng Lịch sử Thừa Thiên Huế",
+"vung": "hue",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 16.472412,
+"lon": 107.581773
+},
+{
+"k": 156,
+"ma_dd": 224,
+"ten": "Nhà thờ Tắc Sậy (Mộ Cha Diệp)",
+"vung": "ca_mau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 9.2218,
+"lon": 105.39743
+},
+{
+"k": 157,
+"ma_dd": 924,
+"ten": "Vườn Quốc Gia U Minh Hạ",
+"vung": "ca_mau",
+"nhom": "Thiên nhiên",
+"lat": 9.198020458221436,
+"lon": 104.9560775756836
+},
+{
+"k": 160,
+"ma_dd": 157,
+"ten": "Bến Ninh Kiều",
+"vung": "can_tho",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 10.032063018928454,
+"lon": 105.78929219662564
+},
+{
+"k": 161,
+"ma_dd": 188,
+"ten": "Sông Hậu",
+"vung": "can_tho",
+"nhom": "Thiên nhiên",
+"lat": 10.0341,
+"lon": 105.788
+},
+{
+"k": 162,
+"ma_dd": 295,
+"ten": "Làng du lịch Mỹ Khánh",
+"vung": "can_tho",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 9.98835,
+"lon": 105.70603
+},
+{
+"k": 164,
+"ma_dd": 250,
+"ten": "Thiền Viện Trúc Lâm",
+"vung": "can_tho",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 9.9896795,
+"lon": 105.7037191
+},
+{
+"k": 166,
+"ma_dd": 300,
+"ten": "Chùa Đất Sét",
+"vung": "can_tho",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 9.6145358,
+"lon": 105.9801992
+},
+{
+"k": 167,
+"ma_dd": 304,
+"ten": "Cồn Sơn",
+"vung": "can_tho",
+"nhom": "Thiên nhiên",
+"lat": 10.084782891443906,
+"lon": 105.74962518618844
+},
+{
+"k": 169,
+"ma_dd": 394,
+"ten": "Chùa Ông",
+"vung": "can_tho",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.0341631,
+"lon": 105.7885335
+},
+{
+"k": 170,
+"ma_dd": 412,
+"ten": "Nhà Cổ Bình Thủy",
+"vung": "can_tho",
+"nhom": "Di tích lịch sử",
+"lat": 10.067003726959229,
+"lon": 105.74956512451172
+},
+{
+"k": 171,
+"ma_dd": 522,
+"ten": "Cồn Lân",
+"vung": "can_tho",
+"nhom": "Thiên nhiên",
+"lat": 10.416666666,
+"lon": 105.583333333
+},
+{
+"k": 172,
+"ma_dd": 549,
+"ten": "Wat Pătum Wôngsa Som Rông",
+"vung": "can_tho",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 9.62340497970581,
+"lon": 105.98177337646484
+},
+{
+"k": 173,
+"ma_dd": 628,
+"ten": "Chợ Đêm Cần Thơ",
+"vung": "can_tho",
+"nhom": "Chợ & mua sắm",
+"lat": 10.0322506,
+"lon": 105.7873829
+},
+{
+"k": 175,
+"ma_dd": 723,
+"ten": "Chợ Cần Thơ",
+"vung": "can_tho",
+"nhom": "Chợ & mua sắm",
+"lat": 10.033428192138672,
+"lon": 105.78855895996094
+},
+{
+"k": 176,
+"ma_dd": 863,
+"ten": "Kiến An Cung",
+"vung": "can_tho",
+"nhom": "Di tích lịch sử",
+"lat": 10.29449462890625,
+"lon": 105.76703643798828
+},
+{
+"k": 178,
+"ma_dd": 846,
+"ten": "Vườn Sinh Thái",
+"vung": "can_tho",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 9.978128,
+"lon": 105.7396373
+},
+{
+"k": 179,
+"ma_dd": 1060,
+"ten": "Chùa Bửu Sơn",
+"vung": "can_tho",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.119497776031494,
+"lon": 105.28634643554688
+},
+{
+"k": 180,
+"ma_dd": 1098,
+"ten": "Vườn Mận",
+"vung": "can_tho",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 10.0176477,
+"lon": 105.7339623
+},
+{
+"k": 183,
+"ma_dd": 159,
+"ten": "Suối Lê Nin",
+"vung": "cao_bang",
+"nhom": "Thiên nhiên",
+"lat": 22.98386901518258,
+"lon": 106.04830022148006
+},
+{
+"k": 189,
+"ma_dd": 526,
+"ten": "Đảo Khỉ",
+"vung": "cat_ba",
+"nhom": "Thiên nhiên",
+"lat": 20.7310677,
+"lon": 107.0792337
+},
+{
+"k": 190,
+"ma_dd": 616,
+"ten": "Động Trung Trang",
+"vung": "cat_ba",
+"nhom": "Thiên nhiên",
+"lat": 20.78724670410156,
+"lon": 107.00074768066406
+},
+{
+"k": 191,
+"ma_dd": 665,
+"ten": "Đảo Đầu Bê",
+"vung": "cat_ba",
+"nhom": "Thiên nhiên",
+"lat": 20.751111111,
+"lon": 107.13805555499998
+},
+{
+"k": 192,
+"ma_dd": 940,
+"ten": "Vịnh Lan Hạ Hải Phòng",
+"vung": "cat_ba",
+"nhom": "Thiên nhiên",
+"lat": 20.7515722,
+"lon": 107.1042778
+},
+{
+"k": 193,
+"ma_dd": 981,
+"ten": "Hang Quân Y",
+"vung": "cat_ba",
+"nhom": "Thiên nhiên",
+"lat": 20.769731521606445,
+"lon": 107.0203094482422
+},
+{
+"k": 194,
+"ma_dd": 1295,
+"ten": "Île des Trois Sommets",
+"vung": "cat_ba",
+"nhom": "Thiên nhiên",
+"lat": 20.866666666,
+"lon": 107.033333333
+},
+{
+"k": 197,
+"ma_dd": 480,
+"ten": "Hồ Trị An",
+"vung": "cat_tien",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 11.0848339398702,
+"lon": 107.0050811767578
+},
+{
+"k": 198,
+"ma_dd": 561,
+"ten": "Suối Mơ",
+"vung": "cat_tien",
+"nhom": "Thiên nhiên",
+"lat": 11.2290561,
+"lon": 107.4432339
+},
+{
+"k": 199,
+"ma_dd": 938,
+"ten": "Suối Tre",
+"vung": "cat_tien",
+"nhom": "Thiên nhiên",
+"lat": 10.95428991317749,
+"lon": 107.21651458740234
+},
+{
+"k": 200,
+"ma_dd": 928,
+"ten": "Chùa Linh Quy Pháp Ấn",
+"vung": "cat_tien",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 11.41672706604004,
+"lon": 107.8226089477539
+},
+{
+"k": 201,
+"ma_dd": 1017,
+"ten": "Chùa Di Đà",
+"vung": "cat_tien",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 11.645112037658691,
+"lon": 107.7329559326172
+},
+{
+"k": 203,
+"ma_dd": 1114,
+"ten": "Chùa Trà",
+"vung": "cat_tien",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 11.5738731,
+"lon": 107.8171831
+},
+{
+"k": 205,
+"ma_dd": 877,
+"ten": "Đức Mẹ Núi Cúi",
+"vung": "cat_tien",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 11.08857035636902,
+"lon": 107.15472030639648
+},
+{
+"k": 206,
+"ma_dd": 1151,
+"ten": "Đức Mẹ Tà Pao",
+"vung": "cat_tien",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 11.1378275,
+"lon": 107.730719
+},
+{
+"k": 208,
+"ma_dd": 192,
+"ten": "Rừng Tràm Trà Sư",
+"vung": "chau_doc",
+"nhom": "Thiên nhiên",
+"lat": 10.585556,
+"lon": 105.058611
+},
+{
+"k": 209,
+"ma_dd": 279,
+"ten": "Miếu Bà Chúa Xứ Núi Sam",
+"vung": "chau_doc",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.682254,
+"lon": 105.080132
+},
+{
+"k": 211,
+"ma_dd": 312,
+"ten": "Chùa Tây An",
+"vung": "chau_doc",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.681373596191406,
+"lon": 105.08101654052734
+},
+{
+"k": 213,
+"ma_dd": 406,
+"ten": "Chợ Châu Đốc",
+"vung": "chau_doc",
+"nhom": "Chợ & mua sắm",
+"lat": 10.7110765,
+"lon": 105.1188769
+},
+{
+"k": 215,
+"ma_dd": 453,
+"ten": "Kênh Vĩnh Tế",
+"vung": "chau_doc",
+"nhom": "Thiên nhiên",
+"lat": 10.57,
+"lon": 104.926
+},
+{
+"k": 216,
+"ma_dd": 705,
+"ten": "Làng Chăm Đa Phước",
+"vung": "chau_doc",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 10.7499158,
+"lon": 105.1213117
+},
+{
+"k": 217,
+"ma_dd": 726,
+"ten": "Lâm Viên Núi Cấm",
+"vung": "chau_doc",
+"nhom": "Vui chơi giải trí",
+"lat": 10.502366065979004,
+"lon": 105.03015899658205
+},
+{
+"k": 218,
+"ma_dd": 729,
+"ten": "Chùa Tà Pạ",
+"vung": "chau_doc",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.41521167755127,
+"lon": 104.99310302734376
+},
+{
+"k": 219,
+"ma_dd": 801,
+"ten": "Hồ Tà Pạ",
+"vung": "chau_doc",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 10.413877487182615,
+"lon": 104.98970794677734
+},
+{
+"k": 220,
+"ma_dd": 795,
+"ten": "Núi Tà Pạ",
+"vung": "chau_doc",
+"nhom": "Thiên nhiên",
+"lat": 10.4072869,
+"lon": 104.9747836
+},
+{
+"k": 222,
+"ma_dd": 929,
+"ten": "Núi Cô Tô",
+"vung": "chau_doc",
+"nhom": "Thiên nhiên",
+"lat": 10.39263391494751,
+"lon": 104.99967956542967
+},
+{
+"k": 223,
+"ma_dd": 1111,
+"ten": "Nhà Mồ Ba Chúc",
+"vung": "chau_doc",
+"nhom": "Di tích lịch sử",
+"lat": 10.498940467834473,
+"lon": 104.90861511230467
+},
+{
+"k": 225,
+"ma_dd": 1184,
+"ten": "Chùa Hang Châu Đốc",
+"vung": "chau_doc",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.6769381,
+"lon": 105.0731646
+},
+{
+"k": 226,
+"ma_dd": 1196,
+"ten": "Cù Lao Giêng",
+"vung": "chau_doc",
+"nhom": "Thiên nhiên",
+"lat": 10.483333333,
+"lon": 105.533333333
+},
+{
+"k": 227,
+"ma_dd": 1199,
+"ten": "Chùa Long Sơn",
+"vung": "chau_doc",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.6729575,
+"lon": 105.0775149
+},
+{
+"k": 228,
+"ma_dd": 202,
+"ten": "Nghĩa Trang Hàng Dương",
+"vung": "con_dao",
+"nhom": "Di tích lịch sử",
+"lat": 8.692623068646688,
+"lon": 106.61448939253644
+},
+{
+"k": 229,
+"ma_dd": 222,
+"ten": "Bãi Đầm Trầu",
+"vung": "con_dao",
+"nhom": "Thiên nhiên",
+"lat": 8.733102321624756,
+"lon": 106.62287902832033
+},
+{
+"k": 231,
+"ma_dd": 229,
+"ten": "Bãi Nhát",
+"vung": "con_dao",
+"nhom": "Thiên nhiên",
+"lat": 8.643449,
+"lon": 106.6009887
+},
+{
+"k": 233,
+"ma_dd": 230,
+"ten": "Vân Sơn Tự",
+"vung": "con_dao",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 8.67426850303771,
+"lon": 106.59627436077784
+},
+{
+"k": 234,
+"ma_dd": 244,
+"ten": "Bảo Tàng Côn Đảo",
+"vung": "con_dao",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 8.687116146087646,
+"lon": 106.614013671875
+},
+{
+"k": 235,
+"ma_dd": 476,
+"ten": "Miếu Hoàng Tử Cải",
+"vung": "con_dao",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 8.731343746185303,
+"lon": 106.6287612915039
+},
+{
+"k": 236,
+"ma_dd": 539,
+"ten": "Hòn Bảy Cạnh",
+"vung": "con_dao",
+"nhom": "Thiên nhiên",
+"lat": 8.667578,
+"lon": 106.675186
+},
+{
+"k": 237,
+"ma_dd": 611,
+"ten": "Cầu Tàu 914",
+"vung": "con_dao",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 8.680807113647461,
+"lon": 106.60926818847656
+},
+{
+"k": 238,
+"ma_dd": 653,
+"ten": "Trại Phú Tường",
+"vung": "con_dao",
+"nhom": "Di tích lịch sử",
+"lat": 8.688474178314209,
+"lon": 106.61446380615234
+},
+{
+"k": 239,
+"ma_dd": 684,
+"ten": "Hòn Bà",
+"vung": "con_dao",
+"nhom": "Thiên nhiên",
+"lat": 8.648333333,
+"lon": 106.557222222
+},
+{
+"k": 240,
+"ma_dd": 838,
+"ten": "Vịnh Đầm Tre",
+"vung": "con_dao",
+"nhom": "Thiên nhiên",
+"lat": 8.733333333,
+"lon": 106.666666666
+},
+{
+"k": 241,
+"ma_dd": 922,
+"ten": "Hòn Trọc",
+"vung": "con_dao",
+"nhom": "Thiên nhiên",
+"lat": 8.686331,
+"lon": 106.557125
+},
+{
+"k": 242,
+"ma_dd": 923,
+"ten": "Hòn Tre Lớn",
+"vung": "con_dao",
+"nhom": "Thiên nhiên",
+"lat": 8.70695,
+"lon": 106.54318
+},
+{
+"k": 243,
+"ma_dd": 1006,
+"ten": "Hòn Tài Lớn",
+"vung": "con_dao",
+"nhom": "Thiên nhiên",
+"lat": 8.635833333,
+"lon": 106.630833333
+},
+{
+"k": 252,
+"ma_dd": 218,
+"ten": "Đồi Chè Cầu Đất",
+"vung": "da_lat",
+"nhom": "Thiên nhiên",
+"lat": 11.877487182617188,
+"lon": 108.56007385253906
+},
+{
+"k": 253,
+"ma_dd": 225,
+"ten": "Chợ Đêm Đà Lạt",
+"vung": "da_lat",
+"nhom": "Chợ & mua sắm",
+"lat": 11.941082954406738,
+"lon": 108.43730926513672
+},
+{
+"k": 258,
+"ma_dd": 325,
+"ten": "Nhà Thờ Con Gà",
+"vung": "da_lat",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 11.936452994181971,
+"lon": 108.43768965519467
+},
+{
+"k": 263,
+"ma_dd": 459,
+"ten": "Hòn Giao",
+"vung": "da_lat",
+"nhom": "Thiên nhiên",
+"lat": 12.217777777778,
+"lon": 108.72222222222
+},
+{
+"k": 265,
+"ma_dd": 707,
+"ten": "Vườn Hoa Thành Phố Đà Lạt",
+"vung": "da_lat",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 11.943585395812988,
+"lon": 108.43953704833984
+},
+{
+"k": 267,
+"ma_dd": 553,
+"ten": "Thác Cam Ly",
+"vung": "da_lat",
+"nhom": "Thiên nhiên",
+"lat": 11.941545486450195,
+"lon": 108.42005920410156
+},
+{
+"k": 271,
+"ma_dd": 1044,
+"ten": "Chùa Vạn Đức",
+"vung": "da_lat",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 11.92810344696045,
+"lon": 108.34967041015624
+},
+{
+"k": 272,
+"ma_dd": 1009,
+"ten": "Chùa Linh Phong",
+"vung": "da_lat",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 11.929635047912598,
+"lon": 108.4649887084961
+},
+{
+"k": 273,
+"ma_dd": 1119,
+"ten": "Dinh Bảo Đại 1",
+"vung": "da_lat",
+"nhom": "Di tích lịch sử",
+"lat": 11.946560859680176,
+"lon": 108.46891784667967
+},
+{
+"k": 274,
+"ma_dd": 1115,
+"ten": "Làng Cù Lần",
+"vung": "da_lat",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 12.0265094,
+"lon": 108.3626621
+},
+{
+"k": 275,
+"ma_dd": 1198,
+"ten": "Hòn Bà",
+"vung": "da_lat",
+"nhom": "Thiên nhiên",
+"lat": 11.7733,
+"lon": 108.715
+},
+{
+"k": 276,
+"ma_dd": 1155,
+"ten": "Làng Cổ Tích",
+"vung": "da_lat",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 11.9485347,
+"lon": 108.4029778
+},
+{
+"k": 278,
+"ma_dd": 193,
+"ten": "Cao Nguyên Đá Đồng Văn",
+"vung": "ha_giang",
+"nhom": "Thiên nhiên",
+"lat": 23.192222222222224,
+"lon": 105.19694444444444
+},
+{
+"k": 280,
+"ma_dd": 439,
+"ten": "Nhà Của Pao",
+"vung": "ha_giang",
+"nhom": "Di tích lịch sử",
+"lat": 23.226417541503903,
+"lon": 105.20276641845705
+},
+{
+"k": 281,
+"ma_dd": 533,
+"ten": "Km0 Hà Giang",
+"vung": "ha_giang",
+"nhom": "Di tích lịch sử",
+"lat": 22.827390670776367,
+"lon": 104.98368072509766
+},
+{
+"k": 284,
+"ma_dd": 1015,
+"ten": "Bản Nhùng",
+"vung": "ha_giang",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 22.70611000061035,
+"lon": 104.7527847290039
+},
+{
+"k": 285,
+"ma_dd": 1234,
+"ten": "Thạch Sơn Thần",
+"vung": "ha_giang",
+"nhom": "Thiên nhiên",
+"lat": 23.0256542,
+"lon": 104.9706573
+},
+{
+"k": 287,
+"ma_dd": 182,
+"ten": "Chùa Hoa Yên",
+"vung": "ha_long",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.15151023864746,
+"lon": 106.71761322021484
+},
+{
+"k": 289,
+"ma_dd": 214,
+"ten": "Cầu Bãi Cháy",
+"vung": "ha_long",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 20.960161209106445,
+"lon": 107.0656280517578
+},
+{
+"k": 291,
+"ma_dd": 237,
+"ten": "Hòn Gà Chọi",
+"vung": "ha_long",
+"nhom": "Thiên nhiên",
+"lat": 20.890277777,
+"lon": 107.026111111
+},
+{
+"k": 292,
+"ma_dd": 239,
+"ten": "Chùa Đồng",
+"vung": "ha_long",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.160768508911133,
+"lon": 106.7148666381836
+},
+{
+"k": 296,
+"ma_dd": 387,
+"ten": "Thiền Viện Trúc Lâm Yên Tử",
+"vung": "ha_long",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.109227830713447,
+"lon": 106.72848476063122
+},
+{
+"k": 297,
+"ma_dd": 402,
+"ten": "Chùa Ba Vàng",
+"vung": "ha_long",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.0685509,
+"lon": 106.7642261
+},
+{
+"k": 298,
+"ma_dd": 418,
+"ten": "Chùa Giải Oan",
+"vung": "ha_long",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.141526222229004,
+"lon": 106.7216567993164
+},
+{
+"k": 301,
+"ma_dd": 614,
+"ten": "Bạch Đằng Giang",
+"vung": "ha_long",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 20.963248116629465,
+"lon": 106.7645034790039
+},
+{
+"k": 303,
+"ma_dd": 976,
+"ten": "Bãi Biển Đồ Sơn",
+"vung": "ha_long",
+"nhom": "Thiên nhiên",
+"lat": 20.68412494659424,
+"lon": 106.7969741821289
+},
+{
+"k": 304,
+"ma_dd": 904,
+"ten": "Chợ Cái Dăm",
+"vung": "ha_long",
+"nhom": "Chợ & mua sắm",
+"lat": 20.955724716186523,
+"lon": 107.0226593017578
+},
+{
+"k": 305,
+"ma_dd": 936,
+"ten": "Vinwonders Vũ Yên",
+"vung": "ha_long",
+"nhom": "Vui chơi giải trí",
+"lat": 20.87056827545166,
+"lon": 106.74927520751952
+},
+{
+"k": 306,
+"ma_dd": 1021,
+"ten": "Chợ Hạ Long",
+"vung": "ha_long",
+"nhom": "Chợ & mua sắm",
+"lat": 21.0812942,
+"lon": 107.4378655
+},
+{
+"k": 309,
+"ma_dd": 1110,
+"ten": "Tuyệt Tình Cốc",
+"vung": "ha_long",
+"nhom": "Di tích lịch sử",
+"lat": 20.999650955200195,
+"lon": 106.56373596191406
+},
+{
+"k": 311,
+"ma_dd": 1126,
+"ten": "Nhà Hát Lớn Hải Phòng",
+"vung": "ha_long",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 20.85741,
+"lon": 106.6818
+},
+{
+"k": 312,
+"ma_dd": 1133,
+"ten": "Cao Lương",
+"vung": "ha_long",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 21.4525,
+"lon": 107.0492
+},
+{
+"k": 314,
+"ma_dd": 1294,
+"ten": "Île des Merveilles",
+"vung": "ha_long",
+"nhom": "Thiên nhiên",
+"lat": 20.906666666,
+"lon": 107.02
+},
+{
+"k": 315,
+"ma_dd": 1296,
+"ten": "Hòn Vạy Trong",
+"vung": "ha_long",
+"nhom": "Thiên nhiên",
+"lat": 20.896944444,
+"lon": 107.018333333
+},
+{
+"k": 326,
+"ma_dd": 299,
+"ten": "Nhà Sàn Bác Hồ",
+"vung": "ha_noi",
+"nhom": "Di tích lịch sử",
+"lat": 21.038134574890137,
+"lon": 105.83319091796876
+},
+{
+"k": 328,
+"ma_dd": 329,
+"ten": "Sông Hồng",
+"vung": "ha_noi",
+"nhom": "Thiên nhiên",
+"lat": 21.1410043,
+"lon": 105.7150009
+},
+{
+"k": 330,
+"ma_dd": 376,
+"ten": "Đền Thượng",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.023286819458008,
+"lon": 105.64197540283205
+},
+{
+"k": 331,
+"ma_dd": 389,
+"ten": "Rạp Xiếc Trung Ương",
+"vung": "ha_noi",
+"nhom": "Vui chơi giải trí",
+"lat": 21.0167259,
+"lon": 105.8424195
+},
+{
+"k": 332,
+"ma_dd": 399,
+"ten": "Cây Cô Đơn",
+"vung": "ha_noi",
+"nhom": "Di tích lịch sử",
+"lat": 21.05794620513916,
+"lon": 105.81898498535156
+},
+{
+"k": 337,
+"ma_dd": 458,
+"ten": "Vườn Hồng",
+"vung": "ha_noi",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 20.9878472,
+"lon": 105.9430486
+},
+{
+"k": 340,
+"ma_dd": 512,
+"ten": "Chùa Tam Thanh",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.14993476867676,
+"lon": 105.9728775024414
+},
+{
+"k": 342,
+"ma_dd": 536,
+"ten": "Đền Hạ",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.0123,
+"lon": 105.857
+},
+{
+"k": 345,
+"ma_dd": 565,
+"ten": "Đền Trần",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.02232404317485,
+"lon": 105.901363426984
+},
+{
+"k": 346,
+"ma_dd": 647,
+"ten": "Nhà Thờ Đá Tam Đảo",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.45573234558105,
+"lon": 105.64344024658205
+},
+{
+"k": 348,
+"ma_dd": 667,
+"ten": "Phố Tạ Hiện",
+"vung": "ha_noi",
+"nhom": "Chợ & mua sắm",
+"lat": 21.03477096557617,
+"lon": 105.85214233398438
+},
+{
+"k": 350,
+"ma_dd": 768,
+"ten": "Hồ Văn",
+"vung": "ha_noi",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 21.026744423,
+"lon": 105.835383731
+},
+{
+"k": 352,
+"ma_dd": 812,
+"ten": "Chùa Vĩnh Nghiêm",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.21472222,
+"lon": 106.3236111
+},
+{
+"k": 353,
+"ma_dd": 807,
+"ten": "Chùa Mía",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.16153240203857,
+"lon": 105.46725463867188
+},
+{
+"k": 356,
+"ma_dd": 864,
+"ten": "Đền Bà Chúa",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 20.979677200317383,
+"lon": 105.89225006103516
+},
+{
+"k": 357,
+"ma_dd": 865,
+"ten": "Chợ Trung Tâm",
+"vung": "ha_noi",
+"nhom": "Chợ & mua sắm",
+"lat": 21.1384412,
+"lon": 105.8456094
+},
+{
+"k": 358,
+"ma_dd": 878,
+"ten": "Chùa Khánh Lâm",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.171757,
+"lon": 105.9934653
+},
+{
+"k": 359,
+"ma_dd": 845,
+"ten": "Vườn Quốc Gia Ba Vì",
+"vung": "ha_noi",
+"nhom": "Thiên nhiên",
+"lat": 21.025321006774902,
+"lon": 105.82791900634766
+},
+{
+"k": 364,
+"ma_dd": 1069,
+"ten": "Chùa Kim Liên",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.01140213012696,
+"lon": 105.83757019042967
+},
+{
+"k": 365,
+"ma_dd": 1071,
+"ten": "Lăng Ngô Quyền",
+"vung": "ha_noi",
+"nhom": "Di tích lịch sử",
+"lat": 21.146705627441406,
+"lon": 105.4623794555664
+},
+{
+"k": 366,
+"ma_dd": 1038,
+"ten": "Tượng Đài Lý Thái Tổ",
+"vung": "ha_noi",
+"nhom": "Di tích lịch sử",
+"lat": 21.027523040771484,
+"lon": 105.85411071777344
+},
+{
+"k": 367,
+"ma_dd": 1108,
+"ten": "Vườn Thực Vật Hà Nội",
+"vung": "ha_noi",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 21.0586661,
+"lon": 105.7550488
+},
+{
+"k": 368,
+"ma_dd": 1086,
+"ten": "Đền Thờ Mẫu",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.0272908,
+"lon": 105.9583814
+},
+{
+"k": 370,
+"ma_dd": 1200,
+"ten": "Quảng Trường Hùng Vương",
+"vung": "ha_noi",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 21.31308364868164,
+"lon": 105.39407348632812
+},
+{
+"k": 371,
+"ma_dd": 1205,
+"ten": "Đền Sơn Hải",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.03142738342285,
+"lon": 105.86009979248048
+},
+{
+"k": 372,
+"ma_dd": 1206,
+"ten": "Đảo Rùa",
+"vung": "ha_noi",
+"nhom": "Thiên nhiên",
+"lat": 21.0278627,
+"lon": 105.852292
+},
+{
+"k": 373,
+"ma_dd": 1214,
+"ten": "Viên Sơn",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.139444444444,
+"lon": 105.515
+},
+{
+"k": 376,
+"ma_dd": 1127,
+"ten": "Đình Kim",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.010764592908338,
+"lon": 105.8382712842465
+},
+{
+"k": 378,
+"ma_dd": 1166,
+"ten": "Đền Sòng",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.025757789611816,
+"lon": 105.83413696289062
+},
+{
+"k": 379,
+"ma_dd": 1170,
+"ten": "Thiền Viện Trúc Lâm Tây Thiên",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.4661928,
+"lon": 105.5862312
+},
+{
+"k": 393,
+"ma_dd": 1245,
+"ten": "Hội thánh Tin Lành Thành phố Hà Nội",
+"vung": "ha_noi",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 21.03113333,
+"lon": 105.8458056
+},
+{
+"k": 395,
+"ma_dd": 1263,
+"ten": "Cầu Giấy",
+"vung": "ha_noi",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 21.03027778,
+"lon": 105.8011111
+},
+{
+"k": 396,
+"ma_dd": 1298,
+"ten": "Ô Quan Chưởng",
+"vung": "ha_noi",
+"nhom": "Di tích lịch sử",
+"lat": 21.037364,
+"lon": 105.852625
+},
+{
+"k": 397,
+"ma_dd": 294,
+"ten": "Thạch Động",
+"vung": "ha_tien",
+"nhom": "Thiên nhiên",
+"lat": 10.410505294799805,
+"lon": 104.47505950927734
+},
+{
+"k": 398,
+"ma_dd": 530,
+"ten": "Phù Dung Cổ Tự",
+"vung": "ha_tien",
+"nhom": "Di tích lịch sử",
+"lat": 10.385034656524658,
+"lon": 104.48534240722655
+},
+{
+"k": 399,
+"ma_dd": 555,
+"ten": "Hòn Ngang",
+"vung": "ha_tien",
+"nhom": "Thiên nhiên",
+"lat": 10.153333333,
+"lon": 104.521944444
+},
+{
+"k": 401,
+"ma_dd": 648,
+"ten": "Chùa Hang Hòn Phụ Tử",
+"vung": "ha_tien",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.14293336868286,
+"lon": 104.63575744628906
+},
+{
+"k": 402,
+"ma_dd": 828,
+"ten": "Quần Đảo Hải Tặc",
+"vung": "ha_tien",
+"nhom": "Di tích lịch sử",
+"lat": 10.295277777778,
+"lon": 104.32638888889
+},
+{
+"k": 405,
+"ma_dd": 841,
+"ten": "Hòn Đầm Dương",
+"vung": "ha_tien",
+"nhom": "Thiên nhiên",
+"lat": 10.138611111,
+"lon": 104.497777777
+},
+{
+"k": 406,
+"ma_dd": 842,
+"ten": "Hòn Đầm Giếng",
+"vung": "ha_tien",
+"nhom": "Thiên nhiên",
+"lat": 10.135555555,
+"lon": 104.495277777
+},
+{
+"k": 407,
+"ma_dd": 958,
+"ten": "Hòn Đụng",
+"vung": "ha_tien",
+"nhom": "Thiên nhiên",
+"lat": 10.116111111,
+"lon": 104.5375
+},
+{
+"k": 408,
+"ma_dd": 957,
+"ten": "Hòn Một",
+"vung": "ha_tien",
+"nhom": "Thiên nhiên",
+"lat": 10.273333333,
+"lon": 104.528055555
+},
+{
+"k": 409,
+"ma_dd": 997,
+"ten": "Hòn Tre Vinh",
+"vung": "ha_tien",
+"nhom": "Thiên nhiên",
+"lat": 10.312222222,
+"lon": 104.321944444
+},
+{
+"k": 411,
+"ma_dd": 995,
+"ten": "Hòn Đước",
+"vung": "ha_tien",
+"nhom": "Thiên nhiên",
+"lat": 10.139444444,
+"lon": 104.520833333
+},
+{
+"k": 412,
+"ma_dd": 1195,
+"ten": "Hòn Thơm Một",
+"vung": "ha_tien",
+"nhom": "Thiên nhiên",
+"lat": 10.145277777,
+"lon": 104.530833333
+},
+{
+"k": 413,
+"ma_dd": 1139,
+"ten": "Hòn Bờ Đập",
+"vung": "ha_tien",
+"nhom": "Thiên nhiên",
+"lat": 10.126388888,
+"lon": 104.496111111
+},
+{
+"k": 414,
+"ma_dd": 444,
+"ten": "Chùa Đục",
+"vung": "ly_son",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 15.389134407043455,
+"lon": 109.10186004638672
+},
+{
+"k": 416,
+"ma_dd": 465,
+"ten": "Đảo Bé",
+"vung": "ly_son",
+"nhom": "Thiên nhiên",
+"lat": 15.42995160616361,
+"lon": 109.08594966064452
+},
+{
+"k": 418,
+"ma_dd": 409,
+"ten": "Tượng Đài Bác Hồ",
+"vung": "mai_chau",
+"nhom": "Di tích lịch sử",
+"lat": 20.809614181518555,
+"lon": 105.33236694335938
+},
+{
+"k": 419,
+"ma_dd": 490,
+"ten": "Sông Đà",
+"vung": "mai_chau",
+"nhom": "Thiên nhiên",
+"lat": 21.226957321166992,
+"lon": 105.34772491455078
+},
+{
+"k": 420,
+"ma_dd": 646,
+"ten": "Núi Sau",
+"vung": "mai_chau",
+"nhom": "Thiên nhiên",
+"lat": 20.816666666,
+"lon": 105.383333333
+},
+{
+"k": 421,
+"ma_dd": 681,
+"ten": "Chùa Phật Quang",
+"vung": "mai_chau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 20.821213722229004,
+"lon": 105.33180236816406
+},
+{
+"k": 422,
+"ma_dd": 694,
+"ten": "Suối Cá Thần Cẩm Lương",
+"vung": "mai_chau",
+"nhom": "Thiên nhiên",
+"lat": 20.25158405303955,
+"lon": 105.39065551757812
+},
+{
+"k": 423,
+"ma_dd": 992,
+"ten": "Cột Cờ Mai Châu",
+"vung": "mai_chau",
+"nhom": "Di tích lịch sử",
+"lat": 20.67685031890869,
+"lon": 105.08621978759766
+},
+{
+"k": 425,
+"ma_dd": 509,
+"ten": "Tà Xùa",
+"vung": "moc_chau",
+"nhom": "Di tích lịch sử",
+"lat": 21.277796745300293,
+"lon": 104.4331283569336
+},
+{
+"k": 427,
+"ma_dd": 1219,
+"ten": "Bản Mù",
+"vung": "moc_chau",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 21.41472148895264,
+"lon": 104.45499420166016
+},
+{
+"k": 428,
+"ma_dd": 184,
+"ten": "Sông Tiền",
+"vung": "my_tho_ben_tre",
+"nhom": "Thiên nhiên",
+"lat": 10.310277777778,
+"lon": 106.44111111111
+},
+{
+"k": 432,
+"ma_dd": 267,
+"ten": "Cồn Phụng",
+"vung": "my_tho_ben_tre",
+"nhom": "Thiên nhiên",
+"lat": 9.875277777,
+"lon": 106.478333333
+},
+{
+"k": 434,
+"ma_dd": 380,
+"ten": "Thiền Viện Trúc Lâm Chánh Giác",
+"vung": "my_tho_ben_tre",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.5436476,
+"lon": 106.1659021
+},
+{
+"k": 435,
+"ma_dd": 441,
+"ten": "Chùa Âng",
+"vung": "my_tho_ben_tre",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 9.915841579437256,
+"lon": 106.30341339111328
+},
+{
+"k": 436,
+"ma_dd": 474,
+"ten": "Làng Nổi Tân Lập",
+"vung": "my_tho_ben_tre",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 10.7119374,
+"lon": 105.9893237
+},
+{
+"k": 437,
+"ma_dd": 574,
+"ten": "Quảng Trường Hùng Vương",
+"vung": "my_tho_ben_tre",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 10.375025749206545,
+"lon": 106.3654327392578
+},
+{
+"k": 438,
+"ma_dd": 627,
+"ten": "Sông Vàm Cỏ Đông",
+"vung": "my_tho_ben_tre",
+"nhom": "Thiên nhiên",
+"lat": 10.50587,
+"lon": 106.55846
+},
+{
+"k": 439,
+"ma_dd": 798,
+"ten": "Chùa Từ Vân",
+"vung": "my_tho_ben_tre",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.5232076,
+"lon": 106.4514825
+},
+{
+"k": 441,
+"ma_dd": 967,
+"ten": "Chùa Phổ Đức",
+"vung": "my_tho_ben_tre",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.364227294921877,
+"lon": 106.35800170898438
+},
+{
+"k": 442,
+"ma_dd": 849,
+"ten": "Chùa Phật Ân",
+"vung": "my_tho_ben_tre",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.359900951385498,
+"lon": 106.36534881591795
+},
+{
+"k": 445,
+"ma_dd": 1087,
+"ten": "Công Viên Vĩnh Tràng",
+"vung": "my_tho_ben_tre",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 10.361505508422852,
+"lon": 106.3729019165039
+},
+{
+"k": 448,
+"ma_dd": 1297,
+"ten": "Cú Lao Tân Nong",
+"vung": "my_tho_ben_tre",
+"nhom": "Thiên nhiên",
+"lat": 10.35,
+"lon": 106.366666666
+},
+{
+"k": 449,
+"ma_dd": 150,
+"ten": "Tháp Bà Ponagar",
+"vung": "nha_trang",
+"nhom": "Di tích lịch sử",
+"lat": 12.265510071054242,
+"lon": 109.1967293770897
+},
+{
+"k": 452,
+"ma_dd": 161,
+"ten": "Bãi biển Nha Trang",
+"vung": "nha_trang",
+"nhom": "Thiên nhiên",
+"lat": 12.2363052,
+"lon": 109.1979116
+},
+{
+"k": 453,
+"ma_dd": 172,
+"ten": "Chợ Đầm",
+"vung": "nha_trang",
+"nhom": "Chợ & mua sắm",
+"lat": 12.254465741322452,
+"lon": 109.19111254699249
+},
+{
+"k": 454,
+"ma_dd": 195,
+"ten": "Chợ Đêm Nha Trang",
+"vung": "nha_trang",
+"nhom": "Chợ & mua sắm",
+"lat": 12.239487648010254,
+"lon": 109.19554138183594
+},
+{
+"k": 455,
+"ma_dd": 174,
+"ten": "Nhà Thờ Chánh Tòa",
+"vung": "nha_trang",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 12.246796120567618,
+"lon": 109.18810592160249
+},
+{
+"k": 456,
+"ma_dd": 241,
+"ten": "Viện Hải Dương Học",
+"vung": "nha_trang",
+"nhom": "Di tích lịch sử",
+"lat": 12.2075631,
+"lon": 109.2147089
+},
+{
+"k": 459,
+"ma_dd": 259,
+"ten": "Hòn Một",
+"vung": "nha_trang",
+"nhom": "Thiên nhiên",
+"lat": 12.116666666,
+"lon": 109.05
+},
+{
+"k": 461,
+"ma_dd": 309,
+"ten": "Hòn Mun",
+"vung": "nha_trang",
+"nhom": "Thiên nhiên",
+"lat": 12.1675,
+"lon": 109.305833333
+},
+{
+"k": 462,
+"ma_dd": 313,
+"ten": "Vinwonders Nha Trang",
+"vung": "nha_trang",
+"nhom": "Vui chơi giải trí",
+"lat": 12.217047691345217,
+"lon": 109.2408676147461
+},
+{
+"k": 463,
+"ma_dd": 273,
+"ten": "Dốc Lết",
+"vung": "nha_trang",
+"nhom": "Thiên nhiên",
+"lat": 12.552749460393732,
+"lon": 109.23030506480823
+},
+{
+"k": 464,
+"ma_dd": 352,
+"ten": "Khu Du Lịch Con Sẻ Tre",
+"vung": "nha_trang",
+"nhom": "Vui chơi giải trí",
+"lat": 12.2279,
+"lon": 109.23053
+},
+{
+"k": 468,
+"ma_dd": 396,
+"ten": "King's Garden",
+"vung": "nha_trang",
+"nhom": "Vui chơi giải trí",
+"lat": 12.219980239868164,
+"lon": 109.24237060546876
+},
+{
+"k": 469,
+"ma_dd": 413,
+"ten": "Chùa Từ Vân (chùa ốc Cam Ranh)",
+"vung": "nha_trang",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 11.90933,
+"lon": 109.14906
+},
+{
+"k": 471,
+"ma_dd": 472,
+"ten": "Hòn Hèo",
+"vung": "nha_trang",
+"nhom": "Thiên nhiên",
+"lat": 12.400000000000002,
+"lon": 109.266666666
+},
+{
+"k": 472,
+"ma_dd": 496,
+"ten": "Khu Tưởng Niệm Chiến Sĩ Gạc Ma",
+"vung": "nha_trang",
+"nhom": "Di tích lịch sử",
+"lat": 12.084739685058594,
+"lon": 109.19035339355467
+},
+{
+"k": 473,
+"ma_dd": 624,
+"ten": "Hòn Thị",
+"vung": "nha_trang",
+"nhom": "Thiên nhiên",
+"lat": 12.388888888000002,
+"lon": 109.231388888
+},
+{
+"k": 474,
+"ma_dd": 724,
+"ten": "Cầu Xóm Bóng",
+"vung": "nha_trang",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 12.263472557067873,
+"lon": 109.19570922851562
+},
+{
+"k": 477,
+"ma_dd": 952,
+"ten": "Chùa Lộc Thọ",
+"vung": "nha_trang",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 12.261984825134276,
+"lon": 109.16767120361328
+},
+{
+"k": 479,
+"ma_dd": 1101,
+"ten": "Hòn Lớn",
+"vung": "nha_trang",
+"nhom": "Thiên nhiên",
+"lat": 12.602222222,
+"lon": 109.363333333
+},
+{
+"k": 481,
+"ma_dd": 1181,
+"ten": "Hòn Nội",
+"vung": "nha_trang",
+"nhom": "Thiên nhiên",
+"lat": 12.03899,
+"lon": 109.32332
+},
+{
+"k": 483,
+"ma_dd": 284,
+"ten": "Quần Thể Danh Thắng Tràng An",
+"vung": "ninh_binh",
+"nhom": "Di tích lịch sử",
+"lat": 20.252211570739743,
+"lon": 105.91798400878906
+},
+{
+"k": 485,
+"ma_dd": 305,
+"ten": "Chùa Tam Chúc",
+"vung": "ninh_binh",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 20.5694762822744,
+"lon": 105.83748874148807
+},
+{
+"k": 486,
+"ma_dd": 403,
+"ten": "Sông Ngô Đồng",
+"vung": "ninh_binh",
+"nhom": "Thiên nhiên",
+"lat": 20.183333333333,
+"lon": 106.36666666667
+},
+{
+"k": 488,
+"ma_dd": 432,
+"ten": "Hoa Lư Ninh Bình",
+"vung": "ninh_binh",
+"nhom": "Di tích lịch sử",
+"lat": 20.26257038116455,
+"lon": 105.96082305908205
+},
+{
+"k": 492,
+"ma_dd": 661,
+"ten": "Đền Độc Cước",
+"vung": "ninh_binh",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 19.7295199,
+"lon": 105.9002485
+},
+{
+"k": 493,
+"ma_dd": 650,
+"ten": "Sông Hồng",
+"vung": "ninh_binh",
+"nhom": "Thiên nhiên",
+"lat": 20.6201607,
+"lon": 106.1297617
+},
+{
+"k": 494,
+"ma_dd": 683,
+"ten": "Đền Trình",
+"vung": "ninh_binh",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 20.25718688964844,
+"lon": 105.9067840576172
+},
+{
+"k": 496,
+"ma_dd": 708,
+"ten": "Động Người Xưa",
+"vung": "ninh_binh",
+"nhom": "Thiên nhiên",
+"lat": 20.2936157,
+"lon": 105.6683722
+},
+{
+"k": 499,
+"ma_dd": 830,
+"ten": "Núi Đông",
+"vung": "ninh_binh",
+"nhom": "Thiên nhiên",
+"lat": 20.166666666,
+"lon": 105.75
+},
+{
+"k": 500,
+"ma_dd": 770,
+"ten": "Tam Cốc -Bích Động",
+"vung": "ninh_binh",
+"nhom": "Di tích lịch sử",
+"lat": 20.21639919281006,
+"lon": 105.9374771118164
+},
+{
+"k": 503,
+"ma_dd": 988,
+"ten": "Động Tam Cốc",
+"vung": "ninh_binh",
+"nhom": "Thiên nhiên",
+"lat": 20.218611111,
+"lon": 105.920277777
+},
+{
+"k": 506,
+"ma_dd": 912,
+"ten": "Đàn Kính Thiên",
+"vung": "ninh_binh",
+"nhom": "Di tích lịch sử",
+"lat": 20.25810718536377,
+"lon": 105.8783187866211
+},
+{
+"k": 507,
+"ma_dd": 1022,
+"ten": "Đền Cô Tiên",
+"vung": "ninh_binh",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 19.7246732711792,
+"lon": 105.8865737915039
+},
+{
+"k": 510,
+"ma_dd": 1227,
+"ten": "Chùa Giải Oan",
+"vung": "ninh_binh",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 20.616117477416992,
+"lon": 105.74171447753906
+},
+{
+"k": 513,
+"ma_dd": 187,
+"ten": "Vịnh Vĩnh Hy",
+"vung": "ninh_thuan",
+"nhom": "Thiên nhiên",
+"lat": 11.716666666,
+"lon": 109.2
+},
+{
+"k": 515,
+"ma_dd": 251,
+"ten": "Làng Gốm Bàu Trúc",
+"vung": "ninh_thuan",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 11.530951,
+"lon": 108.9284631
+},
+{
+"k": 516,
+"ma_dd": 261,
+"ten": "Tháp Chàm",
+"vung": "ninh_thuan",
+"nhom": "Di tích lịch sử",
+"lat": 11.590179443359377,
+"lon": 108.95004272460938
+},
+{
+"k": 517,
+"ma_dd": 270,
+"ten": "Cà Ná",
+"vung": "ninh_thuan",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 11.335833,
+"lon": 108.893008
+},
+{
+"k": 519,
+"ma_dd": 421,
+"ten": "Núi Chúa",
+"vung": "ninh_thuan",
+"nhom": "Thiên nhiên",
+"lat": 11.728055555,
+"lon": 109.125555555
+},
+{
+"k": 520,
+"ma_dd": 447,
+"ten": "Trùng Sơn Cổ Tự",
+"vung": "ninh_thuan",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 11.593318462371826,
+"lon": 109.03083801269533
+},
+{
+"k": 522,
+"ma_dd": 631,
+"ten": "Vườn Quốc Gia Núi Chúa",
+"vung": "ninh_thuan",
+"nhom": "Thiên nhiên",
+"lat": 11.560990810394289,
+"lon": 109.02375030517578
+},
+{
+"k": 523,
+"ma_dd": 744,
+"ten": "Bãi Cà Tiên",
+"vung": "ninh_thuan",
+"nhom": "Thiên nhiên",
+"lat": 11.8,
+"lon": 109.183333333
+},
+{
+"k": 525,
+"ma_dd": 857,
+"ten": "Bảo Tàng Ninh Thuận",
+"vung": "ninh_thuan",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 11.56395149230957,
+"lon": 108.99942779541016
+},
+{
+"k": 526,
+"ma_dd": 902,
+"ten": "Bãi Đá Bảy Màu",
+"vung": "ninh_thuan",
+"nhom": "Thiên nhiên",
+"lat": 11.180590629577637,
+"lon": 108.7137451171875
+},
+{
+"k": 528,
+"ma_dd": 185,
+"ten": "Đồi Cát Bay Mũi Né",
+"vung": "phan_thiet",
+"nhom": "Thiên nhiên",
+"lat": 10.94907,
+"lon": 108.29536
+},
+{
+"k": 531,
+"ma_dd": 334,
+"ten": "Bikini Beach",
+"vung": "phan_thiet",
+"nhom": "Thiên nhiên",
+"lat": 10.85123062133789,
+"lon": 108.04470825195312
+},
+{
+"k": 532,
+"ma_dd": 363,
+"ten": "Bãi Đá Ông Địa",
+"vung": "phan_thiet",
+"nhom": "Thiên nhiên",
+"lat": 10.93685,
+"lon": 108.18425
+},
+{
+"k": 533,
+"ma_dd": 381,
+"ten": "Làng Chài Xưa",
+"vung": "phan_thiet",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 10.939569846443508,
+"lon": 108.16488315748131
+},
+{
+"k": 534,
+"ma_dd": 598,
+"ten": "Dinh Thầy Thím",
+"vung": "phan_thiet",
+"nhom": "Di tích lịch sử",
+"lat": 10.7235005,
+"lon": 107.8447271
+},
+{
+"k": 536,
+"ma_dd": 750,
+"ten": "Di Tích Trường Dục Thanh",
+"vung": "phan_thiet",
+"nhom": "Di tích lịch sử",
+"lat": 10.928417205810549,
+"lon": 108.0960464477539
+},
+{
+"k": 537,
+"ma_dd": 824,
+"ten": "Chợ Phan Thiết",
+"vung": "phan_thiet",
+"nhom": "Chợ & mua sắm",
+"lat": 10.93346118927002,
+"lon": 108.09700012207033
+},
+{
+"k": 538,
+"ma_dd": 1016,
+"ten": "Chùa Thiện Quang",
+"vung": "phan_thiet",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.971064567565918,
+"lon": 108.26158142089844
+},
+{
+"k": 541,
+"ma_dd": 1194,
+"ten": "Lâu đài Rượu Vang",
+"vung": "phan_thiet",
+"nhom": "Di tích lịch sử",
+"lat": 10.94766092300415,
+"lon": 108.18181610107422
+},
+{
+"k": 542,
+"ma_dd": 1131,
+"ten": "Chùa Pháp Hội",
+"vung": "phan_thiet",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.674976825714111,
+"lon": 107.75553894042967
+},
+{
+"k": 545,
+"ma_dd": 210,
+"ten": "Sông Son",
+"vung": "phong_nha",
+"nhom": "Thiên nhiên",
+"lat": 17.716666666667,
+"lon": 106.41666666667
+},
+{
+"k": 547,
+"ma_dd": 285,
+"ten": "Tượng Đài Mẹ Suốt",
+"vung": "phong_nha",
+"nhom": "Di tích lịch sử",
+"lat": 17.465439796447754,
+"lon": 106.62708282470705
+},
+{
+"k": 551,
+"ma_dd": 552,
+"ten": "Quảng Trường Hồ Chí Minh",
+"vung": "phong_nha",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 17.467944145202637,
+"lon": 106.62163543701172
+},
+{
+"k": 552,
+"ma_dd": 563,
+"ten": "Chợ Đồng Hới",
+"vung": "phong_nha",
+"nhom": "Chợ & mua sắm",
+"lat": 17.46404,
+"lon": 106.6272722
+},
+{
+"k": 553,
+"ma_dd": 621,
+"ten": "Sông Nhật Lệ",
+"vung": "phong_nha",
+"nhom": "Thiên nhiên",
+"lat": 17.47722625732422,
+"lon": 106.6242446899414
+},
+{
+"k": 555,
+"ma_dd": 709,
+"ten": "Hang Tiên",
+"vung": "phong_nha",
+"nhom": "Thiên nhiên",
+"lat": 17.765701293945312,
+"lon": 106.13712310791016
+},
+{
+"k": 563,
+"ma_dd": 232,
+"ten": "Chợ Đêm Phú Quốc",
+"vung": "phu_quoc",
+"nhom": "Chợ & mua sắm",
+"lat": 10.3255207,
+"lon": 103.8575543
+},
+{
+"k": 564,
+"ma_dd": 233,
+"ten": "Vinpearl Safari Phú Quốc",
+"vung": "phu_quoc",
+"nhom": "Vui chơi giải trí",
+"lat": 10.337077617645264,
+"lon": 103.89132690429688
+},
+{
+"k": 565,
+"ma_dd": 252,
+"ten": "Chùa Hộ Quốc",
+"vung": "phu_quoc",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.110408621014288,
+"lon": 104.02840322818396
+},
+{
+"k": 566,
+"ma_dd": 269,
+"ten": "Di Tích Lịch Sử Nhà Tù Phú Quốc",
+"vung": "phu_quoc",
+"nhom": "Di tích lịch sử",
+"lat": 10.044370651245115,
+"lon": 104.01758575439452
+},
+{
+"k": 567,
+"ma_dd": 266,
+"ten": "Chợ Đêm Dinh Cậu",
+"vung": "phu_quoc",
+"nhom": "Chợ & mua sắm",
+"lat": 10.216145515441896,
+"lon": 103.9581069946289
+},
+{
+"k": 568,
+"ma_dd": 277,
+"ten": "Sunset Sanato",
+"vung": "phu_quoc",
+"nhom": "Thiên nhiên",
+"lat": 10.15127420425415,
+"lon": 103.97404479980467
+},
+{
+"k": 570,
+"ma_dd": 298,
+"ten": "Hòn Mây Rút",
+"vung": "phu_quoc",
+"nhom": "Thiên nhiên",
+"lat": 9.911555151753053,
+"lon": 103.98987995864576
+},
+{
+"k": 572,
+"ma_dd": 328,
+"ten": "Hòn Móng Tay",
+"vung": "phu_quoc",
+"nhom": "Thiên nhiên",
+"lat": 9.907777777,
+"lon": 104.022222222
+},
+{
+"k": 573,
+"ma_dd": 330,
+"ten": "Thị trấn Địa Trung Hải (Sunset Town)",
+"vung": "phu_quoc",
+"nhom": "Di tích lịch sử",
+"lat": 10.028006442387898,
+"lon": 104.00762100219728
+},
+{
+"k": 574,
+"ma_dd": 341,
+"ten": "Hòn Dừa",
+"vung": "phu_quoc",
+"nhom": "Thiên nhiên",
+"lat": 9.994722222,
+"lon": 104.010555555
+},
+{
+"k": 575,
+"ma_dd": 340,
+"ten": "Hòn Rỏi",
+"vung": "phu_quoc",
+"nhom": "Thiên nhiên",
+"lat": 9.976944444,
+"lon": 104.020277777
+},
+{
+"k": 576,
+"ma_dd": 360,
+"ten": "Vinwonders Phú Quốc",
+"vung": "phu_quoc",
+"nhom": "Vui chơi giải trí",
+"lat": 10.3384012,
+"lon": 103.8546749
+},
+{
+"k": 578,
+"ma_dd": 415,
+"ten": "Khu Du Lịch Suối Tranh",
+"vung": "phu_quoc",
+"nhom": "Vui chơi giải trí",
+"lat": 10.17843532562256,
+"lon": 104.01332092285156
+},
+{
+"k": 579,
+"ma_dd": 416,
+"ten": "Núi Hàm Ninh",
+"vung": "phu_quoc",
+"nhom": "Thiên nhiên",
+"lat": 10.185,
+"lon": 104.0292
+},
+{
+"k": 580,
+"ma_dd": 457,
+"ten": "Đình Thần Nguyễn Trung Trực",
+"vung": "phu_quoc",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.37348917552403,
+"lon": 103.84282466343473
+},
+{
+"k": 581,
+"ma_dd": 520,
+"ten": "Bãi Vòng",
+"vung": "phu_quoc",
+"nhom": "Thiên nhiên",
+"lat": 10.15,
+"lon": 104.05
+},
+{
+"k": 582,
+"ma_dd": 686,
+"ten": "Sùng Hưng Cổ Tự",
+"vung": "phu_quoc",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.214878559112549,
+"lon": 103.95979309082033
+},
+{
+"k": 585,
+"ma_dd": 1132,
+"ten": "Bãi Dài Phú Quốc",
+"vung": "phu_quoc",
+"nhom": "Thiên nhiên",
+"lat": 10.3359331,
+"lon": 103.8490737
+},
+{
+"k": 586,
+"ma_dd": 1179,
+"ten": "Bãi Ông Lang",
+"vung": "phu_quoc",
+"nhom": "Thiên nhiên",
+"lat": 10.252525806427002,
+"lon": 103.9422607421875
+},
+{
+"k": 592,
+"ma_dd": 223,
+"ten": "Bãi Xép",
+"vung": "phu_yen",
+"nhom": "Thiên nhiên",
+"lat": 13.19153881072998,
+"lon": 109.3014678955078
+},
+{
+"k": 594,
+"ma_dd": 301,
+"ten": "Chùa Thanh Lương",
+"vung": "phu_yen",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 13.1816945,
+"lon": 109.2957709
+},
+{
+"k": 596,
+"ma_dd": 369,
+"ten": "Đèo Cả",
+"vung": "phu_yen",
+"nhom": "Thiên nhiên",
+"lat": 12.88103199005127,
+"lon": 109.39427185058594
+},
+{
+"k": 598,
+"ma_dd": 377,
+"ten": "Bãi Môn",
+"vung": "phu_yen",
+"nhom": "Thiên nhiên",
+"lat": 12.89866065979004,
+"lon": 109.45490264892578
+},
+{
+"k": 599,
+"ma_dd": 398,
+"ten": "Núi Nhạn",
+"vung": "phu_yen",
+"nhom": "Thiên nhiên",
+"lat": 13.0815792,
+"lon": 109.3010002
+},
+{
+"k": 600,
+"ma_dd": 468,
+"ten": "Đập Tam Giang",
+"vung": "phu_yen",
+"nhom": "Di tích lịch sử",
+"lat": 13.331975936889648,
+"lon": 109.21886444091795
+},
+{
+"k": 603,
+"ma_dd": 602,
+"ten": "Hòn Nưa",
+"vung": "phu_yen",
+"nhom": "Thiên nhiên",
+"lat": 12.830555555,
+"lon": 109.393611111
+},
+{
+"k": 604,
+"ma_dd": 919,
+"ten": "Hòn Bịp",
+"vung": "phu_yen",
+"nhom": "Thiên nhiên",
+"lat": 12.718333333,
+"lon": 109.302222222
+},
+{
+"k": 605,
+"ma_dd": 1049,
+"ten": "Hòn Yến",
+"vung": "phu_yen",
+"nhom": "Thiên nhiên",
+"lat": 13.380277777,
+"lon": 109.280833333
+},
+{
+"k": 606,
+"ma_dd": 1112,
+"ten": "Hòn Chùa",
+"vung": "phu_yen",
+"nhom": "Thiên nhiên",
+"lat": 13.183333333,
+"lon": 109.316666666
+},
+{
+"k": 607,
+"ma_dd": 1289,
+"ten": "Hòn Ông",
+"vung": "phu_yen",
+"nhom": "Thiên nhiên",
+"lat": 12.650277777,
+"lon": 109.397222222
+},
+{
+"k": 608,
+"ma_dd": 200,
+"ten": "Tịnh Xá Ngọc Hòa",
+"vung": "quy_nhon",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 13.8863064,
+"lon": 109.2906604
+},
+{
+"k": 612,
+"ma_dd": 286,
+"ten": "Chùa Ông Núi",
+"vung": "quy_nhon",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 13.953420639038086,
+"lon": 109.23360443115234
+},
+{
+"k": 613,
+"ma_dd": 236,
+"ten": "Khu Du Lịch Ghềnh Ráng",
+"vung": "quy_nhon",
+"nhom": "Vui chơi giải trí",
+"lat": 13.744858837127683,
+"lon": 109.21256459554036
+},
+{
+"k": 614,
+"ma_dd": 315,
+"ten": "Chùa Thiên Hưng",
+"vung": "quy_nhon",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 13.912470817565918,
+"lon": 109.09436798095705
+},
+{
+"k": 615,
+"ma_dd": 326,
+"ten": "Đầm Thị Nại",
+"vung": "quy_nhon",
+"nhom": "Thiên nhiên",
+"lat": 13.77899932861328,
+"lon": 109.24699401855467
+},
+{
+"k": 617,
+"ma_dd": 437,
+"ten": "Tượng Đài Nguyễn Sinh Sắc Nguyễn Tất Thành",
+"vung": "quy_nhon",
+"nhom": "Di tích lịch sử",
+"lat": 13.762738227844238,
+"lon": 109.2218017578125
+},
+{
+"k": 620,
+"ma_dd": 515,
+"ten": "Hòn Khô",
+"vung": "quy_nhon",
+"nhom": "Thiên nhiên",
+"lat": 13.764244882382146,
+"lon": 109.29938564067471
+},
+{
+"k": 622,
+"ma_dd": 656,
+"ten": "Núi Bà",
+"vung": "quy_nhon",
+"nhom": "Thiên nhiên",
+"lat": 14.056666666,
+"lon": 109.124444444
+},
+{
+"k": 623,
+"ma_dd": 753,
+"ten": "Thiền Viện Thiên Hưng",
+"vung": "quy_nhon",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 13.9544348,
+"lon": 109.238832
+},
+{
+"k": 624,
+"ma_dd": 906,
+"ten": "Núi Xuân Vân",
+"vung": "quy_nhon",
+"nhom": "Thiên nhiên",
+"lat": 13.733689308166504,
+"lon": 109.21312713623048
+},
+{
+"k": 625,
+"ma_dd": 994,
+"ten": "Núi Ông",
+"vung": "quy_nhon",
+"nhom": "Thiên nhiên",
+"lat": 13.516666666,
+"lon": 109.066666666
+},
+{
+"k": 631,
+"ma_dd": 170,
+"ten": "Nhà Thờ Đá Sapa",
+"vung": "sa_pa",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 22.336615810360417,
+"lon": 103.8456809527514
+},
+{
+"k": 632,
+"ma_dd": 178,
+"ten": "Thung Lũng Mường Hoa",
+"vung": "sa_pa",
+"nhom": "Thiên nhiên",
+"lat": 22.30377960205078,
+"lon": 103.89147186279295
+},
+{
+"k": 634,
+"ma_dd": 311,
+"ten": "Đỉnh Fansipan",
+"vung": "sa_pa",
+"nhom": "Thiên nhiên",
+"lat": 22.3033319,
+"lon": 103.7753148
+},
+{
+"k": 635,
+"ma_dd": 217,
+"ten": "Cầu Kính Rồng Mây",
+"vung": "sa_pa",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 22.37189713646384,
+"lon": 103.76119658526252
+},
+{
+"k": 636,
+"ma_dd": 262,
+"ten": "Thác Tiên Sa",
+"vung": "sa_pa",
+"nhom": "Thiên nhiên",
+"lat": 22.33107566833496,
+"lon": 103.83473205566406
+},
+{
+"k": 637,
+"ma_dd": 254,
+"ten": "Chợ Cốc Lếu",
+"vung": "sa_pa",
+"nhom": "Chợ & mua sắm",
+"lat": 22.499861056988056,
+"lon": 103.96766193096454
+},
+{
+"k": 638,
+"ma_dd": 327,
+"ten": "Núi Hoàng Liên Sơn",
+"vung": "sa_pa",
+"nhom": "Thiên nhiên",
+"lat": 22.5583067,
+"lon": 103.4105348
+},
+{
+"k": 642,
+"ma_dd": 390,
+"ten": "Chợ Bắc Hà",
+"vung": "sa_pa",
+"nhom": "Chợ & mua sắm",
+"lat": 22.53470230102539,
+"lon": 104.29302978515624
+},
+{
+"k": 643,
+"ma_dd": 551,
+"ten": "Bản Cát Cát",
+"vung": "sa_pa",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 22.33599090576172,
+"lon": 103.84300231933594
+},
+{
+"k": 645,
+"ma_dd": 455,
+"ten": "Đền Mẫu",
+"vung": "sa_pa",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 22.507283210754395,
+"lon": 103.96540832519533
+},
+{
+"k": 646,
+"ma_dd": 594,
+"ten": "Chợ Cán Cấu",
+"vung": "sa_pa",
+"nhom": "Chợ & mua sắm",
+"lat": 22.6173391,
+"lon": 104.3005947
+},
+{
+"k": 647,
+"ma_dd": 652,
+"ten": "Chợ Sa Pa",
+"vung": "sa_pa",
+"nhom": "Chợ & mua sắm",
+"lat": 22.333887100219727,
+"lon": 103.84085083007812
+},
+{
+"k": 648,
+"ma_dd": 921,
+"ten": "Đền Bắc Hà",
+"vung": "sa_pa",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 22.53532600402832,
+"lon": 104.29051208496094
+},
+{
+"k": 649,
+"ma_dd": 993,
+"ten": "Bản Hồ",
+"vung": "sa_pa",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 22.211112022399902,
+"lon": 103.92999267578124
+},
+{
+"k": 651,
+"ma_dd": 1140,
+"ten": "Thác Tình Yêu",
+"vung": "sa_pa",
+"nhom": "Thiên nhiên",
+"lat": 22.35291862487793,
+"lon": 103.77472686767578
+},
+{
+"k": 653,
+"ma_dd": 462,
+"ten": "Nhà Tù Sơn La",
+"vung": "tay_bac",
+"nhom": "Di tích lịch sử",
+"lat": 21.33082294464112,
+"lon": 103.9083251953125
+},
+{
+"k": 656,
+"ma_dd": 292,
+"ten": "Chùa Sắc Tứ Khải Đoan",
+"vung": "tay_nguyen",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 12.681835174560549,
+"lon": 108.03872680664062
+},
+{
+"k": 658,
+"ma_dd": 271,
+"ten": "Làng Cà Phê Trung Nguyên",
+"vung": "tay_nguyen",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 12.6909,
+"lon": 108.0447
+},
+{
+"k": 659,
+"ma_dd": 272,
+"ten": "Bảo Tàng Thế Giới Cà Phê",
+"vung": "tay_nguyen",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 12.690650939941406,
+"lon": 108.0448989868164
+},
+{
+"k": 661,
+"ma_dd": 331,
+"ten": "Buôn Jun",
+"vung": "tay_nguyen",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 13.0571247,
+"lon": 108.3608996
+},
+{
+"k": 663,
+"ma_dd": 677,
+"ten": "Bảo Tàng Đắk Lắk",
+"vung": "tay_nguyen",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 12.67602252960205,
+"lon": 108.0421142578125
+},
+{
+"k": 667,
+"ma_dd": 1160,
+"ten": "Vườn Quốc Gia Yok Đôn",
+"vung": "tay_nguyen",
+"nhom": "Thiên nhiên",
+"lat": 12.872161865234377,
+"lon": 107.80745697021484
+},
+{
+"k": 668,
+"ma_dd": 1285,
+"ten": "Nhà thờ chính tòa Ban Mê Thuột",
+"vung": "tay_nguyen",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 12.68056,
+"lon": 108.04506
+},
+{
+"k": 671,
+"ma_dd": 571,
+"ten": "Đền Bến Dược",
+"vung": "tay_ninh",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 11.1463728,
+"lon": 106.459399
+},
+{
+"k": 673,
+"ma_dd": 710,
+"ten": "Hồ Dầu Tiếng",
+"vung": "tay_ninh",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 11.32655954360962,
+"lon": 106.34851837158205
+},
+{
+"k": 674,
+"ma_dd": 209,
+"ten": "Bò Sữa Long Thành",
+"vung": "tphcm",
+"nhom": "Chợ & mua sắm",
+"lat": 10.834280014038086,
+"lon": 106.93446350097656
+},
+{
+"k": 678,
+"ma_dd": 310,
+"ten": "Chùa Bà",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.75291,
+"lon": 106.66117
+},
+{
+"k": 682,
+"ma_dd": 362,
+"ten": "Suối Tiên",
+"vung": "tphcm",
+"nhom": "Thiên nhiên",
+"lat": 10.863885,
+"lon": 106.802173
+},
+{
+"k": 685,
+"ma_dd": 395,
+"ten": "Tượng Phật Thích Ca Mâu Ni",
+"vung": "tphcm",
+"nhom": "Di tích lịch sử",
+"lat": 10.7423277,
+"lon": 106.6164822
+},
+{
+"k": 686,
+"ma_dd": 426,
+"ten": "Tượng Phật Di Lặc",
+"vung": "tphcm",
+"nhom": "Di tích lịch sử",
+"lat": 10.874989,
+"lon": 106.6465031
+},
+{
+"k": 687,
+"ma_dd": 443,
+"ten": "Chùa Vạn Linh",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.9189405,
+"lon": 106.8240791
+},
+{
+"k": 688,
+"ma_dd": 493,
+"ten": "Phật Thích Ca",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.7453895,
+"lon": 106.6173468
+},
+{
+"k": 689,
+"ma_dd": 578,
+"ten": "Chùa Bửu Quang",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.740920066833496,
+"lon": 106.67259216308594
+},
+{
+"k": 691,
+"ma_dd": 660,
+"ten": "Chùa Một Cột",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.843459129333496,
+"lon": 106.76323699951172
+},
+{
+"k": 693,
+"ma_dd": 685,
+"ten": "Đền Vua Hùng",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.7872424,
+"lon": 106.7057088
+},
+{
+"k": 696,
+"ma_dd": 815,
+"ten": "Phước Hải",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.791666666667,
+"lon": 106.69777777778
+},
+{
+"k": 701,
+"ma_dd": 774,
+"ten": "Hồ Bán Nguyệt",
+"vung": "tphcm",
+"nhom": "Công viên, hồ & cảnh quan",
+"lat": 10.72654914855957,
+"lon": 106.71867370605467
+},
+{
+"k": 702,
+"ma_dd": 835,
+"ten": "Chùa Thiên Ân",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.7517854,
+"lon": 106.6720686
+},
+{
+"k": 705,
+"ma_dd": 773,
+"ten": "Chùa Thiền Lâm",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.740082740783691,
+"lon": 106.66909790039062
+},
+{
+"k": 706,
+"ma_dd": 817,
+"ten": "Chùa Phước Hải",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.77228546142578,
+"lon": 106.67628479003906
+},
+{
+"k": 707,
+"ma_dd": 947,
+"ten": "Thánh thất Sài Gòn",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.754568,
+"lon": 106.67954
+},
+{
+"k": 708,
+"ma_dd": 990,
+"ten": "Chùa Niết Bàn",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.761489868164062,
+"lon": 106.69750213623048
+},
+{
+"k": 710,
+"ma_dd": 960,
+"ten": "Pháp Viện Minh Đăng Quang",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.8026983,
+"lon": 106.7512806
+},
+{
+"k": 711,
+"ma_dd": 951,
+"ten": "Chùa Phổ Hiền",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.8462811,
+"lon": 106.784436
+},
+{
+"k": 712,
+"ma_dd": 964,
+"ten": "Chùa Ông",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.8523199,
+"lon": 106.7551301
+},
+{
+"k": 713,
+"ma_dd": 1032,
+"ten": "Chùa Bồ Đề Đạo Tràng",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.978086471557615,
+"lon": 106.73944091796876
+},
+{
+"k": 715,
+"ma_dd": 1063,
+"ten": "Chùa Đại Giác",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.797643184661863,
+"lon": 106.6725082397461
+},
+{
+"k": 716,
+"ma_dd": 1046,
+"ten": "Chùa Thích Ca",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.789872646331789,
+"lon": 106.67737579345705
+},
+{
+"k": 719,
+"ma_dd": 1012,
+"ten": "Chùa Từ Quang",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.81469440460205,
+"lon": 106.68672943115234
+},
+{
+"k": 720,
+"ma_dd": 1008,
+"ten": "Chùa Quán Thế Âm",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.80565595626831,
+"lon": 106.6823272705078
+},
+{
+"k": 722,
+"ma_dd": 1002,
+"ten": "Chùa Hoằng Pháp",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.9003,
+"lon": 106.5818
+},
+{
+"k": 724,
+"ma_dd": 1113,
+"ten": "Chùa Tam Bửu",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.706599235534668,
+"lon": 106.74004364013672
+},
+{
+"k": 725,
+"ma_dd": 1106,
+"ten": "Chùa Vân Sơn",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.837241172790527,
+"lon": 106.73320770263672
+},
+{
+"k": 726,
+"ma_dd": 1105,
+"ten": "Thánh Thất Cao Đài",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.9071462,
+"lon": 106.7683824
+},
+{
+"k": 728,
+"ma_dd": 1197,
+"ten": "Cảng Sài Gòn",
+"vung": "tphcm",
+"nhom": "Di tích lịch sử",
+"lat": 10.6475,
+"lon": 106.745
+},
+{
+"k": 730,
+"ma_dd": 1211,
+"ten": "Chùa Minh Đức",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.786678791046144,
+"lon": 106.76349639892578
+},
+{
+"k": 733,
+"ma_dd": 1215,
+"ten": "Nhà Thờ Huyện Sĩ",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.7686091,
+"lon": 106.6889567
+},
+{
+"k": 735,
+"ma_dd": 1182,
+"ten": "Chùa Vạn Phật",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.753277778625488,
+"lon": 106.67532348632812
+},
+{
+"k": 736,
+"ma_dd": 1134,
+"ten": "Chùa Huyền Trang",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.839248657226562,
+"lon": 106.64777374267578
+},
+{
+"k": 739,
+"ma_dd": 1149,
+"ten": "Chùa Linh Phước",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.8822875,
+"lon": 106.7669363
+},
+{
+"k": 741,
+"ma_dd": 1172,
+"ten": "Chùa Phật Quang",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.7535227,
+"lon": 106.6953624
+},
+{
+"k": 743,
+"ma_dd": 1293,
+"ten": "F5E Fighter Aircraft Monument",
+"vung": "tphcm",
+"nhom": "Di tích lịch sử",
+"lat": 10.77853,
+"lon": 106.69503
+},
+{
+"k": 747,
+"ma_dd": 1265,
+"ten": "Cầu vượt vòng xoay Cây Gõ",
+"vung": "tphcm",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 10.754537,
+"lon": 106.643193
+},
+{
+"k": 753,
+"ma_dd": 1278,
+"ten": "Đình Phú Thạnh",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.775163,
+"lon": 106.685246
+},
+{
+"k": 754,
+"ma_dd": 1280,
+"ten": "Đình Xuân Hòa",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.78657,
+"lon": 106.684867
+},
+{
+"k": 755,
+"ma_dd": 1281,
+"ten": "Đền Subramaniam Swamy",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.774215,
+"lon": 106.699866
+},
+{
+"k": 758,
+"ma_dd": 1284,
+"ten": "Đền Sri Thenday Yutthapani",
+"vung": "tphcm",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.773555,
+"lon": 106.701637
+},
+{
+"k": 772,
+"ma_dd": 1255,
+"ten": "Chợ Thiếc",
+"vung": "tphcm",
+"nhom": "Chợ & mua sắm",
+"lat": 10.759532,
+"lon": 106.656712
+},
+{
+"k": 781,
+"ma_dd": 408,
+"ten": "Thích Ca Phật Đài",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.374080181121826,
+"lon": 107.07099151611328
+},
+{
+"k": 784,
+"ma_dd": 491,
+"ten": "Nhà Lớn",
+"vung": "vung_tau",
+"nhom": "Di tích lịch sử",
+"lat": 10.454889297485352,
+"lon": 107.09744262695312
+},
+{
+"k": 785,
+"ma_dd": 525,
+"ten": "Bãi Dâu",
+"vung": "vung_tau",
+"nhom": "Thiên nhiên",
+"lat": 10.365013599395752,
+"lon": 107.06236267089844
+},
+{
+"k": 786,
+"ma_dd": 519,
+"ten": "Niết Bàn Tịnh Xá",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.329733848571776,
+"lon": 107.07749938964844
+},
+{
+"k": 787,
+"ma_dd": 556,
+"ten": "Hải Đăng",
+"vung": "vung_tau",
+"nhom": "Di tích lịch sử",
+"lat": 10.3341143,
+"lon": 107.0776611
+},
+{
+"k": 788,
+"ma_dd": 527,
+"ten": "Tháp Tam Thắng",
+"vung": "vung_tau",
+"nhom": "Di tích lịch sử",
+"lat": 10.337190198898316,
+"lon": 107.09092712402344
+},
+{
+"k": 792,
+"ma_dd": 586,
+"ten": "Mũi Nghinh Phong",
+"vung": "vung_tau",
+"nhom": "Thiên nhiên",
+"lat": 10.322897911071776,
+"lon": 107.08409881591795
+},
+{
+"k": 793,
+"ma_dd": 743,
+"ten": "Thiền Viện Thường Chiếu",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.683072566986084,
+"lon": 107.02644348144533
+},
+{
+"k": 794,
+"ma_dd": 731,
+"ten": "Chùa Phước Hải",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.3784636,
+"lon": 106.8805057
+},
+{
+"k": 795,
+"ma_dd": 868,
+"ten": "Linh Sơn Cổ Tự",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.516967,
+"lon": 107.0872042
+},
+{
+"k": 796,
+"ma_dd": 831,
+"ten": "Thiền Viện Chơn Không",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.357766151428224,
+"lon": 107.07178497314452
+},
+{
+"k": 797,
+"ma_dd": 810,
+"ten": "Bãi Thùy Vân",
+"vung": "vung_tau",
+"nhom": "Thiên nhiên",
+"lat": 10.345555555,
+"lon": 107.098333333
+},
+{
+"k": 799,
+"ma_dd": 808,
+"ten": "Chợ Bà Rịa",
+"vung": "vung_tau",
+"nhom": "Chợ & mua sắm",
+"lat": 10.491265773773192,
+"lon": 107.17100524902344
+},
+{
+"k": 800,
+"ma_dd": 820,
+"ten": "Sông Dinh",
+"vung": "vung_tau",
+"nhom": "Thiên nhiên",
+"lat": 10.415,
+"lon": 107.12222222222
+},
+{
+"k": 801,
+"ma_dd": 968,
+"ten": "Công Viên Nước Vũng Tàu",
+"vung": "vung_tau",
+"nhom": "Vui chơi giải trí",
+"lat": 10.365173816680908,
+"lon": 107.0848159790039
+},
+{
+"k": 802,
+"ma_dd": 969,
+"ten": "Cát Lở",
+"vung": "vung_tau",
+"nhom": "Quảng trường, phố & công trình",
+"lat": 10.4125,
+"lon": 107.126944444
+},
+{
+"k": 803,
+"ma_dd": 871,
+"ten": "Miếu Ngũ Hành",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.411993980407717,
+"lon": 106.97055053710938
+},
+{
+"k": 804,
+"ma_dd": 850,
+"ten": "Chùa Vạn Phước",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.5699974,
+"lon": 107.158575
+},
+{
+"k": 806,
+"ma_dd": 914,
+"ten": "Thiền Viện Trúc Lâm Chân Nguyên",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.396032333374023,
+"lon": 107.26513671875
+},
+{
+"k": 807,
+"ma_dd": 1058,
+"ten": "Chùa Bàu Sen",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.4755576,
+"lon": 107.2187041
+},
+{
+"k": 808,
+"ma_dd": 1059,
+"ten": "Tịnh Xá Ngọc Hải",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.380812644958496,
+"lon": 107.23967742919922
+},
+{
+"k": 809,
+"ma_dd": 1065,
+"ten": "Chợ Xóm Lưới",
+"vung": "vung_tau",
+"nhom": "Chợ & mua sắm",
+"lat": 10.341582298278809,
+"lon": 107.07640838623048
+},
+{
+"k": 812,
+"ma_dd": 1121,
+"ten": "Đền Dinh Cô",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.386596202850342,
+"lon": 107.23426818847656
+},
+{
+"k": 813,
+"ma_dd": 1188,
+"ten": "Bảo Tàng Bà Rịa Vũng Tàu",
+"vung": "vung_tau",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 10.350507259368896,
+"lon": 107.06969451904295
+},
+{
+"k": 814,
+"ma_dd": 1203,
+"ten": "Lăng Ông Thuỷ Tướng",
+"vung": "vung_tau",
+"nhom": "Di tích lịch sử",
+"lat": 10.417112350463867,
+"lon": 106.97147369384766
+},
+{
+"k": 815,
+"ma_dd": 1128,
+"ten": "Bảo Tàng Vũ Khí",
+"vung": "vung_tau",
+"nhom": "Bảo tàng & nghệ thuật",
+"lat": 10.339874267578123,
+"lon": 107.07466888427734
+},
+{
+"k": 816,
+"ma_dd": 1154,
+"ten": "Chùa Bồ Đề",
+"vung": "vung_tau",
+"nhom": "Đền, chùa & nhà thờ",
+"lat": 10.356303691864014,
+"lon": 107.06387329101562
+},
+{
+"k": 817,
+"ma_dd": 1258,
+"ten": "Bãi Trước (Vũng Tàu)",
+"vung": "vung_tau",
+"nhom": "Thiên nhiên",
+"lat": 10.343888888,
+"lon": 107.074166666
+}
+]

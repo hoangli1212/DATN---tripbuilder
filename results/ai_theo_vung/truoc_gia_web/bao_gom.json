@@ -1,0 +1,1914 @@
+{
+ "ha_noi": {
+  "co_ai": {
+   "so_diem": 19.0,
+   "km_ngay": 32.66,
+   "tong": 6140060.87,
+   "ngay_thua": 0.0,
+   "ve": 530000.0,
+   "ten": [
+    "Cầu Thê Húc",
+    "Đền Ngọc",
+    "Hồ Hoàn Kiếm",
+    "Văn Miếu Quốc Tử Giám",
+    "Chùa Một Cột",
+    "Hồ Trúc Bạch",
+    "Hồ Tây",
+    "Chùa Trấn Quốc",
+    "Nhà Sàn Bác Hồ",
+    "Lăng Bác",
+    "Đền Quán Thánh",
+    "Cây Cô Đơn",
+    "Chợ Đồng Xuân",
+    "Nhà tù Hỏa Lò",
+    "Rạp Xiếc Trung Ương",
+    "Nhà Hát Lớn Hà Nội",
+    "Công Viên Thống Nhất",
+    "Cột Cờ Hà Nội",
+    "Hoàng Thành Thăng Long",
+    "Bảo tàng Hà Nội",
+    "Đền Thượng"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 23.0,
+   "km_ngay": 25.06,
+   "tong": 5700138.86,
+   "ngay_thua": 0.0,
+   "ve": 510000.0,
+   "ten": [
+    "Đảo Rùa",
+    "Nhà Hát Lớn Hà Nội",
+    "Bảo tàng Phụ nữ Việt Nam",
+    "Rạp Xiếc Trung Ương",
+    "Công Viên Thống Nhất",
+    "Tượng Đài Lý Thái Tổ",
+    "Cầu Thê Húc",
+    "Phố Tạ Hiện",
+    "Nhà tù Hỏa Lò",
+    "Lăng Bác",
+    "Chùa Một Cột",
+    "Bảo Tàng Dân Tộc Học",
+    "Nhà Sàn Bác Hồ",
+    "Hoàng Thành Thăng Long",
+    "Văn Miếu Quốc Tử Giám",
+    "Hồ Văn",
+    "Đền Ngọc",
+    "Hồ Hoàn Kiếm",
+    "Nhà thờ Lớn",
+    "Chợ Đồng Xuân",
+    "Đền Quán Thánh",
+    "Hồ Trúc Bạch",
+    "Hồ Tây",
+    "Chùa Trấn Quốc"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 31.56,
+    "khong_ai": 12.99
+   },
+   "van_hoa": {
+    "co_ai": 27.25,
+    "khong_ai": 24.19
+   },
+   "thien_nhien": {
+    "co_ai": 39.16,
+    "khong_ai": 38.0
+   }
+  }
+ },
+ "da_nang_hoi_an": {
+  "co_ai": {
+   "so_diem": 12.33,
+   "km_ngay": 70.23,
+   "tong": 9437347.56,
+   "ngay_thua": 0.0,
+   "ve": 1519333.33,
+   "ten": [
+    "Nhà Thờ Chính Tòa Đà Nẵng",
+    "Bảo tàng Điêu khắc Chăm",
+    "Công viên suối khoáng nóng Núi Thần Tài",
+    "Sông Hàn",
+    "Cầu sông Hàn (cầu quay)",
+    "Chợ Đêm Sơn Trà",
+    "Vinwonders Nam Hội An",
+    "Sông Thu Bồn",
+    "Phố cổ Hội An",
+    "Rừng Dừa Bảy Mẫu",
+    "Thánh địa Mỹ Sơn"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 13.33,
+   "km_ngay": 63.12,
+   "tong": 8190542.76,
+   "ngay_thua": 0.0,
+   "ve": 1064666.67,
+   "ten": [
+    "Ngũ Hành Sơn",
+    "Bảo tàng Điêu khắc Chăm",
+    "Chợ Hàn",
+    "Bán đảo Sơn Trà",
+    "Sông Hàn",
+    "Cầu sông Hàn (cầu quay)",
+    "Rừng Dừa Bảy Mẫu",
+    "Sông Thu Bồn",
+    "Phố cổ Hội An",
+    "Vinwonders Nam Hội An",
+    "Thánh địa Mỹ Sơn"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 74.55,
+    "khong_ai": 65.75
+   },
+   "van_hoa": {
+    "co_ai": 70.77,
+    "khong_ai": 57.7
+   },
+   "thien_nhien": {
+    "co_ai": 65.36,
+    "khong_ai": 65.91
+   }
+  }
+ },
+ "hue": {
+  "co_ai": {
+   "so_diem": 15.0,
+   "km_ngay": 57.33,
+   "tong": 7837033.99,
+   "ngay_thua": 0.0,
+   "ve": 1403333.33,
+   "ten": [
+    "Lăng Minh Mạng",
+    "Lăng Tự Đức",
+    "Đại Nội – Kinh thành Huế",
+    "Chợ Đông Ba",
+    "Cầu Trường Tiền",
+    "Sông Hương",
+    "Đầm Chuồn",
+    "Chùa Thiên Mụ",
+    "Đồi Vọng Cảnh",
+    "Chùa Từ Hiếu",
+    "Lăng Khải Định",
+    "Đầm Lập An",
+    "Đầm Cầu Hai"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 15.0,
+   "km_ngay": 58.18,
+   "tong": 7829079.37,
+   "ngay_thua": 0.0,
+   "ve": 1393333.33,
+   "ten": [
+    "Lăng Khải Định",
+    "Lăng Tự Đức",
+    "Chùa Thiên Mụ",
+    "Đại Nội – Kinh thành Huế",
+    "Cầu Trường Tiền",
+    "Sông Hương",
+    "Đầm Chuồn",
+    "Chợ Đông Ba",
+    "Chùa Từ Hiếu",
+    "Đồi Vọng Cảnh",
+    "Lăng Minh Mạng",
+    "Đầm Lập An",
+    "Đầm Cầu Hai"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 74.78,
+    "khong_ai": 74.63
+   },
+   "van_hoa": {
+    "co_ai": 25.96,
+    "khong_ai": 34.15
+   },
+   "thien_nhien": {
+    "co_ai": 71.25,
+    "khong_ai": 65.76
+   }
+  }
+ },
+ "nha_trang": {
+  "co_ai": {
+   "so_diem": 14.0,
+   "km_ngay": 51.46,
+   "tong": 7692231.91,
+   "ngay_thua": 0.0,
+   "ve": 740000.0,
+   "ten": [
+    "Chợ Đầm",
+    "Tháp Bà Ponagar",
+    "Chùa Long Sơn",
+    "Nhà Thờ Chánh Tòa",
+    "Viện Hải Dương Học",
+    "Chợ Đêm Nha Trang",
+    "Bảo Tàng Alexandre Yersin",
+    "Chùa Lộc Thọ",
+    "Tháp Trầm Hương",
+    "Vinwonders Nha Trang",
+    "Khu Du Lịch Con Sẻ Tre",
+    "King's Garden",
+    "Khu Tưởng Niệm Chiến Sĩ Gạc Ma",
+    "Vịnh Cam Ranh",
+    "Chùa Từ Vân (chùa ốc Cam Ranh)"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 14.33,
+   "km_ngay": 65.88,
+   "tong": 8179111.97,
+   "ngay_thua": 0.0,
+   "ve": 696666.67,
+   "ten": [
+    "Chợ Đầm",
+    "Tháp Bà Ponagar",
+    "Chùa Long Sơn",
+    "Nhà Thờ Chánh Tòa",
+    "Tháp Trầm Hương",
+    "Viện Hải Dương Học",
+    "Khu Du Lịch Con Sẻ Tre",
+    "Chợ Đêm Nha Trang",
+    "Bảo Tàng Alexandre Yersin",
+    "Khu Tưởng Niệm Chiến Sĩ Gạc Ma",
+    "Vinwonders Nha Trang",
+    "King's Garden",
+    "Chùa Lộc Thọ",
+    "Thác Yang Bay"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 55.24,
+    "khong_ai": 53.96
+   },
+   "van_hoa": {
+    "co_ai": 48.41,
+    "khong_ai": 48.41
+   },
+   "thien_nhien": {
+    "co_ai": 50.74,
+    "khong_ai": 95.28
+   }
+  }
+ },
+ "phu_quoc": {
+  "co_ai": {
+   "so_diem": 15.67,
+   "km_ngay": 90.32,
+   "tong": 11089577.49,
+   "ngay_thua": 0.0,
+   "ve": 750000.0,
+   "ten": [
+    "Hòn Thơm",
+    "Bãi Sao",
+    "Di Tích Lịch Sử Nhà Tù Phú Quốc",
+    "Dinh Cậu",
+    "Grand World",
+    "Chợ Đêm Phú Quốc",
+    "Chùa Hộ Quốc",
+    "Thị trấn Địa Trung Hải (Sunset Town)",
+    "Sunset Sanato",
+    "Làng Chài Hàm Ninh",
+    "Khu Du Lịch Suối Tranh",
+    "Chợ Đêm Dinh Cậu",
+    "Sùng Hưng Cổ Tự",
+    "Núi Hàm Ninh",
+    "Đình Thần Nguyễn Trung Trực",
+    "Mũi Gành Dầu"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 16.67,
+   "km_ngay": 77.44,
+   "tong": 10850196.39,
+   "ngay_thua": 0.0,
+   "ve": 750000.0,
+   "ten": [
+    "Làng Chài Hàm Ninh",
+    "Dinh Cậu",
+    "Mũi Gành Dầu",
+    "Vinpearl Safari Phú Quốc",
+    "Grand World",
+    "Chợ Đêm Phú Quốc",
+    "Sunset Sanato",
+    "Chùa Hộ Quốc",
+    "Bãi Sao",
+    "Di Tích Lịch Sử Nhà Tù Phú Quốc",
+    "Thị trấn Địa Trung Hải (Sunset Town)",
+    "Sùng Hưng Cổ Tự",
+    "Chợ Đêm Dinh Cậu",
+    "Khu Du Lịch Suối Tranh",
+    "Bãi Vòng",
+    "Núi Hàm Ninh",
+    "Đình Thần Nguyễn Trung Trực"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 95.19,
+    "khong_ai": 81.4
+   },
+   "van_hoa": {
+    "co_ai": 83.21,
+    "khong_ai": 61.53
+   },
+   "thien_nhien": {
+    "co_ai": 92.57,
+    "khong_ai": 89.39
+   }
+  }
+ },
+ "ha_long": {
+  "co_ai": {
+   "so_diem": 11.33,
+   "km_ngay": 46.31,
+   "tong": 11035519.9,
+   "ngay_thua": 0.33,
+   "ve": 1306666.67,
+   "ten": [
+    "Hòn Gà Chọi",
+    "Hang Luồn",
+    "Bảo Tàng Quảng Ninh",
+    "Vịnh Hạ Long",
+    "Dragon Park",
+    "Chợ Cái Dăm",
+    "Đảo Ti Tốp",
+    "Hang Sửng Sốt",
+    "Chùa Hoa Yên",
+    "Chùa Đồng",
+    "Núi Yên Tử"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 11.33,
+   "km_ngay": 46.61,
+   "tong": 11218634.59,
+   "ngay_thua": 0.33,
+   "ve": 1306666.67,
+   "ten": [
+    "Đảo Ti Tốp",
+    "Hang Luồn",
+    "Bảo Tàng Quảng Ninh",
+    "Vịnh Hạ Long",
+    "Dragon Park",
+    "Chợ Cái Dăm",
+    "Hòn Gà Chọi",
+    "Hang Sửng Sốt",
+    "Chùa Hoa Yên",
+    "Chùa Đồng",
+    "Núi Yên Tử"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 46.82,
+    "khong_ai": 46.3
+   },
+   "van_hoa": {
+    "co_ai": 45.99,
+    "khong_ai": 45.83
+   },
+   "thien_nhien": {
+    "co_ai": 46.11,
+    "khong_ai": 47.69
+   }
+  }
+ },
+ "ninh_binh": {
+  "co_ai": {
+   "so_diem": 14.0,
+   "km_ngay": 115.73,
+   "tong": 11219529.13,
+   "ngay_thua": 0.0,
+   "ve": 578333.33,
+   "ten": [
+    "Chùa Bích Động",
+    "Tam Cốc -Bích Động",
+    "Hang Múa",
+    "Quần Thể Danh Thắng Tràng An",
+    "Chùa Bái Đính",
+    "Hoa Lư Ninh Bình",
+    "Chùa Tam Chúc",
+    "Tháp Phổ Minh",
+    "Chùa Keo Thái Bình",
+    "Vương Cung Thánh Đường Phú Nhai",
+    "Sông Ngô Đồng",
+    "Nhà Thờ Đá Phát Diệm",
+    "Động Tam Cốc",
+    "Đền Vua Lê",
+    "Đền Trình"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 14.67,
+   "km_ngay": 119.34,
+   "tong": 10972284.97,
+   "ngay_thua": 0.0,
+   "ve": 730000.0,
+   "ten": [
+    "Chùa Bích Động",
+    "Tam Cốc -Bích Động",
+    "Hang Múa",
+    "Quần Thể Danh Thắng Tràng An",
+    "Chùa Bái Đính",
+    "Hoa Lư Ninh Bình",
+    "Động Tam Cốc",
+    "Đền Trình",
+    "Động Am Tiên",
+    "Đền Vua Lê",
+    "Đàn Kính Thiên",
+    "Chùa Tam Chúc",
+    "Nhà Thờ Đá Phát Diệm",
+    "Sông Ngô Đồng",
+    "Vương Cung Thánh Đường Phú Nhai"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 118.81,
+    "khong_ai": 115.33
+   },
+   "van_hoa": {
+    "co_ai": 108.41,
+    "khong_ai": 127.9
+   },
+   "thien_nhien": {
+    "co_ai": 119.98,
+    "khong_ai": 114.78
+   }
+  }
+ },
+ "sa_pa": {
+  "co_ai": {
+   "so_diem": 14.67,
+   "km_ngay": 94.83,
+   "tong": 10039207.59,
+   "ngay_thua": 0.0,
+   "ve": 1041666.67,
+   "ten": [
+    "Nhà Thờ Đá Sapa",
+    "Thác Tiên Sa",
+    "Núi Hàm Rồng",
+    "Thung Lũng Mường Hoa",
+    "Đèo Ô Quy Hồ",
+    "Cầu Kính Rồng Mây",
+    "Đỉnh Fansipan",
+    "Thác Bạc",
+    "Bản Cát Cát",
+    "Chợ Cốc Lếu",
+    "Vườn Quốc Gia Hoàng Liên Sơn",
+    "Thác Cát Cát",
+    "Chợ Sa Pa",
+    "Đền Mẫu"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 14.67,
+   "km_ngay": 82.71,
+   "tong": 9981770.78,
+   "ngay_thua": 0.0,
+   "ve": 1308333.33,
+   "ten": [
+    "Bản Cát Cát",
+    "Nhà Thờ Đá Sapa",
+    "Cầu Kính Rồng Mây",
+    "Đèo Ô Quy Hồ",
+    "Núi Hàm Rồng",
+    "Thung Lũng Mường Hoa",
+    "Đỉnh Fansipan",
+    "Thác Tiên Sa",
+    "Chợ Cốc Lếu",
+    "Đền Mẫu",
+    "Chợ Sa Pa",
+    "Thác Cát Cát",
+    "Vườn Quốc Gia Hoàng Liên Sơn",
+    "Thác Bạc",
+    "Bản Hồ"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 99.27,
+    "khong_ai": 88.57
+   },
+   "van_hoa": {
+    "co_ai": 110.13,
+    "khong_ai": 81.23
+   },
+   "thien_nhien": {
+    "co_ai": 75.08,
+    "khong_ai": 78.33
+   }
+  }
+ },
+ "da_lat": {
+  "co_ai": {
+   "so_diem": 19.33,
+   "km_ngay": 65.4,
+   "tong": 6453500.68,
+   "ngay_thua": 0.0,
+   "ve": 216666.67,
+   "ten": [
+    "Nhà Thờ Domaine De Marie",
+    "Hồ Tuyền Lâm",
+    "Thác Datanla",
+    "Quảng Trường Lâm Viên",
+    "Chùa Linh Phước",
+    "Hồ Xuân Hương",
+    "Chợ Đà Lạt",
+    "Chợ Đêm Đà Lạt",
+    "Nhà Thờ Con Gà",
+    "Thiền Viện Trúc Lâm Đà Lạt",
+    "Chùa Tàu",
+    "Núi Langbiang",
+    "Thung Lũng Tình Yêu",
+    "Đồi Mộng Mơ",
+    "Hồ Đankia",
+    "Thiền Viện Vạn Hạnh",
+    "Vườn Hoa Thành Phố Đà Lạt",
+    "Đèo Prenn",
+    "Hồ Than Thở",
+    "Đồi Chè Cầu Đất"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 20.33,
+   "km_ngay": 49.77,
+   "tong": 6068369.87,
+   "ngay_thua": 0.0,
+   "ve": 411666.67,
+   "ten": [
+    "Chợ Đà Lạt",
+    "Nhà Thờ Domaine De Marie",
+    "Vườn Hoa Thành Phố Đà Lạt",
+    "Hồ Xuân Hương",
+    "Chùa Linh Phước",
+    "Thác Datanla",
+    "Hồ Tuyền Lâm",
+    "Quảng Trường Lâm Viên",
+    "Núi Langbiang",
+    "Thung Lũng Tình Yêu",
+    "Đồi Mộng Mơ",
+    "Thiền Viện Vạn Hạnh",
+    "Chùa Tàu",
+    "Nhà Thờ Con Gà",
+    "Thiền Viện Trúc Lâm Đà Lạt",
+    "Chợ Đêm Đà Lạt",
+    "Thác Prenn",
+    "Đèo Prenn",
+    "Hồ Than Thở",
+    "Vườn Hoa Đà Lạt",
+    "Thác Cam Ly",
+    "Hồ Đankia"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 60.22,
+    "khong_ai": 51.8
+   },
+   "van_hoa": {
+    "co_ai": 57.16,
+    "khong_ai": 38.58
+   },
+   "thien_nhien": {
+    "co_ai": 78.81,
+    "khong_ai": 58.94
+   }
+  }
+ },
+ "quy_nhon": {
+  "co_ai": {
+   "so_diem": 15.67,
+   "km_ngay": 85.87,
+   "tong": 8428503.63,
+   "ngay_thua": 0.0,
+   "ve": 110000.0,
+   "ten": [
+    "Tịnh Xá Ngọc Hòa",
+    "Chùa Ông Núi",
+    "Tháp Đôi",
+    "Đầm Thị Nại",
+    "Tượng Đài Nguyễn Sinh Sắc Nguyễn Tất Thành",
+    "Khu Du Lịch Ghềnh Ráng",
+    "Bảo Tàng Bình Định",
+    "Chùa Long Khánh",
+    "Núi Xuân Vân",
+    "Tiểu Chủng Viện Làng Sông",
+    "Tháp Bánh Ít",
+    "Chùa Thiên Hưng",
+    "Thiền Viện Thiên Hưng",
+    "Núi Bà",
+    "Đồ Bàn",
+    "Tháp Dương Long"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 16.0,
+   "km_ngay": 76.18,
+   "tong": 8167547.35,
+   "ngay_thua": 0.0,
+   "ve": 110000.0,
+   "ten": [
+    "Tiểu Chủng Viện Làng Sông",
+    "Tháp Bánh Ít",
+    "Chùa Ông Núi",
+    "Tịnh Xá Ngọc Hòa",
+    "Tháp Đôi",
+    "Chùa Long Khánh",
+    "Đầm Thị Nại",
+    "Tượng Đài Nguyễn Sinh Sắc Nguyễn Tất Thành",
+    "Thiền Viện Thiên Hưng",
+    "Núi Bà",
+    "Chùa Thiên Hưng",
+    "Đồ Bàn",
+    "Tháp Dương Long",
+    "Bảo Tàng Bình Định",
+    "Khu Du Lịch Ghềnh Ráng",
+    "Núi Xuân Vân"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 87.43,
+    "khong_ai": 73.45
+   },
+   "van_hoa": {
+    "co_ai": 82.76,
+    "khong_ai": 89.8
+   },
+   "thien_nhien": {
+    "co_ai": 87.43,
+    "khong_ai": 65.29
+   }
+  }
+ },
+ "phu_yen": {
+  "co_ai": {
+   "so_diem": 12.0,
+   "km_ngay": 122.08,
+   "tong": 9774262.98,
+   "ngay_thua": 0.0,
+   "ve": 30000.0,
+   "ten": [
+    "Nhà Thờ Mằng Lăng",
+    "Đầm Ô Loan",
+    "Chùa Thanh Lương",
+    "Mũi Điện",
+    "Vũng Rô",
+    "Tháp Nhạn",
+    "Núi Đá Bia",
+    "Núi Nhạn",
+    "Đập Tam Giang",
+    "Ghềnh Đá Đĩa",
+    "Vịnh Vân Phong",
+    "Đèo Cả"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 12.0,
+   "km_ngay": 107.07,
+   "tong": 9226215.12,
+   "ngay_thua": 0.33,
+   "ve": 30000.0,
+   "ten": [
+    "Tháp Nhạn",
+    "Chùa Thanh Lương",
+    "Đầm Ô Loan",
+    "Nhà Thờ Mằng Lăng",
+    "Ghềnh Đá Đĩa",
+    "Vũng Rô",
+    "Đập Tam Giang",
+    "Mũi Điện",
+    "Núi Đá Bia",
+    "Đèo Cả",
+    "Vịnh Vân Phong",
+    "Núi Nhạn"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 136.96,
+    "khong_ai": 135.76
+   },
+   "van_hoa": {
+    "co_ai": 137.07,
+    "khong_ai": 93.26
+   },
+   "thien_nhien": {
+    "co_ai": 92.2,
+    "khong_ai": 92.2
+   }
+  }
+ },
+ "can_tho": {
+  "co_ai": {
+   "so_diem": 16.67,
+   "km_ngay": 100.57,
+   "tong": 8803724.39,
+   "ngay_thua": 0.0,
+   "ve": 150000.0,
+   "ten": [
+    "Cồn Sơn",
+    "Thiền Viện Trúc Lâm",
+    "Làng du lịch Mỹ Khánh",
+    "Chợ Nổi Cái Răng",
+    "Bến Ninh Kiều",
+    "Sông Hậu",
+    "Chùa Ông",
+    "Nhà Cổ Bình Thủy",
+    "Đình Bình Thủy",
+    "Chùa Dơi",
+    "Wat Pătum Wôngsa Som Rông",
+    "Chùa Đất Sét",
+    "Kiến An Cung",
+    "Cồn Lân",
+    "Vườn Mận",
+    "Chợ Cần Thơ",
+    "Chợ Đêm Cần Thơ"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 17.67,
+   "km_ngay": 118.6,
+   "tong": 9925477.07,
+   "ngay_thua": 0.0,
+   "ve": 150000.0,
+   "ten": [
+    "Sông Hậu",
+    "Chùa Ông",
+    "Cồn Sơn",
+    "Thiền Viện Trúc Lâm",
+    "Làng du lịch Mỹ Khánh",
+    "Chợ Nổi Cái Răng",
+    "Bến Ninh Kiều",
+    "Chợ Đêm Cần Thơ",
+    "Chợ Cần Thơ",
+    "Nhà Cổ Bình Thủy",
+    "Vườn Mận",
+    "Chùa Dơi",
+    "Wat Pătum Wôngsa Som Rông",
+    "Chùa Đất Sét",
+    "Kiến An Cung",
+    "Cồn Lân",
+    "Đình Bình Thủy",
+    "Vườn Sinh Thái"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 122.54,
+    "khong_ai": 124.96
+   },
+   "van_hoa": {
+    "co_ai": 59.7,
+    "khong_ai": 126.47
+   },
+   "thien_nhien": {
+    "co_ai": 119.47,
+    "khong_ai": 104.36
+   }
+  }
+ },
+ "phong_nha": {
+  "co_ai": {
+   "so_diem": 11.0,
+   "km_ngay": 124.62,
+   "tong": 11185562.28,
+   "ngay_thua": 1.0,
+   "ve": 545000.0,
+   "ten": [
+    "Động Phong Nha",
+    "Hang Thiên Đường",
+    "Sông Son",
+    "Nhà Thờ Tam Tòa",
+    "Tượng Đài Mẹ Suốt",
+    "Đá Nhảy",
+    "Sông Nhật Lệ",
+    "Quảng Trường Hồ Chí Minh",
+    "Chợ Đồng Hới",
+    "Hang Tám Cô",
+    "Đèo Ngang"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 11.0,
+   "km_ngay": 83.2,
+   "tong": 9052251.41,
+   "ngay_thua": 0.0,
+   "ve": 545000.0,
+   "ten": [
+    "Hang Tám Cô",
+    "Hang Thiên Đường",
+    "Động Phong Nha",
+    "Đá Nhảy",
+    "Quảng Trường Hồ Chí Minh",
+    "Chợ Đồng Hới",
+    "Tượng Đài Mẹ Suốt",
+    "Nhà Thờ Tam Tòa",
+    "Sông Nhật Lệ",
+    "Sông Son",
+    "Đèo Ngang"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 124.62,
+    "khong_ai": 83.2
+   },
+   "van_hoa": {
+    "co_ai": 124.62,
+    "khong_ai": 83.2
+   },
+   "thien_nhien": {
+    "co_ai": 124.62,
+    "khong_ai": 83.2
+   }
+  }
+ },
+ "con_dao": {
+  "co_ai": {
+   "so_diem": 8.0,
+   "km_ngay": 21.67,
+   "tong": 5727742.42,
+   "ngay_thua": 1.0,
+   "ve": 100000.0,
+   "ten": [
+    "Cầu Tàu 914",
+    "Trại Phú Tường",
+    "Miếu Hoàng Tử Cải",
+    "Vịnh Đầm Tre",
+    "Nghĩa Trang Hàng Dương",
+    "Côn Sơn",
+    "Vân Sơn Tự",
+    "Hòn Trọc"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 8.0,
+   "km_ngay": 20.37,
+   "tong": 5692066.23,
+   "ngay_thua": 1.0,
+   "ve": 100000.0,
+   "ten": [
+    "Cầu Tàu 914",
+    "Trại Phú Tường",
+    "Hòn Trọc",
+    "Côn Sơn",
+    "Vân Sơn Tự",
+    "Nghĩa Trang Hàng Dương",
+    "Vịnh Đầm Tre",
+    "Miếu Hoàng Tử Cải"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 23.01,
+    "khong_ai": 20.37
+   },
+   "van_hoa": {
+    "co_ai": 23.01,
+    "khong_ai": 20.37
+   },
+   "thien_nhien": {
+    "co_ai": 18.98,
+    "khong_ai": 20.37
+   }
+  }
+ },
+ "cao_bang": {
+  "co_ai": {
+   "so_diem": 6.33,
+   "km_ngay": 132.21,
+   "tong": 10759395.84,
+   "ngay_thua": 1.0,
+   "ve": 230000.0,
+   "ten": [
+    "Pác Bó",
+    "Thác Bản Giốc",
+    "Động Ngườm Ngao",
+    "Hang Pắc Bó",
+    "Suối Lê Nin",
+    "Đèo Cao Bắc"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 7.0,
+   "km_ngay": 126.41,
+   "tong": 10395226.58,
+   "ngay_thua": 1.0,
+   "ve": 230000.0,
+   "ten": [
+    "Đèo Mã Phục",
+    "Suối Lê Nin",
+    "Pác Bó",
+    "Hang Pắc Bó",
+    "Động Ngườm Ngao",
+    "Thác Bản Giốc",
+    "Đèo Cao Bắc"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 138.65,
+    "khong_ai": 129.95
+   },
+   "van_hoa": {
+    "co_ai": 138.65,
+    "khong_ai": 129.95
+   },
+   "thien_nhien": {
+    "co_ai": 119.32,
+    "khong_ai": 119.32
+   }
+  }
+ },
+ "chau_doc": {
+  "co_ai": {
+   "so_diem": 16.67,
+   "km_ngay": 88.25,
+   "tong": 9765733.67,
+   "ngay_thua": 0.0,
+   "ve": 440000.0,
+   "ten": [
+    "Miếu Bà Chúa Xứ Núi Sam",
+    "Chùa Tây An",
+    "Chợ Châu Đốc",
+    "Núi Sam",
+    "Rừng Tràm Trà Sư",
+    "Thất Sơn",
+    "Kênh Vĩnh Tế",
+    "Hồ Tà Pạ",
+    "Chùa Tà Pạ",
+    "Thiên Cấm Sơn",
+    "Lâm Viên Núi Cấm",
+    "Núi Cô Tô",
+    "Núi Tà Pạ",
+    "Nhà Mồ Ba Chúc",
+    "Chùa Hang Châu Đốc",
+    "Chùa Long Sơn",
+    "Làng Chăm Đa Phước"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 16.33,
+   "km_ngay": 96.17,
+   "tong": 10265427.73,
+   "ngay_thua": 0.0,
+   "ve": 440000.0,
+   "ten": [
+    "Miếu Bà Chúa Xứ Núi Sam",
+    "Chùa Tây An",
+    "Chợ Châu Đốc",
+    "Làng Chăm Đa Phước",
+    "Núi Sam",
+    "Rừng Tràm Trà Sư",
+    "Thất Sơn",
+    "Chùa Hang Châu Đốc",
+    "Kênh Vĩnh Tế",
+    "Hồ Tà Pạ",
+    "Chùa Tà Pạ",
+    "Thiên Cấm Sơn",
+    "Lâm Viên Núi Cấm",
+    "Núi Cô Tô",
+    "Núi Tà Pạ",
+    "Nhà Mồ Ba Chúc",
+    "Chùa Long Sơn"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 100.04,
+    "khong_ai": 96.32
+   },
+   "van_hoa": {
+    "co_ai": 63.62,
+    "khong_ai": 97.45
+   },
+   "thien_nhien": {
+    "co_ai": 101.09,
+    "khong_ai": 94.73
+   }
+  }
+ },
+ "ca_mau": {
+  "co_ai": {
+   "so_diem": 3.0,
+   "km_ngay": 91.53,
+   "tong": 8039236.78,
+   "ngay_thua": 3.0,
+   "ve": 120000.0,
+   "ten": [
+    "Nhà thờ Tắc Sậy (Mộ Cha Diệp)",
+    "Vườn Quốc Gia U Minh Hạ",
+    "Vườn Quốc Gia U Minh Thượng"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 3.0,
+   "km_ngay": 91.37,
+   "tong": 8031634.76,
+   "ngay_thua": 2.67,
+   "ve": 120000.0,
+   "ten": [
+    "Nhà thờ Tắc Sậy (Mộ Cha Diệp)",
+    "Vườn Quốc Gia U Minh Hạ",
+    "Vườn Quốc Gia U Minh Thượng"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 91.53,
+    "khong_ai": 91.53
+   },
+   "van_hoa": {
+    "co_ai": 91.53,
+    "khong_ai": 91.53
+   },
+   "thien_nhien": {
+    "co_ai": 91.53,
+    "khong_ai": 91.05
+   }
+  }
+ },
+ "cat_ba": {
+  "co_ai": {
+   "so_diem": 7.0,
+   "km_ngay": 21.44,
+   "tong": 8624014.56,
+   "ngay_thua": 1.0,
+   "ve": 360000.0,
+   "ten": [
+    "Vịnh Lan Hạ Hải Phòng",
+    "Đảo Đầu Bê",
+    "Đảo Khỉ",
+    "Vườn Quốc Gia Cát Bà",
+    "Động Trung Trang",
+    "Hang Quân Y",
+    "Île des Trois Sommets"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 7.0,
+   "km_ngay": 21.44,
+   "tong": 8624014.56,
+   "ngay_thua": 1.0,
+   "ve": 360000.0,
+   "ten": [
+    "Đảo Khỉ",
+    "Đảo Đầu Bê",
+    "Vịnh Lan Hạ Hải Phòng",
+    "Vườn Quốc Gia Cát Bà",
+    "Động Trung Trang",
+    "Hang Quân Y",
+    "Île des Trois Sommets"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 21.44,
+    "khong_ai": 21.44
+   },
+   "van_hoa": {
+    "co_ai": 21.44,
+    "khong_ai": 21.44
+   },
+   "thien_nhien": {
+    "co_ai": 21.44,
+    "khong_ai": 21.44
+   }
+  }
+ },
+ "cat_tien": {
+  "co_ai": {
+   "so_diem": 5.0,
+   "km_ngay": 129.25,
+   "tong": 10777492.03,
+   "ngay_thua": 1.0,
+   "ve": 60000.0,
+   "ten": [
+    "Vườn Quốc Gia Nam Cát Tiên",
+    "Hồ Trị An",
+    "Suối Tre",
+    "Đức Mẹ Núi Cúi",
+    "Suối Mơ"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 4.0,
+   "km_ngay": 124.13,
+   "tong": 9448481.97,
+   "ngay_thua": 1.67,
+   "ve": 0.0,
+   "ten": [
+    "Suối Tre",
+    "Suối Mơ",
+    "Hồ Trị An",
+    "Đức Mẹ Núi Cúi"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 129.25,
+    "khong_ai": 130.41
+   },
+   "van_hoa": {
+    "co_ai": 129.25,
+    "khong_ai": 141.23
+   },
+   "thien_nhien": {
+    "co_ai": 129.25,
+    "khong_ai": 100.76
+   }
+  }
+ },
+ "ha_giang": {
+  "co_ai": {
+   "so_diem": 6.0,
+   "km_ngay": 140.58,
+   "tong": 11083362.37,
+   "ngay_thua": 1.0,
+   "ve": 175000.0,
+   "ten": [
+    "Đèo Mã Pì Lèng",
+    "Nhà Của Pao",
+    "Cao Nguyên Đá Đồng Văn",
+    "Thạch Sơn Thần",
+    "Hang Lùng Khúy",
+    "Km0 Hà Giang"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 6.0,
+   "km_ngay": 141.68,
+   "tong": 11107529.88,
+   "ngay_thua": 1.0,
+   "ve": 175000.0,
+   "ten": [
+    "Đèo Mã Pì Lèng",
+    "Nhà Của Pao",
+    "Cao Nguyên Đá Đồng Văn",
+    "Hang Lùng Khúy",
+    "Thạch Sơn Thần",
+    "Km0 Hà Giang"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 143.75,
+    "khong_ai": 143.75
+   },
+   "van_hoa": {
+    "co_ai": 134.23,
+    "khong_ai": 137.54
+   },
+   "thien_nhien": {
+    "co_ai": 143.75,
+    "khong_ai": 143.75
+   }
+  }
+ },
+ "ha_tien": {
+  "co_ai": {
+   "so_diem": 10.0,
+   "km_ngay": 34.81,
+   "tong": 7638915.54,
+   "ngay_thua": 0.0,
+   "ve": 220000.0,
+   "ten": [
+    "Núi Đá Dựng",
+    "Thạch Động",
+    "Phù Dung Cổ Tự",
+    "Hòn Đốc",
+    "Quần Đảo Hải Tặc",
+    "Hòn Tre Vinh",
+    "Chùa Hang Hòn Phụ Tử",
+    "Hòn Đá Lửa",
+    "Hòn Ngang",
+    "Hòn Một"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 10.0,
+   "km_ngay": 43.03,
+   "tong": 8377087.0,
+   "ngay_thua": 0.0,
+   "ve": 203333.33,
+   "ten": [
+    "Núi Đá Dựng",
+    "Thạch Động",
+    "Phù Dung Cổ Tự",
+    "Hòn Đốc",
+    "Quần Đảo Hải Tặc",
+    "Hòn Tre Vinh",
+    "Chùa Hang Hòn Phụ Tử",
+    "Hòn Đá Lửa",
+    "Hòn Ngang",
+    "Hòn Một"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 34.81,
+    "khong_ai": 34.81
+   },
+   "van_hoa": {
+    "co_ai": 34.81,
+    "khong_ai": 34.81
+   },
+   "thien_nhien": {
+    "co_ai": 34.81,
+    "khong_ai": 59.46
+   }
+  }
+ },
+ "ly_son": {
+  "co_ai": {
+   "so_diem": 2.0,
+   "km_ngay": 2.79,
+   "tong": 4912015.9,
+   "ngay_thua": 2.0,
+   "ve": 0.0,
+   "ten": [
+    "Chùa Hang",
+    "Chùa Đục"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 2.0,
+   "km_ngay": 2.79,
+   "tong": 4912015.9,
+   "ngay_thua": 2.0,
+   "ve": 0.0,
+   "ten": [
+    "Chùa Hang",
+    "Chùa Đục"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 2.79,
+    "khong_ai": 2.79
+   },
+   "van_hoa": {
+    "co_ai": 2.79,
+    "khong_ai": 2.79
+   },
+   "thien_nhien": {
+    "co_ai": 2.79,
+    "khong_ai": 2.79
+   }
+  }
+ },
+ "mai_chau": {
+  "co_ai": {
+   "so_diem": 6.33,
+   "km_ngay": 153.91,
+   "tong": 10594711.38,
+   "ngay_thua": 1.0,
+   "ve": 0.0,
+   "ten": [
+    "Đèo Thung Khe",
+    "Tượng Đài Bác Hồ",
+    "Chùa Phật Quang",
+    "Núi Sau",
+    "Sông Đà",
+    "Suối Cá Thần Cẩm Lương"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 6.67,
+   "km_ngay": 155.35,
+   "tong": 10817631.96,
+   "ngay_thua": 1.33,
+   "ve": 0.0,
+   "ten": [
+    "Cột Cờ Mai Châu",
+    "Đèo Thung Khe",
+    "Tượng Đài Bác Hồ",
+    "Chùa Phật Quang",
+    "Núi Sau",
+    "Sông Đà",
+    "Suối Cá Thần Cẩm Lương"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 151.84,
+    "khong_ai": 158.06
+   },
+   "van_hoa": {
+    "co_ai": 158.06,
+    "khong_ai": 158.06
+   },
+   "thien_nhien": {
+    "co_ai": 151.84,
+    "khong_ai": 149.93
+   }
+  }
+ },
+ "moc_chau": {
+  "co_ai": {
+   "so_diem": 2.0,
+   "km_ngay": 104.32,
+   "tong": 8744500.39,
+   "ngay_thua": 3.0,
+   "ve": 200000.0,
+   "ten": [
+    "Thác Dải Yếm",
+    "Tà Xùa"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 2.0,
+   "km_ngay": 104.32,
+   "tong": 8744500.39,
+   "ngay_thua": 3.0,
+   "ve": 200000.0,
+   "ten": [
+    "Thác Dải Yếm",
+    "Tà Xùa"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 104.32,
+    "khong_ai": 104.32
+   },
+   "van_hoa": {
+    "co_ai": 104.32,
+    "khong_ai": 104.32
+   },
+   "thien_nhien": {
+    "co_ai": 104.32,
+    "khong_ai": 104.32
+   }
+  }
+ },
+ "my_tho_ben_tre": {
+  "co_ai": {
+   "so_diem": 13.33,
+   "km_ngay": 146.5,
+   "tong": 11345900.98,
+   "ngay_thua": 0.0,
+   "ve": 0.0,
+   "ten": [
+    "Cồn Lân",
+    "Thiền Viện Trúc Lâm Chánh Giác",
+    "Quảng Trường Hùng Vương",
+    "Chùa Vĩnh Tràng",
+    "Công Viên Vĩnh Tràng",
+    "Sông Tiền",
+    "Chùa Phổ Đức",
+    "Chùa Phật Ân",
+    "Chùa Âng",
+    "Cồn Phụng",
+    "Làng Nổi Tân Lập",
+    "Chùa Từ Vân",
+    "Sông Vàm Cỏ Đông"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 13.67,
+   "km_ngay": 139.9,
+   "tong": 10843991.14,
+   "ngay_thua": 0.0,
+   "ve": 0.0,
+   "ten": [
+    "Cồn Lân",
+    "Chùa Âng",
+    "Cồn Phụng",
+    "Làng Nổi Tân Lập",
+    "Thiền Viện Trúc Lâm Chánh Giác",
+    "Chùa Phổ Đức",
+    "Nhà thờ chính tòa Mỹ Tho",
+    "Chùa Phật Ân",
+    "Quảng Trường Hùng Vương",
+    "Cú Lao Tân Nong",
+    "Chùa Vĩnh Tràng",
+    "Sông Tiền",
+    "Sông Vàm Cỏ Đông",
+    "Chùa Từ Vân",
+    "Công Viên Vĩnh Tràng"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 154.13,
+    "khong_ai": 137.08
+   },
+   "van_hoa": {
+    "co_ai": 147.82,
+    "khong_ai": 147.82
+   },
+   "thien_nhien": {
+    "co_ai": 137.54,
+    "khong_ai": 134.79
+   }
+  }
+ },
+ "ninh_thuan": {
+  "co_ai": {
+   "so_diem": 12.0,
+   "km_ngay": 121.49,
+   "tong": 10003847.09,
+   "ngay_thua": 0.33,
+   "ve": 510000.0,
+   "ten": [
+    "Vịnh Vĩnh Hy",
+    "Ninh Chữ",
+    "Trùng Sơn Cổ Tự",
+    "Tháp Chàm",
+    "Làng Gốm Bàu Trúc",
+    "Cà Ná",
+    "Vườn Quốc Gia Núi Chúa",
+    "Bảo Tàng Ninh Thuận",
+    "Đầm Nại",
+    "Núi Chúa",
+    "Tháp Pô Klong Garai",
+    "Cổ Thạch"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 12.0,
+   "km_ngay": 106.31,
+   "tong": 9546041.25,
+   "ngay_thua": 0.33,
+   "ve": 510000.0,
+   "ten": [
+    "Ninh Chữ",
+    "Trùng Sơn Cổ Tự",
+    "Tháp Pô Klong Garai",
+    "Tháp Chàm",
+    "Làng Gốm Bàu Trúc",
+    "Cà Ná",
+    "Bảo Tàng Ninh Thuận",
+    "Đầm Nại",
+    "Núi Chúa",
+    "Vịnh Vĩnh Hy",
+    "Vườn Quốc Gia Núi Chúa",
+    "Cổ Thạch"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 117.7,
+    "khong_ai": 102.65
+   },
+   "van_hoa": {
+    "co_ai": 127.12,
+    "khong_ai": 107.67
+   },
+   "thien_nhien": {
+    "co_ai": 119.65,
+    "khong_ai": 108.61
+   }
+  }
+ },
+ "phan_thiet": {
+  "co_ai": {
+   "so_diem": 12.67,
+   "km_ngay": 98.26,
+   "tong": 9025321.37,
+   "ngay_thua": 0.0,
+   "ve": 270000.0,
+   "ten": [
+    "Đồi Cát Bay Mũi Né",
+    "Làng Chài Mũi Né",
+    "Bãi Đá Ông Địa",
+    "Làng Chài Xưa",
+    "Núi Tà Cú",
+    "Lâu đài Rượu Vang",
+    "Chợ Phan Thiết",
+    "Di Tích Trường Dục Thanh",
+    "Bikini Beach",
+    "Vịnh Phan Thiết",
+    "Chùa Pháp Hội",
+    "Dinh Thầy Thím"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 13.33,
+   "km_ngay": 92.26,
+   "tong": 8924124.36,
+   "ngay_thua": 0.0,
+   "ve": 270000.0,
+   "ten": [
+    "Vịnh Phan Thiết",
+    "Di Tích Trường Dục Thanh",
+    "Làng Chài Xưa",
+    "Bãi Đá Ông Địa",
+    "Đồi Cát Bay Mũi Né",
+    "Làng Chài Mũi Né",
+    "Chợ Phan Thiết",
+    "Bikini Beach",
+    "Núi Tà Cú",
+    "Dinh Thầy Thím",
+    "Chùa Thiện Quang",
+    "Hòn Lao",
+    "Lâu đài Rượu Vang"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 105.83,
+    "khong_ai": 79.86
+   },
+   "van_hoa": {
+    "co_ai": 81.33,
+    "khong_ai": 90.32
+   },
+   "thien_nhien": {
+    "co_ai": 107.63,
+    "khong_ai": 106.59
+   }
+  }
+ },
+ "tphcm": {
+  "co_ai": {
+   "so_diem": 19.33,
+   "km_ngay": 90.89,
+   "tong": 8747853.3,
+   "ngay_thua": 0.0,
+   "ve": 243333.33,
+   "ten": [
+    "Bảo tàng Chứng tích chiến tranh",
+    "Dinh Độc Lập",
+    "Dinh Thống Đốc Nam Kỳ",
+    "Chợ Bến Thành",
+    "Nhà Thờ Đức Bà",
+    "Phố Đi Bộ Nguyễn Huệ",
+    "Bò Sữa Long Thành",
+    "Cầu Mống",
+    "Bến Bạch Đằng",
+    "Thảo Cầm Viên Sài Gòn",
+    "Suối Tiên",
+    "Chùa Vạn Linh",
+    "Địa đạo Củ Chi",
+    "Phật Thích Ca",
+    "Chợ Bình Tây",
+    "Chùa Bửu Quang",
+    "Chùa Phước Hải",
+    "Chùa Vĩnh Nghiêm",
+    "Tượng Phật Di Lặc",
+    "Đại Nam Văn Hiến"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 21.33,
+   "km_ngay": 70.92,
+   "tong": 7417250.1,
+   "ngay_thua": 0.0,
+   "ve": 165000.0,
+   "ten": [
+    "Dinh Độc Lập",
+    "Dinh Thống Đốc Nam Kỳ",
+    "Chợ Bến Thành",
+    "Phố Đi Bộ Nguyễn Huệ",
+    "Nhà Thờ Đức Bà",
+    "Diamond Plaza",
+    "Bảo tàng Chứng tích chiến tranh",
+    "Chùa Bà",
+    "Phật Thích Ca",
+    "Tượng Phật Thích Ca Mâu Ni",
+    "Chợ Bình Tây",
+    "Thánh thất Sài Gòn",
+    "Hồ Con Rùa",
+    "Suối Tiên",
+    "Bò Sữa Long Thành",
+    "Bến Bạch Đằng",
+    "Thảo Cầm Viên Sài Gòn",
+    "Lăng Lê Văn Duyệt",
+    "Chùa Vĩnh Nghiêm",
+    "Tượng Phật Di Lặc",
+    "Địa đạo Củ Chi"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 102.67,
+    "khong_ai": 70.65
+   },
+   "van_hoa": {
+    "co_ai": 94.46,
+    "khong_ai": 76.57
+   },
+   "thien_nhien": {
+    "co_ai": 75.55,
+    "khong_ai": 65.54
+   }
+  }
+ },
+ "tay_bac": {
+  "co_ai": {
+   "so_diem": 2.0,
+   "km_ngay": 81.29,
+   "tong": 7426996.25,
+   "ngay_thua": 3.0,
+   "ve": 50000.0,
+   "ten": [
+    "Đèo Khau Phạ",
+    "Nhà Tù Sơn La"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 2.0,
+   "km_ngay": 81.29,
+   "tong": 7426996.25,
+   "ngay_thua": 3.0,
+   "ve": 50000.0,
+   "ten": [
+    "Đèo Khau Phạ",
+    "Nhà Tù Sơn La"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 81.29,
+    "khong_ai": 81.29
+   },
+   "van_hoa": {
+    "co_ai": 81.29,
+    "khong_ai": 81.29
+   },
+   "thien_nhien": {
+    "co_ai": 81.29,
+    "khong_ai": 81.29
+   }
+  }
+ },
+ "tay_nguyen": {
+  "co_ai": {
+   "so_diem": 10.33,
+   "km_ngay": 121.23,
+   "tong": 10228810.4,
+   "ngay_thua": 0.33,
+   "ve": 180000.0,
+   "ten": [
+    "Chùa Sắc Tứ Khải Đoan",
+    "Bảo Tàng Đắk Lắk",
+    "Thác Dray Sap",
+    "Thác Dray Nur",
+    "Thác Gia Long",
+    "Làng Cà Phê Trung Nguyên",
+    "Bảo Tàng Thế Giới Cà Phê",
+    "Hồ Lắk",
+    "Chư Yang Sin",
+    "Buôn Jun"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 11.0,
+   "km_ngay": 145.88,
+   "tong": 10947569.7,
+   "ngay_thua": 0.67,
+   "ve": 180000.0,
+   "ten": [
+    "Làng Cà Phê Trung Nguyên",
+    "Bảo Tàng Thế Giới Cà Phê",
+    "Chùa Sắc Tứ Khải Đoan",
+    "Thác Dray Sap",
+    "Thác Dray Nur",
+    "Hồ Lắk",
+    "Nhà thờ chính tòa Ban Mê Thuột",
+    "Bảo Tàng Đắk Lắk",
+    "Chư Yang Sin",
+    "Buôn Jun",
+    "Thác Gia Long"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 109.34,
+    "khong_ai": 147.73
+   },
+   "van_hoa": {
+    "co_ai": 126.95,
+    "khong_ai": 145.6
+   },
+   "thien_nhien": {
+    "co_ai": 127.39,
+    "khong_ai": 144.32
+   }
+  }
+ },
+ "tay_ninh": {
+  "co_ai": {
+   "so_diem": 5.0,
+   "km_ngay": 45.21,
+   "tong": 5899484.95,
+   "ngay_thua": 1.0,
+   "ve": 10000.0,
+   "ten": [
+    "Tòa Thánh Tây Ninh",
+    "Núi Bà Đen",
+    "Chợ Long Hoa",
+    "Đền Bến Dược",
+    "Hồ Dầu Tiếng"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 5.0,
+   "km_ngay": 40.22,
+   "tong": 5752266.98,
+   "ngay_thua": 1.0,
+   "ve": 10000.0,
+   "ten": [
+    "Tòa Thánh Tây Ninh",
+    "Chợ Long Hoa",
+    "Đền Bến Dược",
+    "Hồ Dầu Tiếng",
+    "Núi Bà Đen"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 45.21,
+    "khong_ai": 40.22
+   },
+   "van_hoa": {
+    "co_ai": 45.21,
+    "khong_ai": 40.22
+   },
+   "thien_nhien": {
+    "co_ai": 45.21,
+    "khong_ai": 40.22
+   }
+  }
+ },
+ "vung_tau": {
+  "co_ai": {
+   "so_diem": 18.33,
+   "km_ngay": 83.02,
+   "tong": 7959470.93,
+   "ngay_thua": 0.0,
+   "ve": 136666.67,
+   "ten": [
+    "Đình Thần Thắng Tam",
+    "Nhà Lớn",
+    "Long Sơn",
+    "Thích Ca Phật Đài",
+    "Bãi Dâu",
+    "Bạch Dinh",
+    "Niết Bàn Tịnh Xá",
+    "Hải Đăng",
+    "Tượng Chúa Kitô Vua",
+    "Mũi Nghinh Phong",
+    "Bãi Sau",
+    "Tháp Tam Thắng",
+    "Núi Minh Đạm",
+    "Hòn Bà",
+    "Bảo Tàng Vũ Khí",
+    "Thiền Viện Chơn Không",
+    "Bãi Thùy Vân",
+    "Chợ Bà Rịa",
+    "Thiền Viện Thường Chiếu"
+   ],
+   "xau": []
+  },
+  "khong_ai": {
+   "so_diem": 19.67,
+   "km_ngay": 97.8,
+   "tong": 9512471.86,
+   "ngay_thua": 0.0,
+   "ve": 160000.0,
+   "ten": [
+    "Đình Thần Thắng Tam",
+    "Tháp Tam Thắng",
+    "Mũi Nghinh Phong",
+    "Niết Bàn Tịnh Xá",
+    "Bạch Dinh",
+    "Thích Ca Phật Đài",
+    "Nhà Lớn",
+    "Long Sơn",
+    "Bãi Sau",
+    "Bảo Tàng Vũ Khí",
+    "Hải Đăng",
+    "Thiền Viện Chơn Không",
+    "Núi Minh Đạm",
+    "Hồ Cốc",
+    "Hòn Bà",
+    "Tượng Chúa Kitô Vua",
+    "Bãi Dâu",
+    "Chợ Bà Rịa",
+    "Linh Sơn Cổ Tự",
+    "Thiền Viện Thường Chiếu"
+   ],
+   "xau": []
+  },
+  "loi": null,
+  "yeu_cau": {
+   "trung_tinh": {
+    "co_ai": 87.75,
+    "khong_ai": 107.24
+   },
+   "van_hoa": {
+    "co_ai": 92.5,
+    "khong_ai": 115.86
+   },
+   "thien_nhien": {
+    "co_ai": 68.82,
+    "khong_ai": 70.31
+   }
+  }
+ }
+}

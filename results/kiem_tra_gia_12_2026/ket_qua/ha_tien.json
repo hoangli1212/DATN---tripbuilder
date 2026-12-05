@@ -1,0 +1,87 @@
+{
+ "vung": "ha_tien",
+ "nguon": {
+  "bs_0": {
+   "url": "https://vinpearl.com/vi/thach-dong-ha-tien-dia-diem-du-lich-bi-an-noi-tieng",
+   "ngay": "",
+   "ten": "Vinpearl / Trung tâm xúc tiến du lịch Hà Tiên: vé vào khu di tích Thạch Động 20.000 đ"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Quần Đảo Hải Tặc",
+   "kl": "cong_cong",
+   "ghi": "quần đảo, đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Quần đảo Bà Lụa",
+   "kl": "cong_cong",
+   "ghi": "quần đảo, đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Bờ Đập",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Một",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Ngang",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Thơm Một",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Tre Vinh",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Đá Lửa",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Đước",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Đầm Dương",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Đầm Giếng",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Đốc",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Hòn Đụng",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng – tàu / tour tính riêng"
+  },
+  {
+   "ten": "Thạch Động",
+   "kl": "doi",
+   "gia": 20000,
+   "n": "bs_0"
+  },
+  {
+   "ten": "Núi Đá Dựng",
+   "kl": "chua_thay_phi"
+  }
+ ]
+}

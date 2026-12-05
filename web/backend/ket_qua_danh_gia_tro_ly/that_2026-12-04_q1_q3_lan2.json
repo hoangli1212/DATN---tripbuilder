@@ -1,0 +1,75 @@
+{
+ "che_do": "that",
+ "ngay": "2026-12-04",
+ "tom_tat": {
+  "so_cau": 2,
+  "dung_cong_cu": 1,
+  "ty_le_dung_cong_cu": 0.5,
+  "co_so_chua_doi_chieu": 0,
+  "loi": 0,
+  "tong_token": 5786,
+  "tb_token": 2893,
+  "tb_giay": 3.6,
+  "gui_ca_15": false,
+  "mo_hinh": "openai/gpt-oss-120b",
+  "hoi_quy": {
+   "so_cau": 0,
+   "dat": 0
+  }
+ },
+ "cau": [
+  {
+   "ma": 1,
+   "nhom": "Gợi ý nơi đến",
+   "cau": "Tháng 12 nên đi biển ở đâu?",
+   "can": [
+    [
+     "tim_diem_den"
+    ]
+   ],
+   "da_goi": [],
+   "dung_cong_cu": false,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 2141,
+   "giay": 1.2,
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_diem_den"
+   ],
+   "tra_loi": "Xin lỗi, hiện tại tôi không có dữ liệu để trả lời câu hỏi của bạn."
+  },
+  {
+   "ma": 3,
+   "nhom": "Chỗ ở / chi phí",
+   "cau": "Khách sạn 3 sao ở Đà Lạt khoảng bao nhiêu tiền?",
+   "can": [
+    [
+     "chi_phi_vung"
+    ],
+    [
+     "tim_web"
+    ]
+   ],
+   "da_goi": [
+    "chi_phi_vung",
+    "tim_web"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 3645,
+   "giay": 5.9,
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "Giá phòng khách sạn 3 sao ở Đà Lạt: khoảng **700.000 đ**/đêm (ước lượng của ứng dụng, dựa trên dữ liệu KAYAK). Đây là mức giá tham khảo; vui lòng kiểm tra lại tại khách sạn hoặc trang đặt phòng để có giá cập nhật nhất."
+  }
+ ],
+ "hoi_quy": []
+}

@@ -1,0 +1,22 @@
+{
+ "phien": 2,
+ "phien_dong_y": 0,
+ "phien_co_su_kien": 0,
+ "su_kien": 0,
+ "su_kien_theo_loai": {},
+ "lich_trinh_da_chot": 0,
+ "hanh_trinh_ngay": 0,
+ "phan_hoi": {},
+ "danh_gia_sao": {
+  "so": 0,
+  "trung_binh": null
+ },
+ "khao_sat": 0,
+ "SUS": {
+  "trung_binh": null,
+  "do_lech": null
+ },
+ "cau_hoi_1_5": {},
+ "cau_mong_muon": 0,
+ "hanh_trinh_theo_tap": {}
+}

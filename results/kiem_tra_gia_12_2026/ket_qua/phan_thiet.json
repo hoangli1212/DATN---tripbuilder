@@ -1,0 +1,58 @@
+{
+ "vung": "phan_thiet",
+ "nguon": {
+  "bs_0": {
+   "url": "https://vinwonders.com/vi/wonderpedia/news/lang-chai-phan-thiet/",
+   "ngay": "",
+   "ten": "Vinwonders: bảo tàng Làng Chài Xưa 100.000 đ/người, trẻ dưới 1 m miễn phí"
+  },
+  "bs_1": {
+   "url": "https://mia.vn/cam-nang-du-lich/khu-di-tich-truong-duc-thanh-18852",
+   "ngay": "",
+   "ten": "MIA.vn: khu di tích Trường Dục Thanh miễn phí tham quan"
+  },
+  "bs_2": {
+   "url": "https://mia.vn/cam-nang-du-lich/check-in-bikini-beach-phan-thiet-16820",
+   "ngay": "2024-12-31",
+   "ten": "MIA.vn: Bikini Beach (NovaWorld Phan Thiết) không thu vé vào cổng"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Làng Chài Mũi Né",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Hòn Lao",
+   "kl": "cong_cong",
+   "ghi": "đảo tự nhiên, không bán vé riêng"
+  },
+  {
+   "ten": "Đồi Cát Bay Mũi Né",
+   "kl": "cong_cong",
+   "ghi": "đồi cát công cộng; thuê xe địa hình tính riêng"
+  },
+  {
+   "ten": "Làng Chài Xưa",
+   "kl": "doi",
+   "gia": 100000,
+   "n": "bs_0"
+  },
+  {
+   "ten": "Núi Tà Cú",
+   "kl": "chua_thay_phi",
+   "ghi": "cáp treo tính riêng"
+  },
+  {
+   "ten": "Di Tích Trường Dục Thanh",
+   "kl": "mien_phi",
+   "n": "bs_1"
+  },
+  {
+   "ten": "Bikini Beach",
+   "kl": "mien_phi",
+   "ghi": "công viên nước Wonderland, Circus Land trong khu bán vé riêng",
+   "n": "bs_2"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "vung": "cat_tien",
+ "nguon": {
+  "bs_0": {
+   "url": "https://mia.vn/cam-nang-du-lich/thac-dambri-lac-vao-chon-bong-lai-giua-nui-rung-cao-nguyen-lam-dong-1345",
+   "ngay": "",
+   "ten": "MIA.vn: thác Đambri 200.000 đ người lớn, 100.000 đ trẻ em (gồm tiện ích, dịch vụ trong khu)"
+  },
+  "bs_1": {
+   "url": "https://www.foody.vn/dong-nai/suoi-mo-park",
+   "ngay": "",
+   "ten": "Foody: khu du lịch Suối Mơ (Tân Phú, Đồng Nai) 70.000 đ người lớn, ngày thường rẻ hơn cuối tuần"
+  },
+  "bs_2": {
+   "url": "https://vietnamcoracle.com/?p=10017",
+   "ngay": "",
+   "ten": "Vietnam Coracle – bình luận khách (không ghi ngày): khu du lịch Tea Bobla sau cải tạo thu vé 180.000 đ người lớn (bình luận trước đó 220.000 đ)"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Thác Đambri",
+   "kl": "doi",
+   "gia": 200000,
+   "tre": 100000,
+   "n": "bs_0"
+  },
+  {
+   "ten": "Suối Mơ",
+   "kl": "doi",
+   "gia": 70000,
+   "n": "bs_1"
+  },
+  {
+   "ten": "Thác Bobla",
+   "kl": "doi",
+   "gia": 180000,
+   "ghi": "nguồn là phản hồi của khách, cần kiểm lại",
+   "n": "bs_2"
+  },
+  {
+   "ten": "Suối Tre",
+   "kl": "chua_thay_phi",
+   "ghi": "hồ đập Suối Tre (Long Khánh)"
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "che_do": "that",
+ "ngay": "2026-12-04",
+ "tom_tat": {
+  "so_cau": 5,
+  "dung_cong_cu": 3,
+  "ty_le_dung_cong_cu": 0.6,
+  "co_so_chua_doi_chieu": 1,
+  "loi": 1,
+  "tong_token": 48762,
+  "tb_token": 9752,
+  "tb_giay": 12.8,
+  "gui_ca_15": false,
+  "mo_hinh": "openai/gpt-oss-120b",
+  "hoi_quy": {
+   "so_cau": 3,
+   "dat": 3
+  }
+ },
+ "cau": [
+  {
+   "ma": 1,
+   "nhom": "Gợi ý nơi đến",
+   "cau": "Tháng 12 nên đi biển ở đâu?",
+   "can": [
+    [
+     "tim_diem_den"
+    ]
+   ],
+   "da_goi": [
+    "thang_nen_di",
+    "thang_nen_di",
+    "thang_nen_di"
+   ],
+   "dung_cong_cu": false,
+   "so_chua_doi_chieu": [],
+   "loi": true,
+   "token": 8610,
+   "giay": 31.7,
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thong_tin_dia_diem",
+    "tim_diem_den",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "Trợ lý AI đang quá tải (vượt giới hạn gói miễn phí). Bạn thử lại sau ít phút nhé."
+  },
+  {
+   "ma": 3,
+   "nhom": "Chỗ ở / chi phí",
+   "cau": "Khách sạn 3 sao ở Đà Lạt khoảng bao nhiêu tiền?",
+   "can": [
+    [
+     "chi_phi_vung"
+    ],
+    [
+     "tim_web"
+    ]
+   ],
+   "da_goi": [
+    "tim_web"
+   ],
+   "dung_cong_cu": false,
+   "so_chua_doi_chieu": [
+    1000,
+    1999
+   ],
+   "loi": false,
+   "token": 4897,
+   "giay": 5.6,
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "Giá phòng khách sạn 3 sao tại Đà Lạt: khoảng **1.000 – 1.999 đồng/đêm cho 2 khách** (theo thông tin trên Facebook: “Giá chỉ từ 1.xxx / đêm/2 khách”, 2026). Đây là thông tin thu thập được trên web và chưa được kiểm chứng tại trang chính thức; bạn nên xác nhận lại giá tại khách sạn hoặc qua các kênh đặt phòng uy tín.\n\n⚠️ Con số 1.000, 1.999 không thấy trong dữ liệu vừa tra – hãy xem trực tiếp các trang bên dưới."
+  },
+  {
+   "ma": 6,
+   "nhom": "Giờ mở cửa",
+   "cau": "Văn Miếu mở cửa mấy giờ?",
+   "can": [
+    [
+     "thong_tin_dia_diem",
+     "tim_web"
+    ]
+   ],
+   "da_goi": [
+    "tim_web"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 4633,
+   "giay": 8.7,
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "Văn Miếu mở cửa từ **8 giờ sáng đến 22 giờ tối** mỗi ngày. (Thông tin từ trang thanglong.chinhphu.vn, ngày đăng không xác định – vui lòng kiểm tra lại tại trang chính thức hoặc quầy lễ tân)."
+  },
+  {
+   "ma": 7,
+   "nhom": "Tháng nên đi",
+   "cau": "Tháng mấy nên đi Hà Giang?",
+   "can": [
+    [
+     "thang_nen_di"
+    ]
+   ],
+   "da_goi": [
+    "thang_nen_di"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 5520,
+   "giay": 2.5,
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thong_tin_dia_diem",
+    "tim_diem_den",
+    "tim_web"
+   ],
+   "tra_loi": "Tháng **1, 2, 3, 4, 10, 11, 12** là thời gian “hợp” để đi Hà Giang (nhiệt độ ban ngày 12‑20 °C, lượng mưa ít). \n\n- Tháng **5‑9** là “lưu ý” vì có mưa nhiều, đặc biệt là tháng 5, 6, 7, 8. \n- Tháng 2 và tháng 4 có ngày lễ (Tết Nguyên Đán, Giỗ Tổ Hùng Vương…) nên có thể đông khách. \n\nVì vậy, nếu muốn thời tiết dễ chịu và tránh mưa, nên chọn **tháng 1‑4** hoặc **tháng 10‑12**."
+  },
+  {
+   "ma": 9,
+   "nhom": "Đi lại",
+   "cau": "Vé xe giường nằm Hà Nội đi Sa Pa giá bao nhiêu?",
+   "can": [
+    [
+     "tim_web"
+    ]
+   ],
+   "da_goi": [
+    "tim_web",
+    "tim_web"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 8961,
+   "giay": 15.4,
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "Giá vé xe giường nằm Hà Nội → Sa Pa hiện có các mức tham khảo sau trên web:\n\n- **≈ 250.000 đ** – Trip.com (2026) ghi “chỉ từ khoảng 250.000 VNĐ/vé”. \n- **≈ 320.000 đ** – Bài đăng trên Facebook (Nguyễn Hồng) (2026) liệt kê “Hà Nội đi Sapa + Giường nằm\u0001 320 k”. \n- **≈ 400.001 đ** – Vexere.com (2026) đưa ra mức “giường nằm: 400 001 đ/vé”.\n\n> Đây là thông tin thu thập được từ các trang web; giá vé thực tế có thể thay đổi tùy nhà xe, thời gian đặt và các chương trình khuyến mãi. Bạn nên kiểm tra lại tại website chính thức của nhà xe hoặc các kênh bán vé để có mức giá cập nhật nhất."
+  }
+ ],
+ "hoi_quy": [
+  {
+   "ma": "q1",
+   "cau": "Gợi ý chỗ leo núi săn mây tháng 10",
+   "da_goi": [
+    "tim_diem_den"
+   ],
+   "du_cong_cu": true,
+   "cam_con": [],
+   "dat": true,
+   "loi": false,
+   "token": 4964,
+   "tra_loi": "**Gợi ý chỗ leo núi săn mây tháng 10**\n\n1. **Sa Pa (Lào Cai)** – Đỉnh Fansipan, Đèo Ô Quy Hồ và Thung Lũng Mường Hoa thường có sương mù dày đặc vào cuối tháng 10, thích hợp cho “săn mây”. \n2. **Đà Lạt (Lâm Đồng)** – Mùa mưa rào (≈12 % ngày mưa to) trong tháng 10, các đỉnh như Lang Biang, Thác Datanla thường xuất hiện mây bao phủ, tạo cảnh tượng “săn mây” lãng mạn. \n3. **Mộc Châu (Sơn La)** – Vườn quốc gia Xuân Sơn và đỉnh núi Tây Cốc vào tháng 10 thường có sương mù nhẹ, thích hợp cho việc ngắm mây trên cao. \n\n**Lưu ý quan trọng:** Tháng 10 ở các khu vực miền núi phía Bắc và cao nguyên có khả n"
+  },
+  {
+   "ma": "q2",
+   "cau": "Chùa Cầu Hội An gần đây có quán ăn nào ngon?",
+   "da_goi": [
+    "quanh_dia_diem"
+   ],
+   "du_cong_cu": true,
+   "cam_con": [],
+   "dat": true,
+   "loi": false,
+   "token": 5921,
+   "tra_loi": "Gần Chùa Cầu Hội An có một số quán ăn được du khách đánh giá tốt:\n\n- **Giếng Bá Lễ** – bánh xèo, nem lụi; cách 0,6 km, giá 80 000‑150 000 đ/người, mở 10:00‑22:00, địa chỉ 45/51 Trần Hưng Đạo. \n- **Bánh Mì Madam Khánh** – bánh mì; cách 0,6 km, giá 25 000‑50 000 đ/người, mở 06:30‑19:00, địa chỉ 115 Trần Cao Vân. \n- **Cơm Gà Ty** – cơm gà Hội An; cách 0,7 km, giá 40 000‑70 000 đ/người, mở 10:00‑21:00, địa chỉ 27 Phan Châu Trinh. \n- **Cơm Gà Bà Buội** – cơm gà Hội An; cách 0,7 km, giá 40 000‑70 000 đ/người, mở 10:00‑21:00, địa chỉ 22 Phan Châu Trinh. \n\n(Thông tin từ nguồn ứng dụng, dựa trên các qu"
+  },
+  {
+   "ma": "q3",
+   "cau": "Phú Quốc thuộc tỉnh nào, tháng 3 đi được không?",
+   "da_goi": [
+    "thang_nen_di"
+   ],
+   "du_cong_cu": true,
+   "cam_con": [],
+   "dat": true,
+   "loi": false,
+   "token": 5256,
+   "tra_loi": "Phú Quốc hiện thuộc tỉnh **An Giang** (trước 7/2025 là Kiên Giang). \n\nTheo dữ liệu thời tiết, tháng 3 được đánh giá **hợp** để đi, thích hợp cho việc tắm biển. Không có lễ hội lớn hay đông khách đặc biệt trong tháng này. \n\nBạn có muốn lên lịch chi tiết cho chuyến đi Phú Quốc không? (cần số ngày, số người, ngân sách)."
+  }
+ ]
+}

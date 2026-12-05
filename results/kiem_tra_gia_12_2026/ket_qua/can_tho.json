@@ -1,0 +1,34 @@
+{
+ "vung": "can_tho",
+ "nguon": {
+  "bs_0": {
+   "url": "https://www.finhay.com.vn/cam-nang-du-lich-can-tho",
+   "ngay": "2026",
+   "ten": "Finhay (cẩm nang Cần Thơ 2026): làng du lịch Mỹ Khánh vé cổng ~99.000 đ người lớn"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Làng du lịch Mỹ Khánh",
+   "kl": "doi",
+   "gia": 99000,
+   "ghi": "chưa gồm trò chơi bên trong",
+   "n": "bs_0"
+  },
+  {
+   "ten": "Chợ Nổi Cái Răng",
+   "kl": "chua_thay_phi",
+   "ghi": "chợ không bán vé; thuê thuyền tính riêng"
+  },
+  {
+   "ten": "Vườn Mận",
+   "kl": "cong_cong",
+   "ghi": "công viên (OSM leisure=park)"
+  },
+  {
+   "ten": "Vườn Sinh Thái",
+   "kl": "chua_thay_phi",
+   "ghi": "tên chung trên OSM, không xác định được khu vườn cụ thể"
+  }
+ ]
+}

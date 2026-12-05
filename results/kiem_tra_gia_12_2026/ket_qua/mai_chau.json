@@ -1,0 +1,29 @@
+{
+ "vung": "mai_chau",
+ "nguon": {
+  "bs_0": {
+   "url": "https://vinpearl.com/vi/du-lich-suoi-ca-than-thanh-hoa-hanh-trinh-ly-ky-kham-pha-bi-an-tu-nhien",
+   "ngay": "",
+   "ten": "Vinpearl / MIA.vn: suối cá thần Cẩm Lương 20.000 đ người lớn, 10.000 đ trẻ em"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Bản Lác",
+   "kl": "cong_cong",
+   "ghi": "bản làng, không bán vé"
+  },
+  {
+   "ten": "Tượng Đài Bác Hồ",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Suối Cá Thần Cẩm Lương",
+   "kl": "doi",
+   "gia": 20000,
+   "tre": 10000,
+   "ghi": "xe điện ~27.000 đ khứ hồi",
+   "n": "bs_0"
+  }
+ ]
+}

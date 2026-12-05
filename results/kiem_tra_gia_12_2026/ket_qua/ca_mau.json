@@ -1,0 +1,24 @@
+{
+ "vung": "ca_mau",
+ "nguon": {
+  "bs_0": {
+   "url": "https://vuonqgumh.camau.gov.vn/wps/portal/?1dmy&page=tct.chitiet&urile=wcm:path:/vqgumhlibrary/tttdtvqgmcm/dlst/tuan56",
+   "ngay": "",
+   "ten": "Bảng giá dịch vụ của Vườn quốc gia U Minh Hạ: vé vào cổng 10.000 đ/người"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Bán đảo Cà Mau",
+   "kl": "cong_cong",
+   "ghi": "vùng địa lý, không bán vé"
+  },
+  {
+   "ten": "Vườn Quốc Gia U Minh Hạ",
+   "kl": "doi",
+   "gia": 10000,
+   "ghi": "vỏ lãi tham quan rừng 300.000 đ/chuyến (tối đa 8 người)",
+   "n": "bs_0"
+  }
+ ]
+}

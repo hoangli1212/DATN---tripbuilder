@@ -1,0 +1,18 @@
+{
+ "hue": {
+  "vung": "hue",
+  "ten": "Huế",
+  "khung": [
+   107.4747,
+   16.1778,
+   108.0301,
+   16.5938
+  ],
+  "zoom": 14,
+  "so_o": 737,
+  "kich_thuoc": 3278947,
+  "ban_dung": "20261122",
+  "ngay_tao": "2026-11-22",
+  "nguon": "© OpenStreetMap (ODbL) · Protomaps"
+ }
+}

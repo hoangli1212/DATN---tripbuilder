@@ -1,0 +1,116 @@
+{
+ "vung": "ha_long",
+ "nguon": {
+  "bs_0": {
+   "url": "https://vtcnews.vn/cong-vien-rong-sun-world-ha-long-mo-cua-tro-lai-gia-ve-chi-150-000-dong-ar1007257.html",
+   "ngay": "2026-03-12",
+   "ten": "VTC News 12/03/2026: Công viên Rồng Sun World Hạ Long mở lại, vé 150.000 đ/người, trẻ dưới 1 m miễn phí"
+  },
+  "bs_1": {
+   "url": "https://mia.vn/cam-nang-du-lich/bao-tang-quang-ninh-ha-long-18837",
+   "ngay": "2026",
+   "ten": "MIA.vn (2026): Bảo tàng Quảng Ninh người lớn 40.000 đ, học sinh – sinh viên 20.000 đ, trẻ từ 1,2 m 10.000 đ"
+  },
+  "bs_2": {
+   "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/vinh-ha-long",
+   "ngay": "",
+   "ten": "Junglebosstours / Vinwonders: vé tham quan vịnh Hạ Long tuyến 1 từ 290.000 đ/người, chưa gồm tàu"
+  },
+  "bs_3": {
+   "url": "https://congly.vn/mien-phi-cap-treo-len-yen-tu-vao-ngay-van-hoa-viet-nam-24-11-547725.html",
+   "ngay": "2026-11",
+   "ten": "Báo chí 11/2026: cáp treo Yên Tử khứ hồi chặng Giải Oan – chùa Hoa Yên 320.000 đ/người; phí tham quan Yên Tử 0 đ (NQ 101/2026/NQ-HĐND Quảng Ninh)"
+  },
+  "bs_4": {
+   "url": "https://congly.vn/mien-phi-cap-treo-len-yen-tu-vao-ngay-van-hoa-viet-nam-24-11-547725.html",
+   "ngay": "2026-11",
+   "ten": "Báo chí 11/2026: cáp treo Yên Tử khứ hồi cả 2 tuyến (Giải Oan – Hoa Yên – chùa Đồng) 390.000 đ/người; phí tham quan Yên Tử 0 đ 2026–2028 (NQ 101/2026/NQ-HĐND)"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Đảo Ti Tốp",
+   "kl": "trong_ve",
+   "cha": "vé tham quan vịnh Hạ Long"
+  },
+  {
+   "ten": "Hòn Gà Chọi",
+   "kl": "trong_ve",
+   "cha": "vé tham quan vịnh Hạ Long"
+  },
+  {
+   "ten": "Hòn Vạy Trong",
+   "kl": "trong_ve",
+   "cha": "vé tham quan vịnh Hạ Long"
+  },
+  {
+   "ten": "Île des Merveilles",
+   "kl": "trong_ve",
+   "cha": "vé tham quan vịnh Hạ Long"
+  },
+  {
+   "ten": "Vịnh Bái Tử Long",
+   "kl": "khong_ro",
+   "ghi": "có thu phí tham quan vịnh (QĐ 2269/2013/QĐ-UBND Quảng Ninh, chung với vịnh Hạ Long) nhưng chưa tìm được mức phí hiện hành; tàu / tour từ Cái Rồng – Ao Tiên tính riêng"
+  },
+  {
+   "ten": "Công viên Rồng Hạ Long",
+   "kl": "doi",
+   "gia": 150000,
+   "n": "bs_0"
+  },
+  {
+   "ten": "Phi Long Thần Tốc",
+   "kl": "trong_ve",
+   "cha": "Công viên Rồng Hạ Long (150.000 đ)"
+  },
+  {
+   "ten": "Bảo Tàng Quảng Ninh",
+   "kl": "doi",
+   "gia": 40000,
+   "tre": 10000,
+   "n": "bs_1"
+  },
+  {
+   "ten": "Vịnh Hạ Long",
+   "kl": "giu",
+   "gia": 290000,
+   "ghi": "phí theo Nghị quyết 51/2025/NQ-HĐND Quảng Ninh; tàu tính riêng",
+   "n": "bs_2"
+  },
+  {
+   "ten": "Chùa Hoa Yên",
+   "kl": "doi",
+   "gia": 320000,
+   "ghi": "giá là cáp treo lên chùa",
+   "n": "bs_3"
+  },
+  {
+   "ten": "Núi Yên Tử",
+   "kl": "doi",
+   "gia": 390000,
+   "n": "bs_4"
+  },
+  {
+   "ten": "Nhà Hát Lớn Hải Phòng",
+   "kl": "chua_thay_phi"
+  },
+  {
+   "ten": "Tuyệt Tình Cốc",
+   "kl": "chua_thay_phi"
+  },
+  {
+   "ten": "Khu dự trữ sinh quyển châu thổ sông Hồng",
+   "kl": "chua_thay_phi"
+  },
+  {
+   "ten": "Vườn quốc gia Bái Tử Long",
+   "kl": "chua_thay_phi"
+  },
+  {
+   "ten": "Hòn Dáu",
+   "kl": "chua_thay_phi",
+   "ghi": "đảo có hải đăng ngoài Đồ Sơn – tàu ra đảo tính riêng"
+  }
+ ]
+}

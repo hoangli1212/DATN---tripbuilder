@@ -1,0 +1,56 @@
+{
+ "vung": "phong_nha",
+ "nguon": {
+  "pn": {
+   "url": "https://www.vietnamtourism.com/vi/ve-vuon-quoc-gia-phong-nha-ke-bang-huong-dan-gia-2026-va-cac",
+   "ngay": "2026",
+   "ten": "Vé Vườn quốc gia Phong Nha – Kẻ Bàng: hướng dẫn giá 2026 (động Phong Nha 150.000 đ + thuyền 550.000 đ/thuyền)"
+  },
+  "td": {
+   "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dong-thien-duong-quang-binh",
+   "ngay": "2026",
+   "ten": "Động Thiên Đường: giá vé 2026 – 250.000 đ/người"
+  },
+  "bs_2": {
+   "url": "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/eight-ladies-cave",
+   "ngay": "",
+   "ten": "Vietnam Airlines: di tích tưởng niệm, không bán vé (khách có thể đóng góp tùy tâm)"
+  },
+  "bs_3": {
+   "url": "https://vinpearl.com/en/hang-tien-cave-quang-binh",
+   "ngay": "",
+   "ten": "Vinpearl: Hang Tiên chỉ tham quan theo tour Oxalis – tour 1 ngày (HT1) 2.000.000 đ/người; tour Hang Tiên – Tú Làn 5.200.000–5.800.000 đ"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Động Phong Nha",
+   "kl": "giu",
+   "gia": 150000,
+   "n": "pn",
+   "ghi": "vé vào động; thuyền 550.000 đ/thuyền tính riêng"
+  },
+  {
+   "ten": "Hang Thiên Đường",
+   "kl": "doi",
+   "gia": 250000,
+   "n": "td"
+  },
+  {
+   "ten": "Tượng Đài Mẹ Suốt",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Hang Tám Cô",
+   "kl": "mien_phi",
+   "n": "bs_2"
+  },
+  {
+   "ten": "Hang Tiên",
+   "kl": "doi",
+   "gia": 2000000,
+   "ghi": "giá tour, có thể đã thay đổi",
+   "n": "bs_3"
+  }
+ ]
+}

@@ -1,0 +1,482 @@
+[
+ {
+  "id": 0,
+  "cau": "Nói nhanh đi, tôi không có nhiều thời gian đâu. Tôi muốn biết thời gian tham quan tự do là bao lâu?"
+ },
+ {
+  "id": 1,
+  "cau": "Tôi muốn biết thêm thông tin về cách chế biến món cháo ếch Singapore"
+ },
+ {
+  "id": 2,
+  "cau": "Ngoài ra, mình còn muốn mua thêm một số món quà lưu niệm cho bạn bè nữa, bạn có thể gợi ý thêm cho mình không?"
+ },
+ {
+  "id": 3,
+  "cau": "Tôi thích các hoạt động ngoài trời và mua sắm ở những nơi sang trọng."
+ },
+ {
+  "id": 4,
+  "cau": "Tôi muốn biết thêm thông tin về các tiện nghi giải trí có tại khách sạn."
+ },
+ {
+  "id": 5,
+  "cau": "Giá tour du lịch Đồi Penang và Đền Thờ: Đền Kek Lok Si & Tàu hỏa leo núi Đồi Penang này là bao nhiêu?"
+ },
+ {
+  "id": 6,
+  "cau": "Tôi không hài lòng với câu trả lời đó. Tôi muốn biết thêm về các hoạt động giải trí và mua sắm sản phẩm du lịch tại Top 4 địa điểm du lịch Berlin - Đức lấy cảm hứng từ bức tường Berlin"
+ },
+ {
+  "id": 7,
+  "cau": "Toan Thang Hotel có những hoạt động giải trí nào?"
+ },
+ {
+  "id": 8,
+  "cau": "Xin chào, tôi muốn biết thời gian di chuyển từ khách sạn Adina Hotel đến Bãi biển Mỹ Khê."
+ },
+ {
+  "id": 9,
+  "cau": "Chào bạn, mình có thể tham khảo thông tin về tour du lịch Thái Lan: Bangkok - Pattaya (Vườn lan Nong Nooch, tặng Show Colosseum và Buffet tại BaiYoke Sky) không?"
+ },
+ {
+  "id": 10,
+  "cau": "Chào bạn, thời gian di chuyển của chuyến du lịch Chùa Ba Vàng - Yên Tử khởi hành từ Hà Nội là bao lâu?"
+ },
+ {
+  "id": 11,
+  "cau": "Tôi muốn biết thời gian di chuyển của T-Maison Riad Villa Vũng Tàu 4pn từ Vũng Tàu đến Thành phố Hồ Chí Minh"
+ },
+ {
+  "id": 12,
+  "cau": "Tôi muốn biết thông tin về chính sách hành lý của tour Úc 5N4Đ: Khám phá Sydney - Vịnh Watsons - Free Day"
+ },
+ {
+  "id": 13,
+  "cau": "Tuyệt quá! Tôi sẽ có thể tận dụng tối đa thời gian của mình để khám phá Osaka. Ngoài ra, tôi có thể dành thời gian rảnh để làm gì nữa ở khách sạn?"
+ },
+ {
+  "id": 14,
+  "cau": "Tôi rất bực mình khi không biết phương tiện di chuyển của tour du lịch Thái Lan: Bangkok - Pattaya (Vườn lan Nong Nooch, tặng Show Colosseum và Buffet tại BaiYoke Sky)"
+ },
+ {
+  "id": 15,
+  "cau": "Cảm ơn bạn rất nhiều vì đã giải đáp những thắc mắc của tôi. Tôi rất mong chờ được đến Khách Sạn Icon Saigon - Lifestyle Design và trải nghiệm những dịch vụ tuyệt vời tại đây."
+ },
+ {
+  "id": 16,
+  "cau": "Tôi rất thích khách sạn này, nhưng tôi không biết cần chuẩn bị những giấy tờ gì khi nhận phòng?"
+ },
+ {
+  "id": 17,
+  "cau": "Tôi muốn biết lịch trình chi tiết của tour Pháp - Bỉ - Hà Lan: Trấn cổ Bruges, Lễ hội hoa Tulip Keukenhof (Giá đã bao gồm Lệ phí visa) trong ngày thứ 6."
+ },
+ {
+  "id": 18,
+  "cau": "Những điểm tham quan nào là nổi bật nhất trong chuyến đi này?"
+ },
+ {
+  "id": 19,
+  "cau": "Mình muốn biết thêm thông tin về phụ phí của tour Trong Ngày | Tham Quan Cố Đô Huế (Từ Đà Nẵng) được không?"
+ },
+ {
+  "id": 20,
+  "cau": "Tôi muốn biết chi tiết hơn về các hoạt động giải trí và mua sắm đó"
+ },
+ {
+  "id": 21,
+  "cau": "Vậy thời điểm nào là thích hợp nhất để du lịch tại Khách Sạn Lantana Boutique Hội An?"
+ },
+ {
+  "id": 22,
+  "cau": "Cho mình hỏi ở Newstyle Hanoi Hotel & Apartment có những hoạt động giải trí nào?"
+ },
+ {
+  "id": 23,
+  "cau": "Ở Khao Yai có những món quà lưu niệm nào đặc trưng?"
+ },
+ {
+  "id": 24,
+  "cau": "Tôi thích Mai Morn Resort, tôi muốn biết thông tin về ngôn ngữ được sử dụng tại khu nghỉ dưỡng."
+ },
+ {
+  "id": 25,
+  "cau": "Tôi muốn biết về yêu cầu hồ sơ và giấy tờ cần thiết khi đặt phòng tại khách sạn Hotel Mono (SG Clean) này."
+ },
+ {
+  "id": 26,
+  "cau": "Ồ! Mình rất thích sản phẩm này. Vậy hãy cho mình biết thêm về các dịch vụ tiện ích của Ngaunhien's house nhé!"
+ },
+ {
+  "id": 27,
+  "cau": "Vậy yêu cầu về hồ sơ và giấy tờ cần thiết để đặt phòng tại H HOSTEL Itaewon là gì?"
+ },
+ {
+  "id": 28,
+  "cau": "Tôi muốn mua một món quà lưu niệm độc đáo ở Bali"
+ },
+ {
+  "id": 29,
+  "cau": "Mình rất thích phòng suite. Vậy giá phòng suite là bao nhiêu?"
+ },
+ {
+  "id": 30,
+  "cau": "Mình muốn biết thêm thông tin về các địa điểm vui chơi du lịch nổi tiếng gần khách sạn Ecstasy Nha Trang?"
+ },
+ {
+  "id": 31,
+  "cau": "Tôi muốn biết yêu cầu về hồ sơ và giấy tờ cần thiết cho tour du lịch ở Bali."
+ },
+ {
+  "id": 32,
+  "cau": "Tôi muốn hỏi lịch khởi hành của tour Thái Lan: Pattaya - Bangkok (Khám phá Thủy cung Underwater World Pattaya, Tặng Buffet tại BaiYoke Sky) khi nào?"
+ },
+ {
+  "id": 33,
+  "cau": "Tôi muốn biết thêm về yêu cầu về hồ sơ và giấy tờ cần thiết khi đặt phòng tại Neva Hotel Nha Trang."
+ },
+ {
+  "id": 34,
+  "cau": "Vậy thì tôi có thể đặt tour Khách sạn TTC Premium Phan Thiết với thời gian tự do tham quan là 1 ngày không?"
+ },
+ {
+  "id": 35,
+  "cau": "Wow, nhiều điểm tham quan quá. Mình có thể mua sắm ở đâu gần khách sạn không?"
+ },
+ {
+  "id": 36,
+  "cau": "Tôi muốn biết hồ sơ và giấy tờ cần thiết khi đặt phòng khách sạn Karon Living Room Hotel (SHA Plus+)?"
+ },
+ {
+  "id": 37,
+  "cau": "Sao lại tùy thuộc vào lịch trình cụ thể của tour? Tôi cần biết chính xác thời gian tự do tham quan ở mỗi địa điểm là bao lâu."
+ },
+ {
+  "id": 38,
+  "cau": "Tôi muốn biết thêm thông tin về các hoạt động giải trí về đêm trong tour."
+ },
+ {
+  "id": 39,
+  "cau": "Tôi muốn biết thêm thông tin về điện áp và ổ cắm ở Hồ Mây Resort."
+ },
+ {
+  "id": 40,
+  "cau": "Tôi đã đặt tour du lịch Vũng Tàu - Sắc Màu Biển Xanh, nhưng tôi lo lắng về các khoản phụ phí phát sinh."
+ },
+ {
+  "id": 41,
+  "cau": "Tôi muốn biết thêm thông tin về thời gian tự do tham quan trong tour."
+ },
+ {
+  "id": 42,
+  "cau": "Tôi muốn biết thêm thông tin về các hoạt động giải trí và mua sắm khi sử dụng Thẻ ăn uống Sentosa | Singapore."
+ },
+ {
+  "id": 43,
+  "cau": "Tôi thấy bực bội khi không có thông tin về thời gian tự do tham quan. Anh có thể giúp tôi không?"
+ },
+ {
+  "id": 44,
+  "cau": "Tôi có được tham gia các hoạt động giải trí nào không?"
+ },
+ {
+  "id": 45,
+  "cau": "Tôi muốn biết thêm thông tin về các hoạt động giải trí và mua sắm khi đi du lịch nước ngoài. Bạn có thể cung cấp cho tôi một số gợi ý không?"
+ },
+ {
+  "id": 46,
+  "cau": "Tôi muốn mua một số quà lưu niệm để tặng bạn bè và gia đình. Bạn có thể giới thiệu cho tôi một số địa điểm mua sắm uy tín không?"
+ },
+ {
+  "id": 47,
+  "cau": "Tôi rất thích chuyến đi này. Tôi có thể đặt tour ngay bây giờ không?"
+ },
+ {
+  "id": 48,
+  "cau": "Mình có thể biết thêm thông tin về các điểm tham quan trong tour du lịch này không?"
+ },
+ {
+  "id": 49,
+  "cau": "Tôi muốn mua một số quà lưu niệm để tặng bạn bè và gia đình sau chuyến đi. Bạn có thể cho tôi biết những món quà lưu niệm nào được ưa chuộng nhất tại Namaka Resort Kamala không?"
+ },
+ {
+  "id": 50,
+  "cau": "Xin chào, tôi muốn biết lịch trình chi tiết của tour du lịch Nha Trang | Vin Wonders | Đảo Khỉ."
+ },
+ {
+  "id": 51,
+  "cau": "Tôi muốn hỏi về chương trình du lịch Nha Trang - Chùa Long Sơn - Biển Nhũ Tiên - Vinwonder - Làng Gốm Bàu Trúc - Khám Phá Cao Tốc Mới - Kích Cầu Du Lịch. Có hoạt động nào phù hợp cho trẻ em không?"
+ },
+ {
+  "id": 52,
+  "cau": "Tôi muốn biết các yêu cầu về hồ sơ và giấy tờ cần thiết khi đi tour Toke Menjangan Homestay."
+ },
+ {
+  "id": 53,
+  "cau": "Tôi rất bực mình khi phải đi bộ quá nhiều trong tour. Tôi không thích đi bộ và điều này khiến tôi rất mệt mỏi."
+ },
+ {
+  "id": 54,
+  "cau": "Tôi muốn biết thêm về những món quà lưu niệm thủ công địa phương."
+ },
+ {
+  "id": 55,
+  "cau": "Vâng, tôi muốn biết thêm thông tin về khách sạn này. Tôi cũng muốn biết thêm về các yêu cầu về hồ sơ và giấy tờ cần thiết để đặt phòng tại khách sạn này."
+ },
+ {
+  "id": 56,
+  "cau": "Tour này có vẻ không được tự do tham quan, vậy nếu tôi muốn đi đâu thì đi được không?"
+ },
+ {
+  "id": 57,
+  "cau": "Tôi rất thích biển, vậy ở Đà Nẵng có bãi biển nào đẹp không?"
+ },
+ {
+  "id": 58,
+  "cau": "Tôi muốn biết thêm về thời gian tự do tham quan trong tour"
+ },
+ {
+  "id": 59,
+  "cau": "Xin chào, tôi muốn tìm hiểu thêm về Quà lưu niệm và Thời gian tự do tham quan của KK Inn Hotel Ampang"
+ },
+ {
+  "id": 60,
+  "cau": "Thật tuyệt! Tôi rất ấn tượng với những thông tin này. Tôi muốn hỏi thêm về các điểm tham quan trong tour."
+ },
+ {
+  "id": 61,
+  "cau": "Tôi muốn hỏi thêm về lịch trình tham quan của khách sạn. Khách sạn có cung cấp tour du lịch trong ngày không?"
+ },
+ {
+  "id": 62,
+  "cau": "Tôi muốn biết thêm thông tin về các điểm tham quan trong tour du lịch Miền Tây: Cần Thơ - Cà Mau - Đất Mũi - Bạc Liêu - Sóc Trăng - tham quan vườn trái cây - Mùng 4 Tết."
+ },
+ {
+  "id": 63,
+  "cau": "Tôi muốn biết chi tiết về hồ sơ và giấy tờ cần thiết khi đặt phòng tại Full House Hotel Nha Trang."
+ },
+ {
+  "id": 64,
+  "cau": "Tôi muốn biết về các hoạt động giải trí và mua sắm ở Duy Khang Hotel!"
+ },
+ {
+  "id": 65,
+  "cau": "Tuyệt quá! Trong tour này có những hoạt động giải trí nào?"
+ },
+ {
+  "id": 66,
+  "cau": "Tôi không thích đi tour theo nhóm."
+ },
+ {
+  "id": 67,
+  "cau": "Có thể kể tên một số địa điểm tham quan nổi tiếng ở Chiang Mai không?"
+ },
+ {
+  "id": 68,
+  "cau": "Tôi muốn biết thêm thông tin về các hoạt động giải trí buổi tối trong tour."
+ },
+ {
+  "id": 69,
+  "cau": "Tôi muốn biết thời gian tự do tham quan tại Sun Inns Hotel Cheras Batu 11 Balakong là bao lâu?"
+ },
+ {
+  "id": 70,
+  "cau": "Tôi muốn biết thời gian tự do tham quan của vé máy bay giá rẻ đi Đà Lạt từ Sài Gòn"
+ },
+ {
+  "id": 71,
+  "cau": "Giá của sản phẩm du lịch Thương Mại Quốc Tế lần Thứ 134 | Hội Chợ Canton Fair này là bao nhiêu?"
+ },
+ {
+  "id": 72,
+  "cau": "My Hotel Phuket có những hoạt động giải trí nào?"
+ },
+ {
+  "id": 73,
+  "cau": "Tôi muốn hỏi về tour du lịch Indonesia - Bali: Đền suối thiêng Tampak Siring và Thác nước Blangsinga."
+ },
+ {
+  "id": 74,
+  "cau": "Tôi muốn tìm hiểu về đồ bị cấm và thời gian tự do tham quan ở An Phú Hà Nội Hotel & Spa."
+ },
+ {
+  "id": 75,
+  "cau": "Tôi muốn biết thông tin về lịch trình chi tiết và thời gian tự do tham quan của tour Noah Villa & Chapel."
+ },
+ {
+  "id": 76,
+  "cau": "Ồ, lịch trình này thật tuyệt vời! Tôi rất thích các hoạt động ngoài trời và khám phá những địa điểm mới. Tôi nghĩ rằng tôi sẽ có một khoảng thời gian tuyệt vời trong tour này."
+ },
+ {
+  "id": 77,
+  "cau": "Tôi không hài lòng về thời gian tự do tham quan. Tôi muốn có thêm thời gian tự do để khám phá Đà Lạt."
+ },
+ {
+  "id": 78,
+  "cau": "Giá cho Vé Miễn xếp hàng tham quan Bảo tàng Vatican & nhà nguyện Sistine kèm hướng dẫn thoại là bao nhiêu?"
+ },
+ {
+  "id": 79,
+  "cau": "Tôi rất buồn khi biết rằng khách sạn này không có hồ bơi. Tôi đã rất mong đợi được bơi lội trong hồ bơi."
+ },
+ {
+  "id": 80,
+  "cau": "Tôi có thể tham gia các hoạt động giải trí nào ở bãi biển gần Khách sạn Yes?"
+ },
+ {
+  "id": 81,
+  "cau": "Tôi muốn biết thêm thông tin về các hoạt động giải trí tại Pacific Beach Resort."
+ },
+ {
+  "id": 82,
+  "cau": "Chúng tôi đã đến thăm một số ngôi chùa, một khu chợ nổi và một bãi biển. Nhưng tất cả đều rất đông đúc và ồn ào."
+ },
+ {
+  "id": 83,
+  "cau": "Tôi muốn biết loại hình du lịch của tour Thái Lan: Pattaya - Bangkok (Vườn lan Nong Nooch, tặng Show Colosseum và Buffet tại BaiYoke Sky)."
+ },
+ {
+  "id": 84,
+  "cau": "Tôi muốn biết thêm về yêu cầu về hồ sơ và giấy tờ cần thiết khi đặt phòng tại A25 Hotel - 197 Thanh Nhan"
+ },
+ {
+  "id": 85,
+  "cau": "Tôi đang lo lắng về những hoạt động giải trí mà Chiu Home Dalat cung cấp. Tôi không biết liệu chúng có phù hợp với sở thích của tôi hay không."
+ },
+ {
+  "id": 86,
+  "cau": "Tôi muốn biết thông tin các hoạt động mua sắm có trong chuyến đi này!"
+ },
+ {
+  "id": 87,
+  "cau": "Tôi muốn biết Khách Sạn Căn Hộ Happy có gần các điểm tham quan không?"
+ },
+ {
+  "id": 88,
+  "cau": "Ôi trời, mình thấy có thông báo thời tiết tuần sau có mưa lớn, vậy thì tour du lịch Hà Nội - Vịnh Hạ Long - Chùa Bái Đính - Tràng An - Tuyệt Tịnh Cốc có bị ảnh hưởng gì không?"
+ },
+ {
+  "id": 89,
+  "cau": "Tôi muốn biết thêm thông tin về hồ bơi tại The Secret Con Dao."
+ },
+ {
+  "id": 90,
+  "cau": "Tôi muốn biết thông tin về sức khỏe và y tế của Shanghai Mansion Bangkok có đảm bảo không?"
+ },
+ {
+  "id": 91,
+  "cau": "Mình rất thích lịch khởi hành này. Vậy giá tour là bao nhiêu?"
+ },
+ {
+  "id": 92,
+  "cau": "Cảm ơn bạn đã cung cấp thông tin về thời gian tự do tham quan và thông tin về điện áp và ổ cắm trong tour du lịch Miền Tây: Mỹ Tho - Bến Tre - Cần Thơ - Tết Dương Lịch."
+ },
+ {
+  "id": 93,
+  "cau": "Tôi muốn biết ibis Bangkok Sukhumvit 4 có những hoạt động giải trí nào?"
+ },
+ {
+  "id": 94,
+  "cau": "Chào bạn, mình muốn tìm hiểu thêm về giá cả và thời gian được tự do tham quan của sản phẩm du lịch HOTEL APOLLO VACATION."
+ },
+ {
+  "id": 95,
+  "cau": "Chào bạn, tôi muốn hỏi về chính sách hành lý của tour du lịch Thái Lan 4N3Đ: Phố Cổ PhuKet - Đảo Phi Phi - Laem Promthep"
+ },
+ {
+  "id": 96,
+  "cau": "SH Hotel Kota Damansara có hồ bơi không?"
+ },
+ {
+  "id": 97,
+  "cau": "Tôi vẫn còn hơi lo lắng. Tôi đã từng nghe nói rằng có một số công ty du lịch không uy tín, họ thường lừa đảo du khách."
+ },
+ {
+  "id": 98,
+  "cau": "Ồ, thật tuyệt! Tôi rất thích lịch trình này. Nhưng tôi muốn biết thêm thông tin về các điểm tham quan trong chuyến đi."
+ },
+ {
+  "id": 99,
+  "cau": "Tôi muốn biết xem Saigon Mai Hotel có gần các điểm tham quan nào không?"
+ },
+ {
+  "id": 100,
+  "cau": "Tôi muốn biết về yêu cầu về hồ sơ và giấy tờ cần thiết để đăng ký tour."
+ },
+ {
+  "id": 101,
+  "cau": "Tôi muốn biết hồ sơ, giấy tờ cần thiết để đặt phòng tại Bee Lucky Homestay?"
+ },
+ {
+  "id": 102,
+  "cau": "Tôi rất ấn tượng với lịch trình chi tiết của tour du lịch Regalia Suites & Hotel. Bạn có thể cung cấp cho tôi thông tin chi tiết hơn về các điểm tham quan và hoạt động trong tour này không?"
+ },
+ {
+  "id": 103,
+  "cau": "Tôi không muốn nghe bất kỳ lời giải thích nào nữa. Tôi chỉ muốn được biết rằng tôi có thể mua quà lưu niệm ở đâu tại khách sạn này."
+ },
+ {
+  "id": 104,
+  "cau": "Cho mình hỏi Yêu cầu về hồ sơ và giấy tờ cần thiết khi đặt tour Suara Air Luxury Villa Ubud?"
+ },
+ {
+  "id": 105,
+  "cau": "Tôi rất vui khi biết rằng tour du lịch Khám Phá Đà Lạt - Huyền Thoại Tiểu Paris (2N2Đ) có chính sách hoàn tiền rõ ràng."
+ },
+ {
+  "id": 106,
+  "cau": "Tôi muốn hỏi tour Phú Yên - Quy Nhơn - Eo Gió này có thời gian tự do tham quan không?"
+ },
+ {
+  "id": 107,
+  "cau": "Tôi muốn biết các điểm tham quan gần The Westin Kuala Lumpur"
+ },
+ {
+  "id": 108,
+  "cau": "Tôi rất hào hứng với chuyến đi này, tôi không thể chờ đợi để khám phá Thái Lan!"
+ },
+ {
+  "id": 109,
+  "cau": "Tôi muốn biết thời gian tự do tham quan tại mỗi điểm đến là bao lâu?"
+ },
+ {
+  "id": 110,
+  "cau": "Có, mình muốn biết thêm thông tin về những món quà lưu niệm này. Chúng có đắt không?"
+ },
+ {
+  "id": 111,
+  "cau": "Tôi rất ngạc nhiên khi thấy chương trình tour du lịch Đà Lạt 3 ngày 3 đêm với giá chỉ 3.050.000đ. Tôi có thể biết thêm thông tin về các hoạt động giải trí và mua sắm trong tour này không?"
+ },
+ {
+  "id": 112,
+  "cau": "Mình có một chút lo lắng về chuyến đi này. Mình sợ rằng mình sẽ không thể thích nghi với thời tiết và thức ăn ở Bali."
+ },
+ {
+  "id": 113,
+  "cau": "Cảm ơn bạn! Vậy còn có những địa điểm mua sắm nào ở Phan Thiết - Mũi Né - Hòn Rơm - Đồi Cát Bay?"
+ },
+ {
+  "id": 114,
+  "cau": "Ủa, sao tour Thái Lan: Pattaya - Bangkok (Bảo tàng Lighting Art & Vườn khinh khí cầu, tặng Show Alcazar và Buffet tại BaiYoke Sky) lại không cho mang 2 quốc tịch nhỉ?"
+ },
+ {
+  "id": 115,
+  "cau": "Goya Boutique Resort có những hoạt động giải trí nào?"
+ },
+ {
+  "id": 116,
+  "cau": "Điểm tham quan đầu tiên của tour là gì?"
+ },
+ {
+  "id": 117,
+  "cau": "Cảm ơn bạn, tôi đã hiểu. Bạn có thể giới thiệu cho tôi một số món quà lưu niệm đặc trưng của Thái Lan không?"
+ },
+ {
+  "id": 118,
+  "cau": "Tôi muốn biết thông tin về thời gian lý tưởng để đi tour du lịch Hàn Quốc: Seoul - Công viên Lotte World - Làng cổ Namsan Hanok - Đảo Nami (3 đêm khách sạn)."
+ },
+ {
+  "id": 119,
+  "cau": "Tôi đang tìm hiểu về tour du lịch Hàn Quốc Seoul - Lotte Word - Đảo Nami từ Sài Gòn 2023. Cho tôi biết thời tiết ở Hàn Quốc vào tháng 5 như thế nào?"
+ }
+]

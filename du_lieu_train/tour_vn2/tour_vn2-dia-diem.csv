@@ -1,0 +1,1501 @@
+﻿clus,ten,nhom,latitude,longitude,time,loai_goc,so_lan_nhac,vung
+0,chùa một cột,"Đền, chùa & nhà thờ",21.03663076429687,105.83405783307188,1800,buddhist_place_of_worship,588,Hà Nội
+1,tháp bà,Di tích lịch sử,12.265510071054242,109.1967293770897,2700,hotel,413,Nha Trang
+2,chùa linh ứng,"Đền, chùa & nhà thờ",16.077370823464975,108.21554894837789,1800,travel_service,403,Đà Nẵng
+3,vịnh hạ long,Di tích lịch sử,20.94991538846815,107.08371478931323,2700,historic_site,370,Hạ Long
+4,phố cổ hội an,Chợ & mua sắm,15.879006665328454,108.33148056556439,2700,historic_site,290,Hội An
+5,chùa cầu,"Đền, chùa & nhà thờ",15.8771775795053,108.32599806190812,1800,"Đền, chùa & nhà thờ",283,Hội An
+6,đại nội,"Quảng trường, phố & công trình",16.469214197424694,107.57798708940273,1200,Di tích lịch sử,267,Huế
+7,hồ hoàn kiếm,Di tích lịch sử,21.031979271859832,105.851600300182,2700,historic_site,264,Hà Nội
+8,chùa long sơn,"Đền, chùa & nhà thờ",12.251592404557844,109.18071209942853,1800,buddhist_place_of_worship,243,Nha Trang
+9,sông hàn,Thiên nhiên,16.067976616416516,108.23421018592484,5400,river,239,Đà Nẵng
+10,bán đảo sơn trà,"Quảng trường, phố & công trình",16.12388889,108.27861111,1200,Thiên nhiên,239,Đà Nẵng
+11,bà nà hills,Di tích lịch sử,16.04547475013898,107.99358311772862,2700,historic_site,231,Đà Nẵng
+12,chùa linh phước,"Đền, chùa & nhà thờ",11.94428333,108.4995,1800,"Đền, chùa & nhà thờ",227,Đà Lạt
+13,hiển lâm các,"Quảng trường, phố & công trình",16.46698226977132,107.57685355247396,1200,"Đền, chùa & nhà thờ",225,Huế
+14,vịnh nha trang,Thiên nhiên,12.25,109.2,5400,Thiên nhiên,225,Nha Trang
+15,chợ nổi cái răng,Chợ & mua sắm,10.005079117688267,105.74609922929244,2700,historic_site,220,Cần Thơ
+16,bến ninh kiều,"Quảng trường, phố & công trình",10.032063018928454,105.78929219662564,1200,travel_service,206,Cần Thơ
+17,cầu vàng,Di tích lịch sử,15.996833556978574,107.99727427665823,2700,historic_site,203,Đà Nẵng
+18,chùa bái đính,"Đền, chùa & nhà thờ",20.275896072387695,105.86578369140625,1800,buddhist_place_of_worship,195,Ninh Bình
+19,cầu rồng,"Quảng trường, phố & công trình",16.061114358194857,108.22706163353052,1200,"Quảng trường, phố & công trình",194,Đà Nẵng
+20,suối lê nin,Thiên nhiên,22.98386901518258,106.04830022148006,5400,travel_service,181,Cao Bằng
+21,văn miếu quốc tử giám,"Đền, chùa & nhà thờ",21.027694526999362,105.83796051866379,1800,christian_place_of_worship,179,Hà Nội
+22,phố biển nha trang,Chợ & mua sắm,12.280821800231934,109.20059967041016,2700,hotel,176,Nha Trang
+23,hồ xuân hương,"Công viên, hồ & cảnh quan",11.941845,108.446835,1800,"Công viên, hồ & cảnh quan",174,Đà Lạt
+24,sông hương,Thiên nhiên,16.468433159624222,107.59117836483641,5400,river,173,Huế
+25,quảng trường lâm viên,"Quảng trường, phố & công trình",11.93908378434926,108.44504989456101,1200,"Quảng trường, phố & công trình",168,Đà Lạt
+26,chùa thiên mụ,"Đền, chùa & nhà thờ",16.456473350524902,107.58030700683594,1800,religious_organization,166,Huế
+27,đền ngọc,"Đền, chùa & nhà thờ",21.000804901123047,105.90931701660156,1800,christian_place_of_worship,159,Hà Nội
+28,chùa trấn quốc,"Đền, chùa & nhà thờ",21.047682209082495,105.83680342623553,1800,travel_service,158,Hà Nội
+29,chợ đà lạt,Chợ & mua sắm,11.94295278,108.43682219999998,2700,Chợ & mua sắm,157,Đà Lạt
+30,tượng phật thích ca,Di tích lịch sử,16.04539394378662,108.23920440673828,2700,arts_crafts_and_hobby_store,150,Đà Nẵng
+31,hồ tuyền lâm,"Công viên, hồ & cảnh quan",11.904054641723633,108.4316177368164,1800,lake,144,Đà Lạt
+32,thác bản giốc,Di tích lịch sử,22.85930308335119,106.714226372808,2700,historic_site,139,Cao Bằng
+33,hồ gươm,"Công viên, hồ & cảnh quan",21.028911813929472,105.85247330160702,1800,"Công viên, hồ & cảnh quan",136,Hà Nội
+34,dinh cậu,Di tích lịch sử,10.217241764068604,103.9564208984375,2700,travel_service,135,Phú Quốc
+35,nhà thờ đá sapa,"Đền, chùa & nhà thờ",22.336615810360417,103.8456809527514,1800,"Đền, chùa & nhà thờ",135,Sa Pa
+36,hòn thơm,"Quảng trường, phố & công trình",9.9525,104.0175,1200,Thiên nhiên,134,Phú Quốc
+37,chợ đầm,Chợ & mua sắm,12.254465741322452,109.19111254699249,2700,food_and_beverage_store,133,Nha Trang
+38,grand world,"Quảng trường, phố & công trình",10.3291,103.8615,1200,"Công viên, hồ & cảnh quan",132,Phú Quốc
+39,nhà thờ chánh tòa,"Đền, chùa & nhà thờ",12.246796120567618,109.18810592160247,1800,christian_place_of_worship,129,Nha Trang
+40,lăng bác,Di tích lịch sử,21.037275314331055,105.83657836914062,2700,historic_site,128,Hà Nội
+41,bãi sao,Thiên nhiên,10.057298,104.036392,5400,Thiên nhiên,127,Phú Quốc
+42,nhà thờ mằng lăng,"Đền, chùa & nhà thờ",13.334137916564941,109.22576141357422,1800,christian_place_of_worship,127,Phú Yên
+43,thung lũng mường hoa,Thiên nhiên,22.30377960205078,103.89147186279297,5400,mountain,127,Sa Pa
+44,vinpearl land,"Quảng trường, phố & công trình",12.3667,109.4,1200,Thiên nhiên,126,Nha Trang
+45,bãi cháy,Thiên nhiên,20.965778724352518,107.03483695983887,5400,beach,120,Hạ Long
+46,khu du lịch bà nà,Vui chơi giải trí,16.014227867126465,108.22269439697266,10800,travel_service,119,Đà Nẵng
+47,đèo thung khe,Thiên nhiên,20.65972137451172,105.14385223388672,5400,mountain,116,Mai Châu
+48,chùa hoa yên,"Đền, chùa & nhà thờ",21.15151023864746,106.71761322021484,1800,religious_organization,116,Hạ Long
+49,đèo ô quy hồ,Thiên nhiên,22.363186836242676,103.78276824951172,5400,mountain,114,Sa Pa
+50,sông tiền,Thiên nhiên,10.351397514343262,106.37135314941406,5400,social_or_community_service,112,Mỹ Tho - Bến Tre
+51,đồi cát bay,Thiên nhiên,10.94978141784668,108.20709991455078,5400,parking,111,Phan Thiết
+52,tử cấm thành,Bảo tàng & nghệ thuật,16.468262672424316,107.57877349853516,3600,museum,109,Huế
+53,đầm ô loan,Thiên nhiên,13.279587297514718,109.27305761155384,5400,"Công viên, hồ & cảnh quan",106,Phú Yên
+54,vịnh vĩnh hy,Thiên nhiên,11.716666666,109.2,5400,Thiên nhiên,103,Ninh Thuận
+55,sông hậu,Thiên nhiên,10.03256893157959,105.77405548095703,5400,casual_eatery,101,Cần Thơ
+56,động phong nha,Thiên nhiên,17.5826226354769,106.28261642689318,5400,"Quảng trường, phố & công trình",101,Phong Nha
+57,mũi cà mau,Thiên nhiên,8.991150379180908,105.19729614257812,5400,professional_service,97,Cà Mau
+58,hồ tây,"Công viên, hồ & cảnh quan",21.04737121180484,105.83743133544922,1800,lake,95,Hà Nội
+59,động ngườm ngao,Thiên nhiên,22.84567,106.70568999999999,5400,Thiên nhiên,95,Cao Bằng
+60,rừng tràm trà sư,Thiên nhiên,10.69565725326538,105.13687133789062,5400,lodging,93,Châu Đốc
+61,lăng khải định,Di tích lịch sử,16.417004585266113,107.58419799804688,2700,,93,Huế
+62,cao nguyên đá đồng văn,Thiên nhiên,22.98084259033203,104.94009399414062,5400,mountain,93,Hà Giang
+63,cầu thê húc,"Quảng trường, phố & công trình",21.030823674906856,105.85275548905084,1200,bridge,92,Hà Nội
+64,chợ đêm nha trang,Chợ & mua sắm,12.239487648010254,109.19554138183594,2700,supplier_or_distributor,92,Nha Trang
+65,thác datanla,Thiên nhiên,11.903021812438965,108.44973754882812,5400,arts_and_entertainment,90,Đà Lạt
+66,nhà thờ domaine de marie,"Đền, chùa & nhà thờ",11.94945556,108.4302889,1800,"Đền, chùa & nhà thờ",90,Đà Lạt
+67,núi hàm rồng,Thiên nhiên,22.3329,103.8614,5400,Thiên nhiên,88,Sa Pa
+68,tháp đôi,Di tích lịch sử,13.786248964455423,109.21108231902,2700,"Đền, chùa & nhà thờ",85,Quy Nhơn
+69,tịnh xá ngọc hòa,"Đền, chùa & nhà thờ",13.777192322604627,109.22599810864551,1800,buddhist_place_of_worship,83,Quy Nhơn
+70,núi langbiang,Thiên nhiên,12.047222366936829,108.43999912491765,5400,Thiên nhiên,83,Đà Lạt
+71,nghĩa trang hàng dương,Di tích lịch sử,8.692623068646688,106.61448939253644,2700,historic_site,82,Côn Đảo
+72,chợ tình sapa,Chợ & mua sắm,22.335218103920543,103.84119899098467,2700,park,82,Sa Pa
+73,ninh chữ,Di tích lịch sử,11.595081189244954,109.03781006528898,2700,historic_site,81,Ninh Thuận
+74,núi sam,Thiên nhiên,10.676666666,105.0775,5400,Thiên nhiên,79,Châu Đốc
+75,tháp nhạn,Di tích lịch sử,13.082447189734044,109.30178470373848,2700,"Đền, chùa & nhà thờ",78,Phú Yên
+76,cầu thị nại,"Quảng trường, phố & công trình",13.813804,109.240272,1200,"Quảng trường, phố & công trình",78,Quy Nhơn
+77,bãi tắm hoàng hậu,Thiên nhiên,13.754595756530762,109.21731567382812,5400,beach,78,Quy Nhơn
+78,làng đá mỹ nghệ non nước,"Quảng trường, phố & công trình",16.00314049906545,108.2633117081283,1200,professional_service,77,Đà Nẵng
+79,bò sữa long thành,Chợ & mua sắm,10.834280014038086,106.93446350097656,2700,farmers_market,77,TP.HCM
+80,sông son,Thiên nhiên,17.586666107177734,106.27189636230469,5400,travel_service,76,Phong Nha
+81,đèo hải vân,Di tích lịch sử,16.199999809265137,108.13333892822266,2700,historic_site,76,Đà Nẵng
+82,vũng rô,"Quảng trường, phố & công trình",12.8667,109.433,1200,Thiên nhiên,75,Phú Yên
+83,kinh thành huế,Di tích lịch sử,16.474654427010897,107.57955949025896,2700,historic_site,72,Huế
+84,hang sửng sốt,Thiên nhiên,20.84420497061716,107.09112991802377,5400,land_feature,71,Hạ Long
+85,đèo mã pì lèng,Di tích lịch sử,23.16356658935547,105.40861511230469,2700,historic_site,71,Hà Giang
+86,cầu bãi cháy,"Quảng trường, phố & công trình",20.960161209106445,107.06562805175781,1200,bridge,70,Hạ Long
+87,halong bay,Di tích lịch sử,21.033981323242188,105.81880187988281,2700,historic_site,70,Hà Nội
+88,chùa tàu,"Đền, chùa & nhà thờ",11.930651816161586,108.45955098421456,1800,"Đền, chùa & nhà thờ",70,Đà Lạt
+89,rừng dừa bảy mẫu,Thiên nhiên,15.879150472368513,108.36871621268136,5400,professional_service,70,Hội An
+90,hang luồn,Thiên nhiên,20.853683471679688,107.09481048583984,5400,event_or_party_service,68,Hạ Long
+91,cầu kính rồng mây,"Quảng trường, phố & công trình",22.37189713646384,103.76119658526252,1200,travel_service,68,Sa Pa
+92,đồi chè cầu đất,Thiên nhiên,11.877487182617188,108.56007385253906,5400,travel_service,67,Đà Lạt
+93,chùa vĩnh tràng,"Đền, chùa & nhà thờ",10.362374170502619,106.37329465951493,1800,religious_organization,67,Mỹ Tho - Bến Tre
+94,cù lao thới sơn,"Quảng trường, phố & công trình",10.332361111,106.330138888,1200,Thiên nhiên,67,Mỹ Tho - Bến Tre
+95,mũi điện,Thiên nhiên,13.092390060424805,109.31375885009766,5400,electronics_store,66,Phú Yên
+96,đèo đá trắng,Di tích lịch sử,20.659992218017578,105.14321899414062,2700,historic_site,66,Mai Châu
+97,hồ tây hồ trúc bạch,Di tích lịch sử,21.05454444885254,105.8161849975586,2700,historic_site,66,Hà Nội
+98,bãi đầm trầu,Thiên nhiên,8.733102321624756,106.62287902832031,5400,beach,66,Côn Đảo
+99,bãi xép,Thiên nhiên,13.19153881072998,109.30146789550781,5400,beach,66,Phú Yên
+100,nhà thờ tắc sậy,"Đền, chùa & nhà thờ",9.196948051452637,105.33208465576172,1800,christian_place_of_worship,65,Cà Mau
+101,chợ đêm đà lạt,Chợ & mua sắm,11.941082954406738,108.43730926513672,2700,second_hand_store,65,Đà Lạt
+102,thác dải yếm,Thiên nhiên,20.812914848327637,104.59158325195312,5400,waterfall,65,Mộc Châu
+103,nhà cổ tấn ký,Di tích lịch sử,15.876444816589355,108.32771301269531,2700,historic_site,65,Hội An
+104,phong nha kẻ bàng,Di tích lịch sử,17.608445504995494,106.30689286452073,2700,historic_site,65,Phong Nha
+105,ghềnh đá đĩa,Thiên nhiên,13.335,109.298,5400,Thiên nhiên,64,Phú Yên
+106,bãi nhát,Di tích lịch sử,8.657237529754639,106.57218170166016,2700,historic_site,64,Côn Đảo
+107,tượng cá chép hóa rồng,Di tích lịch sử,16.062947212703644,108.22982812306238,2700,public_fountain,63,Đà Nẵng
+108,vân sơn tự,"Đền, chùa & nhà thờ",8.67426850303771,106.59627436077784,1800,christian_place_of_worship,63,Côn Đảo
+109,côn sơn,Di tích lịch sử,8.690996646881104,106.58970642089844,2700,historic_site,63,Côn Đảo
+110,chợ đêm phú quốc,Chợ & mua sắm,10.216961860656738,103.96076202392578,2700,market,62,Phú Quốc
+111,động thiên đường,Thiên nhiên,17.54261302947998,106.23454284667969,5400,travel_service,62,Phong Nha
+112,vinpearl safari phú quốc,Vui chơi giải trí,10.337077617645264,103.89132690429688,10800,zoo,61,Phú Quốc
+113,chùa dơi,"Đền, chùa & nhà thờ",9.57908527230204,105.97198102060527,1800,buddhist_place_of_worship,60,Cần Thơ
+114,pác bó,Di tích lịch sử,22.977998733520508,106.05399322509766,2700,historic_site,60,Cao Bằng
+115,khu du lịch ghềnh ráng,Vui chơi giải trí,13.744858837127685,109.21256459554037,10800,supplier_or_distributor,60,Quy Nhơn
+116,hòn gà chọi,"Quảng trường, phố & công trình",20.890277777,107.026111111,1200,Thiên nhiên,59,Hạ Long
+117,chợ đồng xuân,Chợ & mua sắm,21.037949562072754,105.84896850585938,2700,food_and_beverage_store,59,Hà Nội
+118,chùa đồng,"Đền, chùa & nhà thờ",21.160768508911133,106.7148666381836,1800,travel_service,58,Hạ Long
+119,vườn nho,"Công viên, hồ & cảnh quan",10.783424377441406,106.64896392822266,1800,food_and_beverage_store,58,TP.HCM
+120,viện hải dương học,Di tích lịch sử,12.237452155665347,109.19664697479783,2700,historic_site,57,Nha Trang
+121,chợ bến thành,Chợ & mua sắm,10.772521,106.698019,2700,Chợ & mua sắm,56,TP.HCM
+122,đông nam,Di tích lịch sử,19.80210781097412,105.78350830078125,2700,historic_site,56,Ninh Bình
+123,bảo tàng côn đảo,Bảo tàng & nghệ thuật,8.687116146087646,106.614013671875,3600,museum,56,Côn Đảo
+124,cầu rạch miễu,"Quảng trường, phố & công trình",10.337,106.34400000000001,1200,"Quảng trường, phố & công trình",55,Mỹ Tho - Bến Tre
+125,sông tiền,Thiên nhiên,10.256476879119873,105.96878051757812,5400,travel_service,54,Cần Thơ
+126,hồ lắk,"Công viên, hồ & cảnh quan",12.42221592232033,108.18006075823749,1800,"Công viên, hồ & cảnh quan",54,Tây Nguyên
+127,thác dray nur,Thiên nhiên,12.54143238067627,107.89057159423828,5400,,54,Tây Nguyên
+128,công viên phù đổng,"Công viên, hồ & cảnh quan",12.22940444946289,109.19952392578125,1800,restaurant,53,Nha Trang
+129,thiền viện trúc lâm,"Đền, chùa & nhà thờ",10.039530277252197,105.64429473876953,1800,historic_site,53,Cần Thơ
+130,bàu trúc,Thiên nhiên,11.571584701538086,108.98712921142578,5400,beach,53,Ninh Thuận
+131,chùa hộ quốc,"Đền, chùa & nhà thờ",10.110408621014288,104.02840322818396,1800,buddhist_place_of_worship,53,Phú Quốc
+132,đền quán thánh,"Đền, chùa & nhà thờ",21.043101181642932,105.83644013638707,1800,"Đền, chùa & nhà thờ",53,Hà Nội
+133,chợ côn đảo,Chợ & mua sắm,8.687780857086182,106.60973358154297,2700,event_or_party_service,52,Côn Đảo
+134,chợ cốc lếu,Chợ & mua sắm,22.499861056988056,103.96766193096454,2700,food_and_beverage_store,52,Sa Pa
+135,nam cát tiên,Thiên nhiên,11.422449111938477,107.4366357421875,5400,mountain,50,Cát Tiên
+136,làng hoa vạn thành,"Quảng trường, phố & công trình",11.939584732055664,108.43516540527344,1200,travel_service,50,Đà Lạt
+137,đảo bình ba,Thiên nhiên,11.837678,109.240193,5400,Thiên nhiên,50,Nha Trang
+138,hòn miễu,"Quảng trường, phố & công trình",12.183333333,109.233333333,1200,Thiên nhiên,50,Nha Trang
+139,hòn một,"Quảng trường, phố & công trình",12.116666666,109.05,1200,Thiên nhiên,50,Nha Trang
+140,thung lũng tình yêu,Thiên nhiên,11.979358342229103,108.44655811543367,5400,park,49,Đà Lạt
+141,tháp chàm,Di tích lịch sử,11.590179443359375,108.95004272460938,2700,historic_site,49,Ninh Thuận
+142,thác tiên sa,Thiên nhiên,22.33107566833496,103.83473205566406,5400,waterfall,49,Sa Pa
+143,chợ hàn,Chợ & mua sắm,16.077157020568848,108.22333526611328,2700,restaurant,49,Đà Nẵng
+144,cu chi tunnels,Di tích lịch sử,10.771775245666504,106.69010925292969,2700,historic_site,47,TP.HCM
+145,la vang,"Đền, chùa & nhà thờ",16.70683765411377,107.19548797607422,1800,christian_place_of_worship,47,Phong Nha
+146,thất sơn,"Quảng trường, phố & công trình",10.48333333,104.98333333,1200,Thiên nhiên,47,Châu Đốc
+147,chợ đêm dinh cậu,Chợ & mua sắm,10.216145515441895,103.9581069946289,2700,market,46,Phú Quốc
+148,cầu quay sông hàn,Thiên nhiên,16.0719633102417,108.22540283203125,5400,river,46,Đà Nẵng
+149,cồn phụng,Thiên nhiên,9.875277777,106.478333333,5400,Thiên nhiên,46,Mỹ Tho - Bến Tre
+150,hang múa,Thiên nhiên,20.253939628601074,105.97503662109375,5400,land_feature,46,Ninh Bình
+151,khu du lịch tràng an,Vui chơi giải trí,20.254761654397715,105.96243816873302,10800,,46,Ninh Bình
+152,di tích lịch sử nhà tù phú quốc,Di tích lịch sử,10.044370651245117,104.01758575439453,2700,travel_service,46,Phú Quốc
+153,cà ná,"Quảng trường, phố & công trình",11.320555555,108.91,1200,Thiên nhiên,45,Ninh Thuận
+154,làng cà phê trung nguyên,"Quảng trường, phố & công trình",12.700976371765137,108.06118774414062,1200,,45,Tây Nguyên
+155,bảo tàng thế giới cà phê,Bảo tàng & nghệ thuật,12.690650939941406,108.0448989868164,3600,museum,45,Tây Nguyên
+156,dốc lết,Thiên nhiên,12.552749460393732,109.23030506480823,5400,beach,44,Nha Trang
+157,ba ngòi,Di tích lịch sử,11.916111946105957,109.118896484375,2700,historic_site,44,Nha Trang
+158,đồi mộng mơ,Thiên nhiên,11.941779136657715,108.45374298095703,5400,corporate_or_business_office,44,Đà Lạt
+159,dinh độc lập,Di tích lịch sử,10.777056521748387,106.69537202091661,2700,Di tích lịch sử,43,TP.HCM
+160,sunset sanato,Thiên nhiên,10.15127420425415,103.97404479980469,5400,beach,43,Phú Quốc
+161,mũi né phan thiết,Thiên nhiên,10.951658248901367,108.22454833984375,5400,restaurant,43,Phan Thiết
+162,miếu bà chúa xứ,"Đền, chùa & nhà thờ",10.834310531616211,106.6243667602539,1800,religious_organization,43,TP.HCM
+163,thung lũng mai châu,Thiên nhiên,20.654091835021973,105.07394409179688,5400,hotel,42,Mai Châu
+164,núi yên tử,Thiên nhiên,21.1617,106.7146,5400,Thiên nhiên,42,Hạ Long
+165,làng chài hàm ninh,"Quảng trường, phố & công trình",10.181012153625488,104.04957580566406,1200,restaurant,42,Phú Quốc
+166,chùa hải tạng,"Đền, chùa & nhà thờ",15.960698127746582,108.50656127929688,1800,buddhist_place_of_worship,42,Hội An
+167,vũng chùa đảo yến,Di tích lịch sử,17.921713873423247,106.49450277812407,2700,historic_site,42,Phong Nha
+168,quần thể danh thắng tràng an,Di tích lịch sử,20.252211570739746,105.91798400878906,2700,historic_site,42,Ninh Bình
+169,tượng đài mẹ suốt,Di tích lịch sử,17.465439796447754,106.62708282470703,2700,monument,41,Phong Nha
+170,cầu sông hàn,"Quảng trường, phố & công trình",16.072081565856934,108.2266845703125,1200,bridge,41,Đà Nẵng
+171,chùa ông núi,"Đền, chùa & nhà thờ",13.953420639038086,109.23360443115234,1800,religious_organization,41,Quy Nhơn
+172,bảo tàng quảng ninh,Bảo tàng & nghệ thuật,20.948758529112986,107.09749874022619,3600,Bảo tàng & nghệ thuật,40,Hạ Long
+173,thung lũng mận nà ka,Thiên nhiên,20.849998474121094,104.61700439453125,5400,mountain,40,Mộc Châu
+174,thác pongour,Di tích lịch sử,11.93692684173584,108.43915557861328,2700,historic_site,40,Đà Lạt
+175,chùa một mái,"Đền, chùa & nhà thờ",21.153169631958008,106.71862030029297,1800,supplier_or_distributor,40,Hạ Long
+176,đèo khau phạ,Di tích lịch sử,21.775001525878906,104.27165985107422,2700,historic_site,40,Tây Bắc
+177,chùa sắc tứ khải đoan,"Đền, chùa & nhà thờ",12.681835174560547,108.03872680664062,1800,,40,Tây Nguyên
+178,chùa khmer,"Đền, chùa & nhà thờ",9.858782291412354,105.58253479003906,1800,buddhist_place_of_worship,40,Cần Thơ
+179,thạch động,Thiên nhiên,10.410505294799805,104.47505950927734,5400,mountain,39,Hà Tiên
+180,làng du lịch mỹ khánh,Di tích lịch sử,10.05431079864502,105.771728515625,2700,historic_site,39,Cần Thơ
+181,cầu cần thơ,"Quảng trường, phố & công trình",10.015531063079834,105.78863525390625,1200,bridge,39,Cần Thơ
+182,phố cổ hoa lư,Chợ & mua sắm,20.26147267757318,105.9691635523087,2700,music_venue,39,Ninh Bình
+183,hòn mây rút,"Quảng trường, phố & công trình",9.911555151753051,103.98987995864577,1200,Thiên nhiên,38,Phú Quốc
+184,vườn tượng apec,"Công viên, hồ & cảnh quan",16.05863857269287,108.22327423095703,1800,arts_and_entertainment,38,Hội An
+185,nhà sàn bác hồ,Di tích lịch sử,21.038134574890137,105.83319091796875,2700,historic_site,38,Hà Nội
+186,chùa đất sét,"Đền, chùa & nhà thờ",10.04916524887085,105.80626678466797,1800,buddhist_place_of_worship,38,Cần Thơ
+187,chùa thanh lương,"Đền, chùa & nhà thờ",12.687521934509277,109.19451904296875,1800,buddhist_place_of_worship,37,Phú Yên
+188,nhà thờ đức bà,"Đền, chùa & nhà thờ",10.779237747192383,106.70050811767578,1800,christian_place_of_worship,37,TP.HCM
+189,chợ đông ba,Chợ & mua sắm,16.472444090972076,107.5878399364791,2700,supplier_or_distributor,37,Huế
+190,long sơn,"Quảng trường, phố & công trình",10.46278,107.08028,1200,Thiên nhiên,37,Vũng Tàu
+191,cồn sơn,Thiên nhiên,10.084782891443906,105.74962518618845,5400,Thiên nhiên,37,Cần Thơ
+192,chùa tam chúc,"Đền, chùa & nhà thờ",20.5694762822744,105.83748874148807,1800,buddhist_place_of_worship,37,Ninh Bình
+193,núi bà đen,Thiên nhiên,11.366665840148926,106.16667175292969,5400,mountain,36,Tây Ninh
+194,chợ đêm sapa,Chợ & mua sắm,22.338693618774414,103.85208129882812,2700,market,36,Sa Pa
+195,tòa thánh tây ninh,"Đền, chùa & nhà thờ",11.305105209350586,106.13297271728516,1800,religious_organization,36,Tây Ninh
+196,khu du lịch sinh thái tràng an,Vui chơi giải trí,20.261906623840332,105.9192886352539,10800,hotel,36,Ninh Bình
+197,quy nhơn phú yên,Thiên nhiên,13.766700744628906,109.23299407958984,5400,beach,36,Quy Nhơn
+198,tràng an ninh bình,Di tích lịch sử,20.26061201095581,105.91077295939128,2700,historic_site,36,Ninh Bình
+199,hòn mun,"Quảng trường, phố & công trình",12.1675,109.305833333,1200,Thiên nhiên,35,Nha Trang
+200,chùa bà,"Đền, chùa & nhà thờ",11.375196120318245,106.17915501314052,1800,,34,Tây Ninh
+201,đỉnh núi fansipan,Di tích lịch sử,22.33964833091287,103.8464620253619,2700,historic_site,34,Sa Pa
+202,chùa tây an,"Đền, chùa & nhà thờ",10.681373596191406,105.08101654052734,1800,supplier_or_distributor,34,Châu Đốc
+203,động huyền không,Thiên nhiên,16.00410747528076,108.26265716552734,5400,land_feature,34,Đà Nẵng
+204,vinwonders nha trang,Vui chơi giải trí,12.217047691345215,109.2408676147461,10800,amusement_park,33,Nha Trang
+205,cồn thới sơn,Thiên nhiên,10.33825159072876,106.34368133544922,5400,travel_service,33,Mỹ Tho - Bến Tre
+206,chùa thiên hưng,"Đền, chùa & nhà thờ",13.912470817565918,109.09436798095703,1800,religious_organization,33,Quy Nhơn
+207,chùa gò,"Đền, chùa & nhà thờ",10.756750106811523,106.64490509033203,1800,religious_organization,33,Tây Ninh
+208,núi tà cú,Di tích lịch sử,10.816669464111328,107.8833236694336,2700,historic_site,33,Phan Thiết
+209,cù lao,"Quảng trường, phố & công trình",10.463333333,106.983333333,1200,Thiên nhiên,33,Mỹ Tho - Bến Tre
+210,đá nhảy,"Quảng trường, phố & công trình",17.467,106.583,1200,Thiên nhiên,32,Phong Nha
+211,hòn gầm ghì,"Quảng trường, phố & công trình",9.911388888,104.015,1200,Thiên nhiên,31,Phú Quốc
+212,khu du lịch mỹ khánh,Vui chơi giải trí,9.989110469818115,105.70653533935547,10800,travel_service,31,Cần Thơ
+213,đảo điệp sơn,Thiên nhiên,12.70087460548647,109.26248267389113,5400,travel_service,31,Phú Yên
+214,hồ cốc,"Công viên, hồ & cảnh quan",10.769399304543771,106.68200929703251,1800,restaurant,31,TP.HCM
+215,đảo bình hưng,Thiên nhiên,11.792751579760946,109.22282047368977,5400,Thiên nhiên,31,Ninh Thuận
+216,nhà thờ con gà,"Đền, chùa & nhà thờ",11.936452994181971,108.43768965519469,1800,christian_place_of_worship,31,Đà Lạt
+217,đầm thị nại,Thiên nhiên,13.778999328613281,109.24699401855469,5400,,31,Quy Nhơn
+218,núi hoàng liên sơn,Thiên nhiên,22.332998275756836,103.83985137939453,5400,mountain,30,Sa Pa
+219,hòn móng tay,"Quảng trường, phố & công trình",10.3,103.866666666,1200,Thiên nhiên,30,Phú Quốc
+220,sông hồng,Thiên nhiên,21.029878616333008,105.85986328125,5400,restaurant,30,Hà Nội
+221,chùa linh ứng bãi bụt,"Đền, chùa & nhà thờ",16.070271492004395,108.2360610961914,1800,religious_organization,30,Đà Nẵng
+222,địa trung hải phú quốc,Di tích lịch sử,10.028006442387898,104.00762100219727,2700,historic_site,30,Phú Quốc
+223,buôn jun,Di tích lịch sử,12.416147232055664,108.1678695678711,2700,historic_site,30,Tây Nguyên
+224,làng chài mũi né,"Quảng trường, phố & công trình",10.940479278564453,108.2796859741211,1200,,30,Phan Thiết
+225,chùa linh phong,"Đền, chùa & nhà thờ",13.953003883361816,109.2394790649414,1800,buddhist_place_of_worship,29,Quy Nhơn
+226,bikini beach,Thiên nhiên,10.85123062133789,108.04470825195312,5400,park,29,Phan Thiết
+227,suối hoa lan,Thiên nhiên,12.252079963684082,109.19244384765625,5400,mountain,29,Nha Trang
+228,lào cai sapa,Di tích lịch sử,22.337465286254883,103.85110473632812,2700,historic_site,28,Sa Pa
+229,cồn lân,Thiên nhiên,10.342996597290039,106.36082458496094,5400,river,28,Mỹ Tho - Bến Tre
+230,hai van pass,Di tích lịch sử,16.18795476640974,108.13136972699847,2700,historic_site,28,Đà Nẵng
+231,tượng phật quan thế âm,Di tích lịch sử,16.099643708092824,108.27745654078892,2700,sculpture_statue,28,Đà Nẵng
+232,cầu kính tình yêu,"Quảng trường, phố & công trình",20.817432403564453,104.59115600585938,1200,bridge,28,Mộc Châu
+233,thiền viện trúc lâm,"Đền, chùa & nhà thờ",20.983308792114258,105.8927230834961,1800,manufacturer,28,Hà Nội
+234,hội quán phước kiến,Di tích lịch sử,10.968470573425293,106.66156005859375,2700,restaurant,28,Hội An
+235,thác đatanla,Thiên nhiên,11.901583333,108.44875,5400,Thiên nhiên,28,Đà Lạt
+236,hòn rỏi,"Quảng trường, phố & công trình",9.976944444,104.02027777699999,1200,Thiên nhiên,27,Phú Quốc
+237,hòn dừa,"Quảng trường, phố & công trình",9.994722222,104.010555555,1200,Thiên nhiên,27,Phú Quốc
+238,làng gốm,"Công viên, hồ & cảnh quan",10.802762508392334,106.64085388183594,1800,hardware_home_and_garden_store,27,TP.HCM
+239,ha long bay,Thiên nhiên,21.032853868272568,105.84956840232566,5400,animal_attraction,27,Hà Nội
+240,cầu rạch miễu,"Quảng trường, phố & công trình",10.339166641235352,105.9239730834961,1200,bridge,27,Cần Thơ
+241,bãi nồm,Thiên nhiên,11.834992408752441,109.23930358886719,5400,beach,27,Nha Trang
+242,lăng tự đức,Di tích lịch sử,16.432316780090332,107.56595611572266,2700,manufacturer,27,Huế
+243,miếu bà,"Đền, chùa & nhà thờ",10.742621421813965,106.89617156982422,1800,christian_place_of_worship,27,Côn Đảo
+244,notre dame,"Đền, chùa & nhà thờ",10.822423458099365,106.62989807128906,1800,christian_place_of_worship,26,TP.HCM
+245,hồ bơi,"Công viên, hồ & cảnh quan",10.797133922576904,106.74458312988281,1800,swimming_pool,26,TP.HCM
+246,war remnants museum,Bảo tàng & nghệ thuật,10.779484416081356,106.69211561232348,3600,museum,26,TP.HCM
+247,phố sơn,Chợ & mua sắm,21.023887634277344,105.79875183105469,2700,food_and_drink,26,Hà Nội
+248,đèo cao bắc,Thiên nhiên,22.49087142944336,106.06731414794922,5400,beach,26,Cao Bằng
+249,quảng trường quy nhơn,"Quảng trường, phố & công trình",13.78615951538086,109.20780944824219,1200,hotel,26,Quy Nhơn
+250,khu du lịch con sẻ tre,Vui chơi giải trí,12.225430488586426,109.20073699951172,10800,travel_service,26,Nha Trang
+251,nhà thờ tam tòa,"Đền, chùa & nhà thờ",17.47499047859497,106.62329324023439,1800,"Đền, chùa & nhà thờ",26,Phong Nha
+252,công viên thống nhất,Di tích lịch sử,21.016624298095703,105.84440704345702,2700,historic_site,25,Hà Nội
+253,dragon park,"Công viên, hồ & cảnh quan",20.954221458435057,107.05055877685547,1800,park,25,Hạ Long
+254,bờ kè hàm tiến,Thiên nhiên,10.954691886901855,108.22286987304688,5400,beach,25,Phan Thiết
+255,hòn tre,"Quảng trường, phố & công trình",12.208333333,109.28333333300002,1200,Thiên nhiên,25,Nha Trang
+256,miếu bà chúa xứ,"Đền, chùa & nhà thờ",10.238667488098145,105.98324584960938,1800,religious_organization,25,Châu Đốc
+257,tòa thánh cao đài,"Đền, chùa & nhà thờ",11.304330825805664,106.13286590576172,1800,religious_organization,25,Tây Ninh
+258,vinwonders phú quốc,Vui chơi giải trí,10.22059965133667,103.96509552001953,10800,amusement_park,25,Phú Quốc
+259,hòn tằm,"Quảng trường, phố & công trình",12.175833333,109.243888888,1200,Thiên nhiên,25,Nha Trang
+260,suối tiên,Thiên nhiên,10.768880367279053,106.69942474365234,5400,lodging,25,TP.HCM
+261,bãi đá ông địa,Thiên nhiên,10.95332956314087,108.21619415283203,5400,beach,25,Phan Thiết
+262,vịnh cam ranh,Thiên nhiên,11.981386184692383,109.19280242919922,5400,military_site,25,Nha Trang
+263,mũi gành dầu,Thiên nhiên,10.200673580169678,103.9626235961914,5400,beach,25,Phú Quốc
+264,vườn nho ninh thuận,"Công viên, hồ & cảnh quan",11.55989933013916,108.9896240234375,1800,winery,25,Ninh Thuận
+265,đỉnh fansipan,Thiên nhiên,22.33617401123047,103.84375762939453,5400,mountain,25,Sa Pa
+266,phố đi bộ nguyễn huệ,Chợ & mua sắm,10.77610872034325,106.70223035790282,2700,historic_site,24,TP.HCM
+267,vườn quốc gia hoàng liên,Thiên nhiên,22.337825775146484,103.83269500732422,5400,national_park,24,Sa Pa
+268,đèo cả,Thiên nhiên,12.88103199005127,109.39427185058594,5400,travel_service,24,Phú Yên
+269,vịnh vân phong,Thiên nhiên,12.628888888,109.256388888,5400,Thiên nhiên,24,Phú Yên
+270,thác bảy tầng,Thiên nhiên,11.6875,108.265,5400,Thiên nhiên,24,Đà Lạt
+271,hồ đankia,"Công viên, hồ & cảnh quan",12.001666666,108.366111111,1800,"Công viên, hồ & cảnh quan",24,Đà Lạt
+272,núi đá bia,Thiên nhiên,12.899125099182129,109.39937591552734,5400,geographic_entities,24,Phú Yên
+273,miếu bà chúa xứ núi sam,"Đền, chùa & nhà thờ",10.682080745697021,105.08014678955078,1800,buddhist_place_of_worship,24,Châu Đốc
+274,sông đồng nai,Thiên nhiên,10.93030071258545,106.82400512695312,5400,river,23,Cát Tiên
+275,đền thượng,"Đền, chùa & nhà thờ",21.023286819458008,105.64197540283203,1800,christian_place_of_worship,23,Hà Nội
+276,bãi môn,Thiên nhiên,12.898660659790039,109.45490264892578,5400,beach,23,Phú Yên
+277,mekong river,Thiên nhiên,10.342353903728982,106.37305052384086,5400,river,23,Mỹ Tho - Bến Tre
+278,tuần châu hạ long,Thiên nhiên,20.929138535209326,106.98662408060089,5400,beach,23,Hạ Long
+279,thiền viện trúc lâm chánh giác,"Đền, chùa & nhà thờ",10.366699695587158,106.35000610351562,1800,buddhist_place_of_worship,23,Mỹ Tho - Bến Tre
+280,làng chài xưa,"Quảng trường, phố & công trình",10.939569846443508,108.16488315748131,1200,warehouse_club_store,23,Phan Thiết
+281,chùa linh mụ,"Đền, chùa & nhà thờ",16.453598829993208,107.5448112059273,1800,"Đền, chùa & nhà thờ",23,Huế
+282,fansipan nóc nhà đông dương,Di tích lịch sử,22.33047103881836,103.84452819824219,2700,historic_site,23,Sa Pa
+283,hồ kỳ lân,"Công viên, hồ & cảnh quan",20.263504028320312,105.96538543701172,1800,lake,23,Ninh Bình
+284,cảng sa kỳ,"Quảng trường, phố & công trình",15.215111111,108.914472222,1200,Thiên nhiên,23,Lý Sơn
+285,hòn phụ tử,"Quảng trường, phố & công trình",10.13555785249392,104.63857815356197,1200,Thiên nhiên,22,Cần Thơ
+286,cầu mỹ thuận,"Quảng trường, phố & công trình",10.277429127750743,105.90996472483131,1200,bridge,22,Cần Thơ
+287,vườn dâu tây,"Công viên, hồ & cảnh quan",11.925307273864746,108.43866729736328,1800,food_and_beverage_store,22,Đà Lạt
+288,thiền viện trúc lâm yên tử,"Đền, chùa & nhà thờ",21.109227830713447,106.72848476063122,1800,historic_site,22,Hạ Long
+289,thác bạc,Thiên nhiên,21.01071834564209,105.80472564697266,5400,casual_eatery,22,Sa Pa
+290,rạp xiếc trung ương,Vui chơi giải trí,21.003068923950195,105.85889434814453,10800,amusement_attraction,22,Hà Nội
+291,chợ bắc hà,Chợ & mua sắm,22.53470230102539,104.29302978515625,2700,fairgrounds,22,Sa Pa
+292,dinh hoàng a tưởng,Di tích lịch sử,22.540843963623047,104.29564666748047,2700,historic_site,22,Sa Pa
+293,vườn hoa,"Công viên, hồ & cảnh quan",10.750726699829102,106.65806579589844,1800,travel_service,21,Đà Nẵng
+294,tháp trầm hương,Di tích lịch sử,12.240862846374512,109.19658660888672,2700,monument,21,Nha Trang
+295,làng đá non nước,Di tích lịch sử,15.992149353027344,108.26948547363281,2700,historic_site,21,Hội An
+296,chùa ông,"Đền, chùa & nhà thờ",10.254583835601807,105.9780044555664,1800,religious_organization,21,Cần Thơ
+297,tượng phật thích ca mâu ni,Di tích lịch sử,10.72614336013794,106.72368621826172,2700,wellness_service,21,Mỹ Tho - Bến Tre
+298,king s garden,Vui chơi giải trí,12.219980239868164,109.24237060546875,10800,zoo,21,Nha Trang
+299,thiên trù,"Đền, chùa & nhà thờ",20.61492720040674,105.75149777367001,1800,buddhist_place_of_worship,21,Ninh Bình
+300,chùa phật tích trúc lâm bản giốc,"Đền, chùa & nhà thờ",22.850842475891113,106.72313690185547,1800,buddhist_place_of_worship,21,Cao Bằng
+301,núi nhạn,Thiên nhiên,13.046032905578613,109.25418090820312,5400,mountain,21,Phú Yên
+302,hồ tiêu phú quốc,"Công viên, hồ & cảnh quan",10.735926628112793,106.64778900146484,1800,professional_service,21,Phú Quốc
+303,cây cô đơn,Di tích lịch sử,21.05794620513916,105.81898498535156,2700,historic_site,21,Hà Nội
+304,cổng trời ô quy hồ,Thiên nhiên,22.352795600891113,103.76474533081054,5400,mountain,20,Sa Pa
+305,chùa bích động,"Đền, chùa & nhà thờ",20.218005229333496,105.91500164169922,1800,"Đền, chùa & nhà thờ",20,Ninh Bình
+306,chùa ba vàng,"Đền, chùa & nhà thờ",21.029929161071777,106.77676391601562,1800,historic_site,20,Hạ Long
+307,sông ngô đồng,Thiên nhiên,20.218195915222168,105.93731689453125,5400,river,20,Ninh Bình
+308,thành công,Di tích lịch sử,10.793508529663086,106.63326263427734,2700,restaurant,20,TP.HCM
+309,cầu thuận phước,"Quảng trường, phố & công trình",16.032530784606934,108.22118377685547,1200,,20,Đà Nẵng
+310,hội quán quảng đông,Di tích lịch sử,10.977267265319824,106.66454315185547,2700,restaurant,20,Hội An
+311,vườn trái cây mỹ khánh,Di tích lịch sử,9.993399620056152,105.7049331665039,2700,historic_site,19,Cần Thơ
+312,chợ châu đốc,Chợ & mua sắm,10.710785388946533,105.1184310913086,2700,food_and_beverage_store,19,Châu Đốc
+313,đền hùng,"Đền, chùa & nhà thờ",21.302498817443848,105.43082427978516,1800,historic_site,19,Hà Nội
+314,thích ca phật đài,"Đền, chùa & nhà thờ",10.374080181121826,107.07099151611328,1800,religious_organization,19,Vũng Tàu
+315,tượng đài bác hồ,Di tích lịch sử,20.809614181518555,105.33236694335938,2700,monument,19,Mai Châu
+316,thiền viện trúc lâm đà lạt,"Đền, chùa & nhà thờ",11.9025,108.436,1800,"Đền, chùa & nhà thờ",19,Đà Lạt
+317,typhoon water park,"Công viên, hồ & cảnh quan",20.950245305111533,107.0380963777241,1800,park,19,Hạ Long
+318,nhà cổ bình thủy,Di tích lịch sử,10.067003726959229,105.74956512451172,2700,electronics_store,19,Cần Thơ
+319,chùa từ vân,"Đền, chùa & nhà thờ",12.240589141845703,109.18488311767578,1800,buddhist_place_of_worship,19,Nha Trang
+320,vịnh lăng cô,Di tích lịch sử,16.225415229797363,108.08798217773438,2700,historic_site,19,Đà Nẵng
+321,tiểu chủng viện làng sông,"Đền, chùa & nhà thờ",13.820454597473145,109.19910430908203,1800,religious_organization,18,Quy Nhơn
+322,khu du lịch suối tranh,Vui chơi giải trí,10.178435325622559,104.01332092285156,10800,supplier_or_distributor,18,Phú Quốc
+323,núi hàm ninh,Thiên nhiên,10.185,104.0292,5400,Thiên nhiên,18,Phú Quốc
+324,chùa mã tộc,"Đền, chùa & nhà thờ",10.035607814788818,105.78911590576172,1800,buddhist_place_of_worship,18,Cần Thơ
+325,sông thu bồn,Thiên nhiên,15.876218795776367,108.32876586914062,5400,river,18,Hội An
+326,long hải,"Đền, chùa & nhà thờ",10.428643226623535,107.23563385009766,1800,buddhist_place_of_worship,18,Vũng Tàu
+327,chùa giải oan,"Đền, chùa & nhà thờ",21.141526222229004,106.7216567993164,1800,buddhist_place_of_worship,18,Hạ Long
+328,chùa vĩnh tràng,"Đền, chùa & nhà thờ",10.787740707397461,106.71345520019531,1800,,17,TP.HCM
+329,khu du lịch núi cấm,Vui chơi giải trí,10.506151283488554,104.98857610365924,10800,,17,Châu Đốc
+330,chùa chén kiểu,"Đền, chùa & nhà thờ",9.537764072418213,105.91998291015625,1800,buddhist_place_of_worship,17,Cần Thơ
+331,chợ đêm tuy hòa,Chợ & mua sắm,13.102314949035645,109.31140899658203,2700,second_hand_store,17,Phú Yên
+332,núi chúa,Thiên nhiên,11.728055555,109.125555555,5400,Thiên nhiên,17,Ninh Thuận
+333,chùa linh sơn trường thọ,"Đền, chùa & nhà thờ",10.82805556,107.8827778,1800,"Đền, chùa & nhà thờ",17,Phan Thiết
+334,vườn quốc gia nam cát tiên,Thiên nhiên,11.347222222,107.151388888,5400,"Công viên, hồ & cảnh quan",17,Cát Tiên
+335,thác cát cát,Thiên nhiên,22.329059600830078,103.8295669555664,5400,sports_and_recreation,17,Sa Pa
+336,chùa khải đoan,"Đền, chùa & nhà thờ",12.677440643310547,108.0750961303711,1800,buddhist_place_of_worship,17,Tây Nguyên
+337,chợ đêm cà mau,Chợ & mua sắm,9.176049709320068,105.14869689941406,2700,market,17,Cần Thơ
+338,tượng phật di lặc,Di tích lịch sử,10.831304550170898,106.7284164428711,2700,arts_crafts_and_hobby_store,17,Tây Ninh
+339,đền đôi cô,"Đền, chùa & nhà thờ",21.078804969787598,105.84516143798828,1800,christian_place_of_worship,17,Hà Nội
+340,phá tam giang,Thiên nhiên,16.63194444,107.4719444,5400,"Công viên, hồ & cảnh quan",17,Huế
+341,hoàng thành thăng long,Di tích lịch sử,21.0325,105.83972,2700,Di tích lịch sử,17,Hà Nội
+342,đồi cát quang phú,Thiên nhiên,17.53139591217041,106.59463500976562,5400,recreational_trail_or_path,17,Phong Nha
+343,thác bản dốc,Thiên nhiên,22.852331161499023,106.72355651855469,5400,travel_service,17,Cao Bằng
+344,đèo prenn,Thiên nhiên,11.92981243133545,108.44512939453125,5400,travel_service,16,Đà Lạt
+345,chùa long sơn,"Đền, chùa & nhà thờ",10.846513748168945,106.67898559570312,1800,buddhist_place_of_worship,16,TP.HCM
+346,thác dray sap,Di tích lịch sử,12.68699836730957,108.05171966552734,2700,historic_site,16,Tây Nguyên
+347,hoa lư ninh bình,Di tích lịch sử,20.26257038116455,105.96082305908203,2700,historic_site,16,Ninh Bình
+348,nhà hát lớn hà nội,Bảo tàng & nghệ thuật,21.024166666,105.857777777,3600,"Quảng trường, phố & công trình",16,Hà Nội
+349,bãi trứng,Thiên nhiên,13.774452209472656,109.23390197753906,5400,beach,16,Quy Nhơn
+350,cầu tràng tiền,Di tích lịch sử,16.467138648033142,107.58972311019897,2700,historic_site,16,Huế
+351,hồ suối chiếu,"Công viên, hồ & cảnh quan",21.028494834899902,105.79446411132812,1800,travel_service,16,Hà Nội
+352,tượng phật ngọc,Di tích lịch sử,15.945659637451172,108.2580795288086,2700,,16,Đà Nẵng
+353,tượng đài nguyễn sinh sắc nguyễn tất thành,Di tích lịch sử,13.762738227844238,109.2218017578125,2700,monument,16,Quy Nhơn
+354,sông ba,Thiên nhiên,11.001485824584961,106.65535736083984,5400,b2b_transportation_and_storage_service,15,Phú Yên
+355,chợ phiên bắc hà,Chợ & mua sắm,22.52362060546875,104.29667663574219,2700,shopping,15,Sa Pa
+356,nhà của pao,Di tích lịch sử,23.226417541503906,105.20276641845703,2700,historic_site,15,Hà Giang
+357,chùa huỳnh đạo,"Đền, chùa & nhà thờ",10.686138788859049,105.09058888753255,1800,historic_site,15,TP.HCM
+358,sun world hon thom nature park,Thiên nhiên,9.960914611816406,104.01296997070312,5400,beach,15,Phú Quốc
+359,chùa âng,"Đền, chùa & nhà thờ",9.915841579437256,106.30341339111328,1800,buddhist_place_of_worship,15,Mỹ Tho - Bến Tre
+360,sun world ha long park,Vui chơi giải trí,20.956572850545246,107.07160898844401,10800,park,15,Hạ Long
+361,chùa vạn linh,"Đền, chùa & nhà thờ",10.761224746704102,106.64330291748047,1800,buddhist_place_of_worship,15,TP.HCM
+362,điện biên phủ hà nội,Di tích lịch sử,21.029231770833334,105.8425079345703,2700,arts_and_entertainment,15,Hà Nội
+363,chùa đục,"Đền, chùa & nhà thờ",15.389134407043457,109.10186004638672,1800,buddhist_place_of_worship,15,Lý Sơn
+364,bạch dinh,Bảo tàng & nghệ thuật,10.350786209106445,107.06858825683594,3600,museum,15,Vũng Tàu
+365,núi tao phùng,Thiên nhiên,10.331532955169678,107.08807373046875,5400,mountain,15,Vũng Tàu
+366,trùng sơn cổ tự,"Đền, chùa & nhà thờ",11.593318462371826,109.03083801269531,1800,buddhist_place_of_worship,15,Ninh Thuận
+367,hỏa lò prison,"Quảng trường, phố & công trình",21.025277777,105.846388888,1200,Bảo tàng & nghệ thuật,15,Hà Nội
+368,đình thần thắng tam,"Đền, chùa & nhà thờ",10.33987045288086,107.08300018310547,1800,religious_organization,15,Vũng Tàu
+369,thiền viện vạn hạnh,"Đền, chùa & nhà thờ",11.9637451171875,108.44400787353516,1800,buddhist_place_of_worship,15,Đà Lạt
+370,thiên cấm sơn,Di tích lịch sử,10.488149166107178,105.02139282226562,2700,historic_site,15,Châu Đốc
+371,thành cổ quảng trị,Di tích lịch sử,16.75392,107.18951,2700,Di tích lịch sử,15,Huế
+372,chùa ông,"Đền, chùa & nhà thờ",10.789092540740967,106.72824096679688,1800,buddhist_place_of_worship,15,Đà Nẵng
+373,cầu trần thị lý,"Quảng trường, phố & công trình",16.05030958406191,108.22960698162164,1200,"Quảng trường, phố & công trình",14,Đà Nẵng
+374,kênh vĩnh tế,Thiên nhiên,10.653696060180664,105.04373168945312,5400,river,14,Mỹ Tho - Bến Tre
+375,chùa bà,"Đền, chùa & nhà thờ",10.357420921325684,106.37622833251953,1800,christian_place_of_worship,14,TP.HCM
+376,đền mẫu,"Đền, chùa & nhà thờ",22.507283210754395,103.96540832519531,1800,christian_place_of_worship,14,Sa Pa
+377,red river delta,Thiên nhiên,21.043185302189418,105.84958921160016,5400,river,14,Hà Nội
+378,đình thần nguyễn trung trực,"Đền, chùa & nhà thờ",10.37348917552403,103.84282466343471,1800,christian_place_of_worship,14,Phú Quốc
+379,vườn hồng,"Công viên, hồ & cảnh quan",21.020773887634277,105.8006591796875,1800,restaurant,14,Hà Nội
+380,hòn giao,Di tích lịch sử,12.277318954467773,108.90550231933594,2700,historic_site,14,Nha Trang
+381,mango beach,Thiên nhiên,10.949062824249268,108.26087951660156,5400,beach,14,Phan Thiết
+382,đầm lập an,Thiên nhiên,16.238403483799523,108.06534854933594,5400,"Công viên, hồ & cảnh quan",14,Đà Nẵng
+383,bến phà cô bắc,"Quảng trường, phố & công trình",10.08008861541748,105.74414825439453,1200,travel_and_transportation,14,Cần Thơ
+384,chùa từ hiếu,"Đền, chùa & nhà thờ",16.438551,107.572989,1800,"Đền, chùa & nhà thờ",14,Huế
+385,vườn trái cây,"Công viên, hồ & cảnh quan",10.825570583343506,106.68376922607422,1800,food_and_beverage_store,14,Cần Thơ
+386,chùa thiên mụ,"Đền, chùa & nhà thờ",10.611814975738525,106.63196563720703,1800,buddhist_place_of_worship,14,TP.HCM
+387,điện kiến trung,"Đền, chùa & nhà thờ",16.4706392288208,107.57627868652344,1800,religious_organization,14,Huế
+388,bãi biển thanh bình,Thiên nhiên,16.081557273864746,108.21509552001953,5400,beach,14,Đà Nẵng
+389,nhà tù sơn la,Di tích lịch sử,21.330822944641113,103.9083251953125,2700,historic_site,14,Tây Bắc
+390,chùa hang,"Đền, chùa & nhà thờ",15.39028,109.12111000000002,1800,"Đền, chùa & nhà thờ",13,Lý Sơn
+391,vịnh cam ranh,Thiên nhiên,11.883333333,109.166666666,5400,Thiên nhiên,13,Ninh Thuận
+392,perfume river,Di tích lịch sử,16.552800178527832,107.63109588623047,2700,historic_site,13,Huế
+393,thác voi,Thiên nhiên,11.82342,108.33468,5400,Thiên nhiên,13,Đà Lạt
+394,đảo bé,Thiên nhiên,15.42995160616361,109.08594966064453,5400,Thiên nhiên,13,Lý Sơn
+395,đảo ti tốp,Thiên nhiên,20.859,107.08014,5400,Thiên nhiên,13,Hạ Long
+396,vườn quốc gia côn đảo,Thiên nhiên,8.689627023843618,106.60732797475961,5400,park,13,Côn Đảo
+397,đập tam giang,Di tích lịch sử,13.331975936889648,109.21886444091797,2700,historic_site,13,Phú Yên
+398,khu du lịch bãi dài,Thiên nhiên,12.113532506502592,109.19505955622746,5400,beach,13,Nha Trang
+399,vườn quốc gia cát bà,Thiên nhiên,20.796581196461542,107.01200854653847,5400,"Công viên, hồ & cảnh quan",13,Cát Bà
+400,cầu đà rằng,"Quảng trường, phố & công trình",13.070651,109.308037,1200,"Quảng trường, phố & công trình",13,Phú Yên
+401,thạch bi sơn,"Quảng trường, phố & công trình",12.898611111,109.401388888,1200,Thiên nhiên,13,Phú Yên
+402,hòn hèo,"Quảng trường, phố & công trình",12.400000000000002,109.266666666,1200,Thiên nhiên,13,Nha Trang
+403,thành cổ đồng hới,Di tích lịch sử,17.46326732635498,106.62445831298828,2700,corporate_or_business_office,13,Phong Nha
+404,làng nổi tân lập,Thiên nhiên,10.636329650878906,106.18716430664062,5400,river,13,Mỹ Tho - Bến Tre
+405,bãi kỳ co,Thiên nhiên,13.850027,109.29264000000002,5400,Thiên nhiên,13,Quy Nhơn
+406,miếu hoàng tử cải,"Đền, chùa & nhà thờ",8.731343746185303,106.6287612915039,1800,historic_site,13,Côn Đảo
+407,vịnh hạ long,Thiên nhiên,20.9,107.20000000000002,5400,Thiên nhiên,13,Hạ Long
+408,công viên hòa bình,"Công viên, hồ & cảnh quan",21.06569480895996,105.78887176513672,1800,park,13,Hà Nội
+409,kcn thăng long,Di tích lịch sử,21.117582321166992,105.772705078125,2700,monument,13,Hà Nội
+410,chùa linh ứng,"Đền, chùa & nhà thờ",10.774617195129395,106.62132263183594,1800,lodging,12,TP.HCM
+411,hồ trị an,"Công viên, hồ & cảnh quan",11.0848339398702,107.00508117675781,1800,lake,12,TP.HCM
+412,an thới phú quốc,Thiên nhiên,10.018958568572998,104.014404296875,5400,island,12,Phú Quốc
+413,thu bon river,Thiên nhiên,15.875941276550293,108.33606719970703,5400,river,12,Hội An
+414,an chấn,Di tích lịch sử,13.183611869812012,109.27528381347656,2700,historic_site,12,Phú Yên
+415,lang co beach,Thiên nhiên,16.2694,108.0623,5400,Thiên nhiên,12,Đà Nẵng
+416,sông chày hang tối,Di tích lịch sử,17.574362754821777,106.25141143798828,2700,historic_site,12,Phong Nha
+417,dốc mộng cầm,Di tích lịch sử,13.745001792907715,109.21349334716797,2700,historic_site,12,Quy Nhơn
+418,đền trình,"Đền, chùa & nhà thờ",20.65898895263672,106.02532958984375,1800,christian_place_of_worship,12,Hạ Long
+419,cột cờ hà nội,Di tích lịch sử,21.02394962310791,105.8445816040039,2700,government_office,12,Hà Nội
+420,núi phụng hoàng,"Đền, chùa & nhà thờ",11.90359878540039,108.43643188476562,1800,buddhist_place_of_worship,12,Đà Lạt
+421,thiền viện trúc lâm giác tâm,"Đền, chùa & nhà thờ",21.121684551239014,107.50508499145508,1800,buddhist_place_of_worship,12,Hạ Long
+422,sông đà,Thiên nhiên,21.226957321166992,105.34772491455078,5400,river,12,Mai Châu
+423,nhà lớn,Di tích lịch sử,10.454889297485352,107.09744262695312,2700,historic_site,12,Vũng Tàu
+424,thác prenn,Thiên nhiên,11.876416301981607,108.4701645304362,5400,Thiên nhiên,12,Đà Lạt
+425,phật thích ca,"Đền, chùa & nhà thờ",10.915330410003662,106.71320343017578,1800,religious_organization,12,TP.HCM
+426,mộc châu sơn la,Di tích lịch sử,20.854568481445312,104.61836242675781,2700,historic_site,12,Mộc Châu
+427,thác đray sáp,Thiên nhiên,12.53792953491211,107.89024353027344,5400,restaurant,12,Tây Nguyên
+428,lăng ông nam hải,"Đền, chùa & nhà thờ",12.253684043884277,109.19353485107422,1800,christian_place_of_worship,12,Nha Trang
+429,khu tưởng niệm chiến sĩ gạc ma,Di tích lịch sử,12.084739685058594,109.19035339355469,2700,monument,12,Nha Trang
+430,bến tràng an,"Quảng trường, phố & công trình",20.252964973449707,105.91805267333984,1200,travel_service,12,Ninh Bình
+431,nhà thờ song vĩnh,"Đền, chùa & nhà thờ",10.571956157684326,107.05534362792969,1800,buddhist_place_of_worship,12,Vũng Tàu
+432,núi sam,Di tích lịch sử,10.78918170928955,106.6847915649414,2700,historic_site,11,TP.HCM
+433,miếu bà chúa xứ,"Đền, chùa & nhà thờ",10.264292240142822,106.31326293945312,1800,christian_place_of_worship,11,Mỹ Tho - Bến Tre
+434,vịnh đà nẵng,Thiên nhiên,16.13109,108.17705,5400,Thiên nhiên,11,Đà Nẵng
+435,vườn chim thung nham,Thiên nhiên,20.217456817626953,105.892822265625,5400,nature_reserve,11,Ninh Bình
+436,rừng lá phong,Di tích lịch sử,11.941124309193004,108.434870633212,2700,historic_site,11,Đà Lạt
+437,hồ xuân hương,"Công viên, hồ & cảnh quan",10.776056262959983,106.68644002631392,1800,sports_and_recreation,11,TP.HCM
+438,cam hải đông,Di tích lịch sử,12.001670837402344,109.22333526611328,2700,historic_site,11,Nha Trang
+439,địa đạo củ chi,Di tích lịch sử,10.767119407653809,106.69070434570312,2700,historic_site,11,TP.HCM
+440,điện gió ninh thuận,Di tích lịch sử,11.608138344504617,108.99940490722656,2700,historic_site,11,Ninh Thuận
+441,cat ba island,Di tích lịch sử,20.81003761291504,106.99585723876953,2700,historic_site,11,Cát Bà
+442,chùa bửu lâm,"Đền, chùa & nhà thờ",10.778460025787354,106.64620208740234,1800,buddhist_place_of_worship,11,TP.HCM
+443,chùa pháp bảo,"Đền, chùa & nhà thờ",10.846760749816895,106.65718841552734,1800,buddhist_place_of_worship,11,TP.HCM
+444,chùa hương,"Đền, chùa & nhà thờ",10.810840606689453,106.71122741699219,1800,buddhist_place_of_worship,11,TP.HCM
+445,phong nha ke bang national park,Di tích lịch sử,17.59657382965088,106.30392456054688,2700,historic_site,11,Phong Nha
+446,nha trang xinh đẹp,Di tích lịch sử,12.256171226501465,109.17670440673828,2700,monument,11,Nha Trang
+447,lăng cô huế,Di tích lịch sử,16.23839282989502,108.08010864257812,2700,arts_and_entertainment,11,Đà Nẵng
+448,tà xùa,Di tích lịch sử,21.277796745300293,104.4331283569336,2700,historic_site,11,Mộc Châu
+449,hang câu,Di tích lịch sử,15.379670143127441,109.09654998779297,2700,historic_site,11,Lý Sơn
+450,chùa bảo lâm,"Đền, chùa & nhà thờ",13.116355895996094,109.28016662597656,1800,buddhist_place_of_worship,11,Phú Yên
+451,chùa tam thanh,"Đền, chùa & nhà thờ",21.149934768676758,105.9728775024414,1800,buddhist_place_of_worship,11,Hà Nội
+452,nam kỳ lục tỉnh,Di tích lịch sử,10.66727066040039,106.55193328857422,2700,historic_site,11,Mỹ Tho - Bến Tre
+453,cù lao xanh,"Quảng trường, phố & công trình",13.618093691011898,109.35002879722373,1200,Thiên nhiên,11,Quy Nhơn
+454,hoàng su phì hà giang,Di tích lịch sử,21.050923347473145,105.8062744140625,2700,historic_site,11,Hà Nội
+455,hòn khô,"Quảng trường, phố & công trình",13.764244882382146,109.29938564067471,1200,Thiên nhiên,11,Quy Nhơn
+456,vườn cơ hạ,"Công viên, hồ & cảnh quan",16.471549034118652,107.57876586914062,1800,garden,10,Huế
+457,bản thuôn,"Quảng trường, phố & công trình",22.835168838500977,106.7074203491211,1200,government_office,10,Cao Bằng
+458,cầu ca,"Quảng trường, phố & công trình",21.417922019958496,105.9878158569336,1200,bridge,10,Hà Nội
+459,niết bàn tịnh xá,"Đền, chùa & nhà thờ",10.329733848571777,107.07749938964844,1800,buddhist_place_of_worship,10,Vũng Tàu
+460,bãi vòng,Thiên nhiên,10.15,104.05,5400,Thiên nhiên,10,Phú Quốc
+461,cánh đồng hoa,Thiên nhiên,10.780530452728271,106.64400482177734,5400,flowers_and_gifts_store,10,TP.HCM
+462,cồn lân,Thiên nhiên,10.416666666,105.583333333,5400,Thiên nhiên,10,Cần Thơ
+463,bãi đá trứng,Thiên nhiên,13.742640495300293,109.21551513671875,5400,beach,10,Quy Nhơn
+464,đồi cát trắng,Di tích lịch sử,11.069761276245117,108.4307632446289,2700,historic_site,10,Phan Thiết
+465,bãi dâu,Thiên nhiên,10.365013599395752,107.06236267089844,5400,shipping_or_delivery_service,10,Vũng Tàu
+466,đảo khỉ,Thiên nhiên,20.731582641601562,107.05782318115234,5400,bar,10,Cát Bà
+467,tháp tam thắng,Di tích lịch sử,10.337190198898316,107.09092712402344,2700,real_estate_service,10,Vũng Tàu
+468,phật giáo việt nam,"Đền, chùa & nhà thờ",21.024438858032227,105.84501647949219,1800,religious_organization,10,Hạ Long
+469,chùa linh ẩn,"Đền, chùa & nhà thờ",11.824403762817383,108.33405303955078,1800,buddhist_place_of_worship,10,Đà Lạt
+470,phù dung cổ tự,Di tích lịch sử,10.385034656524658,104.48534240722657,2700,historic_site,10,Hà Tiên
+471,thác yang bay,Thiên nhiên,12.191549301147461,108.91394805908203,5400,restaurant,10,Nha Trang
+472,chợ tân hiệp,Chợ & mua sắm,15.957710266113281,108.50652618408203,2700,food_and_beverage_store,10,Hội An
+473,động hương tích,"Đền, chùa & nhà thờ",20.613917350769043,105.7432861328125,1800,buddhist_place_of_worship,10,Hà Nội
+474,vườn nhật,"Công viên, hồ & cảnh quan",21.004021644592285,105.75557708740234,1800,park,10,Nha Trang
+475,km0 hà giang,Di tích lịch sử,22.827390670776367,104.98368072509766,2700,historic_site,10,Hà Giang
+476,mộ thầy,"Đền, chùa & nhà thờ",10.728288650512695,107.82521057128906,1800,christian_place_of_worship,10,Phan Thiết
+477,đền bảo hà,"Đền, chùa & nhà thờ",22.177366065979005,104.35408401489258,1800,religious_organization,10,Tây Bắc
+478,đền hạ,"Đền, chùa & nhà thờ",21.05513286590576,105.9646224975586,1800,christian_place_of_worship,9,Hà Nội
+479,làng chài nhơn lý,"Quảng trường, phố & công trình",13.875707626342773,109.29312896728516,1200,hotel,9,Quy Nhơn
+480,phố điện biên phủ,Chợ & mua sắm,21.03369140625,105.83839416503906,2700,restaurant,9,Hà Nội
+481,hòn bảy cạnh,"Quảng trường, phố & công trình",8.667578,106.675186,1200,Thiên nhiên,9,Côn Đảo
+482,làng gốm bát tràng,"Quảng trường, phố & công trình",21.021974563598633,105.89354705810547,1200,travel_service,9,Hà Nội
+483,bãi ông,Thiên nhiên,15.960082054138184,108.49849700927734,5400,beach,9,Hội An
+484,vườn cây,"Công viên, hồ & cảnh quan",21.014986991882324,105.80218505859375,1800,hardware_home_and_garden_store,9,Hà Nội
+485,hồ trên mây,"Công viên, hồ & cảnh quan",11.900744438171387,108.43408203125,1800,coffee_shop,9,Đà Lạt
+486,golden bridge,"Quảng trường, phố & công trình",15.99500846862793,107.99641418457031,1200,bridge,9,Đà Nẵng
+487,làng việt,"Quảng trường, phố & công trình",12.278665542602539,109.199951171875,1200,casual_eatery,9,Nha Trang
+488,hồ thủy liêm,"Công viên, hồ & cảnh quan",10.504181861877441,104.98380279541016,1800,lake,9,Châu Đốc
+489,núi minh đạm,Di tích lịch sử,10.421168327331543,107.26068115234375,2700,historic_site,9,Vũng Tàu
+490,chùa phật ngọc xá lợi,"Đền, chùa & nhà thờ",10.264861106872559,105.91548919677734,1800,buddhist_place_of_worship,9,Cần Thơ
+491,đèo mã phục,Di tích lịch sử,22.7231502532959,106.33856201171875,2700,historic_site,9,Cao Bằng
+492,cánh đồng sen,Thiên nhiên,10.90265941619873,106.5918960571289,5400,restaurant,9,TP.HCM
+493,west lake,"Công viên, hồ & cảnh quan",21.05167865753174,105.82161712646484,1800,lake,9,Hà Nội
+494,làng sen,"Quảng trường, phố & công trình",20.998998641967773,105.80079650878906,1200,professional_service,9,Hà Nội
+495,wat pătum wôngsa som rông,"Đền, chùa & nhà thờ",9.62340497970581,105.98177337646484,1800,buddhist_place_of_worship,9,Cần Thơ
+496,sông nước miền tây,Thiên nhiên,10.740700721740723,106.61822509765625,5400,warehouse_club_store,9,TP.HCM
+497,bản cát cát sapa,"Quảng trường, phố & công trình",22.33599090576172,103.84300231933594,1200,travel_service,9,Sa Pa
+498,quảng trường hồ chí minh,"Quảng trường, phố & công trình",17.467944145202637,106.62163543701172,1200,public_plaza,9,Phong Nha
+499,lăng minh mạng,Di tích lịch sử,16.387775078070366,107.56783476960547,2700,Di tích lịch sử,9,Huế
+500,thác cam ly,Thiên nhiên,11.941545486450195,108.42005920410156,5400,sports_and_recreation,9,Đà Lạt
+501,hồ than thở,"Công viên, hồ & cảnh quan",11.954774114820692,108.47704569498698,1800,travel_service,9,Đà Lạt
+502,hòn ngang,"Quảng trường, phố & công trình",10.153333333,104.521944444,1200,Thiên nhiên,9,Hà Tiên
+503,hải đăng,Di tích lịch sử,10.372362613677979,107.08428955078125,2700,historic_site,9,Vũng Tàu
+504,đảo bé an bình,Thiên nhiên,15.376192092895508,109.1083755493164,5400,travel_service,9,Lý Sơn
+505,rừng hoa đà lạt,Chợ & mua sắm,11.981368064880371,108.45377349853516,2700,shopping,8,Đà Lạt
+506,hanna beach,Thiên nhiên,10.949626445770264,108.25980377197266,5400,zoo,8,Phan Thiết
+507,cổ thạch,Di tích lịch sử,11.177520275115967,108.7127456665039,2700,historic_site,8,Ninh Thuận
+508,suối mơ,Thiên nhiên,11.205205917358398,107.36100006103516,5400,sports_and_recreation,8,TP.HCM
+509,cầu tô châu,"Quảng trường, phố & công trình",10.376265525817871,104.48430633544922,1200,bridge,8,Hà Tiên
+510,chợ đồng hới,Chợ & mua sắm,17.468409538269043,106.59871673583984,2700,manufacturer,8,Phong Nha
+511,bản cát cát lào cai,"Quảng trường, phố & công trình",22.334972381591797,103.82132720947266,1200,travel_service,8,Sa Pa
+512,bình an,"Đền, chùa & nhà thờ",10.763900756835938,106.68986511230469,1800,buddhist_place_of_worship,8,TP.HCM
+513,đền trần,"Đền, chùa & nhà thờ",19.80110454559326,105.78408813476562,1800,christian_place_of_worship,8,Ninh Bình
+514,vinpearl land phú quốc,Vui chơi giải trí,10.334264278411865,103.85542297363281,10800,amusement_park,8,Phú Quốc
+515,đền đô,"Đền, chùa & nhà thờ",21.10706901550293,105.96026611328125,1800,christian_place_of_worship,8,Hà Nội
+516,cu chi tunnel,Bảo tàng & nghệ thuật,11.132790565490723,106.4629135131836,3600,museum,8,TP.HCM
+517,bãi biển kỳ co,Thiên nhiên,13.745647430419922,109.21337127685547,5400,beach,8,Quy Nhơn
+518,bãi sau,Thiên nhiên,10.330021123886109,107.08858271239258,5400,Thiên nhiên,8,Vũng Tàu
+519,đèo khau phạ,Thiên nhiên,21.037712335586548,105.84732913970947,5400,sports_and_recreation,8,Hà Nội
+520,đền bến dược,"Đền, chùa & nhà thờ",10.916499137878418,106.60039520263672,1800,historic_site,8,TP.HCM
+521,cầu vàng đà nẵng,"Quảng trường, phố & công trình",15.97057056427002,108.11026763916016,1200,music_venue,8,Đà Nẵng
+522,suối khoáng nóng trạm tấu,Thiên nhiên,21.21670150756836,105.64999389648438,5400,professional_service,8,Hà Nội
+523,circus land,Vui chơi giải trí,10.850035190582275,108.04389190673828,10800,amusement_park,8,Phan Thiết
+524,quảng trường hùng vương,"Quảng trường, phố & công trình",10.375025749206543,106.36543273925781,1200,professional_service,8,Mỹ Tho - Bến Tre
+525,chợ đêm hà tiên,Chợ & mua sắm,10.378098487854004,104.48458099365234,2700,market,8,Hà Tiên
+526,cột cờ lũng pô,Di tích lịch sử,22.792393684387207,103.64631652832031,2700,historic_site,8,Sa Pa
+527,sông nước miền tây,Di tích lịch sử,10.343067169189453,106.58043670654297,2700,historic_site,8,Mỹ Tho - Bến Tre
+528,chùa bửu quang,"Đền, chùa & nhà thờ",10.740920066833496,106.67259216308594,1800,buddhist_place_of_worship,8,TP.HCM
+529,chùa tây an cổ tự,"Đền, chùa & nhà thờ",10.491055488586426,105.45309448242188,1800,buddhist_place_of_worship,8,Châu Đốc
+530,hanoi museum,Bảo tàng & nghệ thuật,21.01002788543701,105.78636932373047,3600,museum,8,Hà Nội
+531,động phong nha kẻ bàng,Thiên nhiên,17.533333333,106.15,5400,"Công viên, hồ & cảnh quan",8,Phong Nha
+532,chợ hải sản,Chợ & mua sắm,21.179895401000977,106.07003021240234,2700,restaurant,8,Hà Nội
+533,chùa thiên hưng,"Đền, chùa & nhà thờ",10.799772262573242,106.69342041015625,1800,buddhist_place_of_worship,8,TP.HCM
+534,vườn cam,"Công viên, hồ & cảnh quan",20.998826026916504,105.85328674316406,1800,personal_care_and_beauty_store,8,Hà Nội
+535,làng rừng,"Quảng trường, phố & công trình",9.185743808746338,105.16178131103516,1200,casual_eatery,8,Cà Mau
+536,mũi nghinh phong,Thiên nhiên,10.322897911071777,107.08409881591797,5400,travel_service,7,Vũng Tàu
+537,tuy hòa phú yên,Di tích lịch sử,13.087239265441895,109.29832458496094,2700,historic_site,7,Phú Yên
+538,chợ phiên,Chợ & mua sắm,20.647918701171875,106.04876708984375,2700,food_and_beverage_store,7,Ninh Bình
+539,nhà thờ đá phát diệm,"Đền, chùa & nhà thờ",20.092382431030273,106.07979583740234,1800,historic_site,7,Ninh Bình
+540,mắt thần núi,Di tích lịch sử,22.8073787689209,106.30689239501953,2700,historic_site,7,Cao Bằng
+541,vịnh phan thiết,Thiên nhiên,10.866111111,108.138333333,5400,Thiên nhiên,7,Phan Thiết
+542,chợ tình,Chợ & mua sắm,21.030397415161133,105.81663513183594,2700,social_or_community_service,7,Hà Nội
+543,biển nhật lệ,Thiên nhiên,17.47959613800049,106.63387298583984,5400,beach,7,Phong Nha
+544,chợ cán cấu,Chợ & mua sắm,22.65101909637451,104.31470489501953,2700,food_and_beverage_store,7,Sa Pa
+545,chợ nổi cái bè,Chợ & mua sắm,10.328857898712158,106.03117370605469,2700,travel_service,7,Mỹ Tho - Bến Tre
+546,chùa bà thiên hậu,"Đền, chùa & nhà thờ",10.757567882537842,106.67656816755023,1800,buddhist_place_of_worship,7,TP.HCM
+547,bản tả van sapa,"Quảng trường, phố & công trình",22.303671836853027,103.8887710571289,1200,hotel,7,Sa Pa
+548,nhà thờ chính tòa đà nẵng,"Đền, chùa & nhà thờ",16.06666915979004,108.22316490237165,1800,vision_or_eye_care_clinic,7,Đà Nẵng
+549,dinh thầy thím,Di tích lịch sử,10.676229476928711,107.7587890625,2700,historic_site,7,Phan Thiết
+550,khu du lịch madagui,Vui chơi giải trí,10.77676248550415,106.70464324951172,10800,travel_service,7,TP.HCM
+551,nhà lưu niệm bác hồ,Di tích lịch sử,21.089265823364258,105.80325317382812,2700,historic_site,7,Hà Nội
+552,tuyệt vời,Thiên nhiên,10.79551076889038,106.64823913574219,5400,beach,7,Ninh Bình
+553,chùa bánh xèo,"Đền, chùa & nhà thờ",10.600878851754326,107.06099700927734,1800,restaurant,7,Mỹ Tho - Bến Tre
+554,hòn nưa,"Quảng trường, phố & công trình",12.830555555,109.393611111,1200,Thiên nhiên,7,Phú Yên
+555,suối thanh long,Thiên nhiên,10.496267795562744,105.007568359375,5400,travel_service,7,Hà Tiên
+556,suối khoáng nóng thần tài,Thiên nhiên,16.05622386932373,108.16548919677734,5400,mountain,7,Đà Nẵng
+557,rừng ngập mặn cần giờ,Thiên nhiên,10.31,106.74,5400,Thiên nhiên,7,Vũng Tàu
+558,bến nghé quận 1,"Quảng trường, phố & công trình",10.776466642107282,106.7032699584961,1200,social_or_community_service,7,TP.HCM
+559,cung đình huế,Di tích lịch sử,16.46841526031494,107.59671020507812,2700,arts_and_entertainment,7,Huế
+560,vườn hoa đà lạt,"Công viên, hồ & cảnh quan",11.939589500427246,108.4522476196289,1800,agricultural_service,7,Đà Lạt
+561,hạ long bay,Di tích lịch sử,20.954922676086426,107.04547882080078,2700,historic_site,7,Hạ Long
+562,tu viện bát nhã,"Đền, chùa & nhà thờ",10.591098308563232,107.0724868774414,1800,religious_organization,7,Vũng Tàu
+563,khu du lịch xuân thiều,Vui chơi giải trí,16.08078670501709,108.16667938232422,10800,hotel,7,Đà Nẵng
+564,hồ tà đùng,Di tích lịch sử,11.859599113464355,107.92277526855469,2700,historic_site,7,Đà Lạt
+565,chánh điện,"Đền, chùa & nhà thờ",10.688051700592041,106.73908233642578,1800,buddhist_place_of_worship,7,TP.HCM
+566,khu du lịch thác bạc,Di tích lịch sử,22.36122158595494,103.77844674246651,2700,historic_site,7,Sa Pa
+567,đồi cỏ hồng,Thiên nhiên,11.901917457580566,108.41556549072266,5400,travel_service,7,Đà Lạt
+568,cầu tàu 914,"Quảng trường, phố & công trình",8.680807113647461,106.60926818847656,1200,bridge,7,Côn Đảo
+569,ho chi minh city saigon,Bảo tàng & nghệ thuật,10.768501281738281,106.69291687011719,3600,museum,7,TP.HCM
+570,khu du lịch kỳ co,Vui chơi giải trí,13.87991714477539,109.28390502929688,10800,professional_service,7,Quy Nhơn
+571,chợ buôn ma thuột,Chợ & mua sắm,12.679644584655762,108.04240417480469,2700,historic_site,7,Tây Nguyên
+572,bạch đằng giang,"Quảng trường, phố & công trình",20.963248116629465,106.7645034790039,1200,animal_attraction,7,Hạ Long
+573,vườn dâu đà lạt,"Công viên, hồ & cảnh quan",11.95576286315918,108.44450378417969,1800,,7,Đà Lạt
+574,đồi vọng cảnh,Thiên nhiên,11.978692054748535,108.44996643066406,5400,mountain,7,Đà Lạt
+575,động trung trang,Thiên nhiên,20.787246704101562,107.00074768066406,5400,travel_service,7,Cát Bà
+576,vịnh bái tử long,Thiên nhiên,20.921944444,107.2375,5400,Thiên nhiên,7,Hạ Long
+577,đảo cù lao xanh,Thiên nhiên,13.624916076660156,109.3411865234375,5400,travel_service,7,Quy Nhơn
+578,bến phà gót,"Quảng trường, phố & công trình",20.80720329284668,106.90203094482422,1200,travel_service,7,Cát Bà
+579,khu du lịch sinh thái hầm hô,Vui chơi giải trí,13.876812934875488,108.86697387695312,10800,travel_service,7,Quy Nhơn
+580,chợ tịnh biên,Chợ & mua sắm,10.605863571166992,104.94485473632812,2700,food_and_beverage_store,7,Châu Đốc
+581,sông nhật lệ,Di tích lịch sử,17.47722625732422,106.6242446899414,2700,historic_site,7,Phong Nha
+582,đồi mimosa,Thiên nhiên,11.934632301330566,108.4583511352539,5400,casual_eatery,6,Đà Lạt
+583,đèo ngang,Di tích lịch sử,17.94999885559082,106.46665954589844,2700,historic_site,6,Phong Nha
+584,sun world ba na hills,Vui chơi giải trí,16.025700569152832,108.1087646484375,10800,amusement_park,6,Đà Nẵng
+585,hòn thị,"Quảng trường, phố & công trình",12.388888888000002,109.23138888800001,1200,Thiên nhiên,6,Nha Trang
+586,tháp văn xương,Chợ & mua sắm,21.011109352111816,105.77128601074219,2700,shopping,6,Hà Nội
+587,đồi cát bay mũi né,Thiên nhiên,10.948663234710693,108.29733276367188,5400,beach,6,Phan Thiết
+588,sông vàm cỏ đông,Thiên nhiên,10.56913423538208,106.51439666748047,5400,river,6,Mỹ Tho - Bến Tre
+589,đảo bình hưng,Thiên nhiên,10.793579578399658,106.68468475341797,5400,travel_service,6,TP.HCM
+590,chợ đêm cần thơ,Chợ & mua sắm,10.051589488983154,105.77337646484375,2700,market,6,Hà Tiên
+591,đảo bình lập,Thiên nhiên,11.864452362060547,109.17767333984375,5400,travel_service,6,Ninh Thuận
+592,wonderland water park,"Công viên, hồ & cảnh quan",10.778083801269531,108.01930236816406,1800,park,6,Phan Thiết
+593,vườn quốc gia núi chúa,Thiên nhiên,11.560990810394287,109.02375030517578,5400,mountain,6,Ninh Thuận
+594,tháp bánh ít,Di tích lịch sử,13.868958473205566,109.13714599609375,2700,restaurant,6,Quy Nhơn
+595,động am tiên,Thiên nhiên,20.283056,105.911944,5400,"Đền, chùa & nhà thờ",6,Ninh Bình
+596,trạm tấu yên bái,Di tích lịch sử,21.469417572021484,104.3783950805664,2700,historic_site,6,Mộc Châu
+597,hang pắc bó,Thiên nhiên,22.976944444,106.051111111,5400,Thiên nhiên,6,Cao Bằng
+598,đền sóc,"Đền, chùa & nhà thờ",21.291072845458984,105.83240509033203,1800,religious_organization,6,Hà Nội
+599,bãi bà bóng,Thiên nhiên,11.811583518981934,109.18954467773438,5400,restaurant,6,Ninh Thuận
+600,chùa bái đính tràng an,"Đền, chùa & nhà thờ",21.009984970092773,105.8476333618164,1800,buddhist_place_of_worship,6,Ninh Bình
+601,việt phủ thành chương,Bảo tàng & nghệ thuật,21.289052963256836,105.82804107666016,3600,museum,6,Hà Nội
+602,phố biển,Chợ & mua sắm,10.921490669250488,108.1104736328125,2700,lodging,6,Phan Thiết
+603,phố thị,Chợ & mua sắm,21.032669067382812,105.80901336669922,2700,restaurant,6,Hà Nội
+604,long điền sơn,"Công viên, hồ & cảnh quan",11.360044479370117,106.12241109212239,1800,park,6,Tây Ninh
+605,khu du lịch sinh thái,Vui chơi giải trí,12.699417114257812,108.04411315917969,10800,restaurant,6,Tây Nguyên
+606,cua dai beach,Thiên nhiên,15.897547721862793,108.36617279052734,5400,beach,6,Hội An
+607,chợ đêm đồng xuân,Chợ & mua sắm,21.03598117828369,105.84957885742188,2700,market,6,Hà Nội
+608,bãi xếp,Thiên nhiên,16.097180366516113,108.27960205078125,5400,beach,6,Hội An
+609,đồi vọng cảnh,Thiên nhiên,16.428719520568848,107.56429290771484,5400,travel_service,6,Huế
+610,núi sau,Thiên nhiên,20.816666666,105.383333333,5400,Thiên nhiên,6,Mai Châu
+611,nhà thờ đá tam đảo,"Đền, chùa & nhà thờ",21.455732345581055,105.64344024658203,1800,christian_place_of_worship,6,Hà Nội
+612,chùa hang hòn phụ tử,"Đền, chùa & nhà thờ",10.142933368682861,104.63575744628906,1800,,6,Hà Tiên
+613,chợ bình tây,Chợ & mua sắm,10.749309539794922,106.6507339477539,2700,shopping_mall,6,TP.HCM
+614,sông hồng,Thiên nhiên,20.430036544799805,106.16365814208984,5400,manufacturer,6,Ninh Bình
+615,bãi sao phú quốc,Thiên nhiên,10.200677394866943,103.96385192871094,5400,travel_service,6,Phú Quốc
+616,chợ sa pa,Chợ & mua sắm,22.333887100219727,103.84085083007812,2700,food_and_beverage_store,6,Sa Pa
+617,trại phú tường,Di tích lịch sử,8.688474178314209,106.61446380615234,2700,historic_site,6,Côn Đảo
+618,sông bạch đằng,Thiên nhiên,20.844199180603027,106.63170623779297,5400,river,6,Hạ Long
+619,phật pháp,Di tích lịch sử,21.00270938873291,105.85702514648438,2700,historic_site,6,Hà Nội
+620,núi bà,Thiên nhiên,14.056666666,109.124444444,5400,Thiên nhiên,6,Quy Nhơn
+621,thành công,Di tích lịch sử,21.027371406555176,105.84233856201172,2700,electronics_store,6,Hà Nội
+622,hoa lu tam coc,Thiên nhiên,20.215612411499023,105.9374008178711,5400,river,6,Ninh Bình
+623,khu chứng tích sơn mỹ,"Quảng trường, phố & công trình",15.179905637105307,108.88548637598633,1200,Di tích lịch sử,6,Lý Sơn
+624,địa đạo củ chi,Di tích lịch sử,11.062619686126709,106.5291519165039,2700,historic_site,6,Tây Ninh
+625,chùa một cột,"Đền, chùa & nhà thờ",10.843459129333496,106.76323699951172,1800,buddhist_place_of_worship,6,Đà Nẵng
+626,cầu trường tiền,"Quảng trường, phố & công trình",16.469546796203613,107.58841919449871,1200,"Quảng trường, phố & công trình",6,Huế
+627,đền độc cước,"Đền, chùa & nhà thờ",19.921649932861328,105.86927795410156,1800,christian_place_of_worship,6,Ninh Bình
+628,phố hoa đà lạt,Chợ & mua sắm,11.958084106445312,108.42666625976562,2700,flowers_and_gifts_store,6,Đà Lạt
+629,cầu tân vũ lạch huyện,"Quảng trường, phố & công trình",20.806388,106.82210100000002,1200,"Quảng trường, phố & công trình",6,Cát Bà
+630,hồ ba bể bắc kạn,"Công viên, hồ & cảnh quan",20.960566520690918,105.74186706542969,1800,lake,6,Hà Nội
+631,sống lưng khủng long,Thiên nhiên,21.304577827453613,104.46409606933594,5400,mountain,5,Mộc Châu
+632,đảo đầu bê,Thiên nhiên,20.751111111,107.13805555499998,5400,Thiên nhiên,5,Cát Bà
+633,đà lạt thành phố ngàn hoa,Di tích lịch sử,11.89422607421875,108.4376220703125,2700,historic_site,5,Đà Lạt
+634,phố tạ hiện,Chợ & mua sắm,21.034770965576172,105.85214233398438,2700,historic_site,5,Hà Nội
+635,xứ nẫu,Di tích lịch sử,13.767667770385742,109.22523498535156,2700,historic_site,5,Quy Nhơn
+636,suối mơ,Thiên nhiên,10.87016773223877,106.82545471191406,5400,lodging,5,TP.HCM
+637,vườn hoa,"Công viên, hồ & cảnh quan",21.003141403198242,105.93565368652344,1800,park,5,Hà Nội
+638,núi mắt thần,Di tích lịch sử,22.774314880371094,106.31685638427734,2700,historic_site,5,Cao Bằng
+639,grand world phú quốc thành phố không ngủ,Vui chơi giải trí,10.327125549316406,103.862548828125,10800,amusement_park,5,Phú Quốc
+640,phủ lý hà nam,"Đền, chùa & nhà thờ",20.541101455688477,105.91399383544922,1800,automotive_service,5,Ninh Bình
+641,biệt điện trần lệ xuân,Di tích lịch sử,11.945980453491211,108.42601776123047,2700,historic_site,5,Đà Lạt
+642,du thuyền ambassador,Di tích lịch sử,20.951601028442383,107.08539581298828,2700,historic_site,5,Hạ Long
+643,cuc phuong national park,"Công viên, hồ & cảnh quan",20.31666667,105.60833333000001,1800,"Công viên, hồ & cảnh quan",5,Ninh Bình
+644,bãi chồng,Thiên nhiên,15.9595308303833,108.51212310791016,5400,beach,5,Hội An
+645,bảo tàng đắk lắk,Bảo tàng & nghệ thuật,12.67602252960205,108.0421142578125,3600,museum,5,Tây Nguyên
+646,phố đi bộ kim đồng,Chợ & mua sắm,22.66408348083496,106.26049041748047,2700,amusement_park,5,Cao Bằng
+647,đền cô chín,"Đền, chùa & nhà thờ",21.182361602783203,106.06336212158203,1800,christian_place_of_worship,5,Hà Nội
+648,thác yangbay,Thiên nhiên,12.25,109.1833,5400,Thiên nhiên,5,Nha Trang
+649,chùa phật quang,"Đền, chùa & nhà thờ",20.821213722229004,105.33180236816406,1800,buddhist_place_of_worship,5,Mai Châu
+650,cầu ngắm biển hồ tràm,"Quảng trường, phố & công trình",10.46958875656128,107.39330291748047,1200,travel_service,5,Vũng Tàu
+651,đền trình,"Đền, chùa & nhà thờ",20.257186889648438,105.90678405761719,1800,buddhist_place_of_worship,5,Ninh Bình
+652,hòn bà,"Quảng trường, phố & công trình",8.648333333,106.557222222,1200,Thiên nhiên,5,Côn Đảo
+653,đền vua hùng,"Đền, chùa & nhà thờ",10.866146087646484,106.80335235595703,1800,christian_place_of_worship,5,Mỹ Tho - Bến Tre
+654,ha long bay,Di tích lịch sử,10.767159461975098,106.68099212646484,2700,historic_site,5,TP.HCM
+655,sùng hưng cổ tự,"Đền, chùa & nhà thờ",10.214878559112549,103.95979309082031,1800,buddhist_place_of_worship,5,Phú Quốc
+656,vinh long can thơ,Vui chơi giải trí,10.037086963653564,105.77165985107422,10800,amusement_park,5,Cần Thơ
+657,bảo tàng chăm,Bảo tàng & nghệ thuật,16.06005100876465,108.22288513710937,3600,Bảo tàng & nghệ thuật,5,Đà Nẵng
+658,đàn nam giao,Di tích lịch sử,16.44015598297119,107.5821533203125,2700,historic_site,5,Huế
+659,marble mountain,Thiên nhiên,16.068739891052246,108.24466705322266,5400,mountain,5,Đà Nẵng
+660,làng chài nhơn hải,"Quảng trường, phố & công trình",13.767205238342285,109.29183959960938,1200,government_office,5,Quy Nhơn
+661,cầu quang trung,"Quảng trường, phố & công trình",10.024276,105.78076100000001,1200,"Quảng trường, phố & công trình",5,Cần Thơ
+662,âm linh tự,"Đền, chùa & nhà thờ",15.38055419921875,109.09638214111328,1800,christian_place_of_worship,5,Lý Sơn
+663,tam bảo,"Đền, chùa & nhà thờ",10.842363834381104,106.78924560546875,1800,religious_organization,5,TP.HCM
+664,vườn thiên thai,"Công viên, hồ & cảnh quan",10.785237312316895,106.69190979003906,1800,coffee_shop,5,Đà Nẵng
+665,bảo tàng dân tộc đắk lắk,Bảo tàng & nghệ thuật,12.676794052124023,108.04203033447266,3600,museum,5,Tây Nguyên
+666,suối cá thần cẩm lương,Thiên nhiên,20.25158405303955,105.39065551757812,5400,animal_and_pet_store,5,Mai Châu
+667,vinh nghiem pagoda,"Quảng trường, phố & công trình",10.790629364318848,106.68200899658204,1200,"Đền, chùa & nhà thờ",5,TP.HCM
+668,tranh cát phi long,Bảo tàng & nghệ thuật,10.931759357452393,108.12588500976562,3600,art_gallery,5,Phan Thiết
+669,đài trang,Di tích lịch sử,10.753369331359863,106.71281433105469,2700,real_estate_service,5,TP.HCM
+670,cung diên thọ,Di tích lịch sử,16.46889019012451,107.57550048828125,2700,historic_site,5,Huế
+671,biển cà ná,Thiên nhiên,11.333306312561035,108.86975860595703,5400,beach,5,Ninh Thuận
+672,làng cổ đường lâm,Di tích lịch sử,21.032809257507324,105.83002471923828,2700,historic_site,5,Hà Nội
+673,hang rái vĩnh hy,Thiên nhiên,11.699853897094727,109.19486999511719,5400,beach,5,Ninh Thuận
+674,the village,Thiên nhiên,16.04715061187744,108.24939575195313,5400,beach,5,Đà Nẵng
+675,my son sanctuary,Di tích lịch sử,15.764520645141602,108.1236572265625,2700,historic_site,5,Hội An
+676,chợ long hoa,Chợ & mua sắm,11.306583404541016,106.10203552246094,2700,community_and_government,5,Tây Ninh
+677,đảo hải tặc,Thiên nhiên,10.372753143310547,104.4869384765625,5400,travel_service,5,Hà Tiên
+678,khu du lịch lang biang,Di tích lịch sử,12.019312858581543,108.42439270019531,2700,historic_site,5,Đà Lạt
+679,làng chăm đa phước,"Quảng trường, phố & công trình",10.724514961242676,105.12503051757812,1200,restaurant,5,Châu Đốc
+680,cù lao chàm hội an,Di tích lịch sử,15.879616737365723,108.38330841064453,2700,historic_site,5,Hội An
+681,công viên suối mơ,Di tích lịch sử,10.736059665679932,106.71864318847656,2700,historic_site,5,TP.HCM
+682,vườn hoa thành phố đà lạt,"Công viên, hồ & cảnh quan",11.943585395812988,108.43953704833984,1800,park,5,Đà Lạt
+683,nam du,Di tích lịch sử,9.685555934906006,104.34638214111328,2700,historic_site,5,Phú Quốc
+684,động người xưa,Thiên nhiên,20.256882667541504,105.97113800048828,5400,land_feature,5,Ninh Bình
+685,hang tiên,Di tích lịch sử,17.765701293945312,106.13712310791016,2700,historic_site,5,Phong Nha
+686,hồ dầu tiếng,"Công viên, hồ & cảnh quan",11.32655954360962,106.34851837158203,1800,lake,5,Tây Ninh
+687,vườn hoa thành phố,"Công viên, hồ & cảnh quan",10.774722222,106.693055555,1800,"Công viên, hồ & cảnh quan",5,Đà Lạt
+688,an bang,"Quảng trường, phố & công trình",15.785,107.94499999999998,1200,Thiên nhiên,5,Đà Nẵng
+689,đền thờ tây sơn tam kiệt,"Đền, chùa & nhà thờ",13.923053741455078,108.92091369628906,1800,historic_site,5,Quy Nhơn
+690,khu du lịch tam chúc,Vui chơi giải trí,20.552886962890625,105.79438018798828,10800,travel_service,4,Ninh Bình
+691,đảo san hô,Thiên nhiên,12.179825782775879,109.2708969116211,5400,beach,4,Nha Trang
+692,đền hùng cần thơ,"Đền, chùa & nhà thờ",10.063689708709717,105.73613739013672,1800,historic_site,4,Cần Thơ
+693,ứng lăng,"Quảng trường, phố & công trình",16.3986,107.588,1200,Di tích lịch sử,4,Huế
+694,cầu mống,"Quảng trường, phố & công trình",10.76806640625,106.70368957519531,1200,bridge,4,TP.HCM
+695,thiền viện đông lai,"Đền, chùa & nhà thờ",10.60352611541748,104.96739959716797,1800,religious_organization,4,Châu Đốc
+696,chùa bửu lâm,"Đền, chùa & nhà thờ",10.360728025436401,106.37126541137695,1800,buddhist_place_of_worship,4,Mỹ Tho - Bến Tre
+697,du lịch phan thiết mũi né,Di tích lịch sử,10.941189765930176,108.2793197631836,2700,historic_site,4,Phan Thiết
+698,cầu ninh chữ,"Quảng trường, phố & công trình",11.590462684631348,109.0455093383789,1200,geographic_entities,4,Ninh Thuận
+699,thành nhà hồ,Di tích lịch sử,20.078055555,105.604722222,2700,Di tích lịch sử,4,Ninh Bình
+700,phố hiến,Chợ & mua sắm,20.64918804168701,106.05763244628906,2700,historic_site,4,Ninh Bình
+701,khu du lịch hang múa,Di tích lịch sử,20.23062515258789,105.93690490722656,2700,historic_site,4,Ninh Bình
+702,bảo tàng văn hóa dân tộc khmer,Bảo tàng & nghệ thuật,9.916213035583496,106.30501556396484,3600,museum,4,Mỹ Tho - Bến Tre
+703,bé thảo,Chợ & mua sắm,10.761582851409912,106.64231872558594,2700,farmers_market,4,TP.HCM
+704,chợ cần thơ,Chợ & mua sắm,10.033428192138672,105.78855895996094,2700,shopping_mall,4,Cần Thơ
+705,tịnh xá ngọc hoà,"Đền, chùa & nhà thờ",13.885684967041016,109.29139709472656,1800,buddhist_place_of_worship,4,Quy Nhơn
+706,cầu xóm bóng,"Quảng trường, phố & công trình",12.263472557067871,109.19570922851562,1200,bridge,4,Nha Trang
+707,đền ông hoàng bảy,"Đền, chùa & nhà thờ",22.170286178588867,104.35137176513672,1800,christian_place_of_worship,4,Tây Bắc
+708,tháp pô klong garai,Di tích lịch sử,11.601656913757324,108.9466323852539,2700,historic_site,4,Ninh Thuận
+709,lâm viên núi cấm,Vui chơi giải trí,10.502366065979004,105.03015899658203,10800,amusement_park,4,Cần Thơ
+710,bãi biển mỹ khê,Thiên nhiên,15.186222076416016,108.89437866210938,5400,beach,4,Lý Sơn
+711,dinh cô long hải,Di tích lịch sử,10.765670776367188,106.69510650634766,2700,arts_and_entertainment,4,TP.HCM
+712,chùa tà pạ,"Đền, chùa & nhà thờ",10.41521167755127,104.99310302734375,1800,buddhist_place_of_worship,4,Châu Đốc
+713,làng hoa sa đéc,"Quảng trường, phố & công trình",10.293819427490234,105.76858520507812,1200,,4,Cần Thơ
+714,chùa quán thế âm,"Đền, chùa & nhà thờ",10.371537804603577,107.0585708618164,1800,buddhist_place_of_worship,4,Vũng Tàu
+715,chùa phước hải,"Đền, chùa & nhà thờ",10.524219036102295,106.97126770019531,1800,buddhist_place_of_worship,4,Vũng Tàu
+716,khu du lịch hồ mây,Vui chơi giải trí,10.359367847442627,107.06800079345703,10800,travel_service,4,Vũng Tàu
+717,làng hương,"Quảng trường, phố & công trình",10.801680564880371,106.71248626708984,1200,coffee_shop,4,Huế
+718,biển nhơn lý,Thiên nhiên,13.7691650390625,109.22267150878906,5400,beach,4,Quy Nhơn
+719,hùng long tự,"Đền, chùa & nhà thờ",10.199188232421875,103.98576354980469,1800,religious_organization,4,Phú Quốc
+720,long bien bridge,Di tích lịch sử,21.040684700012207,105.85195922851562,2700,historic_site,4,Hà Nội
+721,bến tàu phan thiết,"Quảng trường, phố & công trình",10.926746129989624,108.09948348999023,1200,vehicle_dealer,4,Phan Thiết
+722,thánh địa mỹ sơn,"Quảng trường, phố & công trình",15.76324,108.124446,1200,Di tích lịch sử,4,Đà Nẵng
+723,quảng trường bình minh cửa lò,Thiên nhiên,18.797728538513184,105.73017120361328,5400,beach,4,
+724,tượng phật quan thế âm bồ tát,"Đền, chùa & nhà thờ",10.914876937866211,106.80477714538574,1800,christian_place_of_worship,4,Tây Ninh
+725,sở thú,Vui chơi giải trí,10.804822444915771,106.69861602783203,10800,zoo,4,TP.HCM
+726,bến bạch đằng,Di tích lịch sử,10.77558708190918,106.70711517333984,2700,historic_site,4,TP.HCM
+727,vườn quốc gia hoàng liên sơn,Thiên nhiên,22.303441,103.775139,5400,"Công viên, hồ & cảnh quan",4,Sa Pa
+728,novadreams royal garden,Vui chơi giải trí,11.89306926727295,108.54551696777344,10800,amusement_park,4,Đà Lạt
+729,chùa tây thiên,"Đền, chùa & nhà thờ",21.469558715820312,105.58324432373047,1800,buddhist_place_of_worship,4,Hà Nội
+730,chùa thiên trúc,"Đền, chùa & nhà thờ",21.04709815979004,106.60871124267578,1800,buddhist_place_of_worship,4,Hạ Long
+731,thiền viện thường chiếu,"Đền, chùa & nhà thờ",10.683072566986084,107.02644348144531,1800,jewish_place_of_worship,4,Vũng Tàu
+732,chùa yên tử,"Đền, chùa & nhà thờ",21.156237602233887,107.16857147216797,1800,,4,Hạ Long
+733,bãi cà tiên,Thiên nhiên,11.8,109.183333333,5400,Thiên nhiên,4,Ninh Thuận
+734,bãi biển phạm văn đồng,Thiên nhiên,16.06284809112549,108.2463607788086,5400,beach,4,Đà Nẵng
+735,ttc world tà cú,Di tích lịch sử,10.828990936279297,107.88256072998047,2700,historic_site,4,Phan Thiết
+736,sam mountain,Thiên nhiên,10.675655841827393,105.07637023925781,5400,mountain,4,Châu Đốc
+737,rừng sác,Thiên nhiên,10.53797960281372,106.83544158935547,5400,travel_service,4,TP.HCM
+738,khu du lịch núi bà đen,Thiên nhiên,11.367497444152832,106.11933135986328,5400,mountain,4,Tây Ninh
+739,vinwonders nam hội an,Vui chơi giải trí,16.01805019378662,108.21226501464844,10800,amusement_park,4,Hội An
+740,cát cò 2,Thiên nhiên,20.722265243530273,107.05232238769531,5400,beach,4,Cát Bà
+741,bảo tàng hồ chí minh,Bảo tàng & nghệ thuật,10.767633438110352,106.70609283447266,3600,travel_service,4,Cát Tiên
+742,di tích trường dục thanh,Di tích lịch sử,10.928417205810547,108.0960464477539,2700,government_office,4,Phan Thiết
+743,thác giang điền,Thiên nhiên,10.771469593048096,106.684326171875,5400,arts_and_entertainment,4,TP.HCM
+744,bến tàu hà tiên,"Quảng trường, phố & công trình",10.378220558166504,104.48838806152344,1200,shipping_or_delivery_service,4,Phú Quốc
+745,bãi biển thuận an,Thiên nhiên,16.557135581970215,107.65825271606445,5400,beach,4,Huế
+746,thiền viện thiên hưng,"Đền, chùa & nhà thờ",13.756735801696777,109.21829223632812,1800,buddhist_place_of_worship,4,Quy Nhơn
+747,thành công,Di tích lịch sử,12.275602340698242,109.20201110839844,2700,casual_eatery,4,Nha Trang
+748,đảo nam du,Thiên nhiên,9.683189914046997,104.35607690554785,5400,Thiên nhiên,4,Phú Quốc
+749,vườn hồng,"Công viên, hồ & cảnh quan",11.924288749694824,108.43924140930176,1800,farm,4,Đà Lạt
+750,mekong river,Thiên nhiên,10.278818130493164,105.99008178710938,5400,river,4,Cần Thơ
+751,đèo đại ninh,Di tích lịch sử,11.45622444152832,108.35004425048828,2700,historic_site,4,Phan Thiết
+752,thành nội,Di tích lịch sử,10.793296813964844,106.62702178955078,2700,restaurant,4,
+753,bãi biển dốc lết,Thiên nhiên,12.536130905151367,109.22006225585938,5400,travel_service,4,Nha Trang
+754,làng rau trà quế,"Quảng trường, phố & công trình",15.90103030204773,108.33924674987793,1200,arts_and_entertainment,4,Hội An
+755,làng mộc kim bồng,"Quảng trường, phố & công trình",15.892450332641602,108.3109359741211,1200,event_or_party_service,4,Hội An
+756,điện kính thiên,Di tích lịch sử,21.037661908,105.84109896,2700,Di tích lịch sử,3,Hà Nội
+757,hồ trúc bạch,"Công viên, hồ & cảnh quan",21.045555555,105.838055555,1800,"Công viên, hồ & cảnh quan",3,Hà Nội
+758,công viên địa chất non nước cao bằng,"Công viên, hồ & cảnh quan",22.668424606323242,106.25911204020183,1800,,3,Cao Bằng
+759,hòn thơm phú quốc,Di tích lịch sử,10.205853462219238,103.9635009765625,2700,historic_site,3,Phú Quốc
+760,triệu tổ miếu,"Đền, chùa & nhà thờ",16.470232009887695,107.58014678955078,1800,christian_place_of_worship,3,Huế
+761,bản lác mai châu hòa bình,Di tích lịch sử,20.652216911315918,105.07140350341797,2700,historic_site,3,Mai Châu
+762,pu luong nature reserve,Thiên nhiên,20.4427547454834,105.15141296386719,5400,animal_attraction,3,Mai Châu
+763,hồ văn,"Công viên, hồ & cảnh quan",21.026744423,105.835383731,1800,"Công viên, hồ & cảnh quan",3,Hà Nội
+764,đại nam văn hiến,Vui chơi giải trí,10.769919395446777,106.69256591796875,10800,amusement_park,3,TP.HCM
+765,cầu tàu,"Quảng trường, phố & công trình",10.893414497375488,106.84733581542969,1200,restaurant,3,Huế
+766,tam coc bich dong,Di tích lịch sử,20.21639919281006,105.9374771118164,2700,historic_site,3,Ninh Bình
+767,khu du lịch thác draysap,Vui chơi giải trí,12.666699409484863,108.04999542236328,10800,travel_service,3,Tây Nguyên
+768,bãi biển vũng tàu,Thiên nhiên,10.336557865142822,107.0912857055664,5400,beach,3,Vũng Tàu
+769,công viên hoa đà lạt,"Công viên, hồ & cảnh quan",11.9503755569458,108.44970703125,1800,park,3,Đà Lạt
+770,miếu bà chúa xứ bàu mướp,"Đền, chùa & nhà thờ",10.60024642944336,104.94961547851562,1800,historic_site,3,Châu Đốc
+771,chùa thiền lâm,"Đền, chùa & nhà thờ",10.740082740783691,106.66909790039062,1800,buddhist_place_of_worship,3,TP.HCM
+772,đèo gia bắc,Thiên nhiên,11.291634559631348,108.09877014160156,5400,manufacturer,3,Phan Thiết
+773,hồ bán nguyệt,"Công viên, hồ & cảnh quan",10.72654914855957,106.71867370605469,1800,lake,3,TP.HCM
+774,cá sấu hoa cà,Vui chơi giải trí,10.874700546264648,106.68230438232422,10800,zoo,3,TP.HCM
+775,đầm sen,Thiên nhiên,10.768986701965332,106.63030242919922,5400,professional_service,3,TP.HCM
+776,tu viện phước hải,"Đền, chùa & nhà thờ",10.658116340637207,107.03073120117188,1800,religious_organization,3,Vũng Tàu
+777,bảo tàng lâm đồng,Bảo tàng & nghệ thuật,11.941007614135742,108.45956420898438,3600,museum,3,Đà Lạt
+778,mai châu hòa bình,Di tích lịch sử,20.65135669708252,105.0718002319336,2700,historic_site,3,Mai Châu
+779,công viên núi thần tài,Di tích lịch sử,15.972970008850098,108.03763071695964,2700,historic_site,3,Đà Nẵng
+780,chợ đêm quy nhơn,Chợ & mua sắm,13.764520645141602,109.22122955322266,2700,market,3,Quy Nhơn
+781,hầm vang đà lạt,Di tích lịch sử,11.868122100830078,108.56330108642578,2700,historic_site,3,Đà Lạt
+782,chợ châu đốc,Chợ & mua sắm,10.822269439697266,106.771484375,2700,fashion_and_apparel_store,3,TP.HCM
+783,thien mu pagoda,"Đền, chùa & nhà thờ",10.572550296783447,106.57447052001953,1800,buddhist_place_of_worship,3,TP.HCM
+784,valley of love,Di tích lịch sử,11.978812217712402,108.44831085205078,2700,historic_site,3,Đà Lạt
+785,miếu ngũ hành,"Đền, chùa & nhà thờ",10.785000801086426,106.64029693603516,1800,government_office,3,Côn Đảo
+786,vườn quốc gia cúc phương,Thiên nhiên,20.32239818572998,105.74827575683594,5400,national_park,3,Ninh Bình
+787,suối mây onsen spa,Thiên nhiên,11.937967300415039,108.45516967773438,5400,wellness_service,3,Đà Lạt
+788,hang cá sấu,Di tích lịch sử,10.191565036773682,104.60645294189453,2700,historic_site,3,Cần Thơ
+789,vườn tiêu khu tượng,"Công viên, hồ & cảnh quan",10.277935981750488,103.96771240234375,1800,farm,3,Phú Quốc
+790,xuan huong lake,"Công viên, hồ & cảnh quan",11.940731048583984,108.4415512084961,1800,lake,3,Đà Lạt
+791,chùa di đà,"Đền, chùa & nhà thờ",10.793002605438232,106.65702056884766,1800,buddhist_place_of_worship,3,TP.HCM
+792,đền thờ bác hồ,"Đền, chùa & nhà thờ",8.940508365631104,105.01417541503906,1800,christian_place_of_worship,3,Cà Mau
+793,bãi biển quy nhơn,Thiên nhiên,13.762797355651855,109.224609375,5400,beach,3,Quy Nhơn
+794,tịnh xá ngọc chơn,"Đền, chùa & nhà thờ",10.812392234802246,106.68544006347656,1800,buddhist_place_of_worship,3,TP.HCM
+795,đảo ó đồng trường,Thiên nhiên,11.098596572875977,107.05026245117188,5400,travel_service,3,TP.HCM
+796,bảo tàng đà nẵng,Bảo tàng & nghệ thuật,16.081835746765137,108.2230453491211,3600,museum,3,Đà Nẵng
+797,suối đá,Thiên nhiên,10.519762516021729,107.12086486816406,5400,hotel,3,Cần Thơ
+798,cầu đi bộ cần thơ,"Quảng trường, phố & công trình",10.036728858947754,105.79056549072266,1200,bridge,3,Cần Thơ
+799,bản văn,"Quảng trường, phố & công trình",20.642839431762695,105.07697296142578,1200,social_or_community_service,3,Mai Châu
+800,hòn đá lửa,"Quảng trường, phố & công trình",10.178333333,104.571388888,1200,Thiên nhiên,3,Hà Tiên
+801,hang tám cô,"Đền, chùa & nhà thờ",17.50393772125244,106.26200103759766,1800,buddhist_place_of_worship,3,Phong Nha
+802,làng bích họa,"Quảng trường, phố & công trình",15.60091495513916,108.54421997070312,1200,travel_service,3,Phong Nha
+803,biển mỹ khê đà nẵng,Thiên nhiên,16.063698768615723,108.24445343017578,5400,beach,3,Đà Nẵng
+804,quan âm bồ tát,"Đền, chùa & nhà thờ",10.33784532546997,106.406005859375,1800,buddhist_place_of_worship,3,TP.HCM
+805,làng cafe,"Quảng trường, phố & công trình",21.075841903686523,105.81283569335938,1200,coffee_shop,3,Hà Nội
+806,cầu giẽ,"Quảng trường, phố & công trình",20.690382957458496,105.91387939453125,1200,travel_service,3,Hà Nội
+807,sông đà,Thiên nhiên,10.812739372253418,106.66865539550781,5400,river,3,TP.HCM
+808,viện sinh học đà lạt,Bảo tàng & nghệ thuật,11.971172332763672,108.42179870605469,3600,museum,3,Đà Lạt
+809,vườn nho phan rang,"Công viên, hồ & cảnh quan",11.599455038706461,108.98932647705078,1800,travel_service,3,Ninh Thuận
+810,chợ mai châu,Chợ & mua sắm,20.659756660461426,105.0827865600586,2700,food_and_beverage_store,3,Mai Châu
+811,núi tà pạ,Thiên nhiên,10.418837547302246,104.99962615966797,5400,mountain,3,Châu Đốc
+812,army museum,Bảo tàng & nghệ thuật,21.030179977416992,105.8489761352539,3600,museum,3,Hà Nội
+813,an bang beach,Thiên nhiên,15.91360092163086,108.34065246582031,5400,beach,3,Hội An
+814,phố trà,Chợ & mua sắm,10.978270530700684,106.49615478515625,2700,coffee_shop,3,Mỹ Tho - Bến Tre
+815,chùa từ vân,"Đền, chùa & nhà thờ",10.799829959869385,106.68453979492188,1800,buddhist_place_of_worship,3,TP.HCM
+816,chùa pháp bảo,"Đền, chùa & nhà thờ",9.989142417907715,106.0179214477539,1800,buddhist_place_of_worship,3,Mỹ Tho - Bến Tre
+817,vườn quýt hồng lai vung,"Công viên, hồ & cảnh quan",10.262571334838867,105.60326385498047,1800,travel_service,3,Cần Thơ
+818,hồ tà pạ,"Công viên, hồ & cảnh quan",10.413877487182617,104.98970794677734,1800,lake,3,Châu Đốc
+819,hồ tràm beach,Thiên nhiên,10.483332633972168,107.4333267211914,5400,beach,3,Vũng Tàu
+820,công viên nước hòn thơm phú quốc,Di tích lịch sử,9.955806732177734,104.01669311523438,2700,historic_site,3,Phú Quốc
+821,bình quý,Di tích lịch sử,15.67873477935791,108.3440170288086,2700,historic_site,3,Hội An
+822,hòn mấu,"Quảng trường, phố & công trình",9.636111111,104.40000000000002,1200,Thiên nhiên,3,Phú Quốc
+823,mỹ tho tiền giang,Di tích lịch sử,10.380035400390625,106.36609649658203,2700,historic_site,3,Mỹ Tho - Bến Tre
+824,chùa mía,"Đền, chùa & nhà thờ",21.161532402038574,105.46725463867188,1800,buddhist_place_of_worship,3,Hà Nội
+825,chợ bà rịa,Chợ & mua sắm,10.491265773773193,107.17100524902344,2700,flowers_and_gifts_store,3,Vũng Tàu
+826,hòn bà,"Quảng trường, phố & công trình",10.32388889,107.08916667,1200,Thiên nhiên,3,Vũng Tàu
+827,bãi thùy vân,Thiên nhiên,10.345555555,107.09833333299999,5400,Thiên nhiên,3,Vũng Tàu
+828,khu du lịch biển đông,Vui chơi giải trí,10.34874963760376,107.09534454345703,10800,hotel,3,Vũng Tàu
+829,hồ xuân hương,"Công viên, hồ & cảnh quan",20.981338500976562,105.8814468383789,1800,fashion_and_apparel_store,3,Hà Nội
+830,chùa vĩnh nghiêm,"Đền, chùa & nhà thờ",21.29088020324707,106.18689727783203,1800,religious_organization,3,Hà Nội
+831,trùng khánh cao bằng,Di tích lịch sử,22.83835220336914,106.52755737304688,2700,historic_site,3,Cao Bằng
+832,quảng nam đà nẵng,Di tích lịch sử,15.87006664276123,108.1175537109375,2700,historic_site,3,Đà Nẵng
+833,happy beach,Thiên nhiên,12.242929458618164,109.19690704345703,5400,beach,3,Nha Trang
+834,phước hải,"Đền, chùa & nhà thờ",10.788838863372803,106.65205383300781,1800,buddhist_place_of_worship,3,Vũng Tàu
+835,bến phà đồng bài,"Quảng trường, phố & công trình",20.81180191040039,106.89434814453125,1200,corporate_or_business_office,3,Cát Bà
+836,làng vũ đại,"Quảng trường, phố & công trình",21.282240867614746,105.61582946777344,1200,travel_service,3,Hà Nội
+837,núi đại,Thiên nhiên,22.070833333,105.954166666,5400,Thiên nhiên,3,Cao Bằng
+838,thác đỗ quyên,Di tích lịch sử,16.18599224090576,107.84600830078125,2700,historic_site,3,Huế
+839,chùa phước hải,"Đền, chùa & nhà thờ",10.772285461425781,106.67628479003906,1800,religious_organization,3,TP.HCM
+840,thành nam,Di tích lịch sử,10.79002857208252,106.78070831298828,2700,event_or_party_service,3,Cát Tiên
+841,vàm nao,Thiên nhiên,10.551671504974365,105.33329772949219,5400,river,3,Châu Đốc
+842,vườn chim,"Công viên, hồ & cảnh quan",10.786700248718262,106.6363754272461,1800,casual_eatery,3,Cát Tiên
+843,sông dinh,Thiên nhiên,10.492740631103516,107.1656265258789,5400,casual_eatery,3,Vũng Tàu
+844,đền vua lê,"Đền, chùa & nhà thờ",20.976738929748535,105.82068634033203,1800,christian_place_of_worship,3,Ninh Bình
+845,núi đá dựng,Thiên nhiên,10.42713975906372,104.47615051269531,5400,mountain,3,Hà Tiên
+846,tượng phật bà quan âm,"Đền, chùa & nhà thờ",11.931135177612305,108.42488861083984,1800,christian_place_of_worship,3,Đà Lạt
+847,chợ phan thiết,Chợ & mua sắm,10.93346118927002,108.09700012207031,2700,b2b_office_and_professional_service,3,Phan Thiết
+848,hồ tràm resort,"Công viên, hồ & cảnh quan",10.472407817840576,107.43634796142578,1800,financial_service,3,Vũng Tàu
+849,trại giam phú hải,Di tích lịch sử,8.683774789174398,106.61020151774089,2700,historic_site,3,Côn Đảo
+850,cầu sài gòn,Di tích lịch sử,10.792049407958984,106.69952392578125,2700,historic_site,3,TP.HCM
+851,cầu nhơn hội,Di tích lịch sử,13.76987075805664,109.23217010498047,2700,historic_site,3,Quy Nhơn
+852,núi đá voi,Di tích lịch sử,12.481307983398438,108.2325668334961,2700,historic_site,3,Tây Nguyên
+853,quần đảo hải tặc,Di tích lịch sử,10.317477385203043,104.33207448323567,2700,historic_site,3,Hà Tiên
+854,đại bảo tháp kinh luân,"Đền, chùa & nhà thờ",11.691919326782227,108.42436218261719,1800,buddhist_place_of_worship,3,Đà Lạt
+855,núi đông,Thiên nhiên,20.166666666,105.75,5400,Thiên nhiên,3,Ninh Bình
+856,thiền viện chơn không,"Đền, chùa & nhà thờ",10.357766151428223,107.07178497314453,1800,supplier_or_distributor,3,Vũng Tàu
+857,chùa địa tạng,"Đền, chùa & nhà thờ",10.864335060119629,106.60150146484375,1800,buddhist_place_of_worship,3,Ninh Bình
+858,trần khánh dư,"Công viên, hồ & cảnh quan",21.02350425720215,105.86064147949219,1800,parking,3,Hà Nội
+859,tea bobla waterfall,Di tích lịch sử,11.625990867614746,108.16643524169922,2700,historic_site,3,Đà Lạt
+860,chùa thiên ân,"Đền, chùa & nhà thờ",10.754793167114258,106.72224426269531,1800,buddhist_place_of_worship,3,TP.HCM
+861,đại đạo tam kỳ phổ độ,"Đền, chùa & nhà thờ",10.76453971862793,106.69462585449219,1800,christian_place_of_worship,3,Tây Ninh
+862,hồ gươm,"Công viên, hồ & cảnh quan",20.901615142822266,106.58594512939453,1800,manufacturer,3,Hạ Long
+863,giáo hội công giáo việt nam,"Đền, chùa & nhà thờ",10.761678695678711,106.68335723876953,1800,christian_place_of_worship,3,Đà Nẵng
+864,chợ phiên vùng cao,Chợ & mua sắm,22.31688117980957,104.18436431884766,2700,shopping,2,Mộc Châu
+865,chùa phước kiển,"Đền, chùa & nhà thờ",10.195823669433594,105.81636047363281,1800,buddhist_place_of_worship,2,Cần Thơ
+866,vịnh đầm tre,Thiên nhiên,8.733333333,106.666666666,5400,Thiên nhiên,2,Côn Đảo
+867,đảo hải tặc hà tiên kiên giang,Thiên nhiên,10.379326820373535,104.48585510253906,5400,travel_service,2,Hà Tiên
+868,rừng sác cần giờ,Thiên nhiên,10.664857387542725,106.7759017944336,5400,legal_service,2,TP.HCM
+869,sông hàm luông,Thiên nhiên,10.778875350952148,106.72299194335938,5400,river,2,TP.HCM
+870,bãi đất đỏ,Di tích lịch sử,10.03925085067749,104.00247955322266,2700,historic_site,2,Phú Quốc
+871,hòn đầm dương,"Quảng trường, phố & công trình",10.138611111,104.497777777,1200,Thiên nhiên,2,Hà Tiên
+872,hòn đầm giếng,"Quảng trường, phố & công trình",10.135555555,104.495277777,1200,Thiên nhiên,2,Hà Tiên
+873,vườn sen đá,Chợ & mua sắm,10.966223239898682,106.50151824951172,2700,shopping_mall,2,TP.HCM
+874,viện bảo tàng,Bảo tàng & nghệ thuật,12.677689552307129,108.0439224243164,3600,museum,2,Tây Nguyên
+875,công viên địa chất đồng văn,"Công viên, hồ & cảnh quan",23.192222222,105.196944444,1800,Thiên nhiên,2,Hà Giang
+876,vườn hoa sa đéc,"Công viên, hồ & cảnh quan",10.781819343566895,106.7502670288086,1800,,2,TP.HCM
+877,vườn quốc gia ba vì,Thiên nhiên,21.025321006774902,105.82791900634766,5400,national_park,2,Hà Nội
+878,vườn sinh thái,"Công viên, hồ & cảnh quan",10.845989227294922,106.64702606201172,1800,restaurant,2,Cần Thơ
+879,bảo tàng alexandre yersin,Bảo tàng & nghệ thuật,12.2515,109.196,3600,Bảo tàng & nghệ thuật,2,Nha Trang
+880,a di đà phật,"Đền, chùa & nhà thờ",9.934719562530518,106.3449935913086,1800,religious_organization,2,Mỹ Tho - Bến Tre
+881,chùa phật ân,"Đền, chùa & nhà thờ",10.359900951385498,106.36534881591797,1800,buddhist_place_of_worship,2,Mỹ Tho - Bến Tre
+882,chùa vạn phước,"Đền, chùa & nhà thờ",10.471039772033691,106.62849426269531,1800,buddhist_place_of_worship,2,Mỹ Tho - Bến Tre
+883,chùa viên minh,"Đền, chùa & nhà thờ",10.06126070022583,106.29560089111328,1800,buddhist_place_of_worship,2,Mỹ Tho - Bến Tre
+884,chùa phổ minh,"Đền, chùa & nhà thờ",20.44183921813965,106.1668930053711,1800,vision_or_eye_care_clinic,2,Ninh Bình
+885,vương cung thánh đường phú nhai,"Đền, chùa & nhà thờ",20.307649612426758,106.32984161376953,1800,christian_place_of_worship,2,Ninh Bình
+886,bến ninh kiều chợ nổi,"Quảng trường, phố & công trình",10.031120300292969,105.77903747558594,1200,marina,2,Cần Thơ
+887,vườn sen đá,"Công viên, hồ & cảnh quan",11.939859390258789,108.45463562011719,1800,home_service,2,Đà Lạt
+888,vườn bí ngô khổng lồ,"Công viên, hồ & cảnh quan",11.952814102172852,108.47538757324219,1800,coffee_shop,2,Đà Lạt
+889,hồ tịnh tâm,"Công viên, hồ & cảnh quan",16.477377891540527,107.57604217529297,1800,lake,2,Huế
+890,asia park đà nẵng,Vui chơi giải trí,16.037529945373535,108.22349548339844,10800,amusement_park,2,Đà Nẵng
+891,cầu tre,"Quảng trường, phố & công trình",10.761107921600342,106.62872314453125,1200,travel_service,2,TP.HCM
+892,bảo tàng ninh thuận,Bảo tàng & nghệ thuật,11.56395149230957,108.99942779541016,3600,historic_site,2,Ninh Thuận
+893,vườn nho ô mê ly,"Công viên, hồ & cảnh quan",11.56397008895874,109.00926208496094,1800,travel_service,2,Ninh Thuận
+894,hồ ea kao,"Công viên, hồ & cảnh quan",12.665932655334473,108.03721618652344,1800,sports_and_recreation,2,Tây Nguyên
+895,côn sơn kiếp bạc,Di tích lịch sử,21.148298263549805,106.38243865966797,2700,historic_site,2,Hà Nội
+896,chùa phước bảo,"Đền, chùa & nhà thờ",10.634987354278564,106.46642303466797,1800,buddhist_place_of_worship,2,Mỹ Tho - Bến Tre
+897,đảo yến hòn nội,Thiên nhiên,12.03373908996582,109.32469940185547,5400,community_and_government,2,Nha Trang
+898,cánh đồng gió,Thiên nhiên,10.81722354888916,106.6888427734375,5400,flowers_and_gifts_store,2,TP.HCM
+899,vườn thiền,"Đền, chùa & nhà thờ",10.950766563415527,106.64410400390625,1800,buddhist_place_of_worship,2,TP.HCM
+900,chư yang sin,"Quảng trường, phố & công trình",12.405,108.425833333,1200,Thiên nhiên,2,Tây Nguyên
+901,bãi biển mũi né phan thiết,Thiên nhiên,10.936979293823242,108.1870346069336,5400,,2,Phan Thiết
+902,núi chứa chan,Di tích lịch sử,10.939903259277344,107.37623596191406,2700,historic_site,2,TP.HCM
+903,chợ bình hưng,Chợ & mua sắm,10.733963966369629,106.69075775146484,2700,shopping,2,TP.HCM
+904,kiến an cung,Di tích lịch sử,10.29449462890625,105.76703643798828,2700,historic_site,2,Cần Thơ
+905,đền bà chúa,"Đền, chùa & nhà thờ",20.979677200317383,105.89225006103516,1800,christian_place_of_worship,2,Hà Nội
+906,chợ trung tâm,Chợ & mua sắm,21.313419342041016,105.39666748046875,2700,department_store,2,Hà Nội
+907,đặc sản miền tây,Chợ & mua sắm,10.753719329833984,106.70647430419922,2700,farmers_market,2,TP.HCM
+908,robinson beach,Thiên nhiên,12.193647384643555,109.3205795288086,5400,beach,2,Nha Trang
+909,vườn quốc gia bidoup núi bà,Thiên nhiên,11.936553955078125,108.44698333740234,5400,travel_service,2,Đà Lạt
+910,linh sơn cổ tự,"Đền, chùa & nhà thờ",10.90200138092041,106.60490417480469,1800,buddhist_place_of_worship,2,TP.HCM
+911,chợ đêm sơn trà,Chợ & mua sắm,16.060656547546387,108.23187255859375,2700,market,2,Đà Nẵng
+912,helio center,Vui chơi giải trí,16.036274909973145,108.22467803955078,10800,amusement_park,2,Đà Nẵng
+913,đình bình thủy,"Đền, chùa & nhà thờ",10.072564601898193,105.75250244140625,1800,religious_organization,2,Cần Thơ
+914,bản lướt,Di tích lịch sử,21.64482307434082,104.23794555664062,2700,historic_site,2,Mộc Châu
+915,hạ long bay,Thiên nhiên,21.01998519897461,105.8516616821289,5400,beach,2,Tây Bắc
+916,miếu ngũ hành,"Đền, chùa & nhà thờ",10.411993980407715,106.97055053710938,1800,christian_place_of_worship,2,Vũng Tàu
+917,chợ quê,Chợ & mua sắm,10.822224617004395,106.67350006103516,2700,restaurant,2,TP.HCM
+918,bến ninh kiều cầu cần thơ,"Quảng trường, phố & công trình",10.045709609985352,105.7840576171875,1200,sports_and_recreation,2,Cần Thơ
+919,bến xe cao bằng,"Quảng trường, phố & công trình",22.667522430419922,106.26303100585938,1200,public_transit_facility_or_service,2,Cao Bằng
+920,bến xe miền tây,"Công viên, hồ & cảnh quan",10.740975856781006,106.61888122558594,1800,parking,2,TP.HCM
+921,đông phong,"Quảng trường, phố & công trình",21.011476516723633,105.83128356933594,1200,cultural_center,2,Hà Nội
+922,linh sơn cổ tự,"Đền, chùa & nhà thờ",10.516965389251709,107.08688354492188,1800,buddhist_place_of_worship,2,Vũng Tàu
+923,bãi biển cổ thạch,Di tích lịch sử,11.17787790298462,108.71394348144531,2700,historic_site,2,Ninh Thuận
+924,đức mẹ núi cúi,"Quảng trường, phố & công trình",11.088570356369019,107.15472030639648,1200,travel_service,2,Cát Tiên
+925,bãi biển đồi dương,Thiên nhiên,10.92500638961792,108.1156997680664,5400,travel_service,2,Phan Thiết
+926,chùa khánh lâm,"Đền, chùa & nhà thờ",21.01094627380371,105.7103042602539,1800,buddhist_place_of_worship,2,Hà Nội
+927,đèo an khê,Thiên nhiên,13.960832595825195,108.75695037841797,5400,mountain,2,Quy Nhơn
+928,bến tàu,"Quảng trường, phố & công trình",8.681482791900635,106.60670471191406,1200,pier,2,Côn Đảo
+929,cát hải hải phòng,Di tích lịch sử,20.798181533813477,106.8664321899414,2700,historic_site,2,Cát Bà
+930,tượng chúa kitô vua,Di tích lịch sử,10.326346397399902,107.08204650878906,2700,,2,Vũng Tàu
+931,suối tiên mũi né,Thiên nhiên,10.944313049316406,108.27312469482422,5400,travel_service,2,Cát Tiên
+932,bảo tàng cội nguồn,Bảo tàng & nghệ thuật,10.192853450775146,103.96768951416016,3600,museum,2,Phú Quốc
+933,đèo cù hin,Di tích lịch sử,12.148674964904785,109.2223892211914,2700,historic_site,2,Nha Trang
+934,trung tâm hành hương,"Đền, chùa & nhà thờ",10.061402797698975,105.74413299560547,1800,religious_organization,2,Châu Đốc
+935,chợ tuy hòa,Chợ & mua sắm,13.087320327758789,109.3089828491211,2700,shopping_mall,2,Phú Yên
+936,cung văn hóa lao động,Di tích lịch sử,10.776401996612549,106.6925277709961,2700,community_center,2,Cần Thơ
+937,bến cảng,"Quảng trường, phố & công trình",10.756659984588623,106.72335815429688,1200,storage_facility,2,Ninh Thuận
+938,động cô tiên,Thiên nhiên,16.3808,107.2467,5400,Thiên nhiên,2,Huế
+939,đài truyền hình tp hcm,Di tích lịch sử,10.78652811050415,106.70216369628906,2700,event_or_party_service,2,TP.HCM
+940,khu du lịch bàu trắng,Vui chơi giải trí,11.06451940536499,108.42887115478516,10800,recreational_equipment_rental,2,Phan Thiết
+941,núi chúa bà nà,Thiên nhiên,16.098740577697754,108.13545989990234,5400,mountain,2,Đà Nẵng
+942,khu đô thị pháp vân tứ hiệp,Di tích lịch sử,20.955687522888184,105.84764862060547,2700,historic_site,2,Hà Nội
+943,hoàng mai hà nội,Di tích lịch sử,20.978976249694824,105.8626480102539,2700,historic_site,2,Hà Nội
+944,bãi đất đỏ,Thiên nhiên,9.69181489944458,104.35494995117188,5400,beach,2,Phú Quốc
+945,hà nội hà nội,Di tích lịch sử,21.035244941711426,105.85334014892578,2700,historic_site,2,Hà Nội
+946,chợ phiên cán cấu,Chợ & mua sắm,22.65143394470215,104.31524658203125,2700,social_or_community_service,2,Sa Pa
+947,tây côn lĩnh,"Quảng trường, phố & công trình",22.80722222,104.7872222,1200,Thiên nhiên,2,Hà Giang
+948,chùa tam chúc hà nam,"Đền, chùa & nhà thờ",20.525209426879883,105.85447692871094,1800,historic_site,2,Hà Nội
+949,núi trường lệ,Thiên nhiên,19.72631,105.891857,5400,Thiên nhiên,2,Ninh Bình
+950,vườn châu âu,"Công viên, hồ & cảnh quan",20.988821029663086,105.80404663085938,1800,hardware_home_and_garden_store,2,Hà Nội
+951,chùa linh phước đà lạt,"Đền, chùa & nhà thờ",11.941728591918945,108.43870544433594,1800,historic_site,2,Đà Lạt
+952,hòn bờ đập,"Quảng trường, phố & công trình",9.652222222,104.390833333,1200,Thiên nhiên,2,Phú Quốc
+953,bãi nam,Thiên nhiên,9.8,104.633333333,5400,Thiên nhiên,2,Phú Quốc
+954,hòn ông,"Quảng trường, phố & công trình",9.7025,104.385555555,1200,Thiên nhiên,2,Phú Quốc
+955,chùa non nước,"Đền, chùa & nhà thờ",21.25674057006836,105.82511138916016,1800,religious_organization,2,Hà Nội
+956,bãi biển cửa đại,Thiên nhiên,15.898786544799805,108.3645248413086,5400,beach,2,Hội An
+957,cù lao an bình,"Quảng trường, phố & công trình",10.2932,105.9868,1200,Thiên nhiên,2,Mỹ Tho - Bến Tre
+958,tu viện tường vân,"Đền, chùa & nhà thờ",10.725969314575195,106.64181137084961,1800,buddhist_place_of_worship,2,Mỹ Tho - Bến Tre
+959,bãi đá bảy màu,Thiên nhiên,11.180590629577637,108.7137451171875,5400,beach,2,Ninh Thuận
+960,hoàng su phì hà giang,Di tích lịch sử,22.744556427001953,104.67984771728516,2700,historic_site,2,Hà Giang
+961,chợ cái dăm,Chợ & mua sắm,20.955724716186523,107.02265930175781,2700,food_and_beverage_store,2,Hạ Long
+962,bến phà cái viềng,"Quảng trường, phố & công trình",20.81820011138916,106.91358947753906,1200,corporate_or_business_office,2,Cát Bà
+963,đầm chuồn,Thiên nhiên,16.518183708190918,107.64450073242188,5400,restaurant,2,Huế
+964,núi xuân vân,Thiên nhiên,13.733689308166504,109.21312713623047,5400,geographic_entities,2,Quy Nhơn
+965,du lịch cần giờ,Thiên nhiên,10.40450143814087,106.96095275878906,5400,beach,2,Vũng Tàu
+966,khu du lịch suối tiên,Vui chơi giải trí,10.957772731781006,108.26181030273438,10800,arts_and_entertainment,2,Phan Thiết
+967,hang lùng khúy,Thiên nhiên,23.0787737,105.0199186,5400,Thiên nhiên,2,Hà Giang
+968,langfarm center nông trại cổ tích,Vui chơi giải trí,11.939520835876465,108.42909240722656,10800,amusement_park,2,Đà Lạt
+969,địa tạng phi lai tự,"Đền, chùa & nhà thờ",20.44460391998291,105.95718383789062,1800,buddhist_place_of_worship,2,Ninh Bình
+970,đàn kính thiên,Di tích lịch sử,20.25810718536377,105.8783187866211,2700,historic_site,2,Ninh Bình
+971,đèo bảo lộc,Thiên nhiên,10.790493488311768,106.62169647216797,5400,public_fountain,2,Đà Lạt
+972,cam ranh bay,Di tích lịch sử,12.05411434173584,109.1998291015625,2700,historic_site,2,Nha Trang
+973,thiền viện trúc lâm chân nguyên,"Đền, chùa & nhà thờ",10.396032333374023,107.26513671875,1800,religious_organization,2,Vũng Tàu
+974,chợ nổi miền tây,Chợ & mua sắm,10.011315822601318,105.75314331054688,2700,fairgrounds,2,Cần Thơ
+975,cầu cổ chiên,"Quảng trường, phố & công trình",10.233299732208252,106.38299560546875,1200,social_or_community_service,2,Mỹ Tho - Bến Tre
+976,chùa lò gạch,"Đền, chùa & nhà thờ",9.917381286621094,106.29579162597656,1800,buddhist_place_of_worship,2,Mỹ Tho - Bến Tre
+977,bảo tàng dừa sáp trà vinh,Bảo tàng & nghệ thuật,10.048829555511475,105.90157318115234,3600,museum,2,Cần Thơ
+978,hòn bịp,"Quảng trường, phố & công trình",12.718333333,109.302222222,1200,Thiên nhiên,2,Phú Yên
+979,bãi khem,Thiên nhiên,10.21740436553955,103.97102355957031,5400,beach,2,Phú Quốc
+980,đền bắc hà,"Đền, chùa & nhà thờ",22.53532600402832,104.29051208496094,1800,historic_site,2,Sa Pa
+981,hòn trọc,"Quảng trường, phố & công trình",8.686331,106.557125,1200,Thiên nhiên,2,Côn Đảo
+982,hòn tre lớn,"Quảng trường, phố & công trình",8.70695,106.54318,1200,Thiên nhiên,2,Côn Đảo
+983,bán đảo sơn trà đà nẵng,Di tích lịch sử,16.105717658996582,108.2465591430664,2700,historic_site,2,Đà Nẵng
+984,vườn quốc gia u minh hạ,Thiên nhiên,9.198020458221436,104.9560775756836,5400,national_park,2,Cà Mau
+985,sông mê kông,Thiên nhiên,10.754820346832275,106.63778686523438,5400,restaurant,2,Mỹ Tho - Bến Tre
+986,thung lũng tình yêu,Di tích lịch sử,21.013669967651367,105.82676696777344,2700,historic_site,2,Hà Nội
+987,ngũ hành sơn đà nẵng,Di tích lịch sử,15.9861421585083,108.24134826660156,2700,historic_site,2,Đà Nẵng
+988,bãi biển hải tiến,Thiên nhiên,19.84245014190674,105.93412017822266,5400,beach,2,Ninh Bình
+989,chùa bửu quang,"Đền, chùa & nhà thờ",10.951833724975586,108.08908081054688,1800,buddhist_place_of_worship,2,Phan Thiết
+990,chùa linh quy pháp ấn,"Đền, chùa & nhà thờ",11.416727066040039,107.8226089477539,1800,buddhist_place_of_worship,2,Cát Tiên
+991,núi cô tô,Thiên nhiên,10.39263391494751,104.99967956542969,5400,mountain,2,Châu Đốc
+992,hồ bơi,"Công viên, hồ & cảnh quan",10.052032947540283,105.76942443847656,1800,swimming_pool,2,Nha Trang
+993,suối cá thần,Di tích lịch sử,20.210359573364258,105.47740173339844,2700,historic_site,2,Ninh Bình
+994,bãi sao biển,Thiên nhiên,10.372753620147705,103.93767547607422,5400,beach,2,Phú Quốc
+995,cam cao phong,"Quảng trường, phố & công trình",20.992746353149414,105.8018798828125,1200,agricultural_service,2,Hà Nội
+996,khu du lịch mũi nai,Di tích lịch sử,10.387113094329834,104.44624328613281,2700,historic_site,2,Hà Tiên
+997,đầm sen,Thiên nhiên,20.85780906677246,105.81626892089844,5400,coffee_shop,2,Hà Nội
+998,đồi cừu vũng tàu,Thiên nhiên,10.592341423034668,107.18099212646484,5400,farm,2,Vũng Tàu
+999,vinwonders vũ yên,Vui chơi giải trí,20.87056827545166,106.74927520751953,10800,amusement_park,2,Hạ Long
+1000,làng hành hương yên tử,"Quảng trường, phố & công trình",21.13635540008545,106.72341918945312,1200,music_venue,2,Hạ Long
+1001,suối tre,Thiên nhiên,10.95428991317749,107.21651458740234,5400,lodging,2,Cát Tiên
+1002,đền đại nam,"Đền, chùa & nhà thờ",11.040050506591797,106.62923431396484,1800,christian_place_of_worship,2,TP.HCM
+1003,khu du lịch sinh thái thác giang điền,Vui chơi giải trí,10.915762901306152,106.99353790283203,10800,travel_service,2,TP.HCM
+1004,vịnh lan hạ hải phòng,Thiên nhiên,20.726632118225098,107.05182647705078,5400,travel_service,2,Cát Bà
+1005,phố biển,Chợ & mua sắm,10.346402168273926,107.07886505126953,2700,coffee_shop,2,Vũng Tàu
+1006,động thiên đường,Thiên nhiên,10.766788959503174,106.67523956298828,5400,home_service,2,TP.HCM
+1007,vườn trái cây long khánh,"Công viên, hồ & cảnh quan",10.931999206542969,107.2439956665039,1800,farm,2,Cát Tiên
+1008,làng trà nhiêu,"Quảng trường, phố & công trình",15.857124328613281,108.34598541259766,1200,travel_service,2,Hội An
+1009,chợ hội an,Chợ & mua sắm,15.877277374267578,108.33123779296875,2700,farmers_market,2,Hội An
+1010,đồi cát mũi né,Thiên nhiên,10.929560661315918,108.1067886352539,5400,recreational_trail_or_path,2,Phan Thiết
+1011,chiềng khoa,Di tích lịch sử,20.830556869506836,104.82167053222656,2700,historic_site,2,Mộc Châu
+1012,bảo tàng dân tộc học,Bảo tàng & nghệ thuật,21.040555555,105.798333333,3600,Bảo tàng & nghệ thuật,2,Hà Nội
+1013,núi bạch mã,Thiên nhiên,16.16667,107.83333,5400,Thiên nhiên,2,Huế
+1014,vườn quốc gia bạch mã,Di tích lịch sử,16.479138374328613,107.59931182861328,2700,historic_site,2,Huế
+1015,rừng núi tây bắc,Chợ & mua sắm,21.03436851501465,105.76597595214844,2700,shopping,2,Hà Nội
+1016,công viên suối khoáng nóng núi thần tài,Di tích lịch sử,16.09641170501709,108.24736785888672,2700,historic_site,2,Đà Nẵng
+1017,sa pa lào cai,Di tích lịch sử,22.50619125366211,103.9671401977539,2700,historic_site,2,Sa Pa
+1018,đài phun nước,Di tích lịch sử,10.906453132629395,106.74596405029297,2700,building_or_construction_service,2,TP.HCM
+1019,cầu long biên,"Quảng trường, phố & công trình",21.043333333,105.858888888,1200,"Quảng trường, phố & công trình",2,Hà Nội
+1020,cao dai temple,"Đền, chùa & nhà thờ",10.770715713500977,106.69374084472656,1800,religious_organization,2,TP.HCM
+1021,chùa ngọc hoàng,"Đền, chùa & nhà thờ",10.791666666,106.697777777,1800,"Đền, chùa & nhà thờ",2,TP.HCM
+1022,khe sanh combat base,Di tích lịch sử,16.654444694519043,106.73082733154297,2700,historic_site,2,
+1023,sơn trạch,Di tích lịch sử,17.611945152282715,106.30528259277344,2700,historic_site,2,Phong Nha
+1024,vườn địa đàng,"Công viên, hồ & cảnh quan",11.901696681976318,108.43943786621094,1800,coffee_shop,2,Đà Lạt
+1025,vietnamese women s museum,Bảo tàng & nghệ thuật,21.023964405059814,105.85170364379883,3600,museum,2,Hà Nội
+1026,chùa phổ hiền,"Đền, chùa & nhà thờ",10.797381401062012,106.69426727294922,1800,buddhist_place_of_worship,2,TP.HCM
+1027,chùa lộc thọ,"Đền, chùa & nhà thờ",12.261984825134277,109.16767120361328,1800,religious_organization,2,Nha Trang
+1028,hương sen,Di tích lịch sử,10.896342277526855,106.79049682617188,2700,historic_site,2,TP.HCM
+1029,chàm islands,Thiên nhiên,15.95242,108.52037,5400,Thiên nhiên,2,Hội An
+1030,tran phu bridge,"Quảng trường, phố & công trình",12.245249271392822,109.19635009765625,1200,sports_and_recreation,2,Nha Trang
+1031,thien duong cave,Thiên nhiên,17.519552715740964,106.2229017630371,5400,"Quảng trường, phố & công trình",2,Phong Nha
+1032,phố phan đình phùng,Chợ & mua sắm,21.040668487548828,105.84196472167969,2700,travel_service,2,Hà Nội
+1033,hòn một,"Quảng trường, phố & công trình",10.273333333,104.528055555,1200,Thiên nhiên,2,Hà Tiên
+1034,hòn đụng,"Quảng trường, phố & công trình",10.116111111,104.5375,1200,Thiên nhiên,2,Hà Tiên
+1035,dinh thống đốc nam kỳ,Di tích lịch sử,10.77611111,106.69972222,2700,Bảo tàng & nghệ thuật,2,TP.HCM
+1036,pháp viện minh đăng quang,"Đền, chùa & nhà thờ",10.806345462799072,106.75458526611328,1800,buddhist_place_of_worship,2,TP.HCM
+1037,phương đông,Di tích lịch sử,20.98702049255371,105.85850524902344,2700,historic_site,2,Ninh Bình
+1038,đền thờ vua hùng,"Đền, chùa & nhà thờ",10.787191390991211,106.70562744140625,1800,christian_place_of_worship,2,Mỹ Tho - Bến Tre
+1039,mt fansipan,Thiên nhiên,22.306365966796875,103.77490997314453,5400,mountain,2,Sa Pa
+1040,chùa ông,"Đền, chùa & nhà thờ",10.359257221221924,106.36833953857422,1800,religious_organization,2,Mỹ Tho - Bến Tre
+1041,công viên ba tơ,"Công viên, hồ & cảnh quan",15.1332426071167,108.80297088623047,1800,park,2,Lý Sơn
+1042,đồng tháp mười,Di tích lịch sử,10.530023574829102,105.84600830078125,2700,historic_site,2,Mỹ Tho - Bến Tre
+1043,phương liên tịnh xứ,"Đền, chùa & nhà thờ",11.668070793151855,108.35416412353516,1800,buddhist_place_of_worship,2,Đà Lạt
+1044,bảo tàng hội an,Bảo tàng & nghệ thuật,15.878612663269042,108.32860064697266,3600,Bảo tàng & nghệ thuật,2,Hội An
+1045,chùa phổ đức,"Đền, chùa & nhà thờ",10.364227294921875,106.35800170898438,1800,buddhist_place_of_worship,2,Mỹ Tho - Bến Tre
+1046,công viên nước vũng tàu,"Công viên, hồ & cảnh quan",10.365173816680908,107.0848159790039,1800,park,2,Vũng Tàu
+1047,cát lở,"Quảng trường, phố & công trình",10.4125,107.126944444,1200,Thiên nhiên,2,Vũng Tàu
+1048,viet hai village,Di tích lịch sử,20.826351165771484,106.70740509033203,2700,historic_site,2,Cát Bà
+1049,trung trang cave,Thiên nhiên,20.788488126,106.997853912,5400,Thiên nhiên,2,Cát Bà
+1050,my khe beach,Thiên nhiên,16.055405616760254,108.24835968017578,5400,beach,2,Đà Nẵng
+1051,st joseph s cathedral,"Quảng trường, phố & công trình",21.028654705810546,105.84894229125976,1200,"Đền, chùa & nhà thờ",2,Hà Nội
+1052,phở hà nội,Di tích lịch sử,21.034238815307617,105.78201293945312,2700,historic_site,2,Hà Nội
+1053,bến cảng bãi vòng,"Công viên, hồ & cảnh quan",10.183298110961914,104.0498275756836,1800,parking,2,Phú Quốc
+1054,khu du lịch sinh thái,Vui chơi giải trí,10.100849628448486,105.69820404052734,10800,travel_service,2,Cần Thơ
+1055,bãi biển đồ sơn,Thiên nhiên,20.68412494659424,106.7969741821289,5400,beach,2,Hạ Long
+1056,chùa thiên khánh,"Đền, chùa & nhà thờ",10.537438869476318,106.39777374267578,1800,buddhist_place_of_worship,2,Mỹ Tho - Bến Tre
+1057,thành nghệ an,Di tích lịch sử,18.670342,105.669432,2700,Di tích lịch sử,2,
+1058,chợ phú quý,Chợ & mua sắm,10.703110694885254,106.6875228881836,2700,food_and_beverage_store,2,TP.HCM
+1059,đảo quan lạn,Di tích lịch sử,20.864776611328125,107.48866271972656,2700,historic_site,2,Hạ Long
+1060,hang quân y,Thiên nhiên,20.769731521606445,107.02030944824219,5400,mountain,2,Cát Bà
+1061,sông hương,Thiên nhiên,21.02367115020752,105.85950469970703,5400,arts_and_entertainment,2,Hà Nội
+1062,di tích nhà tù phú quốc,Di tích lịch sử,10.055844783782959,104.03565216064453,2700,historic_site,2,Phú Quốc
+1063,sông nước miền tây,Thiên nhiên,21.025240898132324,105.85421752929688,5400,river,2,Hà Nội
+1064,cánh đồng tà pạ,Di tích lịch sử,10.416170597076416,105.00021362304688,2700,historic_site,2,Châu Đốc
+1065,cat ba national park,Thiên nhiên,20.7285213470459,107.05205535888672,5400,national_park,2,Cát Bà
+1066,bãi biển gành dầu,Thiên nhiên,10.3739595413208,103.84849548339844,5400,travel_service,2,Phú Quốc
+1067,thiền viện trúc lâm bạch mã,"Đền, chùa & nhà thờ",16.24866771697998,107.79194641113281,1800,religious_organization,2,Huế
+1068,sapa mù sương,Thiên nhiên,22.332319259643555,103.84320831298828,5400,mountain,2,Sa Pa
+1069,động tam cốc,Thiên nhiên,20.218611111,105.920277777,5400,Thiên nhiên,2,Ninh Bình
+1070,thiền viện thường chiếu,"Đền, chùa & nhà thờ",10.866666316986084,106.91667175292969,1800,religious_organization,2,TP.HCM
+1071,chùa niết bàn,"Đền, chùa & nhà thờ",10.761489868164062,106.69750213623047,1800,buddhist_place_of_worship,2,TP.HCM
+1072,huu tiep lake,"Công viên, hồ & cảnh quan",21.038148880004883,105.82696533203125,1800,lake,2,Hà Nội
+1073,bãi biển cà ná ninh thuận,Thiên nhiên,11.329652786254883,108.84894561767578,5400,animal_and_pet_store,2,Ninh Thuận
+1074,cột cờ mai châu,Di tích lịch sử,20.67685031890869,105.08621978759766,2700,arts_and_entertainment,2,Mai Châu
+1075,bản hồ,Di tích lịch sử,22.211112022399902,103.92999267578125,2700,historic_site,2,Sa Pa
+1076,tháp bạc,Di tích lịch sử,13.8684295,109.1351822,2700,"Đền, chùa & nhà thờ",2,Quy Nhơn
+1077,núi ông,Thiên nhiên,13.516666666,109.066666666,5400,Thiên nhiên,2,Quy Nhơn
+1078,chùa chim,"Đền, chùa & nhà thờ",9.92590618133545,106.32044219970703,1800,buddhist_place_of_worship,2,Cần Thơ
+1079,đèo hải vân đà nẵng,Di tích lịch sử,16.142298698425293,108.13490295410156,2700,historic_site,2,Huế
+1080,hòn đước,"Quảng trường, phố & công trình",10.139444444,104.520833333,1200,Thiên nhiên,2,Hà Tiên
+1081,hòn đốc,"Quảng trường, phố & công trình",10.31661,104.32999,1200,Thiên nhiên,2,Hà Tiên
+1082,hòn tre vinh,"Quảng trường, phố & công trình",10.312222222,104.321944444,1200,Thiên nhiên,2,Hà Tiên
+1083,phù cát bình định,Di tích lịch sử,13.998116493225098,109.05921173095703,2700,monument,2,Quy Nhơn
+1084,biển hồ cốc,Thiên nhiên,10.497771263122559,107.46946716308594,5400,beach,1,Vũng Tàu
+1085,mũi tàu,Thiên nhiên,11.329099655151367,106.10295867919922,5400,electronics_store,1,Tây Ninh
+1086,vườn hoa minh tâm,"Công viên, hồ & cảnh quan",11.933348655700684,108.45603942871094,1800,hardware_home_and_garden_store,1,Đà Lạt
+1087,trảng bàng tây ninh,Di tích lịch sử,11.03035831451416,106.35757446289062,2700,historic_site,1,Tây Ninh
+1088,vườn nho tây ninh,"Công viên, hồ & cảnh quan",11.34857177734375,106.19898986816406,1800,winery,1,Tây Ninh
+1089,vườn cò bằng lăng,"Công viên, hồ & cảnh quan",10.033369541168213,105.78306579589844,1800,travel_service,1,Cần Thơ
+1090,chùa hoằng pháp,"Đền, chùa & nhà thờ",10.746771812438965,106.6642074584961,1800,,1,TP.HCM
+1091,diamond plaza,"Quảng trường, phố & công trình",10.780833333,106.698333333,1200,Chợ & mua sắm,1,TP.HCM
+1092,làng tí hon,"Quảng trường, phố & công trình",10.783560752868652,106.69762420654297,1200,fashion_and_apparel_store,1,TP.HCM
+1093,khu du lịch the bcr,Vui chơi giải trí,10.806659698486328,106.84224700927734,10800,amusement_park,1,TP.HCM
+1094,chùa hải đức,"Đền, chùa & nhà thờ",10.797471046447754,106.68595123291016,1800,buddhist_place_of_worship,1,Ninh Thuận
+1095,chùa trùng khánh,"Đền, chùa & nhà thờ",11.594828605651855,109.03303527832031,1800,buddhist_place_of_worship,1,Ninh Thuận
+1096,hòn tài lớn,"Quảng trường, phố & công trình",8.635833333,106.630833333,1200,Thiên nhiên,1,Côn Đảo
+1097,chùa nam sơn,"Đền, chùa & nhà thờ",15.998676300048828,108.2051773071289,1800,buddhist_place_of_worship,1,Đà Nẵng
+1098,chùa quán thế âm,"Đền, chùa & nhà thờ",10.80565595626831,106.68232727050781,1800,buddhist_place_of_worship,1,Hội An
+1099,thành thái,Di tích lịch sử,10.777448654174805,106.68091583251953,2700,restaurant,1,Hội An
+1100,chùa linh phong,"Đền, chùa & nhà thờ",11.929635047912598,108.4649887084961,1800,buddhist_place_of_worship,1,Đà Lạt
+1101,chùa huyền không,"Đền, chùa & nhà thờ",16.452635765075684,107.52729797363281,1800,buddhist_place_of_worship,1,Huế
+1102,tam đường lai châu,Di tích lịch sử,22.32991600036621,103.60533142089844,2700,historic_site,1,Sa Pa
+1103,chùa bà châu đốc,"Đền, chùa & nhà thờ",10.754470825195312,106.68276977539062,1800,historic_site,1,Châu Đốc
+1104,đảo gò găng,Thiên nhiên,10.426184177398682,107.11636352539062,5400,resort,1,Vũng Tàu
+1105,lam ty ni pagoda,"Đền, chùa & nhà thờ",11.936800956726074,108.42571258544922,1800,christian_place_of_worship,1,Đà Lạt
+1106,red river vietnam,Thiên nhiên,21.025184631347656,105.77130126953125,5400,river,1,Hà Nội
+1107,chùa bún,"Đền, chùa & nhà thờ",21.013431549072266,105.85552978515625,1800,religious_organization,1,TP.HCM
+1108,chùa từ quang,"Đền, chùa & nhà thờ",10.81469440460205,106.68672943115234,1800,buddhist_place_of_worship,1,TP.HCM
+1109,eo gió beach,Thiên nhiên,13.88021183013916,109.2954330444336,5400,beach,1,Quy Nhơn
+1110,nguyễn thiên thuật,Di tích lịch sử,10.769157409667969,106.67884826660156,2700,historic_site,1,TP.HCM
+1111,bản nhùng,Di tích lịch sử,22.70611000061035,104.7527847290039,2700,historic_site,1,Hà Giang
+1112,công viên cát,"Công viên, hồ & cảnh quan",10.753445625305176,106.71147918701172,1800,park,1,Phan Thiết
+1113,chùa thiện quang,"Đền, chùa & nhà thờ",10.971064567565918,108.26158142089844,1800,buddhist_place_of_worship,1,Phan Thiết
+1114,chùa thanh sơn,"Đền, chùa & nhà thờ",11.589864730834961,108.07227325439453,1800,buddhist_place_of_worship,1,Đà Lạt
+1115,chùa di đà,"Đền, chùa & nhà thờ",11.645112037658691,107.73295593261719,1800,buddhist_place_of_worship,1,Cát Tiên
+1116,làng sen,"Quảng trường, phố & công trình",18.674018,105.554433,1200,Bảo tàng & nghệ thuật,1,
+1117,vườn hoa cải,"Công viên, hồ & cảnh quan",21.050219535827637,105.88291931152344,1800,travel_service,1,Hà Nội
+1118,white sand dunes,Di tích lịch sử,10.954527378082275,108.23469543457031,2700,historic_site,1,Phan Thiết
+1119,cầu bạch đằng,"Quảng trường, phố & công trình",20.848089,106.765429,1200,"Quảng trường, phố & công trình",1,Hạ Long
+1120,chợ hạ long,Chợ & mua sắm,20.949976921081543,107.08213806152344,2700,shopping,1,Hạ Long
+1121,cáp treo bà nà,Thiên nhiên,21.028950691223145,105.85474395751953,5400,mountain,1,Đà Nẵng
+1122,vườn lộc uyển,Chợ & mua sắm,21.034698486328125,105.80050659179688,2700,shopping,1,Đà Nẵng
+1123,đền cô tiên,"Đền, chùa & nhà thờ",19.7246732711792,105.8865737915039,1800,beach,1,Ninh Bình
+1124,biển bảo ninh,Thiên nhiên,17.475055694580078,106.63652038574219,5400,beach,1,Phong Nha
+1125,vinwonders cửa hội,Vui chơi giải trí,18.772950172424316,105.7513427734375,10800,amusement_park,1,
+1126,chùa linh ứng,"Đền, chùa & nhà thờ",21.020755767822266,106.03882598876953,1800,buddhist_place_of_worship,1,Huế
+1127,phố núi,Chợ & mua sắm,18.81935405731201,105.69999694824219,2700,coffee_shop,1,
+1128,bai dinh pagoda,"Đền, chùa & nhà thờ",20.2798490524292,105.86786651611328,1800,religious_organization,1,Ninh Bình
+1129,bái đính temple,"Quảng trường, phố & công trình",20.27694444,105.86277778,1200,"Đền, chùa & nhà thờ",1,Ninh Bình
+1130,complex of hué monuments,Di tích lịch sử,16.466666221618652,107.58332824707031,2700,monument,1,Huế
+1131,hang sơn đoòng,Di tích lịch sử,17.61202621459961,106.30656433105469,2700,historic_site,1,Phong Nha
+1132,bà chúa xứ núi sam,"Đền, chùa & nhà thờ",10.67676067352295,105.08391571044922,1800,christian_place_of_worship,1,Châu Đốc
+1133,bãi biển sầm sơn,Thiên nhiên,19.734537,105.901937,5400,Thiên nhiên,1,Ninh Bình
+1134,chùa linh phong,"Đền, chùa & nhà thờ",10.446980953216553,106.34440612792969,1800,buddhist_place_of_worship,1,Mỹ Tho - Bến Tre
+1135,chùa kim cang,"Đền, chùa & nhà thờ",10.486374378204346,106.36969757080078,1800,buddhist_place_of_worship,1,Mỹ Tho - Bến Tre
+1136,núi tản viên,Thiên nhiên,21.062777777,105.360833333,5400,Thiên nhiên,1,Hà Nội
+1137,coco beach camp,Thiên nhiên,10.643739223480225,107.74089050292969,5400,beach,1,Phan Thiết
+1138,cua dai bridge,"Quảng trường, phố & công trình",15.865527,108.376184,1200,"Quảng trường, phố & công trình",1,Hội An
+1139,cầu tàu tình yêu,"Quảng trường, phố & công trình",16.059819221496582,108.23063659667969,1200,arts_and_entertainment,1,Đà Nẵng
+1140,vườn quốc gia u minh thượng,Thiên nhiên,9.583333969116211,105.08332824707031,5400,lodging,1,Cà Mau
+1141,chùa bồ đề đạo tràng,"Đền, chùa & nhà thờ",10.978086471557617,106.73944091796875,1800,buddhist_place_of_worship,1,TP.HCM
+1142,con dao national park,"Công viên, hồ & cảnh quan",8.69166667,106.63333333,1800,"Công viên, hồ & cảnh quan",1,Côn Đảo
+1143,dong van karst plateau geopark,Di tích lịch sử,23.119029998779297,105.13983917236328,2700,historic_site,1,Hà Giang
+1144,bai tu long national park,"Công viên, hồ & cảnh quan",21.0797,107.5665,1800,"Công viên, hồ & cảnh quan",1,Hạ Long
+1145,bãi biển tuy hòa,Thiên nhiên,13.091211318969727,109.3252182006836,5400,beach,1,Phú Yên
+1146,miếu an sơn,"Đền, chùa & nhà thờ",8.677568912506104,106.59248352050781,1800,christian_place_of_worship,1,Côn Đảo
+1147,quảng trường hồ chí minh,"Công viên, hồ & cảnh quan",18.670639038085938,105.6910400390625,1800,park,1,
+1148,chùa long sơn,"Đền, chùa & nhà thờ",10.918859481811523,108.08798217773438,1800,buddhist_place_of_worship,1,Phan Thiết
+1149,hon mun,Di tích lịch sử,12.166146278381348,109.30248260498047,2700,historic_site,1,Nha Trang
+1150,paradise cave,Thiên nhiên,17.521910667419434,106.50226593017578,5400,national_park,1,Phong Nha
+1151,tượng đài lý thái tổ,Di tích lịch sử,21.027523040771484,105.85411071777344,2700,sports_and_recreation,1,Hà Nội
+1152,chùa hương nam thiên đệ nhất động,"Đền, chùa & nhà thờ",20.61065673828125,105.75342559814453,1800,travel_service,1,Hà Nội
+1153,làng du lịch ông đề,"Quảng trường, phố & công trình",9.99280071258545,105.71036529541016,1200,travel_service,1,Cần Thơ
+1154,chùa bửu long,"Đền, chùa & nhà thờ",10.878938674926758,106.83529663085938,1800,buddhist_place_of_worship,1,TP.HCM
+1155,chùa thái lan,"Đền, chùa & nhà thờ",10.879012107849121,106.83589935302734,1800,buddhist_place_of_worship,1,TP.HCM
+1156,đan viện thiên an,"Đền, chùa & nhà thờ",16.410988807678223,107.58255004882812,1800,religious_organization,1,Huế
+1157,pu luong nature reserve,Di tích lịch sử,19.80272102355957,105.7807846069336,2700,historic_site,1,Ninh Bình
+1158,bản khoang,Di tích lịch sử,22.43277931213379,103.79361724853516,2700,historic_site,1,Sa Pa
+1159,ky quan san,"Quảng trường, phố & công trình",22.5117,103.6525,1200,Thiên nhiên,1,Sa Pa
+1160,nhà thờ đổ,"Đền, chùa & nhà thờ",21.024250030517578,105.81471252441406,1800,christian_place_of_worship,1,
+1161,chùa vạn đức,"Đền, chùa & nhà thờ",11.92810344696045,108.34967041015625,1800,buddhist_place_of_worship,1,Đà Lạt
+1162,vườn dâu phước lộc,"Công viên, hồ & cảnh quan",11.975898742675781,108.44023895263672,1800,farm,1,Đà Lạt
+1163,đồ bàn,"Quảng trường, phố & công trình",13.926389,109.070833,1200,Di tích lịch sử,1,Quy Nhơn
+1164,chùa thích ca,"Đền, chùa & nhà thờ",10.789872646331787,106.67737579345703,1800,religious_organization,1,TP.HCM
+1165,nông sản,Chợ & mua sắm,10.987210750579834,106.68582916259766,2700,farmers_market,1,TP.HCM
+1166,cổ loa,"Quảng trường, phố & công trình",21.113408,105.873206,1200,Di tích lịch sử,1,Hà Nội
+1167,núi ấn sông trà,Thiên nhiên,10.81173849105835,106.68598175048828,5400,primary_care_or_general_clinic,1,Tây Nguyên
+1168,phố biển,Chợ & mua sắm,10.859138488769531,106.6070785522461,2700,restaurant,1,TP.HCM
+1169,hòn yến,"Quảng trường, phố & công trình",13.380277777,109.280833333,1200,Thiên nhiên,1,Phú Yên
+1170,hoa lư ancient capital,"Quảng trường, phố & công trình",20.25527778,105.95416667,1200,Di tích lịch sử,1,Ninh Bình
+1171,cau hai lagoon,"Quảng trường, phố & công trình",16.315,107.855,1200,"Công viên, hồ & cảnh quan",1,Đà Nẵng
+1172,vinpearl land,Vui chơi giải trí,10.950326919555664,108.1998291015625,10800,amusement_park,1,Phan Thiết
+1173,lăng lê văn duyệt,Di tích lịch sử,10.790990352630615,106.69688415527344,2700,vision_or_eye_care_clinic,1,TP.HCM
+1174,thảo cầm viên sài gòn,"Quảng trường, phố & công trình",10.78805556,106.70472222,1200,"Công viên, hồ & cảnh quan",1,TP.HCM
+1175,bình kiến,Di tích lịch sử,13.122776985168457,109.28195190429688,2700,historic_site,1,Phú Yên
+1176,thủ dầu một bình dương,Di tích lịch sử,11.009297370910645,106.69684600830078,2700,historic_site,1,Cát Tiên
+1177,bãi biển đà nẵng,Thiên nhiên,16.07350254058838,108.24480438232422,5400,beach,1,Đà Nẵng
+1178,làng văn hóa du lịch lũng cẩm,"Quảng trường, phố & công trình",23.22658920288086,105.2021713256836,1200,social_or_community_service,1,Hà Giang
+1179,cầu gỗ ông cọp,"Quảng trường, phố & công trình",13.365263938903809,109.24153900146484,1200,bridge,1,Phú Yên
+1180,chùa bửu lâm,"Đền, chùa & nhà thờ",10.54841947555542,107.48907470703125,1800,buddhist_place_of_worship,1,Vũng Tàu
+1181,chùa bàu sen,"Đền, chùa & nhà thờ",10.390678882598877,107.23555755615234,1800,beach,1,Vũng Tàu
+1182,tịnh xá ngọc hải,"Đền, chùa & nhà thờ",10.380812644958496,107.23967742919922,1800,buddhist_place_of_worship,1,Vũng Tàu
+1183,chùa từ ân,"Đền, chùa & nhà thờ",10.836546897888184,106.90872955322266,1800,buddhist_place_of_worship,1,Vũng Tàu
+1184,làng bè long sơn,"Quảng trường, phố & công trình",10.477706909179688,107.0589828491211,1200,restaurant,1,Vũng Tàu
+1185,đền hạ,"Đền, chùa & nhà thờ",20.860146522521973,106.66587829589844,1800,christian_place_of_worship,1,Hạ Long
+1186,chùa bửu sơn,"Đền, chùa & nhà thờ",10.119497776031494,105.28634643554688,1800,buddhist_place_of_worship,1,Cần Thơ
+1187,đầm cùng,Thiên nhiên,8.88619089126587,105.01593780517578,5400,bridge,1,Cà Mau
+1188,khu du lịch thác dray sap,Vui chơi giải trí,12.634203910827637,108.00455474853516,10800,travel_service,1,Tây Nguyên
+1189,đồi cát quảng bình,Thiên nhiên,17.53340435028076,106.5881576538086,5400,music_venue,1,Phong Nha
+1190,y tý lào cai,Di tích lịch sử,22.64296531677246,103.61294555664062,2700,historic_site,1,Tây Bắc
+1191,bán đảo sơn trà biển mỹ khê,Thiên nhiên,16.05477237701416,108.24466705322266,5400,beach,1,Đà Nẵng
+1192,hồ nam,"Công viên, hồ & cảnh quan",10.683419227600098,106.70110321044922,1800,professional_service,1,TP.HCM
+1193,chùa đại giác,"Đền, chùa & nhà thờ",10.797643184661865,106.6725082397461,1800,buddhist_place_of_worship,1,TP.HCM
+1194,van long wetland nature reserve,Thiên nhiên,20.37222222,105.875,5400,Thiên nhiên,1,Ninh Bình
+1195,khu du lịch suối tiên,Vui chơi giải trí,10.862362384796143,106.79508972167969,10800,travel_service,1,TP.HCM
+1196,chợ xóm lưới,Chợ & mua sắm,10.341582298278809,107.07640838623047,2700,food_and_beverage_store,1,Vũng Tàu
+1197,cố viên lầu,Di tích lịch sử,20.21891212463379,105.93624114990234,2700,historic_site,1,Ninh Bình
+1198,đền bà chúa thác bờ,"Đền, chùa & nhà thờ",21.00420379638672,105.81680297851562,1800,religious_organization,1,Hà Nội
+1199,phố đêm,Chợ & mua sắm,10.756929397583008,106.66863250732422,2700,restaurant,1,Huế
+1200,kim ngân,"Công viên, hồ & cảnh quan",10.794164657592773,106.77934265136719,1800,park,1,TP.HCM
+1201,chợ ba tư,Chợ & mua sắm,10.7962007522583,106.64159393310547,2700,shopping,1,Phan Thiết
+1202,chùa kim liên,"Đền, chùa & nhà thờ",21.011402130126953,105.83757019042969,1800,buddhist_place_of_worship,1,Hà Nội
+1203,đền thờ đức thánh trần,"Đền, chùa & nhà thờ",21.185704231262207,106.06205749511719,1800,christian_place_of_worship,1,Hà Nội
+1204,dinh bảo đại ii,Bảo tàng & nghệ thuật,11.937018394470215,108.45043182373047,3600,museum,1,Đà Lạt
+1205,lăng ngô quyền,Di tích lịch sử,21.146705627441406,105.4623794555664,2700,historic_site,1,Hà Nội
+1206,vườn dâu,"Công viên, hồ & cảnh quan",10.929510116577148,106.68873596191406,1800,restaurant,1,Đà Lạt
+1207,thác đambri,Thiên nhiên,11.644166666,107.743333333,5400,Thiên nhiên,1,Cát Tiên
+1208,làng hoa giấy thanh tiên,"Quảng trường, phố & công trình",16.50889301300049,107.58001708984375,1200,,1,Huế
+1209,nha trang thành phố biển,Thiên nhiên,12.250836372375488,109.19701385498047,5400,beach,1,Nha Trang
+1210,vũng tàu thành phố biển,Di tích lịch sử,10.34570598602295,107.07451629638672,2700,historic_site,1,Vũng Tàu
+1211,vịnh lan hạ cát bà,Thiên nhiên,20.721965789794922,107.05113220214844,5400,hotel,1,Cát Bà
+1212,bãi biển lagi,Thiên nhiên,10.706633567810059,107.84121704101562,5400,beach,1,Phan Thiết
+1213,tịnh xá ngọc tiên,"Đền, chùa & nhà thờ",10.379907608032227,104.49374389648438,1800,buddhist_place_of_worship,1,Hà Tiên
+1214,núi tô,Thiên nhiên,10.399166107177734,105.00833892822266,5400,mountain,1,Hà Tiên
+1215,hòn lao,"Quảng trường, phố & công trình",10.91,108.300555555,1200,Thiên nhiên,1,Phan Thiết
+1216,tháp dương long,Di tích lịch sử,13.924992,108.9903885,2700,"Đền, chùa & nhà thờ",1,Quy Nhơn
+1217,chùa vạn đức,"Đền, chùa & nhà thờ",10.747069358825684,106.6997299194336,1800,supplier_or_distributor,1,TP.HCM
+1218,khu du lịch sinh thái cà mau,Vui chơi giải trí,9.13948678970337,105.16613006591797,10800,,1,Cà Mau
+1219,chùa pháp hội,"Đền, chùa & nhà thờ",10.769407272338867,106.67546844482422,1800,buddhist_place_of_worship,1,TP.HCM
+1220,khu du lịch tam chúc ba sao,Vui chơi giải trí,21.029346466064453,105.80368041992188,10800,hotel,1,Hà Nội
+1221,chùa khơ me,"Đền, chùa & nhà thờ",10.448684215545654,104.9725112915039,1800,buddhist_place_of_worship,1,Châu Đốc
+1222,chợ quê,Chợ & mua sắm,20.743671417236328,106.75712585449219,2700,shopping,1,Hạ Long
+1223,núi sam châu đốc an giang,Thiên nhiên,10.677192687988281,105.07638549804688,5400,mountain,1,Châu Đốc
+1224,bến cảng an thới,"Quảng trường, phố & công trình",10.020095825195312,104.01419067382812,1200,travel_and_transportation,1,Phú Quốc
+1225,đền và,"Đền, chùa & nhà thờ",21.138431549072266,105.4853744506836,1800,religious_organization,1,Hà Nội
+1226,luna coffee,Di tích lịch sử,21.03011131286621,105.77428436279297,2700,historic_site,1,Hà Nội
+1227,hang rái ninh thuận,Thiên nhiên,11.700759887695312,109.19380187988281,5400,,1,Ninh Thuận
+1228,nhà thờ thánh mẫu,"Đền, chùa & nhà thờ",11.564213752746582,107.83743286132812,1800,christian_place_of_worship,1,Cát Tiên
+1229,cầu hữu nghị,"Quảng trường, phố & công trình",10.46891975402832,105.62879943847656,1200,bridge,1,Cần Thơ
+1230,lưu xá,"Đền, chùa & nhà thờ",21.55217170715332,105.86367797851562,1800,religious_organization,1,Hà Nội
+1231,đỉnh pha luông,Thiên nhiên,20.43906021118164,104.37641906738281,5400,mountain,1,Mộc Châu
+1232,làng sỏi resort in farm,"Quảng trường, phố & công trình",20.5747013092041,105.70083618164062,1200,hotel,1,Ninh Bình
+1233,đền thờ mẫu,"Đền, chùa & nhà thờ",20.55863666534424,105.89498138427734,1800,religious_organization,1,Ninh Bình
+1234,công viên vĩnh tràng,"Công viên, hồ & cảnh quan",10.361505508422852,106.3729019165039,1800,park,1,Mỹ Tho - Bến Tre
+1235,đảo chè,Thiên nhiên,20.983729362487793,105.87934112548828,5400,restaurant,1,Hà Nội
+1236,bãi biển cửa lò,Thiên nhiên,18.806035041809082,105.72435760498047,5400,beach,1,
+1237,du lịch biển cửa lò,Thiên nhiên,18.670340538024902,105.68439483642578,5400,beach,1,
+1238,hòn một,"Quảng trường, phố & công trình",10.4,104.066666666,1200,Thiên nhiên,1,Phú Quốc
+1239,thành cổ xương giang,Di tích lịch sử,21.29201316833496,106.2132568359375,2700,historic_site,1,Hà Nội
+1240,hồ gươm hà nội,"Công viên, hồ & cảnh quan",21.031599044799805,105.80005645751953,1800,lake,1,Hà Nội
+1241,vườn nhà,"Công viên, hồ & cảnh quan",10.763378143310547,106.69102478027344,1800,casual_eatery,1,TP.HCM
+1242,cầu tình yêu,"Quảng trường, phố & công trình",20.99138832092285,107.01261901855469,1200,bridge,1,Hạ Long
+1243,cam ranh khánh hoà,Di tích lịch sử,12.007219314575195,109.21562194824219,2700,historic_site,1,Nha Trang
+1244,thiền viện trúc lâm an giang,"Đền, chùa & nhà thờ",10.253718376159668,105.27164459228516,1800,buddhist_place_of_worship,1,Châu Đốc
+1245,sun moon,Bảo tàng & nghệ thuật,21.013103485107422,105.84908294677734,3600,art_gallery,1,Hà Nội
+1246,bãi tắm mũi nai,Thiên nhiên,10.380881309509277,104.44537353515625,5400,beach,1,Châu Đốc
+1247,vườn cổ tích,"Công viên, hồ & cảnh quan",20.438111305236816,106.15250396728516,1800,professional_service,1,Nha Trang
+1248,đền thờ bác hồ,"Đền, chùa & nhà thờ",9.612329959869385,105.43832397460938,1800,building_or_construction_service,1,Cần Thơ
+1249,núi ba vì,Di tích lịch sử,21.199668884277344,105.42271423339844,2700,historic_site,1,Hà Nội
+1250,nhà thờ đổ ba vì,"Đền, chùa & nhà thờ",21.07360553741455,105.36508178710938,1800,christian_place_of_worship,1,Hà Nội
+1251,làng văn hóa các dân tộc việt nam,"Quảng trường, phố & công trình",21.02497100830078,105.46444702148438,1200,government_office,1,Hà Nội
+1252,vườn mận,"Công viên, hồ & cảnh quan",10.044933795928955,105.7898178100586,1800,casual_eatery,1,Cần Thơ
+1253,chùa hải đức,"Đền, chùa & nhà thờ",12.254219055175781,109.17839813232422,1800,religious_organization,1,Nha Trang
+1254,chợ hải sản,Chợ & mua sắm,16.03916072845459,108.22203063964844,2700,restaurant,1,Hội An
+1255,đảo bích đầm,Di tích lịch sử,12.190221786499023,109.31914520263672,2700,historic_site,1,Nha Trang
+1256,hòn lớn,"Quảng trường, phố & công trình",12.602222222,109.363333333,1200,Thiên nhiên,1,Nha Trang
+1257,nhà thờ cha tam,"Đền, chùa & nhà thờ",10.752,106.653,1800,"Đền, chùa & nhà thờ",1,TP.HCM
+1258,đèo phượng hoàng,Thiên nhiên,12.550823211669922,108.91688537597656,5400,mountain,1,Nha Trang
+1259,thác bobla,Thiên nhiên,11.574941666,108.018411111,5400,Thiên nhiên,1,Cát Tiên
+1260,chùa phước điền,"Đền, chùa & nhà thờ",10.367816925048828,106.0450210571289,1800,buddhist_place_of_worship,1,Cần Thơ
+1261,làng gốm bàu trúc ninh thuận,"Quảng trường, phố & công trình",11.529644966125488,108.9250717163086,1200,,1,Ninh Thuận
+1262,chợ hải sản vũng tàu,Chợ & mua sắm,10.34949254989624,107.07532501220703,2700,restaurant,1,Vũng Tàu
+1263,chợ quê,Chợ & mua sắm,21.306819915771484,105.5976333618164,2700,shopping,1,Hà Nội
+1264,thánh thất cao đài,"Đền, chùa & nhà thờ",10.78769588470459,106.75819396972656,1800,religious_organization,1,TP.HCM
+1265,chùa vân sơn,"Đền, chùa & nhà thờ",10.837241172790527,106.73320770263672,1800,buddhist_place_of_worship,1,TP.HCM
+1266,dinh bà phú quốc,Di tích lịch sử,10.251940727233887,103.94258117675781,2700,beach,1,Phú Quốc
+1267,chùa linh ẩn,"Đền, chùa & nhà thờ",21.210030555725098,105.70704650878906,1800,buddhist_place_of_worship,1,Hà Nội
+1268,chùa linh phước,"Đền, chùa & nhà thờ",21.028069496154785,105.82560729980469,1800,travel_service,1,Hà Nội
+1269,vườn thực vật hà nội,"Công viên, hồ & cảnh quan",21.05744171142578,105.74886322021484,1800,travel_service,1,
+1270,cồn sơn cần thơ,Thiên nhiên,10.01190996170044,105.79093170166016,5400,casual_eatery,1,Cần Thơ
+1271,đồi đức mẹ giang sơn,"Đền, chùa & nhà thờ",12.666897773742676,108.04346466064453,1800,religious_organization,1,Đà Lạt
+1272,núi sơn trà,Thiên nhiên,16.12234592437744,108.26476287841797,5400,mountain,1,Đà Nẵng
+1273,làng đá cổ khuổi ky,Di tích lịch sử,22.854848861694336,106.70092010498047,2700,historic_site,1,Cao Bằng
+1274,tuyệt tình cốc,Di tích lịch sử,20.999650955200195,106.56373596191406,2700,historic_site,1,Hạ Long
+1275,nhà mồ ba chúc,Di tích lịch sử,10.498940467834473,104.90861511230469,2700,historic_site,1,Châu Đốc
+1276,hòn chùa,"Quảng trường, phố & công trình",13.183333333,109.316666666,1200,Thiên nhiên,1,Phú Yên
+1277,chùa tam bửu,"Đền, chùa & nhà thờ",10.706599235534668,106.74004364013672,1800,buddhist_place_of_worship,1,TP.HCM
+1278,phật cô đơn,"Đền, chùa & nhà thờ",10.767890453338623,106.50281524658203,1800,buddhist_place_of_worship,1,TP.HCM
+1279,chùa từ vân,"Đền, chùa & nhà thờ",11.917560577392578,109.15855407714844,1800,buddhist_place_of_worship,1,Nha Trang
+1280,sông thạch hãn,Thiên nhiên,16.745388984680176,107.18138885498047,5400,supplier_or_distributor,1,Huế
+1281,chùa trà,"Đền, chùa & nhà thờ",11.573954582214355,107.81705474853516,1800,buddhist_place_of_worship,1,Cát Tiên
+1282,làng cù lần,Di tích lịch sử,11.951090812683105,108.4653549194336,2700,historic_site,1,Đà Lạt
+1283,phố hoa,Chợ & mua sắm,10.772989749908447,106.68866729736328,2700,,1,TP.HCM
+1284,tịnh xá ngọc viên,"Đền, chùa & nhà thờ",10.048715591430664,105.77699279785156,1800,buddhist_place_of_worship,1,Cần Thơ
+1285,chùa quán âm,"Đền, chùa & nhà thờ",10.265834331512451,105.929443359375,1800,buddhist_place_of_worship,1,Cần Thơ
+1286,bãi biển tuần châu,Thiên nhiên,20.924985885620117,106.99205780029297,5400,beach,1,Hạ Long
+1287,đồi cát phương mai quy nhơn,Thiên nhiên,13.772929191589355,109.24857330322266,5400,,1,Quy Nhơn
+1288,gành đá đĩa phú yên,Di tích lịch sử,13.362730979919434,109.27362060546875,2700,historic_site,1,Phú Yên
+1289,nhà vọng cảnh,Di tích lịch sử,16.135075569152832,108.24542236328125,2700,historic_site,1,Đà Nẵng
+1290,dinh bảo đại 1,Bảo tàng & nghệ thuật,11.946560859680176,108.46891784667969,3600,museum,1,Đà Lạt
+1291,cầu pá uôn,"Quảng trường, phố & công trình",21.69966983795166,103.61605834960938,1200,travel_service,1,Tây Bắc
+1292,đền dinh cô,"Đền, chùa & nhà thờ",10.386596202850342,107.23426818847656,1800,vision_or_eye_care_clinic,1,Vũng Tàu
+1293,khách sạn hà nội,Di tích lịch sử,21.0101957321167,105.7909927368164,2700,historic_site,1,Hà Nội
+1294,rừng thông yên minh,Thiên nhiên,23.167322158813477,105.05497741699219,5400,campground,1,Hà Giang
+1295,chợ an đông,Chợ & mua sắm,10.758105278015137,106.67218780517578,2700,shopping_mall,1,TP.HCM
+1296,tượng phật chùa ông núi,"Đền, chùa & nhà thờ",13.954622268676758,109.23430633544922,1800,buddhist_place_of_worship,1,Quy Nhơn
+1297,bến xe trung tâm đà nẵng,"Quảng trường, phố & công trình",16.057250022888184,108.17225646972656,1200,professional_service,1,Đà Lạt
+1298,bản tả phìn sapa,"Quảng trường, phố & công trình",22.397106170654297,103.84202575683594,1200,public_fountain,1,Sa Pa
+1299,sun world sầm sơn,Vui chơi giải trí,19.7695894241333,105.89962768554688,10800,amusement_park,1,Ninh Bình
+1300,bảo tàng bình định,Bảo tàng & nghệ thuật,13.771179985,109.233507646,3600,Bảo tàng & nghệ thuật,1,Quy Nhơn
+1301,nhà hát lớn hải phòng,Bảo tàng & nghệ thuật,20.85741,106.6818,3600,"Quảng trường, phố & công trình",1,Hạ Long
+1302,chợ hải sản cát bà,Chợ & mua sắm,20.99031925201416,105.85557556152344,2700,food_and_beverage_store,1,Hà Nội
+1303,chùa phật học,"Đền, chùa & nhà thờ",10.992198944091797,106.65049743652344,1800,buddhist_place_of_worship,1,Mỹ Tho - Bến Tre
+1304,hòn mê,"Quảng trường, phố & công trình",19.371111111,105.925555555,1200,Thiên nhiên,1,
+1305,đình kim,"Đền, chùa & nhà thờ",20.885087966918945,105.7884521484375,1800,government_office,1,Hà Nội
+1306,bảo tàng vũ khí,Bảo tàng & nghệ thuật,10.339874267578125,107.07466888427734,3600,museum,1,Vũng Tàu
+1307,hà nội phố,Di tích lịch sử,21.02908992767334,105.85404205322266,2700,historic_site,1,Hà Nội
+1308,liên hoa,"Đền, chùa & nhà thờ",10.739316940307617,106.66100311279297,1800,religious_organization,1,Châu Đốc
+1309,chợ đêm ninh thuận,Chợ & mua sắm,11.567400932312012,108.99968719482422,2700,shopping_mall,1,Ninh Thuận
+1310,phố hàng mã,Chợ & mua sắm,21.036977767944336,105.84933471679688,2700,historic_site,1,Hà Nội
+1311,tịnh xá ngọc hòa,"Đền, chùa & nhà thờ",10.27045488357544,105.90243530273438,1800,buddhist_place_of_worship,1,Cần Thơ
+1312,chùa pháp hội,"Đền, chùa & nhà thờ",10.674976825714111,107.75553894042969,1800,buddhist_place_of_worship,1,Phan Thiết
+1313,chùa phước kiển chùa lá sen,"Đền, chùa & nhà thờ",10.219653129577637,105.79077911376953,1800,buddhist_place_of_worship,1,Cần Thơ
+1314,nhà thờ giáo xứ tắc sậy,"Đền, chùa & nhà thờ",9.222401142120361,105.3974609375,1800,christian_place_of_worship,1,Cà Mau
+1315,chùa keo,"Đền, chùa & nhà thờ",21.02579116821289,105.99128723144531,1800,religious_organization,1,Cần Thơ
+1316,bãi dài phú quốc,Thiên nhiên,10.338393211364746,103.84894561767578,5400,hotel,1,Phú Quốc
+1317,cao lương,"Quảng trường, phố & công trình",21.4525,107.0492,1200,Thiên nhiên,1,Hạ Long
+1318,chùa huyền trang,"Đền, chùa & nhà thờ",10.839248657226562,106.64777374267578,1800,religious_organization,1,TP.HCM
+1319,hồ gươm hồ hoàn kiếm,"Công viên, hồ & cảnh quan",21.0179386138916,105.85395050048828,1800,casual_eatery,1,Ninh Bình
+1320,núi bà tây ninh,Di tích lịch sử,11.349320411682129,106.10967254638672,2700,historic_site,1,Tây Ninh
+1321,lam kinh,"Quảng trường, phố & công trình",19.92985123,105.40709385,1200,Di tích lịch sử,1,Ninh Bình
+1322,sài gòn ngày nay,Di tích lịch sử,10.794950485229492,106.62826538085938,2700,monument,1,TP.HCM
+1323,làng nấm đà lạt,"Quảng trường, phố & công trình",11.966575145721436,108.39031982421875,1200,travel_service,1,Đà Lạt
+1324,chùa thanh lương,"Đền, chùa & nhà thờ",21.062235832214355,106.01519012451172,1800,buddhist_place_of_worship,1,Hà Nội
+1325,phú yên vùng đất hoa vàng cỏ xanh,Di tích lịch sử,13.08476448059082,109.30175018310547,2700,historic_site,1,Phú Yên
+1326,hòn bờ đập,"Quảng trường, phố & công trình",10.126388888,104.496111111,1200,Thiên nhiên,1,Hà Tiên
+1327,thác tình yêu,Thiên nhiên,22.35291862487793,103.77472686767578,5400,waterfall,1,Sa Pa
+1328,chùa phước điền chùa hang,"Đền, chùa & nhà thờ",10.677326202392578,105.0715560913086,1800,buddhist_place_of_worship,1,Châu Đốc
+1329,làng tre việt,"Quảng trường, phố & công trình",12.238539695739746,109.19255065917969,1200,lodging,1,Nha Trang
+1330,tà năng phan dũng,Di tích lịch sử,11.983299255371094,108.11700439453125,2700,historic_site,1,Đà Lạt
+1331,vườn ánh sáng lumiere,"Công viên, hồ & cảnh quan",11.976117134094238,108.44384002685547,1800,fairgrounds,1,Đà Lạt
+1332,chùa tây tạng,"Đền, chùa & nhà thờ",10.977428436279297,106.66178894042969,1800,religious_organization,1,TP.HCM
+1333,chùa linh ứng tự,"Đền, chùa & nhà thờ",20.972867965698242,106.1696548461914,1800,buddhist_place_of_worship,1,Đà Nẵng
+1334,thanh vân đắc độ,Di tích lịch sử,22.30000114440918,103.79999542236328,2700,historic_site,1,Sa Pa
+1335,làng vũ đại,"Quảng trường, phố & công trình",20.54408073425293,105.92537689208984,1200,,1,Ninh Bình
+1336,hội quán đà lạt,Di tích lịch sử,11.950945854187012,108.44680786132812,2700,coffee_shop,1,Đà Lạt
+1337,đảo hòn khô nhơn hải,Thiên nhiên,13.771730422973633,109.29158020019531,5400,vehicle_service,1,Quy Nhơn
+1338,quốc lộ 50,"Công viên, hồ & cảnh quan",10.704483032226562,106.65480041503906,1800,parking,1,TP.HCM
+1339,chùa bàu,"Đền, chùa & nhà thờ",10.4197359085083,106.48485565185547,1800,buddhist_place_of_worship,1,Châu Đốc
+1340,chùa giác lâm,"Đền, chùa & nhà thờ",10.755927085876465,106.65851593017578,1800,buddhist_place_of_worship,1,TP.HCM
+1341,thành sài gòn,Di tích lịch sử,10.7866,106.7016,2700,Di tích lịch sử,1,TP.HCM
+1342,chùa linh phước,"Đền, chùa & nhà thờ",10.747837543487549,106.68456268310547,1800,religious_organization,1,TP.HCM
+1343,chùa ấn quang,"Đền, chùa & nhà thờ",10.766075611114502,106.67179870605469,1800,buddhist_place_of_worship,1,Vũng Tàu
+1344,đức mẹ tà pao,"Đền, chùa & nhà thờ",11.13569164276123,107.72575378417969,1800,christian_place_of_worship,1,Cát Tiên
+1345,đài đức mẹ,"Đền, chùa & nhà thờ",10.902988910675049,107.42401885986328,1800,christian_place_of_worship,1,Cát Tiên
+1346,làng cổ đường lâm sơn tây,Di tích lịch sử,21.158527374267578,105.47002410888672,2700,historic_site,1,Hà Nội
+1347,thành cổ sơn tây,Di tích lịch sử,21.138805389404297,105.50428771972656,2700,historic_site,1,Hà Nội
+1348,tòa thánh tây ninh,"Đền, chùa & nhà thờ",10.045449256896973,105.77507781982422,1800,buddhist_place_of_worship,1,Cần Thơ
+1349,chùa thiền lâm,"Đền, chùa & nhà thờ",10.290674209594727,105.90754699707031,1800,buddhist_place_of_worship,1,Cần Thơ
+1350,xứ dừa bến tre,Di tích lịch sử,10.244375705718994,106.3733901977539,2700,historic_site,1,Cần Thơ
+1351,chùa bồ đề,"Đền, chùa & nhà thờ",10.356303691864014,107.06387329101562,1800,buddhist_place_of_worship,1,Vũng Tàu
+1352,làng cổ tích,"Quảng trường, phố & công trình",11.946989059448242,108.41209411621094,1200,travel_service,1,Đà Lạt
+1353,giáo hội phật giáo việt nam,"Đền, chùa & nhà thờ",10.714840412139893,106.5718765258789,1800,christian_place_of_worship,1,TP.HCM
+1354,tượng đài chiến thắng núi bà,Di tích lịch sử,13.95535945892334,109.24030303955078,2700,monument,1,Quy Nhơn
+1355,bánh xe bầu trời sky wheel,Vui chơi giải trí,12.221829414367676,109.24282836914062,10800,amusement_park,1,Nha Trang
+1356,phố ẩm thực,Chợ & mua sắm,21.274368286132812,106.18706512451172,2700,food_and_drink,1,Hạ Long
+1357,chùa long khánh,"Đền, chùa & nhà thờ",13.773633003234863,109.23001861572266,1800,buddhist_place_of_worship,1,Quy Nhơn
+1358,phá tam giang huế,Di tích lịch sử,16.600089073181152,107.50992584228516,2700,historic_site,1,Huế
+1359,bến du thuyền sông hương,"Quảng trường, phố & công trình",16.467164039611816,107.589111328125,1200,marina,1,Huế
+1360,nhà thờ cam ly,"Đền, chùa & nhà thờ",11.94381389,108.4219472,1800,"Đền, chùa & nhà thờ",1,Đà Lạt
+1361,vườn dâu tây đà lạt,"Công viên, hồ & cảnh quan",11.995076179504395,108.48536682128906,1800,farm,1,Đà Lạt
+1362,bến tàu phú quốc,"Quảng trường, phố & công trình",10.14581823348999,104.03874969482422,1200,travel_and_transportation,1,Phú Quốc
+1363,chùa thái sơn,"Đền, chùa & nhà thờ",10.976323127746582,106.64376831054688,1800,buddhist_place_of_worship,1,TP.HCM
+1364,vườn sơ ri,"Công viên, hồ & cảnh quan",10.519371509552002,106.67960357666016,1800,casual_eatery,1,Mỹ Tho - Bến Tre
+1365,vườn quốc gia yok đôn,Thiên nhiên,12.872161865234375,107.80745697021484,5400,park,1,Tây Nguyên
+1366,làng rèn phúc sen cao bằng,"Quảng trường, phố & công trình",22.68709087371826,106.4396743774414,1200,b2b_service,1,Cao Bằng
+1367,vườn hoa bích câu,"Công viên, hồ & cảnh quan",11.948559761047363,108.45000457763672,1800,supplier_or_distributor,1,Đà Lạt
+1368,đại nam,Di tích lịch sử,16.083666801452637,108.2315673828125,2700,historic_site,1,Đà Nẵng
+1369,linh quang tự,"Đền, chùa & nhà thờ",20.931259155273438,105.79653930664062,1800,buddhist_place_of_worship,1,Hà Nội
+1370,cầu cổ chiên,"Quảng trường, phố & công trình",10.025457382202148,106.30302429199219,1200,bridge,1,Mỹ Tho - Bến Tre
+1371,hòn nhạn,"Quảng trường, phố & công trình",9.255277777,103.466111111,1200,Thiên nhiên,1,
+1372,rừng tràm u minh,Thiên nhiên,9.409220218658447,104.96895599365234,5400,,1,Cà Mau
+1373,nhà thờ tắc sậy cha diệp,"Đền, chùa & nhà thờ",10.973945617675781,106.87672424316406,1800,travel_service,1,Cần Thơ
+1374,thiền viện trúc lâm phú yên,"Đền, chùa & nhà thờ",13.183560371398926,109.19602966308594,1800,buddhist_place_of_worship,1,Phú Yên
+1375,khu di tích địa đạo bến dược,Di tích lịch sử,11.140496253967285,106.4651107788086,2700,travel_service,1,TP.HCM
+1376,thung lũng mận nà ka mộc châu,Di tích lịch sử,20.897022247314453,104.65301513671875,2700,historic_site,1,Mộc Châu
+1377,lý hòa,Di tích lịch sử,17.641732215881348,106.5184555053711,2700,historic_site,1,Phong Nha
+1378,ngã ba cát lái,"Quảng trường, phố & công trình",10.807130813598633,106.75518035888672,1200,bridge,1,Ninh Thuận
+1379,vườn dừa,"Công viên, hồ & cảnh quan",10.882075309753418,106.63145446777344,1800,restaurant,1,Mỹ Tho - Bến Tre
+1380,cầu nhật tân,"Quảng trường, phố & công trình",21.08527946472168,105.82527160644531,1200,travel_service,1,Tây Bắc
+1381,đền mẫu thượng,"Đền, chùa & nhà thờ",22.341487884521484,103.83084869384766,1800,buddhist_place_of_worship,1,Sa Pa
+1382,trúc lâm tịnh viện,Di tích lịch sử,12.223676681518555,109.24297332763672,2700,historic_site,1,Nha Trang
+1383,chợ đầm nha trang,Chợ & mua sắm,10.770550727844238,106.67040252685547,2700,restaurant,1,TP.HCM
+1384,chợ đêm vũng tàu,Chợ & mua sắm,10.346737384796143,107.09066009521484,2700,flowers_and_gifts_store,1,TP.HCM
+1385,vạn thủy tú,"Quảng trường, phố & công trình",10.92319,108.10005,1200,"Đền, chùa & nhà thờ",1,Cát Tiên
+1386,nhà thờ đức bà,"Đền, chùa & nhà thờ",21.00781536102295,105.86096954345703,1800,christian_place_of_worship,1,Hà Nội
+1387,đèo thung nhuối,Thiên nhiên,20.680492401123047,105.09412384033203,5400,taxi_or_ride_share_service,1,Mai Châu
+1388,chùa long sơn nha trang,"Đền, chùa & nhà thờ",10.78697681427002,106.6569595336914,1800,buddhist_place_of_worship,1,Nha Trang
+1389,đền sòng,"Đền, chùa & nhà thờ",21.025757789611816,105.83413696289062,1800,historic_site,1,Hà Nội
+1390,hồ bơi,"Công viên, hồ & cảnh quan",11.589043617248535,109.03730773925781,1800,hotel,1,Ninh Thuận
+1391,chùa cả,"Đền, chùa & nhà thờ",20.926050186157227,106.54591369628906,1800,professional_service,1,Hạ Long
+1392,vịnh quy nhơn,Thiên nhiên,13.807165145874023,109.143798828125,5400,hotel,1,Quy Nhơn
+1393,làng bè sông chà và,"Quảng trường, phố & công trình",10.448891162872314,107.12210845947266,1200,restaurant,1,Vũng Tàu
+1394,cầu ngói thanh toàn,"Quảng trường, phố & công trình",16.46669864654541,107.64258575439453,1200,bridge,1,Huế
+1395,chợ tây lộc,Chợ & mua sắm,16.47378635406494,107.5676040649414,2700,shopping_mall,1,Huế
+1396,chợ an cựu,Chợ & mua sắm,16.457261085510254,107.60050964355469,2700,shopping,1,Huế
+1397,chè thái nguyên,Chợ & mua sắm,21.03449821472168,105.85433959960938,2700,farmers_market,1,Hà Nội
+1398,biển hải tiến,Di tích lịch sử,19.840949058532715,105.93584442138672,2700,historic_site,1,Ninh Bình
+1399,tượng đá non nước,Di tích lịch sử,15.988564491271973,108.25061798095703,2700,personal_or_beauty_service,1,Đà Nẵng
+1400,thiền viện trúc lâm tây thiên,"Đền, chùa & nhà thờ",21.302165985107422,105.59346771240234,1800,historic_site,1,Hà Nội
+1401,cầu mây,"Quảng trường, phố & công trình",20.99950885772705,106.41521453857422,1200,bridge,1,Hà Nội
+1402,chùa phật quang,"Đền, chùa & nhà thờ",10.759605407714844,106.66227722167969,1800,buddhist_place_of_worship,1,TP.HCM
+1403,the florest hoa trong rừng,Vui chơi giải trí,11.912718772888184,108.33875274658203,10800,amusement_park,1,Đà Lạt
+1404,chùa trúc lâm hòn bà,"Đền, chùa & nhà thờ",12.168489456176758,109.05810546875,1800,buddhist_place_of_worship,1,Nha Trang
+1405,quản bạ hà giang,Di tích lịch sử,23.06482696533203,104.99153137207031,2700,historic_site,1,Hà Giang
+1406,làng cổ bát tràng,"Quảng trường, phố & công trình",20.974903106689453,105.91270446777344,1200,professional_service,1,Hà Nội
+1407,đền thánh đức mẹ bãi dâu,"Đền, chùa & nhà thờ",10.370401382446289,107.06230163574219,1800,christian_place_of_worship,1,Vũng Tàu
+1408,đảo rều,Thiên nhiên,20.94108772277832,107.0254898071289,5400,hotel,1,Hạ Long
+1409,bến tàu du lịch nha trang,"Quảng trường, phố & công trình",12.202959060668945,109.20045471191406,1200,,1,Nha Trang
+1410,hòn móng tay,"Quảng trường, phố & công trình",9.907777777,104.022222222,1200,Thiên nhiên,1,Phú Quốc
+1411,chùa đồng yên tử,"Đền, chùa & nhà thờ",20.848968505859375,106.66378784179688,1800,music_venue,1,Hạ Long
+1412,chùa linh tiên,"Đền, chùa & nhà thờ",10.850791454315186,106.75312805175781,1800,buddhist_place_of_worship,1,TP.HCM
+1413,cầu nhật lệ,"Quảng trường, phố & công trình",17.472423,106.627176,1200,"Quảng trường, phố & công trình",1,Phong Nha
+1414,bãi ông lang,Thiên nhiên,10.252525806427002,103.9422607421875,5400,beach,1,Phú Quốc
+1415,hòn sam,"Quảng trường, phố & công trình",12.383333333,109.22,1200,Thiên nhiên,1,Nha Trang
+1416,hòn nội,Thiên nhiên,12.203096389770508,109.2164306640625,5400,beach,1,Nha Trang
+1417,chùa vạn phật,"Đền, chùa & nhà thờ",10.753277778625488,106.67532348632812,1800,buddhist_place_of_worship,1,TP.HCM
+1418,cầu thủ thiêm,"Quảng trường, phố & công trình",10.7858,106.718,1200,"Quảng trường, phố & công trình",1,TP.HCM
+1419,bến bình an,"Quảng trường, phố & công trình",10.777569770812988,106.79913330078125,1200,coffee_shop,1,TP.HCM
+1420,chùa hang châu đốc,"Đền, chùa & nhà thờ",10.67685317993164,105.0730972290039,1800,buddhist_place_of_worship,1,Châu Đốc
+1421,chợ huyện,Chợ & mua sắm,20.972259521484375,105.78392791748047,2700,food_and_beverage_store,1,
+1422,hồ pá khoang,"Công viên, hồ & cảnh quan",21.435277777,103.099444444,1800,"Công viên, hồ & cảnh quan",1,
+1423,mường phăng,Di tích lịch sử,21.44305419921875,103.15471649169922,2700,historic_site,1,
+1424,vinpearl resort,Vui chơi giải trí,21.21714973449707,105.79241180419922,10800,amusement_park,1,Hà Nội
+1425,bảo tàng bà rịa vũng tàu,Bảo tàng & nghệ thuật,10.350507259368896,107.06969451904297,3600,museum,1,Vũng Tàu
+1426,hương biển,"Quảng trường, phố & công trình",10.75359058380127,106.66803741455078,1200,cultural_center,1,TP.HCM
+1427,biển tình,Thiên nhiên,15.470905303955078,108.68064880371094,5400,beach,1,Hội An
+1428,sun world ba den mountain,Thiên nhiên,11.330910682678223,106.0787353515625,5400,mountain,1,Tây Ninh
+1429,đầm nại,Thiên nhiên,11.623416,109.027489,5400,"Công viên, hồ & cảnh quan",1,Ninh Thuận
+1430,chùa gò kén thiền lâm cổ tự,"Đền, chùa & nhà thờ",11.274990558624268,106.1074447631836,1800,religious_organization,1,Tây Ninh
+1431,wine castle,Di tích lịch sử,10.94766092300415,108.18181610107422,2700,historic_site,1,Phan Thiết
+1432,hòn thơm một,"Quảng trường, phố & công trình",10.145277777,104.530833333,1200,Thiên nhiên,1,Hà Tiên
+1433,cù lao giêng,"Quảng trường, phố & công trình",10.483333333,105.533333333,1200,Thiên nhiên,1,Mỹ Tho - Bến Tre
+1434,cảng sài gòn,Di tích lịch sử,10.82249927520752,106.75361633300781,2700,historic_site,1,TP.HCM
+1435,hòn bà,"Quảng trường, phố & công trình",11.7733,108.715,1200,Thiên nhiên,1,Đà Lạt
+1436,chùa long sơn,"Đền, chùa & nhà thờ",10.2221999168396,105.59527587890625,1800,religious_organization,1,Cần Thơ
+1437,quảng trường hùng vương,"Quảng trường, phố & công trình",21.31308364868164,105.39407348632812,1200,public_plaza,1,Hà Nội
+1438,trải nghiệm huế,Di tích lịch sử,16.45613193511963,107.58496856689453,2700,historic_site,1,Huế
+1439,thanh đức,"Đền, chùa & nhà thờ",10.756455421447754,106.70342254638672,1800,christian_place_of_worship,1,TP.HCM
+1440,bảo tàng trà long đỉnh,Bảo tàng & nghệ thuật,11.864580154418945,108.56696319580078,3600,museum,1,Đà Lạt
+1441,chợ cần thạnh,Chợ & mua sắm,10.416263580322266,106.97239685058594,2700,park,1,Vũng Tàu
+1442,lăng ông thuỷ tướng,Di tích lịch sử,10.417112350463867,106.97147369384766,2700,beach,1,Vũng Tàu
+1443,văn miếu trấn biên,Di tích lịch sử,10.960209846496582,106.80668640136719,2700,place_of_learning,1,TP.HCM
+1444,đền sơn hải,"Đền, chùa & nhà thờ",21.03142738342285,105.86009979248047,1800,christian_place_of_worship,1,Hà Nội
+1445,đảo rùa,Thiên nhiên,20.96656036376953,105.31694793701172,5400,farm,1,Hà Nội
+1446,bảo tàng không gian văn hóa mường,Bảo tàng & nghệ thuật,20.778526306152344,105.30975341796875,3600,museum,1,Mai Châu
+1447,sầm sơn thanh hóa,Di tích lịch sử,19.738994598388672,105.90290832519531,2700,historic_site,1,Ninh Bình
+1448,cửa lò nghệ an,Thiên nhiên,21.040403366088867,105.83951568603516,5400,beach,1,Hà Nội
+1449,flc sầm sơn beach golf resort,Thiên nhiên,19.75650691986084,105.91394805908203,5400,beach,1,Ninh Bình
+1450,trảng bom đồng nai,Di tích lịch sử,10.955585479736328,107.01128387451172,2700,monument,1,TP.HCM
+1451,vườn dâu berry valley,"Công viên, hồ & cảnh quan",11.981420516967773,108.42790985107422,1800,food_and_beverage_store,1,Đà Lạt
+1452,chùa minh đức,"Đền, chùa & nhà thờ",10.786678791046143,106.76349639892578,1800,buddhist_place_of_worship,1,TP.HCM
+1453,cầu phú mỹ,"Quảng trường, phố & công trình",10.737428188323975,106.73043823242188,1200,bridge,1,TP.HCM
+1454,cầu ánh sao,"Quảng trường, phố & công trình",10.724731,106.7185,1200,"Quảng trường, phố & công trình",1,TP.HCM
+1455,mũi né phan thiết bình thuận,Thiên nhiên,10.747108936309814,106.6812973022461,5400,beach,1,TP.HCM
+1456,viên sơn,"Đền, chùa & nhà thờ",10.596845626831055,107.07501983642578,1800,buddhist_place_of_worship,1,Hà Nội
+1457,beach house,Thiên nhiên,12.05650520324707,109.20401000976562,5400,restaurant,1,Nha Trang
+1458,nhà thờ huyện sĩ,"Đền, chùa & nhà thờ",10.78377628326416,106.69059753417969,1800,christian_place_of_worship,1,TP.HCM
+1459,đền bà chúa kho,"Đền, chùa & nhà thờ",21.200788497924805,106.07767486572266,1800,travel_service,1,Hà Nội
+1460,chùa phật tích,"Đền, chùa & nhà thờ",21.0965,106.0244,1800,"Đền, chùa & nhà thờ",1,Hà Nội
+1461,làng nghề đúc đồng đại bái,"Quảng trường, phố & công trình",20.993818283081055,106.17736053466797,1200,arts_crafts_and_hobby_store,1,Hà Nội
+1462,ni viện tịnh nghiêm,"Đền, chùa & nhà thờ",10.36147928237915,106.37364196777344,1800,buddhist_place_of_worship,1,Mỹ Tho - Bến Tre
+1463,chùa côn sơn,"Đền, chùa & nhà thờ",21.150668144226074,106.38197326660156,1800,buddhist_place_of_worship,1,Hà Nội
+1464,đền thờ nguyễn trãi,"Đền, chùa & nhà thờ",21.15337085723877,106.3814468383789,1800,buddhist_place_of_worship,1,Hà Nội
+1465,tháp phổ minh,Di tích lịch sử,20.454444444,106.163333333,2700,"Đền, chùa & nhà thờ",1,Ninh Bình
+1466,chùa thanh sơn,"Đền, chùa & nhà thờ",21.279844284057617,105.77835845947266,1800,buddhist_place_of_worship,1,Ninh Bình
+1467,làng gốm bát tràng,Chợ & mua sắm,10.74171495437622,106.68849182128906,2700,shopping,1,TP.HCM
+1468,bản mù,Di tích lịch sử,21.414721488952637,104.45499420166016,2700,historic_site,1,Mộc Châu
+1469,chùa bích nam,"Đền, chùa & nhà thờ",13.889425277709961,109.13036346435547,1800,religious_organization,1,Quy Nhơn
+1470,núi ngọc,Thiên nhiên,20.725156784057617,107.05367279052734,5400,coffee_shop,1,Phú Quốc
+1471,thủy nguyên hải phòng,Di tích lịch sử,20.863850593566895,106.68181610107422,2700,historic_site,1,Cát Bà
+1472,an nhơn bình định,Di tích lịch sử,13.888940811157227,109.11167907714844,2700,historic_site,1,Quy Nhơn
+1473,tây sơn bình định,Di tích lịch sử,13.751529693603516,109.20767211914062,2700,historic_site,1,Quy Nhơn
+1474,hòn tranh,"Quảng trường, phố & công trình",10.490833333,108.965277777,1200,Thiên nhiên,1,
+1475,cảng bến đầm,Di tích lịch sử,10.413210391998291,107.12952423095703,2700,historic_site,1,Côn Đảo
+1476,nâm nung,"Quảng trường, phố & công trình",12.28,107.7,1200,Thiên nhiên,1,Tây Nguyên
+1477,thác gia long,Thiên nhiên,12.52000904083252,107.95344543457031,5400,travel_service,1,Tây Nguyên
+1478,mũi né resort,Thiên nhiên,10.977504253387451,108.34026336669922,5400,hotel,1,Phan Thiết
+1479,khu du lịch sinh thái vàm sát,Vui chơi giải trí,10.489518642425537,106.79569244384766,10800,travel_service,1,TP.HCM
+1480,chùa hương tích,"Đền, chùa & nhà thờ",10.5840482711792,107.05517578125,1800,buddhist_place_of_worship,1,Ninh Bình
+1481,hồ con rùa,"Công viên, hồ & cảnh quan",10.782461643218994,106.69591522216797,1800,lake,1,TP.HCM
+1482,chùa long vân,"Đền, chùa & nhà thờ",20.592140197753906,105.76225280761719,1800,buddhist_place_of_worship,1,Ninh Bình
+1483,chùa giải oan,"Đền, chùa & nhà thờ",20.616117477416992,105.74171447753906,1800,buddhist_place_of_worship,1,Ninh Bình
+1484,chợ hải sản cần giờ,Chợ & mua sắm,10.386975288391113,106.91938781738281,2700,food_and_beverage_store,1,TP.HCM
+1485,gành dầu phú quốc,Di tích lịch sử,10.371910572052002,103.83954620361328,2700,historic_site,1,Phú Quốc
+1486,chùa long sơn,"Đền, chùa & nhà thờ",13.219904899597168,109.2796630859375,1800,buddhist_place_of_worship,1,Phú Yên
+1487,suối moọc sông chày hang tối,Di tích lịch sử,17.58168888092041,106.53584289550781,2700,historic_site,1,Phong Nha
+1488,chùa keo thái bình,"Đền, chùa & nhà thờ",20.360554695129395,106.2972183227539,1800,religious_organization,1,Ninh Bình
+1489,bãi tắm an hải,Thiên nhiên,8.681260585784912,106.60456085205078,5400,beach,1,Côn Đảo
+1490,đình cẩm phô,"Đền, chùa & nhà thờ",15.879094123840332,108.32176971435547,1800,christian_place_of_worship,1,Hội An
+1491,hồ tây,"Công viên, hồ & cảnh quan",10.800859451293945,106.71587371826172,1800,professional_service,1,TP.HCM
+1492,đồi chè ô long sapa,Di tích lịch sử,22.346263885498047,103.72639465332031,2700,historic_site,1,Sa Pa
+1493,chợ quê,Chợ & mua sắm,9.984263896942139,105.75906372070312,2700,discount_store,1,Cần Thơ
+1494,chợ tình,Chợ & mua sắm,10.777069568634033,106.6904067993164,2700,civic_organization,1,TP.HCM
+1495,đền lăng sương,"Đền, chùa & nhà thờ",21.083584785461426,105.29056549072266,1800,christian_place_of_worship,1,Mai Châu
+1496,làng hoa sa đéc,"Công viên, hồ & cảnh quan",16.04858112335205,108.23680877685547,1800,hardware_home_and_garden_store,1,Huế
+1497,chùa long sơn,"Đền, chùa & nhà thờ",11.580955505371094,108.99266052246094,1800,buddhist_place_of_worship,1,Ninh Thuận
+1498,thạch sơn thần,Thiên nhiên,22.833301544189453,104.98299407958984,5400,mountain,1,Hà Giang
+1499,vườn hoa sa đéc,Chợ & mua sắm,10.318939685821533,105.74331665039062,2700,shopping,1,Cần Thơ

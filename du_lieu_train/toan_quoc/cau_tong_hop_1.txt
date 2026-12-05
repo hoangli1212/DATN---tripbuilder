@@ -1,0 +1,253 @@
+# CAU TONG HOP (KHONG PHAI NGUOI THAT) - Claude (claude-opus-5-5) viet 15/11/2026 theo van phong nguoi dung,
+# chi dua tren ten / loai / vung dia diem cong khai trong data_vn/toan_quoc/dia_diem.csv. Dinh dang: vung|ten phu hop (;)|cau
+Cao Bằng|Thác Bản Giốc|muốn xem thác nước lớn nằm ngay sát biên giới Trung Quốc
+Cao Bằng|Thác Bản Giốc|đi bè tre lại gần chân thác nhiều tầng đổ trắng xóa ở Cao Bằng
+Cao Bằng|Pác Bó;Hang Pắc Bó;Suối Lê Nin|thăm nơi Bác Hồ ở hang đá khi mới về nước năm 1941
+Cao Bằng|Suối Lê Nin;Pác Bó;Hang Pắc Bó|con suối nước xanh trong vắt gắn với tên một lãnh tụ nước ngoài
+Cao Bằng|Động Ngườm Ngao|chui vào hang động có nhũ đá đẹp gần thác lớn ở Trùng Khánh
+Cao Bằng|Động Ngườm Ngao|hang của loài hổ theo tiếng Tày, bên trong mát lạnh
+Cao Bằng|Đèo Mã Phục|chạy xe qua con đèo quanh co nhìn xuống thung lũng ở Cao Bằng
+Cao Bằng|Mắt Thần Núi;Núi Mắt Thần|ngọn núi bị thủng một lỗ tròn to như con mắt trên trời
+Cao Bằng|Bản Thuôn|ghé bản làng người Tày gần thác Bản Giốc xem nhà sàn
+Châu Đốc|Rừng Tràm Trà Sư|chèo xuồng qua rừng ngập nước phủ bèo xanh kín mặt nước
+Châu Đốc|Rừng Tràm Trà Sư|ngắm cò và chim nước trong khu rừng tràm mùa nước nổi An Giang
+Châu Đốc|Miếu Bà Chúa Xứ Núi Sam|đi lễ cầu tài lộc ở miếu bà linh thiêng nhất miền Tây
+Châu Đốc|Miếu Bà Chúa Xứ Núi Sam;Núi Sam|dịp lễ vía bà tháng tư âm lịch đông người hành hương
+Châu Đốc|Núi Sam|leo ngọn núi thấp nhìn xuống cánh đồng biên giới ở Châu Đốc
+Châu Đốc|Chùa Tây An;Chùa Tây An Cổ Tự|ngôi chùa có kiến trúc pha trộn Ấn Độ với mái vòm lạ mắt
+Châu Đốc|Thiên Cấm Sơn;Thất Sơn|lên núi Cấm cao nhất miền Tây có tượng Phật Di Lặc lớn
+Châu Đốc|Chợ Châu Đốc|mua mắm cá linh mắm thái làm quà miền Tây
+Châu Đốc|Kênh Vĩnh Tế|con kênh đào thời nhà Nguyễn chạy dọc biên giới Campuchia
+Châu Đốc|Hồ Thủy Liêm|hồ nước giữa núi ở Thiên Cấm Sơn có thể đạp vịt
+Cà Mau|Vườn Quốc Gia U Minh Hạ;Vườn Quốc Gia U Minh Thượng|muốn vào rừng tràm U Minh nghe kể chuyện ăn ong lấy mật
+Cà Mau|Vườn Quốc Gia U Minh Hạ|đi xuồng trong rừng tràm ngập nước ở cực nam
+Cà Mau|Chợ Đêm Cà Mau|tối dạo chợ ăn ba khía, bánh xèo ở thành phố cực nam
+Cà Mau|Nhà Thờ Tắc Sậy|nhà thờ lớn nơi người ta hành hương viếng cha Diệp
+Cà Mau|Đầm Cùng|đi thuyền ra đầm nước lợ có rừng đước và nuôi tôm
+Cát Bà|Vườn Quốc Gia Cát Bà|trekking trong rừng nguyên sinh trên đảo gần Hải Phòng
+Cát Bà|Vườn Quốc Gia Cát Bà|tìm voọc đầu trắng quý hiếm trong rừng trên đảo
+Cát Bà|Đảo Khỉ|ra hòn đảo nhỏ có bầy khỉ thả tự do và bãi tắm cát mịn
+Cát Bà|Hang Quân Y|hang từng làm bệnh viện bí mật thời chiến tranh trên đảo
+Cát Bà|Cát Cò 2|bãi tắm nhỏ nằm giữa hai vách núi ở Cát Bà, nước trong
+Cát Bà|Động Trung Trang;Trung Trang Cave|vào động đá vôi rộng nằm ngay cạnh đường xuyên đảo
+Cát Bà|Cầu Tân Vũ Lạch Huyện|chạy qua cây cầu vượt biển dài nhất Việt Nam ra đảo
+Cát Bà|Bến Phà Gót|chỗ đi phà từ Hải Phòng sang đảo Cát Bà
+Cát Tiên|Vườn Quốc Gia Nam Cát Tiên;Nam Cát Tiên|đi xem thú đêm bằng đèn pin trong rừng quốc gia gần Sài Gòn
+Cát Tiên|Vườn Quốc Gia Nam Cát Tiên;Nam Cát Tiên|đạp xe trong rừng nhiệt đới thấy cây gỗ cổ thụ hàng trăm năm
+Cát Tiên|Sông Đồng Nai|đi ca nô trên con sông lớn chảy qua rừng Cát Tiên
+Cát Tiên|Hồ Trị An|cắm trại câu cá bên hồ thủy điện lớn ở Đồng Nai
+Cát Tiên|Suối Mơ|tắm suối mát và chơi thác nhỏ ở Đồng Nai cuối tuần
+Côn Đảo|Nghĩa Trang Hàng Dương|thăm mộ chị Võ Thị Sáu lúc nửa đêm thắp hương
+Côn Đảo|Nghĩa Trang Hàng Dương|nghĩa trang an táng tù chính trị nằm dưới hàng cây dương
+Côn Đảo|Vườn Quốc Gia Côn Đảo|lặn ngắm san hô và xem rùa biển đẻ trứng
+Côn Đảo|Bãi Đầm Trầu|bãi biển hoang sơ nằm ngay cạnh đường băng sân bay, máy bay bay sát đầu
+Côn Đảo|Bãi Nhát|bãi đá nhỏ chỉ hiện ra khi thủy triều xuống ở ven đường
+Côn Đảo|Bảo Tàng Côn Đảo|xem hiện vật về lịch sử nhà tù ngoài đảo
+Côn Đảo|Vân Sơn Tự|ngôi chùa trên sườn núi nhìn ra hồ và biển ở Côn Đảo
+Côn Đảo|Miếu Hoàng Tử Cải|miếu thờ hoàng tử con vua Gia Long ở An Hải
+Cần Thơ|Chợ Nổi Cái Răng|dậy sớm đi thuyền ăn hủ tiếu trên chợ nổi
+Cần Thơ|Chợ Nổi Cái Răng|xem ghe treo trái cây trên cây bẹo để rao hàng
+Cần Thơ|Bến Ninh Kiều|tối dạo bờ sông có tượng Bác và du thuyền ăn tối ở Tây Đô
+Cần Thơ|Bến Ninh Kiều|chỗ đi bộ ven sông Hậu nổi tiếng nhất Cần Thơ
+Cần Thơ|Chùa Dơi|ngôi chùa Khmer có hàng nghìn con dơi treo trên cây
+Cần Thơ|Chùa Đất Sét|chùa có tượng Phật và tháp đều nặn bằng đất sét, nến khổng lồ
+Cần Thơ|Cầu Cần Thơ|cây cầu dây văng lớn nhất miền Tây bắc qua sông Hậu
+Cần Thơ|Làng Du Lịch Mỹ Khánh;Khu Du Lịch Mỹ Khánh|vườn trái cây miệt vườn có đua heo và tát mương bắt cá
+Cần Thơ|Cồn Sơn|ra cù lao xem cá lóc bay và ăn đặc sản nhà vườn
+Cần Thơ|Thiền Viện Trúc Lâm|thiền viện yên tĩnh kiến trúc gỗ ở miền Tây
+Hà Giang|Đèo Mã Pì Lèng|đứng trên đèo nhìn xuống sông Nho Quế xanh như ngọc
+Hà Giang|Đèo Mã Pì Lèng|con đèo được gọi là vua của các con đèo miền Bắc
+Hà Giang|Cao Nguyên Đá Đồng Văn;Công Viên Địa Chất Đồng Văn;Dong Van Karst Plateau Geopark|đi xe máy giữa núi đá tai mèo xám trải dài tít tắp
+Hà Giang|Công Viên Địa Chất Đồng Văn;Cao Nguyên Đá Đồng Văn;Dong Van Karst Plateau Geopark|công viên địa chất toàn cầu được UNESCO công nhận ở cực Bắc
+Hà Giang|Nhà Của Pao|ngôi nhà trình tường người Mông là bối cảnh một bộ phim nổi tiếng
+Hà Giang|Km0 Hà Giang|chụp ảnh ở cột mốc số không ngay đầu thành phố trước khi đi vòng cung
+Hà Giang|Hang Lùng Khúy|hang động nhũ đá đẹp nằm trên cao nguyên đá Quản Bạ
+Hà Giang|Tây Côn Lĩnh|chinh phục đỉnh núi cao nhất vùng Đông Bắc săn mây
+Hà Nội|Hồ Hoàn Kiếm;Cầu Thê Húc;Đền Ngọc|đi bộ quanh hồ có tháp Rùa giữa lòng thủ đô
+Hà Nội|Hồ Hoàn Kiếm|ngắm tháp cổ nhỏ giữa hồ gắn với truyền thuyết trả gươm
+Hà Nội|Cầu Thê Húc;Đền Ngọc|chụp ảnh cây cầu gỗ sơn đỏ dẫn vào đền trên đảo nhỏ
+Hà Nội|Văn Miếu Quốc Tử Giám|thăm trường đại học đầu tiên có bia tiến sĩ đặt trên lưng rùa
+Hà Nội|Văn Miếu Quốc Tử Giám|đi cầu may trước kỳ thi cho con ở Hà Nội
+Hà Nội|Chùa Một Cột|ngôi chùa nhỏ dựng trên một cột đá giữa hồ sen
+Hà Nội|Chùa Trấn Quốc|ngôi chùa cổ nhất thủ đô nằm trên bán đảo nhỏ ở Hồ Tây
+Hà Nội|Lăng Bác;Nhà Sàn Bác Hồ|vào viếng lăng Chủ tịch Hồ Chí Minh ở quảng trường Ba Đình
+Hà Nội|Nhà Sàn Bác Hồ|xem ngôi nhà gỗ đơn sơ nơi Bác từng sống và làm việc
+Hà Nội|Hồ Tây|đạp vịt ngắm hoàng hôn ở hồ lớn nhất nội thành
+Hà Nội|Hồ Tây;Hồ Trúc Bạch|ăn bánh tôm và ngồi cà phê ven hồ buổi chiều
+Hà Nội|Hồ Trúc Bạch|hồ nhỏ tách ra bởi đường Thanh Niên, nơi máy bay B52 rơi
+Hà Nội|Chợ Đồng Xuân|đi chợ đầu mối lâu đời nhất phố cổ mua sỉ quần áo
+Hà Nội|Đền Quán Thánh|ngôi đền trấn giữ phía bắc kinh thành có tượng Huyền Thiên Trấn Vũ bằng đồng
+Hà Nội|Hoàng Thành Thăng Long|thăm khu di sản thế giới có Đoan Môn và nền điện Kính Thiên
+Hà Nội|Nhà Hát Lớn Hà Nội|xem biểu diễn nhạc giao hưởng trong tòa nhà kiến trúc Pháp
+Hà Nội|Rạp Xiếc Trung Ương|đưa trẻ con đi xem xiếc thú cuối tuần
+Hà Nội|Công Viên Thống Nhất|công viên rộng có hồ Bảy Mẫu để đi dạo tập thể dục
+Hà Nội|Sông Hồng|dạo bãi giữa sông lớn chảy qua thủ đô chụp ảnh hoa
+Hà Nội|Đền Hùng|đi giỗ tổ mùng mười tháng ba ở Phú Thọ
+Hà Nội|Thiền Viện Trúc Lâm|tìm thiền viện yên tĩnh ngoại thành để ngồi thiền cuối tuần
+Hà Tiên|Thạch Động|hang đá trong núi có chùa thờ Phật gần cửa khẩu
+Hà Tiên|Phù Dung Cổ Tự|ngôi chùa cổ gắn với chuyện tình của Mạc Thiên Tích
+Hà Tiên|Chùa Hang Hòn Phụ Tử|ngôi chùa trong hang núi nhìn ra hòn đá cha con ở Kiên Lương
+Hà Tiên|Đảo Hải Tặc|đi tàu ra quần đảo hoang sơ nước trong từng là chỗ cướp biển trú
+Hà Tiên|Chợ Đêm Hà Tiên|tối đi ăn hải sản rẻ ở chợ đêm thị xã biên giới
+Hà Tiên|Cầu Tô Châu|cây cầu bắc qua đầm Đông Hồ vào thị xã
+Hà Tiên|Bến Tàu Hà Tiên|chỗ bắt tàu cao tốc đi Phú Quốc từ đất liền
+Hà Tiên|Suối Thanh Long|tắm suối mát trong núi đá vôi ở Kiên Giang
+Hạ Long|Vịnh Hạ Long;Ha Long Bay|đi du thuyền ngủ đêm giữa hàng nghìn đảo đá vôi
+Hạ Long|Vịnh Hạ Long;Ha Long Bay|chèo kayak trong vịnh di sản thế giới ở Quảng Ninh
+Hạ Long|Hang Sửng Sốt|hang động rộng nhất vịnh với nhũ đá hình thù kỳ lạ
+Hạ Long|Hòn Gà Chọi|hai hòn đá chụm vào nhau như hai con gà đang chọi
+Hạ Long|Hang Luồn|chèo thuyền nan chui qua vòm đá vào một hồ kín giữa núi
+Hạ Long|Bãi Cháy|tắm biển và đi vòng quay mặt trời ở khu du lịch bên bờ vịnh
+Hạ Long|Cầu Bãi Cháy|cây cầu dây văng một mặt phẳng nối hai bờ thành phố Hạ Long
+Hạ Long|Núi Yên Tử;Chùa Đồng;Chùa Hoa Yên;Thiền Viện Trúc Lâm Yên Tử|hành hương lên non thiêng của Phật giáo Trúc Lâm bằng cáp treo
+Hạ Long|Chùa Đồng|ngôi chùa đúc bằng đồng trên đỉnh núi cao nhất Yên Tử
+Hạ Long|Bảo Tàng Quảng Ninh|bảo tàng mặt kính đen bóng như khối rubik bên bờ biển
+Hạ Long|Chùa Một Mái|ngôi chùa có mái dựa vào vách núi ở Yên Tử
+Lý Sơn|Chùa Hang|ngôi chùa nằm trong hang đá dưới chân núi ở đảo tỏi
+Lý Sơn|Đảo Bé;Đảo Bé An Bình|đi ca nô ra đảo nhỏ nước biển trong như pha lê
+Lý Sơn|Hang Câu|vách đá núi lửa ven biển nơi ngư dân xưa ngồi câu cá
+Lý Sơn|Chùa Đục|leo bậc thang lên chùa có tượng Quan Âm nhìn ra biển trên đảo
+Lý Sơn|Cảng Sa Kỳ|bến tàu ra đảo trồng tỏi ở Quảng Ngãi
+Lý Sơn|Khu Chứng Tích Sơn Mỹ|tìm hiểu vụ thảm sát Mỹ Lai trong chiến tranh
+Mai Châu|Thung Lũng Mai Châu|ngủ homestay nhà sàn người Thái giữa cánh đồng lúa
+Mai Châu|Thung Lũng Mai Châu;Mai Châu Hòa Bình|đạp xe quanh bản làng người Thái xem dệt thổ cẩm
+Mai Châu|Đèo Thung Khe;Đèo Đá Trắng|dừng ở đèo có vách núi đá trắng và sương mù lên Mai Châu
+Mai Châu|Sông Đà|đi thuyền trên lòng hồ thủy điện lớn ở Hòa Bình
+Mộc Châu|Thác Dải Yếm|thác nước đổ như chiếc yếm của cô gái ở Mộc Châu
+Mộc Châu|Thung Lũng Mận Nà Ka|mùa xuân đi ngắm hoa mận trắng nở khắp thung lũng
+Mộc Châu|Cầu Kính Tình Yêu|đi cầu kính trong suốt treo lưng chừng núi ở Sơn La
+Mộc Châu|Tà Xùa;Sống Lưng Khủng Long|săn mây trên đỉnh núi có sống lưng như con khủng long
+Mộc Châu|Mộc Châu Sơn La|cao nguyên có đồi chè trái tim và sữa bò tươi
+Mỹ Tho - Bến Tre|Cồn Lân;Cồn Thới Sơn;Cồn Phụng|đi xuồng ba lá trong rạch dừa nước, nghe đờn ca tài tử
+Mỹ Tho - Bến Tre|Cồn Thới Sơn|ra cù lao ăn trái cây và uống trà mật ong ở Tiền Giang
+Mỹ Tho - Bến Tre|Cồn Phụng|cồn có di tích của ông đạo Dừa ngồi tu trên đài
+Mỹ Tho - Bến Tre|Chùa Vĩnh Tràng|ngôi chùa kiến trúc pha Á Âu có tượng Phật nằm lớn ở Mỹ Tho
+Mỹ Tho - Bến Tre|Cầu Rạch Miễu|cây cầu bắc qua sông Tiền nối Tiền Giang với xứ dừa
+Mỹ Tho - Bến Tre|Thiền Viện Trúc Lâm Chánh Giác|thiền viện bên hồ sen ở Tiền Giang
+Mỹ Tho - Bến Tre|Sông Tiền;Mekong River|đi tàu trên sông Mê Kông ngắm cuộc sống ven sông
+Nha Trang|Tháp Bà|xem tháp Chăm cổ thờ nữ thần và tắm bùn gần đó
+Nha Trang|Chùa Long Sơn|leo bậc lên tượng Phật trắng ngồi trên đồi nhìn toàn thành phố
+Nha Trang|Nhà Thờ Chánh Tòa|nhà thờ đá kiến trúc Gothic trên đồi ở trung tâm phố biển
+Nha Trang|Vinpearl Land;Vinwonders Nha Trang|đi cáp treo vượt biển ra đảo chơi công viên giải trí
+Nha Trang|Viện Hải Dương Học|xem cá mập, rùa và mẫu sinh vật biển cho trẻ con ở Khánh Hòa
+Nha Trang|Chợ Đầm|mua khô mực, yến sào ở chợ có mái tròn như bông sen
+Nha Trang|Chợ Đêm Nha Trang|tối dạo chợ gần biển mua đồ lưu niệm
+Nha Trang|Vịnh Nha Trang;Hòn Một;Hòn Miễu|đi tour ba đảo lặn ngắm san hô
+Nha Trang|Hòn Miễu|ra đảo có thủy cung Trí Nguyên xem cá
+Nha Trang|Đảo Bình Ba|hòn đảo tôm hùm ăn hải sản tươi giá rẻ ở Cam Ranh
+Nha Trang|Công Viên Phù Đổng|công viên ven biển trung tâm có tượng Thánh Gióng
+Ninh Bình|Quần Thể Danh Thắng Tràng An|ngồi đò len qua các hang xuyên núi đá vôi
+Ninh Bình|Quần Thể Danh Thắng Tràng An|di sản kép có bến thuyền và đền thờ giữa núi
+Ninh Bình|Chùa Bái Đính|ngôi chùa có hành lang dài hàng trăm tượng La Hán
+Ninh Bình|Hang Múa|leo hơn năm trăm bậc lên đỉnh có tượng rồng nhìn ra đồng lúa
+Ninh Bình|Hoa Lư Ninh Bình;Phố Cổ Hoa Lư|thăm cố đô thời Đinh Lê với đền vua Đinh
+Ninh Bình|Phố Cổ Hoa Lư|tối dạo phố cổ thả đèn hoa đăng ở Ninh Bình
+Ninh Bình|Chùa Bích Động|ngôi chùa ba tầng dựa vào núi ở Tam Cốc
+Ninh Bình|Sông Ngô Đồng|ngồi đò ngắm lúa chín vàng hai bên sông mùa tháng năm
+Ninh Bình|Vườn Chim Thung Nham|xem hàng nghìn con cò bay về tổ lúc chiều tối
+Ninh Bình|Chùa Tam Chúc|ngôi chùa mới rất lớn bên hồ ở Hà Nam
+Ninh Thuận|Vịnh Vĩnh Hy|đi tàu đáy kính ngắm san hô ở vịnh đẹp của Ninh Thuận
+Ninh Thuận|Bàu Trúc|xem làng gốm Chăm nặn tay không dùng bàn xoay
+Ninh Thuận|Tháp Chàm|tháp cổ người Chăm Po Klong Garai trên đồi
+Ninh Thuận|Vườn Nho Ninh Thuận|vào vườn tự hái nho và uống rượu vang nho
+Ninh Thuận|Đảo Bình Hưng|ra đảo nhỏ có bãi Kinh ăn tôm hùm
+Ninh Thuận|Núi Chúa|vườn quốc gia khô hạn có rùa biển và rừng bán sa mạc
+Ninh Thuận|Ninh Chữ|tắm bãi biển dài ở Phan Rang
+Phan Thiết|Đồi Cát Bay|trượt cát bằng tấm nhựa trên đồi cát đỏ ở Mũi Né
+Phan Thiết|Đồi Cát Trắng|đi xe jeep trên đồi cát trắng mênh mông như sa mạc ở Bình Thuận
+Phan Thiết|Núi Tà Cú|đi cáp treo lên núi xem tượng Phật nằm dài ở Bình Thuận
+Phan Thiết|Làng Chài Mũi Né|xem thuyền thúng và mua hải sản buổi sáng ở làng chài
+Phan Thiết|Bãi Đá Ông Địa|bãi đá ven biển Mũi Né đẹp lúc bình minh
+Phan Thiết|Làng Chài Xưa|bảo tàng tái hiện làng chài và làm nước mắm truyền thống
+Phan Thiết|Mũi Né Phan Thiết|nghỉ dưỡng resort và lướt ván diều ở thủ đô resort
+Phong Nha|Động Phong Nha|đi thuyền trên sông ngầm vào trong động ở Quảng Bình
+Phong Nha|Thien Duong Cave|đi cầu thang gỗ vào hang khô dài nhất có nhũ đá như cung điện
+Phong Nha|Phong Nha Kẻ Bàng|vườn quốc gia có hệ thống hang động lớn nhất thế giới
+Phong Nha|Sông Son|ngồi thuyền trên con sông xanh dẫn vào hang
+Phong Nha|Vũng Chùa Đảo Yến|thăm mộ Đại tướng Võ Nguyên Giáp nhìn ra biển
+Phong Nha|Tượng Đài Mẹ Suốt|tượng mẹ chèo đò đưa bộ đội qua sông Nhật Lệ ở Đồng Hới
+Phong Nha|Nhà Thờ Tam Tòa|nhà thờ chỉ còn lại tháp chuông đổ nát sau bom đạn
+Phong Nha|Đồi Cát Quang Phú|trượt cát ở đồi cát gần biển Đồng Hới
+Phú Quốc|Dinh Cậu|ngôi miếu trên mỏm đá ở cửa sông nơi ngư dân cầu an
+Phú Quốc|Hòn Thơm|đi cáp treo vượt biển dài nhất thế giới ra đảo chơi công viên nước
+Phú Quốc|Grand World|thành phố không ngủ có kênh đào kiểu Venice và show buổi tối
+Phú Quốc|Bãi Sao|bãi biển cát trắng mịn như kem ở phía nam đảo ngọc
+Phú Quốc|Chợ Đêm Phú Quốc;Chợ Đêm Dinh Cậu|tối ăn hải sản nướng và mua ngọc trai ở chợ đêm
+Phú Quốc|Vinpearl Safari Phú Quốc|cho trẻ con ngồi xe xem hổ, hươu cao cổ thả tự nhiên
+Phú Quốc|Chùa Hộ Quốc|ngôi chùa lớn nhìn ra biển ở Bãi Đất Đỏ
+Phú Quốc|Di Tích Lịch Sử Nhà Tù Phú Quốc|nhà tù cây dừa giam giữ tù binh thời chiến
+Phú Quốc|Sunset Sanato|ngắm hoàng hôn ở bãi biển có tác phẩm sắp đặt nghệ thuật
+Phú Quốc|Làng Chài Hàm Ninh|ăn ghẹ luộc trên cầu cảng làng chài phía đông đảo
+Phú Quốc|Hòn Mây Rút|đi ca nô ra đảo nhỏ có cồn cát giữa biển ở phía nam
+Phú Yên|Ghềnh Đá Đĩa|bãi đá bazan hình lục giác xếp chồng như tổ ong
+Phú Yên|Mũi Điện|đón bình minh sớm nhất đất liền ở ngọn hải đăng
+Phú Yên|Nhà Thờ Mằng Lăng|nhà thờ cổ lưu giữ cuốn sách chữ quốc ngữ đầu tiên
+Phú Yên|Tháp Nhạn|tháp Chăm trên núi nhìn xuống sông Đà Rằng ở Tuy Hòa
+Phú Yên|Đầm Ô Loan|ăn sò huyết bên đầm nước lợ hình con chim
+Phú Yên|Bãi Xép|bãi biển nhỏ trong phim Tôi thấy hoa vàng trên cỏ xanh
+Phú Yên|Vũng Rô|vịnh kín có di tích tàu không số ở chân đèo Cả
+Phú Yên|Núi Đá Bia|leo núi có tảng đá dựng đứng như tấm bia ở đèo Cả
+Quy Nhơn|Tịnh Xá Ngọc Hòa|tượng Phật trắng rất cao nhìn từ xa ở Bình Định
+Quy Nhơn|Tháp Đôi|hai ngọn tháp Chăm đứng cạnh nhau ngay giữa thành phố
+Quy Nhơn|Khu Du Lịch Ghềnh Ráng;Bãi Tắm Hoàng Hậu|thăm mộ Hàn Mặc Tử trên đồi nhìn ra biển
+Quy Nhơn|Bãi Tắm Hoàng Hậu|bãi đá trứng nơi hoàng hậu Nam Phương từng tắm
+Quy Nhơn|Cầu Thị Nại|chạy xe qua cây cầu vượt biển dài sang bán đảo Phương Mai
+Quy Nhơn|Chùa Ông Núi|chùa trên lưng núi có tượng Phật ngồi lớn nhìn ra biển
+Quy Nhơn|Đầm Thị Nại|đi thuyền trên đầm nước lợ rộng và ăn hải sản
+Quy Nhơn|Tiểu Chủng Viện Làng Sông|tòa nhà cổ nơi in cuốn từ điển chữ quốc ngữ ở Bình Định
+Quy Nhơn|Quảng Trường Quy Nhơn|tối ra quảng trường có tượng Quang Trung ven biển
+Sa Pa|Đỉnh Núi Fansipan|đi cáp treo lên nóc nhà Đông Dương
+Sa Pa|Đỉnh Núi Fansipan|leo núi cao nhất Việt Nam hai ngày một đêm
+Sa Pa|Nhà Thờ Đá Sapa|nhà thờ cổ bằng đá ở trung tâm thị trấn sương mù
+Sa Pa|Thung Lũng Mường Hoa|đi bộ qua ruộng bậc thang và bãi đá cổ có hoa văn khắc
+Sa Pa|Đèo Ô Quy Hồ|con đèo dài nhất Tây Bắc săn mây lúc hoàng hôn
+Sa Pa|Núi Hàm Rồng|leo núi gần thị trấn xem vườn hoa và sân mây
+Sa Pa|Cầu Kính Rồng Mây|đi cầu kính đi bộ trên vách núi ở đèo Ô Quy Hồ
+Sa Pa|Thác Tiên Sa|thác nước trong rừng gần bản Cát Cát
+Sa Pa|Chợ Tình Sapa|tối thứ bảy xem chợ người dân tộc hát giao duyên
+Sa Pa|Chợ Đêm Sapa|đi chợ đêm ăn đồ nướng mua thổ cẩm ở Lào Cai
+TP.HCM|Chợ Bến Thành|đi chợ có tháp đồng hồ biểu tượng Sài Gòn mua quà
+TP.HCM|Dinh Độc Lập|thăm dinh tổng thống cũ nơi xe tăng húc đổ cổng năm 1975
+TP.HCM|Nhà Thờ Đức Bà;Notre Dame|nhà thờ gạch đỏ hai tháp chuông giữa trung tâm Sài Gòn
+TP.HCM|Địa Đạo Củ Chi;Cu Chi Tunnels|chui vào đường hầm dưới đất của du kích thời chiến
+TP.HCM|War Remnants Museum|bảo tàng trưng bày hậu quả chiến tranh và chất độc da cam
+TP.HCM|Phố Đi Bộ Nguyễn Huệ|tối đi dạo phố đi bộ có tượng Bác và nhạc nước
+TP.HCM|Suối Tiên|đưa con đi công viên giải trí có biển Tiên Đồng ở Thủ Đức
+TP.HCM|Bò Sữa Long Thành|cho trẻ con xem trang trại bò sữa và uống sữa tươi gần Sài Gòn
+Tây Bắc|Đèo Khau Phạ|xem dù lượn trên đèo mùa lúa chín Mù Cang Chải
+Tây Bắc|Trạm Tấu Yên Bái|ngâm suối khoáng nóng và săn mây ở Yên Bái
+Tây Bắc|Nhà Tù Sơn La|nhà tù thực dân Pháp có cây đào Tô Hiệu
+Tây Bắc|Đền Bảo Hà|đền thờ ông Hoàng Bảy ở Lào Cai
+Tây Nguyên|Hồ Lắk|cưỡi voi và đi thuyền độc mộc trên hồ ở Đắk Lắk
+Tây Nguyên|Thác Dray Nur;Thác Dray Sap|thác nước lớn đổ ầm ầm trên sông Sêrêpôk
+Tây Nguyên|Bảo Tàng Thế Giới Cà Phê|bảo tàng kiến trúc nhà dài Ê Đê về lịch sử cà phê
+Tây Nguyên|Làng Cà Phê Trung Nguyên|uống cà phê trong ngôi làng của một thương hiệu cà phê lớn ở Buôn Ma Thuột
+Tây Nguyên|Buôn Jun|ở nhà dài người M'nông bên hồ, xem cồng chiêng
+Tây Nguyên|Chùa Sắc Tứ Khải Đoan;Chùa Khải Đoan|ngôi chùa có mái kiến trúc nhà rông ở Buôn Ma Thuột
+Tây Ninh|Núi Bà Đen|đi cáp treo lên đỉnh núi cao nhất Nam Bộ có tượng Phật Bà
+Tây Ninh|Núi Bà Đen;Chùa Bà|hành hương leo núi đầu năm cầu may ở Tây Ninh
+Tây Ninh|Tòa Thánh Tây Ninh;Tòa Thánh Cao Đài|xem buổi lễ của đạo Cao Đài trong tòa thánh nhiều màu sắc
+Tây Ninh|Hồ Dầu Tiếng|hồ thủy lợi lớn nhất Việt Nam để cắm trại ngắm hoàng hôn
+Vũng Tàu|Tượng Chúa Kitô Vua;Núi Tao Phùng|leo bậc lên tượng Chúa dang tay trên núi nhìn ra biển
+Vũng Tàu|Bạch Dinh|biệt thự trắng của toàn quyền Pháp trên đồi có đại bác cổ
+Vũng Tàu|Thích Ca Phật Đài|chùa có tượng Phật ngồi trắng trên sườn núi Lớn
+Vũng Tàu|Niết Bàn Tịnh Xá|ngôi chùa có tượng Phật nằm và thuyền rồng ven biển
+Vũng Tàu|Bãi Dâu|bãi tắm yên tĩnh dưới chân núi Lớn ít khách
+Vũng Tàu|Long Sơn|ăn hàu nướng và thăm nhà lớn ông Trần ở xã đảo
+Vũng Tàu|Nhà Lớn|quần thể nhà gỗ cổ của đạo ông Trần ở Long Sơn
+Vũng Tàu|Đình Thần Thắng Tam|thăm lăng cá Ông thờ bộ xương cá voi
+Vũng Tàu|Núi Minh Đạm|leo núi có căn cứ cách mạng nhìn ra biển Long Hải
+Vũng Tàu|Long Hải|tắm biển cuối tuần gần Sài Gòn ít đông hơn Bãi Sau
+Đà Lạt|Hồ Xuân Hương|đạp vịt và đi dạo quanh hồ trung tâm thành phố sương mù
+Đà Lạt|Quảng Trường Lâm Viên|chụp ảnh nụ hoa atiso khổng lồ bằng kính ở quảng trường
+Đà Lạt|Chợ Đêm Đà Lạt;Chợ Đà Lạt|tối ăn bánh tráng nướng, uống sữa đậu nành ở chợ
+Đà Lạt|Chợ Đà Lạt|mua mứt, dâu tây và atiso làm quà
+Đà Lạt|Hồ Tuyền Lâm|cắm trại bên hồ thông yên tĩnh gần thiền viện
+Đà Lạt|Thác Datanla|đi máng trượt xuyên rừng xuống thác
+Đà Lạt|Núi Langbiang|đi xe jeep lên đỉnh núi gắn với chuyện tình Lang và Biang
+Đà Lạt|Chùa Linh Phước|ngôi chùa khảm sành sứ có con rồng làm bằng ve chai
+Đà Lạt|Nhà Thờ Domaine De Marie|nhà thờ màu hồng trên đồi của dòng nữ tu
+Đà Lạt|Đồi Chè Cầu Đất|ngắm bình minh trên đồi chè xanh có cối xay gió
+Đà Lạt|Làng Hoa Vạn Thành|làng trồng hoa trong nhà kính chụp ảnh
+Đà Lạt|Thung Lũng Tình Yêu|khu du lịch lãng mạn có hồ và đồi thông cho cặp đôi
+Đà Lạt|Đồi Mộng Mơ|khu vui chơi có nhiều tiểu cảnh chụp ảnh và vườn hoa

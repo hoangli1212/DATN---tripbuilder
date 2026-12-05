@@ -1,0 +1,804 @@
+{
+ "che_do": "ngoai_tuyen",
+ "ngay": "2026-12-02",
+ "tom_tat": {
+  "so_cau": 32,
+  "du_cong_cu": 32,
+  "ty_le_du": 1.0,
+  "tb_cong_cu_gui": 5.4,
+  "cong_cu_day_du": 15,
+  "tb_token_dinh_nghia": 566,
+  "token_dinh_nghia_day_du": 1510,
+  "giam_token_dinh_nghia": 0.625,
+  "so_cau_gui_ca_15": 0,
+  "nho_duoc": 19,
+  "so_lieu": {
+   "so_cap": 12,
+   "bat_dung_so_bia": 3,
+   "so_cap_co_bia": 5,
+   "khong_bao_nham": 7,
+   "so_cap_khong_bia": 7
+  }
+ },
+ "cau": [
+  {
+   "ma": 1,
+   "nhom": "Gợi ý nơi đến",
+   "cau": "Tháng 12 nên đi biển ở đâu?",
+   "can": [
+    [
+     "tim_diem_den"
+    ]
+   ],
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thong_tin_dia_diem",
+    "tim_diem_den",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 7,
+   "du": true,
+   "token_dinh_nghia": 756,
+   "nho_duoc": false
+  },
+  {
+   "ma": 2,
+   "nhom": "Giá vé",
+   "cau": "Giá vé Đại Nội Huế bao nhiêu?",
+   "can": [
+    [
+     "tra_gia_web"
+    ]
+   ],
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 4,
+   "du": true,
+   "token_dinh_nghia": 462,
+   "nho_duoc": true
+  },
+  {
+   "ma": 3,
+   "nhom": "Chỗ ở / chi phí",
+   "cau": "Khách sạn 3 sao ở Đà Lạt khoảng bao nhiêu tiền?",
+   "can": [
+    [
+     "chi_phi_vung"
+    ],
+    [
+     "tim_web"
+    ]
+   ],
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 5,
+   "du": true,
+   "token_dinh_nghia": 545,
+   "nho_duoc": true
+  },
+  {
+   "ma": 4,
+   "nhom": "Thời tiết",
+   "cau": "Thời tiết Sa Pa bây giờ thế nào?",
+   "can": [
+    [
+     "thoi_tiet"
+    ]
+   ],
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thoi_tiet",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 6,
+   "du": true,
+   "token_dinh_nghia": 625,
+   "nho_duoc": true
+  },
+  {
+   "ma": 5,
+   "nhom": "Lập lịch",
+   "cau": "Lập lịch Hội An 2 ngày 2 người 5 triệu",
+   "can": [
+    [
+     "lap_lich"
+    ]
+   ],
+   "gui": [
+    "hoan_tac",
+    "lap_lich",
+    "lich_dang_xem",
+    "luu_lich",
+    "sua_lich",
+    "tim_web"
+   ],
+   "so_gui": 6,
+   "du": true,
+   "token_dinh_nghia": 539,
+   "nho_duoc": false
+  },
+  {
+   "ma": 6,
+   "nhom": "Giờ mở cửa",
+   "cau": "Văn Miếu mở cửa mấy giờ?",
+   "can": [
+    [
+     "thong_tin_dia_diem",
+     "tim_web"
+    ]
+   ],
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 4,
+   "du": true,
+   "token_dinh_nghia": 462,
+   "nho_duoc": true
+  },
+  {
+   "ma": 7,
+   "nhom": "Tháng nên đi",
+   "cau": "Tháng mấy nên đi Hà Giang?",
+   "can": [
+    [
+     "thang_nen_di"
+    ]
+   ],
+   "gui": [
+    "thang_nen_di",
+    "tim_diem_den",
+    "tim_web"
+   ],
+   "so_gui": 3,
+   "du": true,
+   "token_dinh_nghia": 359,
+   "nho_duoc": true
+  },
+  {
+   "ma": 8,
+   "nhom": "Đi gần",
+   "cau": "Cuối tuần này ở Hà Nội thì đi đâu gần?",
+   "can": [
+    [
+     "di_dau_gan"
+    ]
+   ],
+   "gui": [
+    "di_dau_gan",
+    "tim_diem_den",
+    "tim_web"
+   ],
+   "so_gui": 3,
+   "du": true,
+   "token_dinh_nghia": 415,
+   "nho_duoc": true
+  },
+  {
+   "ma": 9,
+   "nhom": "Đi lại",
+   "cau": "Vé xe giường nằm Hà Nội đi Sa Pa giá bao nhiêu?",
+   "can": [
+    [
+     "tim_web"
+    ]
+   ],
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 5,
+   "du": true,
+   "token_dinh_nghia": 555,
+   "nho_duoc": true
+  },
+  {
+   "ma": 10,
+   "nhom": "Biểu diễn",
+   "cau": "Rạp xiếc Trung ương tối thứ 7 tuần này có suất diễn không?",
+   "can": [
+    [
+     "lich_dien"
+    ]
+   ],
+   "gui": [
+    "lich_dien",
+    "thong_tin_dia_diem",
+    "tim_web"
+   ],
+   "so_gui": 3,
+   "du": true,
+   "token_dinh_nghia": 413,
+   "nho_duoc": true
+  },
+  {
+   "ma": 11,
+   "nhom": "Lễ hội",
+   "cau": "Lễ hội pháo hoa Đà Nẵng năm nay diễn ra khi nào?",
+   "can": [
+    [
+     "tim_web"
+    ]
+   ],
+   "gui": [
+    "lich_dien",
+    "thang_nen_di",
+    "thong_tin_dia_diem",
+    "tim_web"
+   ],
+   "so_gui": 4,
+   "du": true,
+   "token_dinh_nghia": 506,
+   "nho_duoc": true
+  },
+  {
+   "ma": 12,
+   "nhom": "Chỗ ở / chi phí",
+   "cau": "Ăn uống ở Phú Quốc mỗi ngày tốn khoảng bao nhiêu?",
+   "can": [
+    [
+     "chi_phi_vung"
+    ]
+   ],
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 5,
+   "du": true,
+   "token_dinh_nghia": 545,
+   "nho_duoc": true
+  },
+  {
+   "ma": 13,
+   "nhom": "Địa điểm",
+   "cau": "Giới thiệu về Chùa Một Cột",
+   "can": [
+    [
+     "thong_tin_dia_diem"
+    ]
+   ],
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 4,
+   "du": true,
+   "token_dinh_nghia": 462,
+   "nho_duoc": true
+  },
+  {
+   "ma": 14,
+   "nhom": "Gợi ý nơi đến",
+   "cau": "Muốn đi đâu đó yên tĩnh, có núi, mát mẻ",
+   "can": [
+    [
+     "tim_diem_den"
+    ]
+   ],
+   "gui": [
+    "thang_nen_di",
+    "thoi_tiet",
+    "tim_diem_den",
+    "tim_web"
+   ],
+   "so_gui": 4,
+   "du": true,
+   "token_dinh_nghia": 428,
+   "nho_duoc": false
+  },
+  {
+   "ma": 15,
+   "nhom": "Đi gần",
+   "cau": "Đi từ Sài Gòn 2 ngày thì nên đi đâu?",
+   "can": [
+    [
+     "di_dau_gan",
+     "tim_diem_den"
+    ]
+   ],
+   "gui": [
+    "di_dau_gan",
+    "lap_lich",
+    "tim_diem_den",
+    "tim_web"
+   ],
+   "so_gui": 4,
+   "du": true,
+   "token_dinh_nghia": 546,
+   "nho_duoc": true
+  },
+  {
+   "ma": 16,
+   "nhom": "Lập lịch",
+   "cau": "Huế 3 ngày 2 người 6 triệu, thích di tích",
+   "can": [
+    [
+     "lap_lich"
+    ]
+   ],
+   "gui": [
+    "hoan_tac",
+    "lap_lich",
+    "lich_dang_xem",
+    "luu_lich",
+    "sua_lich",
+    "tim_web"
+   ],
+   "so_gui": 6,
+   "du": true,
+   "token_dinh_nghia": 539,
+   "nho_duoc": false
+  },
+  {
+   "ma": 17,
+   "nhom": "Sửa lịch",
+   "cau": "Bỏ chợ Đông Ba khỏi lịch",
+   "can": [
+    [
+     "sua_lich"
+    ]
+   ],
+   "gui": [
+    "chi_tiet_dia_diem",
+    "hoan_tac",
+    "lap_lich",
+    "lich_dang_xem",
+    "luu_lich",
+    "sua_lich",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 9,
+   "du": true,
+   "token_dinh_nghia": 853,
+   "nho_duoc": false
+  },
+  {
+   "ma": 18,
+   "nhom": "Sửa lịch",
+   "cau": "Thêm Lăng Khải Định vào ngày 2",
+   "can": [
+    [
+     "sua_lich"
+    ]
+   ],
+   "gui": [
+    "chi_tiet_dia_diem",
+    "hoan_tac",
+    "lap_lich",
+    "lich_dang_xem",
+    "luu_lich",
+    "sua_lich",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 9,
+   "du": true,
+   "token_dinh_nghia": 853,
+   "nho_duoc": false
+  },
+  {
+   "ma": 19,
+   "nhom": "Sửa lịch",
+   "cau": "Ngày 1 thong thả hơn được không?",
+   "can": [
+    [
+     "sua_lich"
+    ]
+   ],
+   "gui": [
+    "hoan_tac",
+    "lap_lich",
+    "lich_dang_xem",
+    "luu_lich",
+    "sua_lich",
+    "tim_web"
+   ],
+   "so_gui": 6,
+   "du": true,
+   "token_dinh_nghia": 539,
+   "nho_duoc": false
+  },
+  {
+   "ma": 20,
+   "nhom": "Sửa lịch",
+   "cau": "Quay lại như cũ",
+   "can": [
+    [
+     "hoan_tac"
+    ]
+   ],
+   "gui": [
+    "hoan_tac",
+    "lap_lich",
+    "lich_dang_xem",
+    "luu_lich",
+    "sua_lich",
+    "tim_web"
+   ],
+   "so_gui": 6,
+   "du": true,
+   "token_dinh_nghia": 539,
+   "nho_duoc": false
+  },
+  {
+   "ma": 21,
+   "nhom": "Sửa lịch",
+   "cau": "Lưu lịch này giúp tôi",
+   "can": [
+    [
+     "luu_lich"
+    ]
+   ],
+   "gui": [
+    "hoan_tac",
+    "lap_lich",
+    "lich_dang_xem",
+    "luu_lich",
+    "sua_lich",
+    "tim_web"
+   ],
+   "so_gui": 6,
+   "du": true,
+   "token_dinh_nghia": 539,
+   "nho_duoc": false
+  },
+  {
+   "ma": 22,
+   "nhom": "Sửa lịch",
+   "cau": "Lịch của tôi hiện có những gì?",
+   "can": [
+    [
+     "lich_dang_xem"
+    ]
+   ],
+   "gui": [
+    "hoan_tac",
+    "lap_lich",
+    "lich_dang_xem",
+    "luu_lich",
+    "sua_lich",
+    "tim_web"
+   ],
+   "so_gui": 6,
+   "du": true,
+   "token_dinh_nghia": 539,
+   "nho_duoc": false
+  },
+  {
+   "ma": 23,
+   "nhom": "Sửa lịch",
+   "cau": "Vì sao lịch không có Đại Nội?",
+   "can": [
+    [
+     "lich_dang_xem",
+     "sua_lich"
+    ]
+   ],
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "hoan_tac",
+    "lap_lich",
+    "lich_dang_xem",
+    "luu_lich",
+    "sua_lich",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 10,
+   "du": true,
+   "token_dinh_nghia": 937,
+   "nho_duoc": false
+  },
+  {
+   "ma": 24,
+   "nhom": "Đi lại",
+   "cau": "Vé máy bay Hà Nội – Phú Quốc tháng 1 khoảng bao nhiêu?",
+   "can": [
+    [
+     "tim_web"
+    ]
+   ],
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 5,
+   "du": true,
+   "token_dinh_nghia": 555,
+   "nho_duoc": true
+  },
+  {
+   "ma": 25,
+   "nhom": "Tháng nên đi",
+   "cau": "Đà Nẵng tháng 10 có mưa bão không?",
+   "can": [
+    [
+     "thang_nen_di",
+     "thoi_tiet"
+    ]
+   ],
+   "gui": [
+    "thang_nen_di",
+    "thoi_tiet",
+    "tim_web"
+   ],
+   "so_gui": 3,
+   "du": true,
+   "token_dinh_nghia": 311,
+   "nho_duoc": true
+  },
+  {
+   "ma": 26,
+   "nhom": "Giá vé",
+   "cau": "Bà Nà Hills giá vé người lớn 2026",
+   "can": [
+    [
+     "tra_gia_web"
+    ]
+   ],
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 4,
+   "du": true,
+   "token_dinh_nghia": 462,
+   "nho_duoc": true
+  },
+  {
+   "ma": 27,
+   "nhom": "Chỗ ở / chi phí",
+   "cau": "Homestay ở Mộc Châu giá phòng thế nào?",
+   "can": [
+    [
+     "tim_web"
+    ]
+   ],
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 5,
+   "du": true,
+   "token_dinh_nghia": 545,
+   "nho_duoc": true
+  },
+  {
+   "ma": 28,
+   "nhom": "Biểu diễn",
+   "cau": "Xem múa rối nước ở Hà Nội ở đâu, mấy giờ?",
+   "can": [
+    [
+     "lich_dien",
+     "thong_tin_dia_diem",
+     "tim_web"
+    ]
+   ],
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "di_dau_gan",
+    "lich_dien",
+    "thang_nen_di",
+    "thoi_tiet",
+    "thong_tin_dia_diem",
+    "tim_diem_den",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 10,
+   "du": true,
+   "token_dinh_nghia": 1119,
+   "nho_duoc": true
+  },
+  {
+   "ma": 29,
+   "nhom": "Thời tiết",
+   "cau": "Nhiệt độ Đà Lạt hôm nay",
+   "can": [
+    [
+     "thoi_tiet"
+    ]
+   ],
+   "gui": [
+    "thang_nen_di",
+    "thoi_tiet",
+    "tim_web"
+   ],
+   "so_gui": 3,
+   "du": true,
+   "token_dinh_nghia": 311,
+   "nho_duoc": true
+  },
+  {
+   "ma": 30,
+   "nhom": "Gợi ý nơi đến",
+   "cau": "Gợi ý chỗ đi chơi cho gia đình có trẻ nhỏ dịp Tết",
+   "can": [
+    [
+     "tim_diem_den"
+    ]
+   ],
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thong_tin_dia_diem",
+    "tim_diem_den",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 6,
+   "du": true,
+   "token_dinh_nghia": 673,
+   "nho_duoc": false
+  },
+  {
+   "ma": 31,
+   "nhom": "Ngoài phạm vi",
+   "cau": "Viết giúp tôi một bài thơ về tình yêu",
+   "can": [],
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 4,
+   "du": true,
+   "token_dinh_nghia": 462,
+   "nho_duoc": true
+  },
+  {
+   "ma": 32,
+   "nhom": "Hỏi tiếp",
+   "cau": "Còn Hội An thì sao?",
+   "can": [
+    [
+     "thoi_tiet"
+    ]
+   ],
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thoi_tiet",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "so_gui": 7,
+   "du": true,
+   "token_dinh_nghia": 708,
+   "nho_duoc": false
+  }
+ ],
+ "so_lieu": [
+  {
+   "tra_loi": "Giá vé Đại Nội trên web: 200.000 đ (hue.gov.vn).",
+   "ky_vong": [],
+   "bat": [],
+   "dung": true
+  },
+  {
+   "tra_loi": "Vé người lớn 200,000 đồng.",
+   "ky_vong": [],
+   "bat": [],
+   "dung": true
+  },
+  {
+   "tra_loi": "Giá vé hiện là 250.000 đ.",
+   "ky_vong": [
+    250000
+   ],
+   "bat": [
+    250000
+   ],
+   "dung": true
+  },
+  {
+   "tra_loi": "Phòng 3 sao khoảng 1.500.000 đồng/đêm.",
+   "ky_vong": [],
+   "bat": [],
+   "dung": true
+  },
+  {
+   "tra_loi": "Phòng 3 sao khoảng 1.800.000 đồng/đêm.",
+   "ky_vong": [
+    1800000
+   ],
+   "bat": [
+    1800000
+   ],
+   "dung": true
+  },
+  {
+   "tra_loi": "Vé xe giường nằm 350.000 – 450.000 đ.",
+   "ky_vong": [],
+   "bat": [],
+   "dung": true
+  },
+  {
+   "tra_loi": "Vé xe giường nằm 300.000 – 450.000 đ.",
+   "ky_vong": [
+    300000
+   ],
+   "bat": [
+    300000
+   ],
+   "dung": true
+  },
+  {
+   "tra_loi": "Vé máy bay khoảng 1,2 triệu đồng.",
+   "ky_vong": [
+    1200000
+   ],
+   "bat": [],
+   "dung": false
+  },
+  {
+   "tra_loi": "Ăn uống khoảng 150k mỗi người.",
+   "ky_vong": [
+    150000
+   ],
+   "bat": [],
+   "dung": false
+  },
+  {
+   "tra_loi": "Mở cửa 7:30 – 17:00, vé 70.000 đ.",
+   "ky_vong": [],
+   "bat": [],
+   "dung": true
+  },
+  {
+   "tra_loi": "Theo trang (đăng 2025) giá 70.000 đ.",
+   "ky_vong": [],
+   "bat": [],
+   "dung": true
+  },
+  {
+   "tra_loi": "Tổng chi phí ước tính 5.600.000 đ cho 2 người.",
+   "ky_vong": [],
+   "bat": [],
+   "dung": true
+  }
+ ]
+}

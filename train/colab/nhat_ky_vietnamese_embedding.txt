@@ -1,0 +1,98 @@
+
+=== BUOC 1. Kiểm tra GPU + cài thư viện (Runtime > Change runtime type > T4 GPU) ===
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+--- xong (7 s)
+
+=== BUOC 2. Lấy dữ liệu: Google Drive (ưu tiên) hoặc tải file zip lên ===
+['ba_vung-dia-diem.csv', 'cau_hoi_nguoi_dung_ba_vung.json', 'du_lieu_train_cosine.csv']
+--- xong (0 s)
+
+=== BUOC 3. Cấu hình ===
+{'BASE': 'AITeamVN/Vietnamese_Embedding', 'EPOCHS': 4, 'LR': 2e-05, 'BS': 32, 'MAX_LEN': 128, 'THEM_KHACH_SAN': True, 'CAU_MOI_TAI_LIEU': 40, 'SEED': 0, 'KIEN_NHAN': 2, 'TEN_RA': 'mo_hinh_vietnamese_embedding', 'DONG_BANG_EMB': False, 'SO_LOP_TRAIN': 6, 'TACH_TU': False, 'TIEN_TO': False, 'GRAD_CKPT': False}
+--- xong (0 s)
+
+=== BUOC 4. Nạp dữ liệu ===
+dia diem 156 ({'da_nang_hoi_an': np.int64(88), 'hue': np.int64(68)}) | cau train 4911 | val 1009 | test tour 318 | test ngoai 1321 | user dev/test 41/80 | cau khach san 1855
+--- xong (3 s)
+
+=== BUOC 5. Hàm điểm + đánh giá (xếp hạng trong CÙNG VÙNG) ===
+--- xong (0 s)
+
+=== BUOC 6. Tạo bộ ba train (câu đã che tên, câu dương, âm khó cùng vùng) ===
+5758 bo ba train (dia diem 4519, khach san 1239)
+  hoi : hiện nay [địa điểm] nằm trên đường lê trực phường thuận thành thành phố 
+  duong: Tham quan: - Đại Nội: hoàng cung xưa của 13 vị vua triều Nguyễn, tham quan Ngọ Môn, Điện T 
+  am  : Boi Tran Garden. Loại: Bảo tàng & nghệ thuật.
+  hoi : trong quy mô sinh thái cảnh quan trang thông tin mab của unesco mô tả khu dự trữ sinh quyể 
+  duong: Thông tin cùng nguồn cho biết phạm vi tổ chức tham quan gồm các thôn Thanh Tam Đông, Vạn L 
+  am  : Bờ biển Hội An chịu tác động xói lở trong nhiều năm;
+  hoi : the service is ok except in the restaurant were the really didn t like their work and were 
+  duong: If you are travelling on your own or as a young couple, and can handle the heat in the roo 
+  am  : We rented a bike at the port and unfortunatly the wheel broke on the way.
+--- xong (2 s)
+
+=== BUOC 7. Đánh giá mô hình GỐC (chưa tinh chỉnh) để làm mốc ===
+                                   cach         tap       MRR    nDCG@5
+0                              1 vector   test_tour  0.438995       NaN
+1             1 vector + TF-IDF (a=0.4)   test_tour  0.648963       NaN
+2                              1 vector  test_ngoai  0.250893       NaN
+3             1 vector + TF-IDF (a=0.4)  test_ngoai  0.335494       NaN
+4                              1 vector   user_test  0.631664  0.588756
+5             1 vector + TF-IDF (a=0.5)   user_test  0.757688  0.740799
+6                    nhiều vector (max)   test_tour  0.621274       NaN
+7   nhiều vector (max) + TF-IDF (a=0.5)   test_tour  0.672205       NaN
+8                    nhiều vector (max)  test_ngoai  0.273137       NaN
+9   nhiều vector (max) + TF-IDF (a=0.5)  test_ngoai  0.319004       NaN
+10                   nhiều vector (max)   user_test  0.560302  0.536796
+11  nhiều vector (max) + TF-IDF (a=0.6)   user_test  0.771682  0.760580
+--- xong (84 s)
+
+=== BUOC 8. Train (vòng lặp PyTorch tự viết: không phụ thuộc phiên bản trainer của sentence-transformers) ===
+tham so duoc train: 75.6 / 567.8 trieu
+epoch 1: loss 3.2740 | val MRR 0.3518
+epoch 2: loss 2.7242 | val MRR 0.3562
+epoch 3: loss 2.4237 | val MRR 0.3610
+epoch 4: loss 2.2348 | val MRR 0.3630
+chon epoch 4 (val MRR 0.3630) -> D:\DoAnTotNghiep\tripbuilder\colab\mo_hinh_vietnamese_embedding
+--- xong (6522 s)
+
+=== BUOC 9. Đánh giá mô hình đã train + bảng so sánh ===
+         mo_hinh                                cach  nDCG@5   P@1   MRR
+          TF-IDF                                 mốc   0.694 0.562 0.700
+gốc (chưa train)                            1 vector   0.589 0.512 0.632
+gốc (chưa train)           1 vector + TF-IDF (a=0.5)   0.741 0.650 0.758
+gốc (chưa train)                  nhiều vector (max)   0.537 0.388 0.560
+gốc (chưa train) nhiều vector (max) + TF-IDF (a=0.6)   0.761 0.650 0.772
+        đã train                            1 vector   0.661 0.588 0.694
+        đã train           1 vector + TF-IDF (a=0.8)   0.727 0.650 0.753
+        đã train                  nhiều vector (max)   0.640 0.525 0.646
+        đã train nhiều vector (max) + TF-IDF (a=0.6)   0.759 0.662 0.772
+         mo_hinh                                cach        tap   MRR   R@1   R@5
+          TF-IDF                                 mốc  test_tour 0.644 0.494 0.840
+          TF-IDF                                 mốc test_ngoai 0.306 0.203 0.408
+gốc (chưa train)                            1 vector  test_tour 0.439 0.296 0.601
+gốc (chưa train)           1 vector + TF-IDF (a=0.4)  test_tour 0.649 0.509 0.836
+gốc (chưa train)                            1 vector test_ngoai 0.251 0.136 0.351
+gốc (chưa train)           1 vector + TF-IDF (a=0.4) test_ngoai 0.335 0.229 0.436
+gốc (chưa train)                  nhiều vector (max)  test_tour 0.621 0.487 0.783
+gốc (chưa train) nhiều vector (max) + TF-IDF (a=0.5)  test_tour 0.672 0.531 0.846
+gốc (chưa train)                  nhiều vector (max) test_ngoai 0.273 0.175 0.342
+gốc (chưa train) nhiều vector (max) + TF-IDF (a=0.5) test_ngoai 0.319 0.206 0.428
+        đã train                            1 vector  test_tour 0.540 0.352 0.770
+        đã train           1 vector + TF-IDF (a=0.7)  test_tour 0.677 0.544 0.868
+        đã train                            1 vector test_ngoai 0.339 0.196 0.494
+        đã train           1 vector + TF-IDF (a=0.7) test_ngoai 0.371 0.241 0.506
+        đã train                  nhiều vector (max)  test_tour 0.690 0.566 0.852
+        đã train nhiều vector (max) + TF-IDF (a=0.8)  test_tour 0.689 0.544 0.868
+        đã train                  nhiều vector (max) test_ngoai 0.309 0.195 0.420
+        đã train nhiều vector (max) + TF-IDF (a=0.8) test_ngoai 0.331 0.213 0.438
+--- xong (122 s)
+
+=== BUOC 10. Thử một câu ===
+[('Sông Hương', 2.93), ('Chùa Thiên Mụ', 2.19), ('Đồi Vọng Cảnh', 1.51), ('Hòn Chén Temple', 1.15), ('Báo Quốc Pagoda', 1.03)]
+[('Nhà cổ Phùng Hưng', 3.17), ('Sông Thu Bồn', 2.56), ('Phố cổ Hội An', 2.1), ('Chùa Cầu (Cầu Nhật Bản)', 2.05), ('Chợ Đêm An Hội', 1.99)]
+--- xong (6 s)
+
+=== BUOC 11. Tải mô hình về máy (đặt vào tripbuilder/models/ rồi trỏ tao_vector_ung_dung.py tới thư mục đó) ===
+chay tren may ca nhan: mo hinh da o D:\DoAnTotNghiep\tripbuilder\colab\mo_hinh_vietnamese_embedding
+--- xong (0 s)

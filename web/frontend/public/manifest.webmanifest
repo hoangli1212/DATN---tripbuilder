@@ -1,0 +1,20 @@
+{
+  "name": "Đi đâu đây – Khám phá & lập lịch du lịch Việt Nam",
+  "short_name": "Đi đâu đây",
+  "description": "Gợi ý điểm đến và lập lịch du lịch Việt Nam bằng AI; xem lịch đã lưu cả khi mất mạng.",
+  "lang": "vi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#eceff1",
+  "theme_color": "#0a4c99",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Chuyến đi của tôi", "url": "/tai-khoan/lich" },
+    { "name": "Lập lịch bằng một câu", "url": "/mot-cau" }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+ "ghi": "Đợt 1 (02/12/2026): Hạ Long, Ninh Bình, Sa Pa, Vũng Tàu, Cần Thơ, Quy Nhơn. Trang Vinpearl 26 quán Quy Nhơn bị chặn (403).",
+ "vung": {"Hạ Long": ["ha_long", "Hạ Long"], "Ninh Bình": ["ninh_binh", "Ninh Bình"], "Sa Pa": ["sa_pa", "Sa Pa"],
+          "Vũng Tàu": ["vung_tau", "Vũng Tàu"], "Cần Thơ": ["can_tho", "Cần Thơ"], "Quy Nhơn": ["quy_nhon", "Quy Nhơn"]},
+ "trang": {
+  "HL1": "Sun Paradise Land 11/2025: quán ăn ngon Hạ Long @ https://sunparadiseland.com/SunParadiseLandQuangNinh/tin-tuc/top-quan-an-ngon-ha-long-duoc-dan-dia-phuong-yeu-thich-12863",
+  "HL2": "MIA.vn 08/2026: quán cà phê Hạ Long @ https://mia.vn/cam-nang-du-lich/tin-do-song-ao-thi-khong-the-bo-qua-list-15-quan-ca-phe-ha-long-dep-nay-3328",
+  "NB1": "MIA.vn 02/2026: nhà hàng Ninh Bình @ https://mia.vn/cam-nang-du-lich/top-nha-hang-ninh-binh-19978",
+  "SP1": "Sun Paradise Land 07/2026: quán ăn ngon Sa Pa @ https://sunparadiseland.com/SunParadiseLandSaPa/tin-tuc/top-quan-an-ngon-va-re-o-sa-pa-cam-nhan-tron-vi-am-thuc-vung-cao-22807",
+  "SP2": "Sun Paradise Land 07/2026: quán cà phê Sa Pa @ https://sunparadiseland.com/SunParadiseLandSaPa/tin-tuc/top-7-quan-cafe-sa-pa-view-dep-check-in-la-me-uong-la-thich-22197",
+  "VT1": "VinWonders 06/2025: quán ăn ngon Vũng Tàu @ https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-vung-tau/",
+  "VT1b": "VinWonders 06/2025: quán ăn ngon Vũng Tàu @ https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-vung-tau/",
+  "VT2": "MIA.vn 04/2026: quán cà phê Vũng Tàu @ https://mia.vn/cam-nang-du-lich/top-ca-phe-vung-tau-19529",
+  "CT1": "MIA.vn 05/2025: quán ngon Cần Thơ @ https://mia.vn/cam-nang-du-lich/top-quan-ngon-can-tho-18378",
+  "CT2": "MIA.vn 09/2023: quán cà phê Cần Thơ @ https://mia.vn/cam-nang-du-lich/luot-qua-top-quan-cafe-can-tho-voi-10-dia-chi-quen-thuoc-5062",
+  "QN1": "MIA.vn 07/2024: bánh xèo tôm nhảy Quy Nhơn @ https://mia.vn/cam-nang-du-lich/top-6-quan-banh-xeo-tom-nhay-quy-nhon-chuan-vi-gion-thom-11773",
+  "QN2": "VinWonders 07/2025: quán cà phê Quy Nhơn @ https://vinwonders.com/vi/wonderpedia/news/quan-cafe-dep-o-quy-nhon/",
+  "QN2b": "VinWonders 07/2025: quán cà phê Quy Nhơn @ https://vinwonders.com/vi/wonderpedia/news/quan-cafe-dep-o-quy-nhon/"
+ },
+ "ghi_trang": {
+  "VT1b": "Lấy từ phần tóm tắt cuối bài nguồn – nên kiểm lại.",
+  "QN2b": "Lấy từ phần tóm tắt cuối bài nguồn – nên kiểm lại."
+ },
+ "dong": "
+Q|Hạ Long|Bánh cuốn chả mực Gốc Bàng|Bánh cuốn chả mực||Nhà Hát|||40000|50000|HL1
+Q|Hạ Long|Nhà hàng Ngọc Phương Nam|Cá song hấp, tôm hùm nướng||Đỗ Sĩ Họa|||250000|500000|HL1
+Q|Hạ Long|Cua Vàng|Cua hấp bia|2|Phan Chu Trinh|||300000|600000|HL1
+Q|Hạ Long|Sam Bà Tỵ|Sam xào chua ngọt|103|Nguyễn Thái Bình|||80000|250000|HL1
+C|Hạ Long|La Luna Coffee Hạ Long|View vịnh|780|Hạ Long|07:00|23:00|100000|100000|HL2
+C|Hạ Long|Rooftop Cafe & Bar|Sân thượng|1|25 Tháng 4|06:00|23:00|30000|150000|HL2
+C|Hạ Long|Quán 1900 Coffee House|Trà hoa quả|6|Bồ Nâu|07:00|23:00|19000|55000|HL2
+C|Hạ Long|Gió Coffee|View cầu Bãi Cháy|55|Đặng Bá Hát|07:00|23:00|15000|50000|HL2
+C|Hạ Long|Bayside Café & more|View vịnh|10|Trần Quốc Nghiễn|07:00|22:30|55000|70000|HL2
+C|Hạ Long|Toki – Tiệm Café Gốm|Cà phê, làm gốm|A2-25|Hải Long|07:30|22:30|100000|100000|HL2
+C|Hạ Long|Đồi Mặt Trời|Cà phê trên đồi||Đặng Bá Hát|07:00|23:00|100000|100000|HL2
+Q|Ninh Bình|Đức Dê|Mẹt dê 7 món|29|Nguyễn Huệ|08:00|22:30|100000|450000|NB1
+Q|Ninh Bình|Miến lươn bà Phấn|Miến lươn|995|Trần Hưng Đạo|05:00|20:00|40000|80000|NB1
+Q|Ninh Bình|Bún chả quạt Tình Mai|Bún chả quạt|07|Phạm Hồng Thái|05:00|11:00|35000|50000|NB1
+Q|Ninh Bình|Tam Gia Trang|Đậu hũ khói lửa, món dê|35|Tràng An 2|09:00|23:00|100000|300000|NB1
+Q|Sa Pa|A Phủ Sapa|Thắng cố ngựa, lợn bản nướng|15|Fansipan|||100000|300000|SP1
+Q|Sa Pa|Cá Hồi Vua Sapa|Lẩu cá hồi, cá hồi nướng|06|Xuân Viên|||100000|500000|SP1
+Q|Sa Pa|Hải Lâm Sa Pa|Gà nướng tiêu xanh, lẩu|69|Xuân Viên|||60000|900000|SP1
+Q|Sa Pa|Lẩu nướng Hoa Phượng|Lợn bản cắp nách nướng||Hàm Rồng|||||SP1
+Q|Sa Pa|Chợ Quê Quán|Mẹt lợn bản|18B|Ngũ Chỉ Sơn|||||SP1
+Q|Sa Pa|Red Dzao House|Lợn bản quay, cá suối|4B|Thác Bạc|||100000|500000|SP1
+C|Sa Pa|Viettrekking Coffee|View thung lũng|33|Hoàng Liên|06:00|22:00|||SP2
+C|Sa Pa|Swing Sapa|Trà trái cây, xích đu|87|Nguyễn Chí Thanh|||||SP2
+C|Sa Pa|Le Gecko Café|Chocolate nóng, gần nhà thờ đá|02|Ngũ Chỉ Sơn|||||SP2
+C|Sa Pa|Fansipan Terrace Cafe|Cà phê trứng, view núi|67|Fansipan|||||SP2
+Q|Vũng Tàu|Ốc Thiên Nhiên|Ốc, hải sản|60|Võ Thị Sáu|10:00|23:00|||VT1
+Q|Vũng Tàu|Bánh khọt Bà Hai|Bánh khọt tôm|42|Trần Đồng|||||VT1
+Q|Vũng Tàu|Ốc Diễm|Ốc|473|Trương Công Định|10:00|22:00|||VT1b
+Q|Vũng Tàu|Bún riêu tôm Thuận Phúc|Bún riêu tôm|94|Hoàng Hoa Thám|06:00|22:00|||VT1b
+Q|Vũng Tàu|Bún Hải Sản Bề Bề Lộc Dương|Bún hải sản|125|Võ Thị Sáu|06:00|21:00|||VT1b
+Q|Vũng Tàu|Bún bò Cô Tư|Bún bò|44/17|Trần Đồng|06:00|24:00|||VT1b
+Q|Vũng Tàu|Cơm tấm Ngày Xưa|Cơm tấm|3|Trưng Nhị|||||VT1b
+Q|Vũng Tàu|Cơm Niêu 55|Cơm niêu|55|Lê Hồng Phong|||||VT1b
+Q|Vũng Tàu|Bánh bèo Tuyết Mai|Bánh bèo|09|Phan Chu Trinh|||||VT1b
+Q|Vũng Tàu|Bún mắm, bún gà Lệ|Bún mắm, bún gà|34|Bà Huyện Thanh Quan|||||VT1b
+C|Vũng Tàu|SOHO Coffee|Ngắm hoàng hôn|66|Hạ Long|07:00|23:00|||VT2
+C|Vũng Tàu|Mi Amor Beach|View biển Bãi Trước|13|Trần Phú|05:30|23:00|||VT2
+C|Vũng Tàu|Beach Stop Lounge & Café|Cà phê, cocktail view biển|17|Trần Phú|06:30|23:00|||VT2
+C|Vũng Tàu|Lightroom Coffee|Cà phê rang xay|2/23|Hải Đăng|07:00|23:00|||VT2
+C|Vũng Tàu|Love Beach Coffee|View Bãi Sau|310|Phan Chu Trinh|07:00|23:00|||VT2
+C|Vũng Tàu|The View Hải Đăng|View toàn thành phố|12|Hải Đăng|07:00|23:00|||VT2
+C|Vũng Tàu|Gazebo|Cà phê, cocktail view biển|90|Hạ Long|07:00|23:00|||VT2
+Q|Cần Thơ|Nhà hàng Cây Bưởi|Món miền Tây|09|Lý Thái Tổ|08:00|23:00|||CT1
+Q|Cần Thơ|Quán Hồi Đó|Lẩu mắm, lẩu chao|54|Trần Bình Trọng|||||CT1
+Q|Cần Thơ|Nhà hàng Alô Dzô 100|Chả giò, lẩu mắt cá ngừ|55B1B|Hồ Bún Xáng|||||CT1
+Q|Cần Thơ|Cơm Niêu Quê Ngoại|Cơm niêu, kho tộ|22 D3|Trần Quang Khải|||50000|60000|CT1
+Q|Cần Thơ|Quán Đồng Xanh 2|Cá lóc nướng trui, bánh tráng cuốn|211|Nguyễn Văn Linh|08:00|03:00|||CT1
+Q|Cần Thơ|Lẩu Vịt Nấu Chao Thành Giao|Vịt nấu chao||Lý Tự Trọng|08:00|23:00|400000|400000|CT1
+Q|Cần Thơ|Lẩu mắm Quê Mi|Lẩu mắm|77|Huỳnh Cương|10:00|22:00|350000|350000|CT1
+C|Cần Thơ|Côti Cafe|Cà phê đá, cookie|180|Huỳnh Cương|07:00|22:00|15000|30000|CT2
+C|Cần Thơ|Tiệm Trà Cỏ Ngọt|Trà|102/18|Lê Lai|07:00|23:00|10000|50000|CT2
+C|Cần Thơ|Studio 102 Coffee|Cà phê|102/16|Lê Lai|06:00|20:00|8000|40000|CT2
+C|Cần Thơ|Infini-T|Trà|38A|Xô Viết Nghệ Tĩnh|09:00|23:00|20000|35000|CT2
+C|Cần Thơ|Tiệm Cà Phê Ga Cần Thơ|Không gian như ga tàu|10|Trần Đại Nghĩa|07:00|23:00|35000|55000|CT2
+C|Cần Thơ|Coffee Time|Cà phê sân vườn|438|Nguyễn Văn Cừ Nối Dài|07:00|22:00|19000|44000|CT2
+Q|Quy Nhơn|Quán Ông Hùng|Bánh xèo tôm nhảy|24|Diên Hồng|08:00|22:00|25000|50000|QN1
+Q|Quy Nhơn|Bánh xèo rau mầm|Bánh xèo tôm nhảy|91|Đống Đa|07:00|22:00|25000|40000|QN1
+Q|Quy Nhơn|Quán Gia Vỹ|Bánh xèo tôm nhảy|19|Diên Hồng|06:00|22:00|30000|40000|QN1
+Q|Quy Nhơn|Quán Anh Vũ|Bánh xèo tôm nhảy|14|Diên Hồng|06:00|22:00|30000|40000|QN1
+Q|Quy Nhơn|Bánh xèo tôm nhảy Mỹ Cang|Bánh xèo tôm nhảy|144|Đống Đa|||||QN1
+C|Quy Nhơn|Brownie Coffee|Cà phê, cold brew|65|Lê Lợi|06:00|22:00|23000|39000|QN2
+C|Quy Nhơn|Marina Coffee|Cà phê, trà|5|Trần Quý Cáp|06:00|22:00|20000|70000|QN2b
+C|Quy Nhơn|Retro Coffee Roastery|Cà phê rang xay|87|Trần Cao Vân|06:00|21:00|12000|50000|QN2b
+C|Quy Nhơn|Coho Coffee|Đồ uống đa dạng|8|Trần Cao Vân|08:00|22:00|40000|150000|QN2b
+C|Quy Nhơn|Hari Hari Coffee|Cà phê, sinh tố|4|Trương Văn Của|08:00|22:00|22000|41000|QN2b
+C|Quy Nhơn|Chôm Coffee & Tea|Cà phê rang xay|2|Võ Thị Yến|06:00|22:00|14000|39000|QN2b
+"
+}

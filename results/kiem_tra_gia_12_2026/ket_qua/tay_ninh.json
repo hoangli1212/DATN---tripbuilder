@@ -1,0 +1,22 @@
+{
+ "vung": "tay_ninh",
+ "nguon": {
+  "bs_0": {
+   "url": "https://sunworld.vn/vi/ba-den/an-choi/vuon-quoc-gia-lo-go-xa-mat",
+   "ngay": "",
+   "ten": "Sun World Bà Đen: Vườn quốc gia Lò Gò – Xa Mát miễn phí vào cửa"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Đình Hiệp Ninh",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Vườn quốc gia Lò Gò-Xa Mát",
+   "kl": "mien_phi",
+   "ghi": "thuê ghe tham quan tính riêng",
+   "n": "bs_0"
+  }
+ ]
+}

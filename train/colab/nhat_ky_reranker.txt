@@ -1,0 +1,83 @@
+
+=== BUOC 1. Cài thư viện + kiểm tra GPU ===
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+--- xong (9 s)
+
+=== BUOC 2. Drive + dữ liệu ===
+['ba_vung-dia-diem.csv', 'cau_hoi_nguoi_dung_ba_vung.json', 'du_lieu_train_cosine.csv']
+--- xong (0 s)
+
+=== BUOC 3. Cấu hình ===
+{'RERANKER': 'BAAI/bge-reranker-v2-m3', 'EPOCHS': 4, 'LR': 1e-05, 'SO_AM': 7, 'Q_MOI_LO': 2, 'TICH_LUY': 4, 'MAX_LEN': 384, 'CAU_MOI_TAI_LIEU': 20, 'TOP_K': 20, 'A_TIM': 0.7, 'SEED': 0, 'KIEN_NHAN': 2, 'SO_LOP_TRAIN': 6, 'DANH_GIA_GOC': 'user', 'TEN_RA': 'mo_hinh_reranker'}
+--- xong (0 s)
+
+=== BUOC 4. Nạp dữ liệu, tài liệu, tập đánh giá ===
+{'val': 1009, 'test_tour': 318, 'test_ngoai': 1321, 'user_dev': 41, 'user_test': 80} | cau train 4911
+--- xong (14 s)
+
+=== BUOC 5. Bước tìm nhanh: PhoBERT đã train + TF-IDF -> top K ứng viên cùng vùng ===
+val: 1009 cau | dia diem dung nam trong top 20: 83.1%
+test_tour: 318 cau | dia diem dung nam trong top 20: 95.6%
+test_ngoai: 1321 cau | dia diem dung nam trong top 20: 76.5%
+user_dev: 41 cau | dia diem dung nam trong top 20: 97.6%
+user_test: 80 cau | dia diem dung nam trong top 20: 100.0%
+--- xong (31 s)
+
+=== BUOC 6. Hàm đánh giá ===
+--- xong (0 s)
+
+=== BUOC 7. Nạp reranker + hàm chấm điểm ===
+                     mo_hinh                 cach        tap   MRR   R@1   R@5  nDCG@5   P@1
+tim nhanh (PhoBERT + TF-IDF)         khong rerank  test_tour 0.678 0.531 0.874     NaN   NaN
+tim nhanh (PhoBERT + TF-IDF)         khong rerank test_ngoai 0.357 0.223 0.492     NaN   NaN
+tim nhanh (PhoBERT + TF-IDF)         khong rerank  user_test 0.811   NaN   NaN   0.810 0.712
+   reranker goc (chua train) rerank top20 (b=0.7)  user_test 0.835   NaN   NaN   0.838 0.725
+   reranker goc (chua train)   chi reranker (b=1)  user_test 0.792   NaN   NaN   0.769 0.688
+--- xong (73 s)
+
+=== BUOC 8. Tạo nhóm train: (câu hỏi, 1 tài liệu đúng + 7 tài liệu sai cùng vùng) ===
+--- xong (0 s)
+
+=== BUOC 9. Train (listwise cross-entropy, fp16, gradient checkpointing) ===
+tham so duoc train: 76.6 trieu / 567.8 trieu
+  epoch 1 buoc 0/2259 loss 0.432
+  epoch 1 buoc 500/2259 loss 3.215
+  epoch 1 buoc 1000/2259 loss 1.205
+  epoch 1 buoc 1500/2259 loss 0.173
+  epoch 1 buoc 2000/2259 loss 2.108
+epoch 1: loss 1.4092 | val MRR (rerank) 0.4281
+  epoch 2 buoc 0/2259 loss 0.766
+  epoch 2 buoc 500/2259 loss 1.122
+  epoch 2 buoc 1000/2259 loss 0.942
+  epoch 2 buoc 1500/2259 loss 2.341
+  epoch 2 buoc 2000/2259 loss 2.004
+epoch 2: loss 1.2151 | val MRR (rerank) 0.4217
+  epoch 3 buoc 0/2259 loss 0.978
+  epoch 3 buoc 500/2259 loss 0.761
+  epoch 3 buoc 1000/2259 loss 1.393
+  epoch 3 buoc 1500/2259 loss 0.763
+  epoch 3 buoc 2000/2259 loss 0.878
+epoch 3: loss 1.1022 | val MRR (rerank) 0.4162
+dung som
+chon epoch 1 (val MRR 0.4281) -> D:\DoAnTotNghiep\tripbuilder\colab\mo_hinh_reranker
+--- xong (9462 s)
+
+=== BUOC 10. Đánh giá reranker đã train + bảng so sánh ===
+                     mo_hinh                 cach  nDCG@5   P@1   MRR
+tim nhanh (PhoBERT + TF-IDF)         khong rerank   0.810 0.712 0.811
+   reranker goc (chua train) rerank top20 (b=0.7)   0.838 0.725 0.835
+   reranker goc (chua train)   chi reranker (b=1)   0.769 0.688 0.792
+           reranker da train rerank top20 (b=0.8)   0.823 0.725 0.828
+           reranker da train   chi reranker (b=1)   0.748 0.638 0.759
+                     mo_hinh                 cach        tap   MRR   R@1   R@5
+tim nhanh (PhoBERT + TF-IDF)         khong rerank  test_tour 0.678 0.531 0.874
+tim nhanh (PhoBERT + TF-IDF)         khong rerank test_ngoai 0.357 0.223 0.492
+           reranker da train rerank top20 (b=0.4)  test_tour 0.712 0.585 0.893
+           reranker da train   chi reranker (b=1)  test_tour 0.614 0.465 0.836
+           reranker da train rerank top20 (b=0.4) test_ngoai 0.359 0.227 0.492
+           reranker da train   chi reranker (b=1) test_ngoai 0.305 0.175 0.425
+--- xong (1361 s)
+
+=== BUOC 11. Tải mô hình về máy ===
+mo hinh da o D:\DoAnTotNghiep\tripbuilder\colab\mo_hinh_reranker
+--- xong (0 s)

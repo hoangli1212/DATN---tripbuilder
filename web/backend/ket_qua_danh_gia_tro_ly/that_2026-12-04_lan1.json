@@ -1,0 +1,327 @@
+{
+ "che_do": "that",
+ "ngay": "2026-12-04",
+ "tom_tat": {
+  "so_cau": 10,
+  "dung_cong_cu": 7,
+  "ty_le_dung_cong_cu": 0.7,
+  "co_so_chua_doi_chieu": 0,
+  "loi": 5,
+  "tong_token": 58686,
+  "tb_token": 5869,
+  "tb_giay": 23.1,
+  "gui_ca_15": false,
+  "mo_hinh": "openai/gpt-oss-120b",
+  "hoi_quy": {
+   "so_cau": 3,
+   "dat": 3
+  }
+ },
+ "cau": [
+  {
+   "ma": 1,
+   "nhom": "Gợi ý nơi đến",
+   "cau": "Tháng 12 nên đi biển ở đâu?",
+   "can": [
+    [
+     "tim_diem_den"
+    ]
+   ],
+   "da_goi": [
+    "thang_nen_di",
+    "thang_nen_di",
+    "thang_nen_di"
+   ],
+   "dung_cong_cu": false,
+   "so_chua_doi_chieu": [],
+   "loi": true,
+   "token": 8524,
+   "giay": 28.4,
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thong_tin_dia_diem",
+    "tim_diem_den",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "Trợ lý AI đang quá tải (vượt giới hạn gói miễn phí). Bạn thử lại sau ít phút nhé."
+  },
+  {
+   "ma": 2,
+   "nhom": "Giá vé",
+   "cau": "Giá vé Đại Nội Huế bao nhiêu?",
+   "can": [
+    [
+     "tra_gia_web"
+    ]
+   ],
+   "da_goi": [
+    "tra_gia_web"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 5009,
+   "giay": 18.6,
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "Giá vé vào Đại Nội Huế (Kinh thành Huế) hiện tại:\n\n- **Người lớn (Việt Nam): 200.000 đ** \n- **Trẻ em (Việt Nam): 40.000 đ** \n\nNguồn: **danatravel.vn – “Bảng giá vé tham quan Huế mới nhất” (2026)**. Đây là thông tin được trích từ trang web, vui lòng kiểm tra lại tại quầy vé hoặc trang chính thức của Đại Nội để xác nhận."
+  },
+  {
+   "ma": 3,
+   "nhom": "Chỗ ở / chi phí",
+   "cau": "Khách sạn 3 sao ở Đà Lạt khoảng bao nhiêu tiền?",
+   "can": [
+    [
+     "chi_phi_vung"
+    ],
+    [
+     "tim_web"
+    ]
+   ],
+   "da_goi": [
+    "tim_web"
+   ],
+   "dung_cong_cu": false,
+   "so_chua_doi_chieu": [],
+   "loi": true,
+   "token": 2196,
+   "giay": 30.4,
+   "gui": [
+    "chi_phi_vung",
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "Trợ lý AI đang quá tải (vượt giới hạn gói miễn phí). Bạn thử lại sau ít phút nhé."
+  },
+  {
+   "ma": 4,
+   "nhom": "Thời tiết",
+   "cau": "Thời tiết Sa Pa bây giờ thế nào?",
+   "can": [
+    [
+     "thoi_tiet"
+    ]
+   ],
+   "da_goi": [
+    "thoi_tiet"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 4617,
+   "giay": 12.3,
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thoi_tiet",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "Thời tiết hiện tại ở Sa Pa: 🌦️ mưa rào, nhiệt độ 14.4 °C, cảm giác 15.3 °C, lượng mưa 0.01 mm, tốc độ gió 3.6 km/h. (Nguồn: WeatherAPI.com, 04/12/2026)"
+  },
+  {
+   "ma": 5,
+   "nhom": "Lập lịch",
+   "cau": "Lập lịch Hội An 2 ngày 2 người 5 triệu",
+   "can": [
+    [
+     "lap_lich"
+    ]
+   ],
+   "da_goi": [
+    "lap_lich"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 5458,
+   "giay": 37.2,
+   "gui": [
+    "hoan_tac",
+    "lap_lich",
+    "le_hoi",
+    "lich_dang_xem",
+    "luu_lich",
+    "sua_lich",
+    "tim_web"
+   ],
+   "tra_loi": "**Lịch 2 ngày Hội An (2 người, ngân sách 5 triệu)** \n\n- **Ngày 1:** Thánh địa Mỹ Sơn → Nhà thờ Tin Lành Hội An → Phố cổ Hội An → Chợ Đêm An Hội. \n- **Ngày 2:** Công viên Hội An → CSO Gallery → Rừng Dừa Bảy Mẫu → Sông Thu Bồn → Hội quán Phúc Kiến → Bảo tàng Văn hoá Dân gian. \n\n**Tổng chi phí ước tính:** ~4,415,000 đ, còn lại ~585,000 đ cho chi phí phát sinh. \n\n**Lưu ý quan trọng:** Đêm phố cổ Hội An chỉ mở vào ngày âm lịch 14 hàng tháng; đêm gần nhất trong thời gian này là 22/12/2026, vì vậy nếu muốn trải nghiệm đêm phố cổ, hãy sắp xếp thời gian phù hợp. \n\n*(Chi tiết lịch, bản đồ, và tùy chỉnh "
+  },
+  {
+   "ma": 6,
+   "nhom": "Giờ mở cửa",
+   "cau": "Văn Miếu mở cửa mấy giờ?",
+   "can": [
+    [
+     "thong_tin_dia_diem",
+     "tim_web"
+    ]
+   ],
+   "da_goi": [],
+   "dung_cong_cu": false,
+   "so_chua_doi_chieu": [],
+   "loi": true,
+   "token": 0,
+   "giay": 13.5,
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "Trợ lý AI đang quá tải (vượt giới hạn gói miễn phí). Bạn thử lại sau ít phút nhé."
+  },
+  {
+   "ma": 7,
+   "nhom": "Tháng nên đi",
+   "cau": "Tháng mấy nên đi Hà Giang?",
+   "can": [
+    [
+     "thang_nen_di"
+    ]
+   ],
+   "da_goi": [
+    "thang_nen_di"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": true,
+   "token": 2181,
+   "giay": 22.6,
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thong_tin_dia_diem",
+    "tim_diem_den",
+    "tim_web"
+   ],
+   "tra_loi": "Trợ lý AI đang quá tải (vượt giới hạn gói miễn phí). Bạn thử lại sau ít phút nhé."
+  },
+  {
+   "ma": 8,
+   "nhom": "Đi gần",
+   "cau": "Cuối tuần này ở Hà Nội thì đi đâu gần?",
+   "can": [
+    [
+     "di_dau_gan"
+    ]
+   ],
+   "da_goi": [
+    "di_dau_gan"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 5358,
+   "giay": 2.8,
+   "gui": [
+    "di_dau_gan",
+    "tim_diem_den",
+    "tim_web"
+   ],
+   "tra_loi": "**Gợi ý 2‑ngày cuối tuần gần Hà Nội**\n\n| Vùng | Phương tiện | Thời gian đi một chiều | Ước tính chi phí cả chuyến (VND) | Lưu ý thời tiết |\n|------|--------------|------------------------|-----------------------------------|-----------------|\n| Mai Châu (Hòa Bình) | Xe limousine / xe khách | ~2 giờ | 1 820 000 | Thời tiết hợp tháng 12 |\n| Ninh Bình | Xe limousine / xe khách | ~3 giờ | 2 050 000 | Thời tiết hợp tháng 12 |\n| Mộc Châu (Sơn La) | Xe limousine / xe khách | ~3,7 giờ | 1 935 623 | Thời tiết hợp tháng 12 |\n\n- **Mai Châu**: thôn truyền thống, thung lũng xanh, đồi chè. Thích cho dạo bộ,"
+  },
+  {
+   "ma": 9,
+   "nhom": "Đi lại",
+   "cau": "Vé xe giường nằm Hà Nội đi Sa Pa giá bao nhiêu?",
+   "can": [
+    [
+     "tim_web"
+    ]
+   ],
+   "da_goi": [
+    "tim_web",
+    "tim_web"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": true,
+   "token": 4763,
+   "giay": 58.0,
+   "gui": [
+    "chi_tiet_dia_diem",
+    "thang_nen_di",
+    "thong_tin_dia_diem",
+    "tim_web",
+    "tra_gia_web"
+   ],
+   "tra_loi": "Trợ lý AI đang quá tải (vượt giới hạn gói miễn phí). Bạn thử lại sau ít phút nhé."
+  },
+  {
+   "ma": 10,
+   "nhom": "Biểu diễn",
+   "cau": "Rạp xiếc Trung ương tối thứ 7 tuần này có suất diễn không?",
+   "can": [
+    [
+     "lich_dien"
+    ]
+   ],
+   "da_goi": [
+    "lich_dien"
+   ],
+   "dung_cong_cu": true,
+   "so_chua_doi_chieu": [],
+   "loi": false,
+   "token": 5059,
+   "giay": 7.5,
+   "gui": [
+    "lich_dien",
+    "thong_tin_dia_diem",
+    "tim_web"
+   ],
+   "tra_loi": "Theo thông tin trên web (rapxiectrunguong.com, ghi ngày 04/12/2026):\n\n- Thứ 7, 28 / 11: 16:30 \n- Chủ nhật, 29 / 11: 10:00 và 16:30 \n\nHiện chưa có lịch diễn nào được đăng cho **thứ 7, 04 / 12/2026**. Vì vậy có khả năng không có suất diễn vào ngày này, hoặc lịch chưa được cập nhật trên trang web.\n\n**Lưu ý:** Đây là thông tin thu thập được từ trang web của Rạp xiếc Trung ương; vui lòng kiểm tra lại trên trang chính thức hoặc gọi trực tiếp để xác nhận có suất diễn vào thứ 7 tuần này hay không."
+  }
+ ],
+ "hoi_quy": [
+  {
+   "ma": "q1",
+   "cau": "Gợi ý chỗ leo núi săn mây tháng 10",
+   "da_goi": [
+    "tim_diem_den"
+   ],
+   "du_cong_cu": true,
+   "cam_con": [],
+   "dat": true,
+   "loi": false,
+   "token": 4959,
+   "tra_loi": "**Gợi ý chỗ leo núi săn mây tháng 10**\n\n1. **Sa Pa (Lào Cai)** – Đỉnh Fansipan, Đèo Ô Quy Hồ, Thung Lũng Mường Hoa. Nơi cao nguyên Tây Bắc thường có sương mù buổi sáng, thích hợp săn mây. \n2. **Đà Lạt (Lâm Đồng)** – Đồi Chè, Núi Lang Biang, Thác Datanla. Tháng 10 có mưa rào nhẹ, tạo cảnh mây lững lờ quanh đỉnh núi. \n3. **Mộc Châu (Sơn La)** – Đỉnh Pha Luông, Vườn quốc gia Xuân Sơn, Thác Dải Yếm. Vị trí cao và khí hậu mát mẻ giúp xuất hiện mây dày vào sáng sớm. \n\n**Lưu ý quan trọng:** Tháng 10 ở các khu vực cao nguyên thường có mưa rào và sương mù (đặc biệt ở Đà Lạt). Hãy chuẩn bị áo mưa, giày "
+  },
+  {
+   "ma": "q2",
+   "cau": "Chùa Cầu Hội An gần đây có quán ăn nào ngon?",
+   "da_goi": [
+    "quanh_dia_diem"
+   ],
+   "du_cong_cu": true,
+   "cam_con": [],
+   "dat": true,
+   "loi": false,
+   "token": 5312,
+   "tra_loi": "Hiện không có thông tin về quán ăn nào gần Chùa Cầu Hội An trong dữ liệu. Bạn có thể kiểm tra trực tiếp trên các trang du lịch địa phương hoặc hỏi nhân viên tại chùa để được gợi ý."
+  },
+  {
+   "ma": "q3",
+   "cau": "Phú Quốc thuộc tỉnh nào, tháng 3 đi được không?",
+   "da_goi": [
+    "thang_nen_di"
+   ],
+   "du_cong_cu": true,
+   "cam_con": [],
+   "dat": true,
+   "loi": false,
+   "token": 5250,
+   "tra_loi": "Phú Quốc là đảo thuộc tỉnh **Kiên Giang**. \n\nTheo dữ liệu thời tiết, tháng 3 được đánh giá **hợp** để đi du lịch (nhiệt độ trung bình ≈ 30.7 °C, lượng mưa ≈ 58 mm, không có ngày lễ đông khách). Vì vậy, tháng 3 là thời điểm thích hợp để bạn lên kế hoạch tới Phú Quốc."
+  }
+ ]
+}

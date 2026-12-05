@@ -1,0 +1,45 @@
+{
+ "vung": "tay_nguyen",
+ "nguon": {
+  "bs_0": {
+   "url": "https://mia.vn/cam-nang-du-lich/hoa-minh-cung-thien-nhien-voi-vuon-quoc-gia-chu-yang-sin-5512",
+   "ngay": "2024-12",
+   "ten": "MIA.vn / GreenSM (12/2024): vé tham quan VQG Chư Yang Sin ~25.000 đ"
+  },
+  "bs_1": {
+   "url": "https://mia.vn/cam-nang-du-lich/tham-khao-muc-gia-ve-tham-quan-lang-ca-phe-trung-nguyen-cung-miavn-5668",
+   "ngay": "",
+   "ten": "MIA.vn: Làng cà phê Trung Nguyên miễn phí vào cổng"
+  },
+  "bs_2": {
+   "url": "https://www.vietnambooking.com/du-lich/blog-du-lich/ho-lak.html",
+   "ngay": "",
+   "ten": "Vietnambooking: khu hồ Lắk (có buôn Jun) không thu vé vào cổng khi chỉ ngắm cảnh"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Chư Yang Sin",
+   "kl": "doi",
+   "gia": 25000,
+   "ghi": "BQL khuyến cáo không trekking tự phát",
+   "n": "bs_0"
+  },
+  {
+   "ten": "Làng Cà Phê Trung Nguyên",
+   "kl": "mien_phi",
+   "n": "bs_1"
+  },
+  {
+   "ten": "Buôn Jun",
+   "kl": "mien_phi",
+   "ghi": "thuyền độc mộc 80.000–150.000 đ/30 phút tính riêng",
+   "n": "bs_2"
+  },
+  {
+   "ten": "Nâm Nung",
+   "kl": "chua_thay_phi",
+   "ghi": "khu bảo tồn thiên nhiên, chưa thấy dịch vụ tham quan có thu phí"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+# Môi trường GPU riêng (.venv_gpu) cho MÁY CHỦ HIỂU NGHĨA CÂU e5 + reranker (ung_dung/nhung_cau_server.py) và
+# train hướng 2. Không bắt buộc: thiếu môi trường này, app dùng mô hình chưng cất chạy CPU.
+# Cài (CUDA 12.4):
+#   py -3.12 -m venv .venv_gpu
+#   .venv_gpu\Scripts\python.exe -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+#   .venv_gpu\Scripts\python.exe -m pip install -r requirements-gpu.txt
+numpy==2.0.2
+sentence-transformers==3.3.1
+transformers==4.46.3
+pyvi==0.1.1

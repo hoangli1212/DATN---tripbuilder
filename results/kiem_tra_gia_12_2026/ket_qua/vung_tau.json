@@ -1,0 +1,49 @@
+{
+ "vung": "vung_tau",
+ "nguon": {
+  "bs_0": {
+   "url": "https://www.laiangift.com/cap-nhat-gia-ve-tham-quan-du-lich-can-gio-2025.html",
+   "ngay": "2025-05",
+   "ten": "Lại An Gift 2025: vé vào cổng khu du lịch sinh thái Vàm Sát (rừng ngập mặn Cần Giờ) 60.000 đ/người"
+  },
+  "bs_1": {
+   "url": "https://sunparadiseland.com/SunParadiseLandVungTau/tin-tuc/ve-sun-world-vung-tau-gia-ve-uu-dai-va-cach-mua-moi-nhat-26049",
+   "ngay": "2026-08-19",
+   "ten": "Sun World Vũng Tàu 08/2026: công viên nước Aqua Adventure ngày thường 199.000 đ người lớn"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Tượng Chúa Kitô Vua",
+   "kl": "cong_cong",
+   "ghi": "nơi tôn giáo, không bán vé"
+  },
+  {
+   "ten": "Cù lao Tào",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Hòn Bà",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Núi Thị Vải",
+   "kl": "chua_thay_phi"
+  },
+  {
+   "ten": "Rừng Ngập Mặn Cần Giờ",
+   "kl": "doi",
+   "gia": 60000,
+   "ghi": "trại cá sấu, đầm dơi… và đảo Khỉ bán vé riêng",
+   "n": "bs_0"
+  },
+  {
+   "ten": "Công Viên Nước Vũng Tàu",
+   "kl": "doi",
+   "gia": 199000,
+   "tre": 150000,
+   "ghi": "cuối tuần, lễ 300.000 đ",
+   "n": "bs_1"
+  }
+ ]
+}

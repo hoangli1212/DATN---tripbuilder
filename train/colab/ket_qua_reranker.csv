@@ -1,0 +1,12 @@
+﻿mo_hinh,cach,tap,MRR,R@1,R@5,nDCG@5,P@1
+tim nhanh (PhoBERT + TF-IDF),khong rerank,test_tour,0.6781083225667097,0.5314465408805031,0.8742138364779874,,
+tim nhanh (PhoBERT + TF-IDF),khong rerank,test_ngoai,0.3565680207539746,0.22331566994700985,0.49205147615442846,,
+tim nhanh (PhoBERT + TF-IDF),khong rerank,user_test,0.810544871794872,,,0.8096690747728463,0.7125
+reranker goc (chua train),rerank top20 (b=0.7),user_test,0.8347916666666668,,,0.8376684236190395,0.725
+reranker goc (chua train),chi reranker (b=1),user_test,0.7923214285714287,,,0.7694669207167699,0.6875
+reranker da train,rerank top20 (b=0.4),test_tour,0.7124205935673821,0.5849056603773585,0.8930817610062893,,
+reranker da train,chi reranker (b=1),test_tour,0.6135087188161622,0.46540880503144655,0.8364779874213837,,
+reranker da train,rerank top20 (b=0.4),test_ngoai,0.35914796692594375,0.22710068130204392,0.49205147615442846,,
+reranker da train,chi reranker (b=1),test_ngoai,0.3050611319127826,0.17486752460257382,0.4254352763058289,,
+reranker da train,rerank top20 (b=0.8),user_test,0.8281250000000002,,,0.8229639233971418,0.725
+reranker da train,chi reranker (b=1),user_test,0.7594548160173162,,,0.7481764282909473,0.6375

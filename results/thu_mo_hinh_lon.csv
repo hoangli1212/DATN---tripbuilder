@@ -1,0 +1,11 @@
+﻿cach,tap,MRR,R@1,R@5,nDCG@5,P@1
+HIEN TAI: PhoBERT da train (1 vector) + TF-IDF a=0.7,test_tour,0.6781,0.5314,0.8742,,
+HIEN TAI: PhoBERT da train (1 vector) + TF-IDF a=0.7,test_ngoai,0.3566,0.2233,0.4921,,
+HIEN TAI: PhoBERT da train (1 vector) + TF-IDF a=0.7,user_test,0.8105,,,0.8097,0.7125
+A: rerank top20 muc tai lieu (b user 0.8 / cau 0.3),test_tour,0.6905,0.5409,0.8899,,
+A: rerank top20 muc tai lieu (b user 0.8 / cau 0.3),test_ngoai,0.3708,0.2339,0.517,,
+A: rerank top20 muc tai lieu (b user 0.8 / cau 0.3),user_test,0.8448,,,0.8328,0.7375
+"A: rerank top20 muc tai lieu, CHI reranker (b=1)",test_tour,0.5907,0.3962,0.8396,,
+"A: rerank top20 muc tai lieu, CHI reranker (b=1)",test_ngoai,0.3415,0.2165,0.4625,,
+"A: rerank top20 muc tai lieu, CHI reranker (b=1)",user_test,0.8222,,,0.7884,0.725
+A: rerank top20 muc CAU (b user 0.5),user_test,0.8171,,,0.8224,0.6875

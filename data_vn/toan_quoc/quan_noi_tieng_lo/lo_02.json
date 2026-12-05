@@ -1,0 +1,72 @@
+{
+ "ghi": "Đợt 2 (02/12/2026): Cát Bà, Buôn Ma Thuột (vùng Tây Nguyên), Hà Giang (TP Hà Giang; quán ở Đồng Văn nguồn chỉ ghi 'Tổ 3' / QL4C nên không định vị được), Phan Thiết, Mỹ Tho. Phong Nha chưa có nguồn ngoài Foody.",
+ "vung": {"Cát Bà": ["cat_ba", "Cát Bà"], "Buôn Ma Thuột": ["tay_nguyen", "Buôn Ma Thuột"], "Hà Giang": ["ha_giang", "TP Hà Giang"],
+          "Phan Thiết": ["phan_thiet", "Phan Thiết"], "Mỹ Tho": ["my_tho_ben_tre", "Mỹ Tho"]},
+ "trang": {
+  "CB1": "Sun Paradise Land 08/2026: quán ăn địa phương Cát Bà @ https://sunparadiseland.com/SunParadiseLandCatBa/tin-tuc/top-quan-an-dia-phuong-ngon-o-cat-ba-nhat-dinh-phai-thu-33735",
+  "CB2": "VinWonders 07/2025: quán ăn ngon Cát Bà @ https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-cat-ba-hai-phong/",
+  "BM1": "MIA.vn 04/2024: quán ngon Buôn Ma Thuột @ https://mia.vn/cam-nang-du-lich/quan-ngon-buon-ma-thuot-15360",
+  "BM2": "MIA.vn 07/2026: quán cà phê Đắk Lắk @ https://mia.vn/cam-nang-du-lich/diem-danh-top-quan-cafe-daklak-noi-tieng-voi-view-cuc-xin-5659",
+  "HG1": "MIA.vn 06/2025: quán ngon Hà Giang @ https://mia.vn/cam-nang-du-lich/khuay-dao-top-quan-ngon-ha-giang-nhat-dinh-phai-thu-3634",
+  "PT1": "VinWonders 07/2025: quán ăn ngon Phan Thiết @ https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-phan-thiet/",
+  "PT1b": "VinWonders 07/2025: quán ăn ngon Phan Thiết @ https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-phan-thiet/",
+  "PT12": "VinWonders 07/2025: quán ăn ngon Phan Thiết @ https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-phan-thiet/ | MIA.vn 11/2024: quán ngon Phan Thiết @ https://mia.vn/cam-nang-du-lich/top-quan-ngon-phan-thiet-7190",
+  "MT1": "MIA.vn 07/2024: quán ăn ngon Mỹ Tho @ https://mia.vn/cam-nang-du-lich/review-top-10-quan-an-ngon-noi-tieng-o-my-tho-ma-gia-con-re-5427",
+  "MT2": "MIA.vn 06/2026: quán hủ tiếu Mỹ Tho @ https://mia.vn/cam-nang-du-lich/dung-bo-lo-top-5-quan-hu-tieu-ngon-nhat-my-tho-5305"
+ },
+ "ghi_trang": {"PT1b": "Lấy từ phần tóm tắt cuối bài nguồn – nên kiểm lại."},
+ "dong": "
+Q|Cát Bà|Nhà hàng Phương Phương|Cua rang me, sam nướng mỡ hành|237|1 Tháng 4|||||CB1
+Q|Cát Bà|Nhà hàng Yummy 1|Hải sản|140|Núi Ngọc|07:00|23:00|||CB1
+Q|Cát Bà|Nhà hàng Viễn Dương|Hải sản hấp, nướng|12|Núi Ngọc|||100000|200000|CB1
+Q|Cát Bà|Buffet Hải Sản Ốc Ba Tàu|Buffet hải sản|29|Tùng Dinh|17:00|22:00|279000|279000|CB2
+Q|Cát Bà|Quân Cát Bà|Hải sản chọn từ bể|180|1 Tháng 4|08:00|21:00|||CB2
+Q|Cát Bà|Nhà hàng The Three M|Tôm hùm nướng phô mai, bề bề|252|1 Tháng 4|07:00|23:00|||CB2
+Q|Cát Bà|Lẩu nướng Thúy Anh|Lẩu nướng, hải sản|66|Cái Bèo|09:00|23:00|||CB2
+Q|Cát Bà|Nhà hàng Vũ Dương|Hải sản|45|Tùng Dinh|08:00|22:30|||CB2
+Q|Cát Bà|Nhà hàng Hải Yến|Tôm hùm hấp bia, hàu nướng|258|1 Tháng 4|10:00|22:00|||CB2
+Q|Cát Bà|Nhà hàng Làng Chài|Hải sản|256|1 Tháng 4|08:00|22:00|||CB2
+Q|Cát Bà|Nhà hàng Marigold|Hải sản, món Á – Âu|173|1 Tháng 4|08:30|22:00|||CB2
+Q|Cát Bà|My Way Pizza|Pizza, món chay|71|Núi Ngọc|08:00|21:30|||CB2
+Q|Buôn Ma Thuột|Cà Te Quán|Bò nhúng mẻ, bò lá lốt|140|Lê Thánh Tông|09:00|23:00|||BM1
+Q|Buôn Ma Thuột|Hoa Lư Quán|Cừu, dê nướng|89B|Nguyễn Khuyến|09:30|21:30|150000|250000|BM1
+Q|Buôn Ma Thuột|Nhà hàng Cơm Nhà|Cơm niêu, cá kho tộ|45|Y Bih Alêô|10:00|21:00|||BM1
+Q|Buôn Ma Thuột|Cơm niêu Buôn Ma Thuột|Cơm niêu, món rừng|259A|Phan Bội Châu|08:00|22:30|||BM1
+Q|Buôn Ma Thuột|Quán Dê Thủy Cương|Dê nướng, lẩu dê|01|Nguyễn Khuyến|09:00|22:00|||BM1
+Q|Buôn Ma Thuột|Quán ăn rau sạch|Bánh tráng rau rừng cuốn thịt, lẩu gà lá é|51|Trần Phú|06:00|14:00|||BM1
+Q|Buôn Ma Thuột|Quán cơm chay Giác Đức|Cơm chay, mì Quảng chay|169|Y Jut|06:00|19:00|||BM1
+Q|Buôn Ma Thuột|Gà nướng cơm lam|Gà nướng cơm lam, heo rừng ống tre|30/4|Phạm Văn Đồng|09:00|21:30|||BM1
+C|Buôn Ma Thuột|Tom & Cafe Studio|Trà, bánh ngọt|389|Phan Chu Trinh|07:30|17:30|20000|50000|BM2
+C|Buôn Ma Thuột|House Of Lens Coffee|Cà phê, trà|14/19|Cù Chính Lan|07:15|22:00|15000|35000|BM2
+C|Buôn Ma Thuột|Orange Cafe|Cà phê|315|Y Jut|06:00|22:00|12000|35000|BM2
+C|Buôn Ma Thuột|Pause Coffee|Cà phê|80|Nguyễn Khuyến|06:30|22:00|12000|22000|BM2
+C|Buôn Ma Thuột|Shinin' Coffee|Cà phê|146|Ngô Quyền|06:00|22:00|15000|35000|BM2
+C|Buôn Ma Thuột|Hoang's Valentino Coffee & Lounge|Cà phê, cocktail|185A|Nguyễn Đình Chiểu|06:30|22:00|15000|95000|BM2
+Q|Hà Giang|Pizza Here Hà Giang|Pizza|137|Nguyễn Thái Học|15:00|22:00|||HG1
+Q|Hà Giang|Nhà hàng Cơm Dân Tộc|Thịt trâu khô, cá suối, lợn rừng|18|Nguyễn Văn Linh|09:00|23:00|||HG1
+Q|Hà Giang|Quán phở Nga Công|Phở bò|271|Nguyễn Thái Học|06:00|22:00|||HG1
+Q|Hà Giang|Quán Phở Chua gia truyền|Phở chua|12|Bạch Đằng|08:00|22:00|||HG1
+Q|Hà Giang|Nhà hàng Trung Vân|Gà đồi, lợn rừng, trâu gác bếp|345|Trần Phú|07:00|21:00|||HG1
+Q|Phan Thiết|Bánh bèo Thủ Khoa Huân|Bánh bèo|249|Thủ Khoa Huân|08:00|23:00|10000|15000|PT1
+Q|Phan Thiết|Bánh hỏi Đồng Khánh|Bánh hỏi|40|Trần Phú|07:00|22:00|12000|25000|PT1
+Q|Phan Thiết|Bánh canh chả cá Cô Xí|Bánh canh chả cá|298|Huỳnh Thúc Kháng|07:00|22:00|30000|30000|PT1
+Q|Phan Thiết|Cơm gà Hạnh Hương|Cơm gà|55|Tuyên Quang|06:00|17:00|80000|95000|PT12
+Q|Phan Thiết|Mì Quảng Bà Phượng|Mì Quảng vịt|29|Nguyễn Du|07:00|21:00|20000|40000|PT12
+Q|Phan Thiết|Cơm niêu Panda Food|Cơm niêu|80|Võ Hữu|07:00|21:00|20000|40000|PT1
+Q|Phan Thiết|Cơm tấm Mỹ Hồng|Cơm tấm|198|Trần Hưng Đạo|07:00|21:00|20000|40000|PT12
+Q|Phan Thiết|Bánh căn Lân Nguyệt|Bánh căn|8|Hải Thượng Lãn Ông|12:00|21:30|35000|50000|PT12
+Q|Phan Thiết|Nem nướng Minh Hiếu|Nem nướng|425|Trần Hưng Đạo|17:00|22:00|30000|50000|PT1b
+Q|Phan Thiết|Gỏi cá mai Vân Anh|Gỏi cá mai|19|Huỳnh Thúc Kháng|09:00|21:45|30000|200000|PT1b
+Q|Phan Thiết|Bánh xèo Cây Phượng|Bánh xèo|49|Tuyên Quang|15:00|22:00|20000|50000|PT1b
+Q|Mỹ Tho|Bánh mì Chín Ngón|Bánh mì|50|Lê Lợi|06:00|22:00|10000|12000|MT1
+Q|Mỹ Tho|Quán cơm Chí Thành|Cơm gà|279|Tết Mậu Thân|10:00|21:00|40000|100000|MT1
+Q|Mỹ Tho|Cơm tấm Cầu Đôi|Cơm tấm|256A|Ấp Bắc|05:30|20:00|20000|30000|MT1
+Q|Mỹ Tho|Hủ tiếu chay Cây Bồ Đề|Hủ tiếu chay|24|Nam Kỳ Khởi Nghĩa|07:00|21:00|20000|30000|MT1
+Q|Mỹ Tho|Hủ tiếu Tuyết Ngân|Hủ tiếu Mỹ Tho|481|Ấp Bắc|06:00|22:00|27000|42000|MT1
+C|Mỹ Tho|Nước mía Giếng Nước|Nước mía|236|Ấp Bắc|07:00|22:30|10000|10000|MT1
+Q|Mỹ Tho|Hủ tiếu Quần Ký|Hủ tiếu Mỹ Tho|55|Ngô Quyền|06:30|11:00|30000|35000|MT2
+Q|Mỹ Tho|Hủ tiếu sa tế Chín Hoàng|Hủ tiếu sa tế|206A|Nam Kỳ Khởi Nghĩa|06:30|22:00|30000|50000|MT2
+Q|Mỹ Tho|Hủ tiếu mực Quán 139|Hủ tiếu mực|139|Lê Thị Hồng Gấm|07:00|22:00|25000|35000|MT2
+Q|Mỹ Tho|Hủ tiếu – Phở bò viên A Mẹt|Hủ tiếu bò viên|36|Ấp Bắc|06:00|21:30|30000|35000|MT2
+"
+}

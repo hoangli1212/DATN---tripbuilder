@@ -1,0 +1,123 @@
+{
+ "vung": "tphcm",
+ "nguon": {
+  "ddl": {
+   "url": "https://dinhdoclap.gov.vn/en/?p=346",
+   "ngay": "2026-05-01",
+   "ten": "Trang chính thức Dinh Độc Lập: vé tham quan (Dinh + trưng bày) 80.000 đ, áp dụng từ 01/05/2026"
+  },
+  "cttc": {
+   "url": "https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-van-hanh-he-thong-ban-ve-truc-tuyen-post838106.html",
+   "ngay": "2026-02",
+   "ten": "SGGP: Bảo tàng Chứng tích chiến tranh bán vé trực tuyến, 40.000 đ/lượt"
+  },
+  "tcv": {
+   "url": "https://vinpearl.com/vi/tron-bo-kinh-nghiem-di-thao-cam-vien-sieu-thu-vi-danh-cho-ban",
+   "ngay": "2026",
+   "ten": "Thảo Cầm Viên: người lớn (từ 1,3 m) 60.000 đ, trẻ em 40.000 đ"
+  },
+  "sky": {
+   "url": "https://www.vietnamtourism.com/vi/thap-bitexco-va-saigon-skydeck-lich-su-tam-nhin-ve-va-danh",
+   "ngay": "2026-10",
+   "ten": "Saigon Skydeck: người lớn 240.000 đ (10/2026)"
+  },
+  "damsen": {
+   "url": "https://mia.vn/cam-nang-du-lich/dam-sen-kho-13079",
+   "ngay": "2026-01",
+   "ten": "MIA.vn: CVVH Đầm Sen người lớn 300.000 đ mua tại cổng (01/2026, chưa đối chiếu trang chính thức)"
+  },
+  "bs_5": {
+   "url": "https://mia.vn/cam-nang-du-lich/cong-vien-van-hoa-suoi-tien-12467",
+   "ngay": "",
+   "ten": "MIA.vn / GreenSM (bảng giá 2025): vé cổng + xe lửa Suối Tiên 180.000 đ người lớn, 90.000–100.000 đ trẻ em"
+  },
+  "bs_6": {
+   "url": "https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/museum-in-ho-chi-minh",
+   "ngay": "",
+   "ten": "Vietnam Airlines / Thư viện Pháp luật: Bảo tàng TP.HCM (65 Lý Tự Trọng, dinh Gia Long) 30.000 đ, học sinh – sinh viên giảm 50%"
+  },
+  "bs_7": {
+   "url": "https://mia.vn/cam-nang-du-lich/bao-tang-luc-luong-vu-trang-mien-dong-nam-bo-18234",
+   "ngay": "",
+   "ten": "MIA.vn / GreenSM: miễn phí với khách Việt Nam"
+  },
+  "bs_8": {
+   "url": "https://www.foody.vn/dong-nai/tram-dung-chan-bo-sua-long-thanh",
+   "ngay": "",
+   "ten": "Foody: trạm dừng chân bán sữa ven đường"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Dinh Độc Lập",
+   "kl": "doi",
+   "gia": 80000,
+   "n": "ddl"
+  },
+  {
+   "ten": "Bảo tàng Chứng tích chiến tranh",
+   "kl": "giu",
+   "gia": 40000,
+   "n": "cttc"
+  },
+  {
+   "ten": "Thảo Cầm Viên Sài Gòn",
+   "kl": "doi",
+   "gia": 60000,
+   "tre": 40000,
+   "n": "tcv"
+  },
+  {
+   "ten": "Tháp Tài chính Bitexco",
+   "kl": "doi",
+   "gia": 240000,
+   "n": "sky",
+   "ghi": "đài quan sát Saigon Skydeck tầng 49"
+  },
+  {
+   "ten": "Đầm Sen",
+   "kl": "doi",
+   "gia": 300000,
+   "n": "damsen"
+  },
+  {
+   "ten": "Cầu vượt Lăng Cha Cả",
+   "kl": "cong_cong"
+  },
+  {
+   "ten": "Suối Tiên",
+   "kl": "doi",
+   "gia": 180000,
+   "tre": 90000,
+   "n": "bs_5"
+  },
+  {
+   "ten": "Dinh Thống Đốc Nam Kỳ",
+   "kl": "doi",
+   "gia": 30000,
+   "n": "bs_6"
+  },
+  {
+   "ten": "Bảo tàng Lực lượng Vũ trang miền Đông Nam Bộ",
+   "kl": "mien_phi",
+   "ghi": "khách nước ngoài 40.000 đ; chụp ảnh 10.000 đ",
+   "n": "bs_7"
+  },
+  {
+   "ten": "Bò Sữa Long Thành",
+   "kl": "cong_cong",
+   "ghi": "trạm dừng chân bán sữa, khô bò ven đường – tiền mua hàng tính riêng",
+   "n": "bs_8"
+  },
+  {
+   "ten": "Tượng Phật Di Lặc",
+   "kl": "cong_cong",
+   "ghi": "tượng Phật ngoài trời (OSM tourism=artwork) – nơi thờ tự"
+  },
+  {
+   "ten": "Tượng Phật Thích Ca Mâu Ni",
+   "kl": "cong_cong",
+   "ghi": "tượng Phật ngoài trời (OSM tourism=artwork) – nơi thờ tự"
+  }
+ ]
+}

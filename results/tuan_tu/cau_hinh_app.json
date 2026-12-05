@@ -1,0 +1,14 @@
+{
+ "cau_hinh": {
+  "kieu": "sasrec",
+  "thong_tin": "day_du",
+  "d": 64,
+  "lop": 1,
+  "drop": 0.2
+ },
+ "so_epoch": 45,
+ "so_mau": 15033,
+ "sai_so_numpy": 5.38568488650526e-06,
+ "mo_hinh": "d:\\DoAnTotNghiep\\tripbuilder\\models\\sasrec_app.npz",
+ "ngay": "2026-11-11"
+}

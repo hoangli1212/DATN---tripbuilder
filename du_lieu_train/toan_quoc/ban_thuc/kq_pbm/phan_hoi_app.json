@@ -1,0 +1,55 @@
+{
+ "dac_trung": [
+  "cos_ho_so",
+  "p_nhom",
+  "n_thich_nhom",
+  "n_che_nhom",
+  "giong_thich_max",
+  "giong_che_max",
+  "da_phan_hoi",
+  "log_he_so",
+  "so_phan_hoi",
+  "pho_bien",
+  "log_ve",
+  "phut",
+  "km_ks",
+  "vi_tri",
+  "loai_hien"
+ ],
+ "sieu_tham_so": {
+  "num_leaves": 7,
+  "learning_rate": 0.05,
+  "min_child_samples": 30
+ },
+ "so_cay": [
+  66,
+  59,
+  53
+ ],
+ "so_lieu": {
+  "A": {
+   "phien": 385,
+   "lan_hien": 1098,
+   "dong": 7616
+  },
+  "B": {
+   "phien": 134,
+   "lan_hien": 418,
+   "dong": 2867
+  },
+  "C": {
+   "phien": 124,
+   "lan_hien": 391,
+   "dong": 2688
+  }
+ },
+ "mo_phong": true,
+ "dung_trong_app": false,
+ "NDCG5_C": 0.8785,
+ "chenh_so_cong_thuc": [
+  0.0206,
+  0.0101,
+  0.0324
+ ],
+ "db": "D:\\DoAnTotNghiep\\tripbuilder\\data_vn\\toan_quoc\\ban_thuc\\pbm.db"
+}

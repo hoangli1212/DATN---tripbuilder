@@ -1,0 +1,84 @@
+{
+ "ten": "dvt-tq",
+ "goc": "dvt-phobert",
+ "so_bo_ba": 10610,
+ "so_cau_tong_hop_train": 171,
+ "tham_so_train_trieu": 85.8,
+ "epochs": [
+  {
+   "epoch": 1,
+   "val_mrr_tour": 0.6906,
+   "dev_tong_hop_ndcg5": 0.8165,
+   "tieu_chi": 0.7536,
+   "dev_nguoi_that_ndcg5": 0.4819,
+   "giay": 459
+  },
+  {
+   "epoch": 2,
+   "val_mrr_tour": 0.71,
+   "dev_tong_hop_ndcg5": 0.832,
+   "tieu_chi": 0.771,
+   "dev_nguoi_that_ndcg5": 0.5012,
+   "giay": 876
+  },
+  {
+   "epoch": 3,
+   "val_mrr_tour": 0.7227,
+   "dev_tong_hop_ndcg5": 0.8299,
+   "tieu_chi": 0.7763,
+   "dev_nguoi_that_ndcg5": 0.5048,
+   "giay": 1228
+  },
+  {
+   "epoch": 4,
+   "val_mrr_tour": 0.7259,
+   "dev_tong_hop_ndcg5": 0.8332,
+   "tieu_chi": 0.7795,
+   "dev_nguoi_that_ndcg5": 0.4972,
+   "giay": 1578
+  },
+  {
+   "epoch": 5,
+   "val_mrr_tour": 0.7274,
+   "dev_tong_hop_ndcg5": 0.8425,
+   "tieu_chi": 0.7849,
+   "dev_nguoi_that_ndcg5": 0.5156,
+   "giay": 1929
+  },
+  {
+   "epoch": 6,
+   "val_mrr_tour": 0.7321,
+   "dev_tong_hop_ndcg5": 0.8468,
+   "tieu_chi": 0.7894,
+   "dev_nguoi_that_ndcg5": 0.4607,
+   "giay": 2279
+  },
+  {
+   "epoch": 7,
+   "val_mrr_tour": 0.7369,
+   "dev_tong_hop_ndcg5": 0.8451,
+   "tieu_chi": 0.791,
+   "dev_nguoi_that_ndcg5": 0.4665,
+   "giay": 2631
+  },
+  {
+   "epoch": 8,
+   "val_mrr_tour": 0.7401,
+   "dev_tong_hop_ndcg5": 0.8323,
+   "tieu_chi": 0.7862,
+   "dev_nguoi_that_ndcg5": 0.4762,
+   "giay": 2981
+  },
+  {
+   "epoch": 9,
+   "val_mrr_tour": 0.7379,
+   "dev_tong_hop_ndcg5": 0.8117,
+   "tieu_chi": 0.7748,
+   "dev_nguoi_that_ndcg5": 0.4706,
+   "giay": 3332
+  }
+ ],
+ "epoch_chon": 7,
+ "tieu_chi_chon": 0.791,
+ "tong_giay": 3332
+}

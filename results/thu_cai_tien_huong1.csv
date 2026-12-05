@@ -1,0 +1,12 @@
+﻿cau_hinh,NDCG10_B,MRR_B,Hit1_B,Hit10_B
+goc (22 dac trung),0.6346,0.5649,0.4142,0.8771
++ 11 dac trung moi,0.643,0.5739,0.4241,0.8821
+"+ 11 moi, bo [Markov bac 2]",0.6407,0.5716,0.4224,0.8805
+"+ 11 moi, bo [chuyen tiep theo nhom]",0.6413,0.5725,0.4233,0.88
+"+ 11 moi, bo [chuyen nguoc]",0.6421,0.5734,0.4227,0.8801
+"+ 11 moi, bo [cung_max + lift]",0.6382,0.5689,0.4167,0.8787
+"+ 11 moi, bo [khoang cach mo rong]",0.6424,0.5723,0.4217,0.8845
+"+ 11 moi, bo [pho bien theo nguon]",0.6417,0.5733,0.4259,0.8796
+"+ 11 moi, luoi rong {'num_leaves': 7, 'learning_rate': 0.05, 'min_child_samples': 100}",0.6445,0.5758,0.4259,0.8827
+"+ 11 moi, luoi rong, rank_xendcg",0.624,0.553,0.4018,0.8705
+"+ 11 moi, luoi rong, TB 3 seed",0.6444,0.5751,0.4247,0.8842

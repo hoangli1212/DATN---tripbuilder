@@ -1,0 +1,56 @@
+{
+ "cau_thu.json": {
+  "hoc_may": {
+   "hoan_toan": 0.8723404255319149,
+   "thanh_pho": 0.9787234042553191,
+   "so_ngay": 1.0,
+   "so_dem": 1.0,
+   "ngan_sach_tong": 1.0,
+   "so_nguoi": 1.0,
+   "so_thich": 0.9148936170212766,
+   "khong_thich": 0.9574468085106383,
+   "nhip": 0.9787234042553191,
+   "hoi_lai": 0.9787234042553191
+  },
+  "luat": {
+   "hoan_toan": 1.0,
+   "thanh_pho": 1.0,
+   "so_ngay": 1.0,
+   "so_dem": 1.0,
+   "ngan_sach_tong": 1.0,
+   "so_nguoi": 1.0,
+   "so_thich": 1.0,
+   "khong_thich": 1.0,
+   "nhip": 1.0,
+   "hoi_lai": 1.0
+  },
+  "n": 47
+ },
+ "cau_thu_doc_lap.json": {
+  "hoc_may": {
+   "hoan_toan": 0.8333333333333334,
+   "thanh_pho": 1.0,
+   "so_ngay": 0.9583333333333334,
+   "so_dem": 0.9583333333333334,
+   "ngan_sach_tong": 0.9583333333333334,
+   "so_nguoi": 1.0,
+   "so_thich": 0.9166666666666666,
+   "khong_thich": 1.0,
+   "nhip": 1.0,
+   "hoi_lai": 0.9583333333333334
+  },
+  "luat": {
+   "hoan_toan": 1.0,
+   "thanh_pho": 1.0,
+   "so_ngay": 1.0,
+   "so_dem": 1.0,
+   "ngan_sach_tong": 1.0,
+   "so_nguoi": 1.0,
+   "so_thich": 1.0,
+   "khong_thich": 1.0,
+   "nhip": 1.0,
+   "hoi_lai": 1.0
+  },
+  "n": 24
+ }
+}

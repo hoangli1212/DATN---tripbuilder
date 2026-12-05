@@ -1,0 +1,46 @@
+{
+ "vung": "cao_bang",
+ "nguon": {
+  "bg": {
+   "url": "https://www.vietnamtourism.com/vi/cao-bang-en-thac-ban-gioc-cam-nang-du-lich-ay-u-cho-nam-2026",
+   "ngay": "2026",
+   "ten": "Cẩm nang thác Bản Giốc 2026: vé vào cửa 45.000 đ"
+  },
+  "bs_1": {
+   "url": "https://intour.vn/kinh-nghiem-du-lich/update-bang-gia-ve-cac-diem-tham-quan-tai-cao-bang-moi-nhat-1621.html",
+   "ngay": "",
+   "ten": "Intour: bảng giá vé tham quan Cao Bằng – Pác Bó 25.000 đ người lớn, trẻ dưới 1,2 m miễn phí"
+  },
+  "bs_2": {
+   "url": "https://dulich.pro.vn/tour-du-lich-thac-ban-gioc",
+   "ngay": "2026",
+   "ten": "Dulich.Pro.Vn (review 2026): động Ngườm Ngao 40.000 đ người lớn, 20.000 đ trẻ em"
+  }
+ },
+ "ds": [
+  {
+   "ten": "Thác Bản Giốc",
+   "kl": "doi",
+   "gia": 45000,
+   "n": "bg"
+  },
+  {
+   "ten": "Suối Lê Nin",
+   "kl": "trong_ve",
+   "cha": "Khu di tích Pác Bó"
+  },
+  {
+   "ten": "Pác Bó",
+   "kl": "giu",
+   "gia": 25000,
+   "n": "bs_1"
+  },
+  {
+   "ten": "Động Ngườm Ngao",
+   "kl": "giu",
+   "gia": 40000,
+   "tre": 20000,
+   "n": "bs_2"
+  }
+ ]
+}

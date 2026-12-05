@@ -1,0 +1,13 @@
+﻿buoc,nguon,dong_tho,dong_sau,ghi_chu
+1c TripAdvisor chuoi nguoi dung,zenodo 7967494,56836,3320,"nguoi co >=2 khach san (ca VN); 8,142 luot; trong 2 khung: 698 nguoi"
+1b TripAdvisor review (2 khung),zenodo 7967494,8367,8359,bo <30 ky tu + trung; tieng Viet 657
+1a TripAdvisor khach san (2 khung),zenodo 7967494,3910,140,loc theo toa do
+2 hienbm review khia canh,hienbm/tripadvisor_vietnam,18847,1551,chi review nhac ten 3 noi; bo 0 review trung voi Zenodo
+3 VLSP 2018 khach_san,visolex/VLSP2018-ABSA-Hotel,5600,5600,giu nguyen chia train/dev/test; nhan 1/2/3 -> tich_cuc/tieu_cuc/trung_tinh
+3 VLSP 2018 nha_hang,visolex/VLSP2018-ABSA-Restaurant,4751,4751,giu nguyen chia train/dev/test; nhan 1/2/3 -> tich_cuc/tieu_cuc/trung_tinh
+4 review nha hang,pqthinh232/...,32713,31483,bo <20 ky tu + trung; nhan_goc 0/1/2 giu nguyen (the du lieu khong ghi y nghia)
+5 khach san Da Nang co gia,trungtrandinh/hotel_danang_vietnam,7372,511,"chi 557 dong la ho so day du (phan con lai la bien the hoi-dap sinh tu dong); 511 khach san khac ten; gia khuyen mai trung vi 691,188 VND"
+6 bai bao du lich Nhan Dan,jasong03/nhandan_dulich,1129,246,"bai nhac ten 3 noi, >=200 ky tu"
+7 trang iVIVU (tour + luu tru),MartinDang/travel-dataset-chatbot,171688,2825,"30,363 trang khac nhau; giu trang nhac ten 3 noi ({'luu_tru': 2036, 'tour': 556, 'khac': 233}); BO 171,688 cau hoi-dap sinh tu dong"
+8a GeoNames dia danh,GeoNames VN.zip,67144,1637,trong 2 khung
+8b ten goi khac dia diem tour,Wikidata + GeoNames,90,25,dia diem tour trong 2 khung co it nhat 1 ten khac; TB 2.5 ten/dia diem
