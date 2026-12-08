@@ -78,8 +78,12 @@ with TestClient(main.app) as c:
     r = c.get(f"/api/dia_diem/{dn}", headers=H).json()
     kt("Dai Noi: gioi thieu 'Hoang thanh Hue'", (r.get("gioi_thieu") or {}).get("tieu_de") == "Hoàng thành Huế",
        r.get("gioi_thieu"))
-    so_anh_dn = len(r.get("anh_ds") or [])
+    # (07/12/2026) diem khong co anh that -> 1 ANH MINH HOA (anh diem cung loai, cung vung, minh_hoa=True) -> chi dem anh that
+    so_anh_dn = len([a for a in r.get("anh_ds") or [] if not a.get("minh_hoa")])
     kt("ANH_THEM=0: khong tim them (Dai Noi giu anh thu san)", so_anh_dn == len(dv.kp.anh_ds(dn)), so_anh_dn)
+    mh = [a for a in r.get("anh_ds") or [] if a.get("minh_hoa")]
+    kt("anh minh hoa: chi khi khong co anh that, ghi ten diem trong anh (khac diem nay)",
+       (not mh) if dv.kp.anh_ds(dn) else (len(mh) == 1 and mh[0].get("chup") and mh[0]["chup"] != r.get("ten")), mh)
 
     # 2b) TACH SONG HUONG (21/11/2026): "Song Huong" = dao bo song MIEN PHI (diem cu, chi so khong doi); "Di thuyen rong
     # tren song Huong" = diem them tinh (dia_diem_them_tinh.csv), gia CA THUYEN 700.000 d, an (chi xep khi nguoi dung chon)
@@ -168,8 +172,8 @@ with TestClient(main.app) as c:
             if not anh_them._dang_tai:
                 break
             time.sleep(0.25)
-        thieu = [m for n in r1["lich"]["ngay"] for m in n["muc"] if m.get("loai_nut") == "dia_danh" and not m.get("anh")
-                 and int(float(dv.b.dd[m["ma"]]["ma_dd"])) >= 0]
+        thieu = [m for n in r1["lich"]["ngay"] for m in n["muc"] if m.get("loai_nut") == "dia_danh"
+                 and (not m.get("anh") or m["anh"].get("minh_hoa")) and int(float(dv.b.dd[m["ma"]]["ma_dd"])) >= 0]
         kt("lich: diem thieu anh -> da tai ngam vao luu dem", thieu and all(
             str(int(float(dv.b.dd[m["ma"]]["ma_dd"]))) in anh_them._doc() for m in thieu), [m["ten"] for m in thieu])
         r2 = c.post("/api/mot_cau", json=cau_, headers=H).json()
@@ -180,7 +184,7 @@ with TestClient(main.app) as c:
         anh_them._bo_nho = {}
         r = c.get(f"/api/dia_diem/{dn}", headers=H)
         kt("Commons: loi mang -> trang chi tiet van 200, giu anh thu san", r.status_code == 200 and
-           len(r.json().get("anh_ds", [])) == len(dv.kp.anh_ds(dn)), r.status_code)
+           len([a for a in r.json().get("anh_ds", []) if not a.get("minh_hoa")]) == len(dv.kp.anh_ds(dn)), r.status_code)
     finally:
         anh_them.requests.get = get_cu
         os.environ["ANH_THEM"] = "0"

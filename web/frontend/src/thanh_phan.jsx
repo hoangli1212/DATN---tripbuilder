@@ -25,6 +25,8 @@ export function Chips({ ds = [], toi_da = 4 }) {
 export const anhRong = (u, w) => (!u ? u : /[?&]width=\d+/.test(u) ? u.replace(/([?&]width=)\d+/, `$1${w}`) : `${u}${u.includes("?") ? "&" : "?"}width=${w}`);
 // tac gia Commons co the chua cu phap wiki "[//commons... User:Ten Ten]" -> chi lay ten
 export const tacGia = (s) => String(s || "").replace(/\[\/\/\S+\s+([^\]]+)\]/g, "$1").replace(/<[^>]+>/g, "").trim() || "Wikimedia Commons";
+// ANH MINH HOA (07/12/2026): diem khong co anh that -> may chu gui anh that cua diem cung loai, cung vung (minh_hoa, chup)
+export const chuMinhHoa = (a) => `${_t("Ảnh minh họa")}: ${_t("chụp")} ${a.chup}, ${_t("không phải ảnh nơi này")}`;
 export function Anh({ anh, bieu_tuong = "📍", ten, cao = 150 }) {
   const [loi, datLoi] = useState(false);
   if (!anh || loi) {
@@ -36,7 +38,8 @@ export function Anh({ anh, bieu_tuong = "📍", ten, cao = 150 }) {
   }
   return (
     <div className="anh" style={{ height: cao }}>
-      <img src={anh.url} alt={ten} loading="lazy" onError={() => datLoi(true)} />
+      <img src={anh.url} alt={anh.minh_hoa ? chuMinhHoa(anh) : ten} loading="lazy" onError={() => datLoi(true)} />
+      {anh.minh_hoa && <span className="anh-minh-hoa" title={chuMinhHoa(anh)}>{_t("Ảnh minh họa")}</span>}
       <a className="anh-nguon" href={anh.trang} target="_blank" rel="noreferrer" title={`${anh.tac_gia}, ${anh.giay_phep}`}>
         ©
       </a>
@@ -74,7 +77,9 @@ export function BoAnh({ ds = [], ten, bieu_tuong = "📍", cao = 280 }) {
           </>
         )}
       </div>
+      {a.minh_hoa && <span className="anh-minh-hoa">{_t("Ảnh minh họa")}</span>}
       <p className="bo-anh-nguon nho">
+        {a.minh_hoa && <><b>{chuMinhHoa(a)}.</b>{" "}</>}
         <BT e="📷" /> {a.tac_gia || "Wikimedia Commons"}, {a.giay_phep},{" "}
         <a href={a.trang} target="_blank" rel="noopener noreferrer">{_t("Wikimedia Commons")}</a>
       </p>

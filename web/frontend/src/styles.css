@@ -203,6 +203,13 @@ button.the:hover, .the-vung:hover, .the-dd:hover { border-color: var(--chinh); }
 .anh { position: relative; width: 100%; background: var(--mat-2); overflow: hidden; }
 .anh img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .anh-trong { display: grid; place-items: center; font-size: 2.4rem; background: var(--mat-2); }
+/* ANH MINH HOA (07/12/2026): anh that cua diem cung loai, cung vung - ghi ro, khong de nguoi xem tuong anh cua noi nay */
+.anh-minh-hoa {
+  position: absolute; left: 6px; bottom: 6px; z-index: 2; padding: 2px 7px; border-radius: 4px; font-size: 0.72rem;
+  font-weight: 600; color: #fff; background: rgba(0,0,0,.62); pointer-events: auto;
+}
+.bo-anh { position: relative; }
+.bo-anh > .anh-minh-hoa { top: 8px; bottom: auto; left: 8px; }
 .anh-nguon {
   position: absolute; right: 6px; bottom: 6px; z-index: 2; width: 20px; height: 20px; border-radius: 50%;
   display: grid; place-items: center; font-size: 0.7rem; text-decoration: none; color: #fff; background: rgba(0,0,0,.4);
@@ -2327,3 +2334,21 @@ h3 { font-size: 1.28rem; line-height: 1.2; }
 .tv-may-bay { margin: 8px 0; }
 .tv-luu-y { margin-top: 12px; }
 .tv-tu-lich { margin: 10px 0 0; }
+
+/* (07/12/2026) Them diem vuot ngan sach / kin gio: moi phuong an la 1 dong so sach - ten + tong ben phai (chu so deu cot),
+   chi tiet + "trong ngan sach / vuot X" dong duoi; vuot to do --nhan nhu dai ngan sach */
+.htd-mo { margin: 0 0 12px; }
+.htd-ds { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.htd-pa { width: 100%; display: grid; grid-template-columns: 1fr auto; column-gap: 12px; row-gap: 3px; align-items: baseline;
+  text-align: left; padding: 10px 12px; border: 1px solid var(--vien); border-radius: 8px; background: var(--mat); cursor: pointer; }
+.htd-pa:hover:not(:disabled) { border-color: var(--chinh); background: var(--chinh-nhat); }
+.htd-pa:disabled { cursor: progress; opacity: .6; }
+.htd-nhan { font-weight: 700; }
+.htd-tong { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
+.htd-ct { min-width: 0; }
+.htd-so { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.htd-so-vuot { color: var(--nhan); font-weight: 600; }
+.htd-chu { margin: 10px 0 0; }
+.htd-cuoi { display: flex; justify-content: flex-end; align-items: center; gap: 12px; margin-top: 14px; }
+.htd-cho { margin: 0; }
+@media (pointer: coarse) { .htd-pa { min-height: 44px; } }

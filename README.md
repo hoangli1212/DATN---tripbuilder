@@ -30,7 +30,8 @@ Chạy mọi lệnh từ thư mục `tripbuilder` (trừ khi ghi khác). **Cài 
 | `thu_thap/` | **Thu thập dữ liệu**: tour 11 công ty, OSM, OSRM, Wikidata / Wikipedia / Wikivoyage, Commons (gồm ảnh Wikidata P18 cho thẻ địa điểm – `anh_wikidata_p18.py`), YFCC, khí hậu Open-Meteo |
 | `xu_ly/` | **Tiền xử lý và tạo dữ liệu**: tour → chuỗi địa điểm, bộ toàn quốc, rà soát địa điểm, `tao_dia_diem_toan_quoc_app.py` (dữ liệu địa điểm của app) |
 | `thu_vien/` | Thư viện lõi dùng chung (chỉ để import) |
-| `bao_cao/` | Vẽ biểu đồ, kế hoạch thử nghiệm người dùng |
+| `bao_cao/` | Bản báo cáo cuối cùng (`BAOCAO_TruongPhiHoang_v3.docx`, `.pdf`) và video giới thiệu `video/Gioi_thieu_DiDauDay_v6.mp4` (4:56, kèm phụ đề `.srt`) |
+| `deploy/` | Chạy app công khai qua Cloudflare Tunnel: `cloudflare/chay_cong_khai.bat` (Docker, CSDL riêng); `docker/` đóng gói image |
 | `du_lieu_train/` | **Dữ liệu dùng để train và đánh giá mô hình** |
 | | `toan_quoc/`: `hanh_trinh.csv` + `luot_ghe.csv` (13.000 hành trình tour / ảnh, cột `tap` A/B/C), `luot_ghe_gio_tour.csv`, `chuoi_vung_tripadvisor.csv` (lựa chọn vùng của khách TripAdvisor), `cau_mo_ta.jsonl` (câu mô tả tour đã che tên, train/val/test), `tai_lieu_dia_diem.jsonl`, `ban_thuc/` (nhật ký bán thực) |
 | | `tour_vn/`, `tour_vn2/`: chuỗi địa điểm tour + câu hỏi (hướng 1, hướng 2) · `ba_vung/`: bộ 3 vùng (hành trình, câu hỏi, bộ train cosine) · `yfcc/`: hành trình ảnh YFCC theo thành phố |
@@ -55,7 +56,8 @@ Danh sách đầy đủ ở `.gitignore`. Sau khi clone cần chuẩn bị:
 - **Dữ liệu người dùng của app** (`ung_dung/du_lieu_app/`: tài khoản, phiên đăng nhập, ảnh nhật ký, sao lưu CSDL) không đưa lên. App tự tạo thư mục và CSDL trống khi chạy lần đầu.
   - 694 sửa giá do quản trị nhập (12/2026) nằm trong `tai_khoan.db` nên cũng không có trong repo. Hồ sơ sửa giá ở `results/kiem_tra_gia_12_2026/`.
 - **Dữ liệu tour gốc** (`data_tour/`: nguyên văn lịch trình từ trang các công ty du lịch) không công bố lại. Thu thập lại bằng các script trong `thu_thap/`. Dữ liệu đã xử lý ở `data_vn/` và `du_lieu_train/` vẫn có trong repo.
-- **Sản phẩm thí nghiệm** app không dùng: 5 mô hình nhúng so sánh (gte, halong, phobert_A, dvt, bkai), `results/_diem_vong3`, `results/_diem_cosine`, các bản báo cáo cũ `bao_cao/ban_truoc_*`. Chỉ cần khi chạy lại các so sánh trong `train/huong2_cosine`.
+- **Sản phẩm thí nghiệm** app không dùng: 5 mô hình nhúng so sánh (gte, halong, phobert_A, dvt, bkai), `results/_diem_vong3`, `results/_diem_cosine`. Chỉ cần khi chạy lại các so sánh trong `train/huong2_cosine`.
+- **Bản nháp báo cáo và script tạo tệp báo cáo** (tạo Word, vẽ hình, chụp màn hình, dựng video; các chương rời, bản cũ): chỉ giữ trên máy. `bao_cao/` trên GitHub chỉ có bản cuối cùng.
 
 ## Chạy ứng dụng
 
@@ -105,7 +107,7 @@ python train\danh_gia_app\danh_gia_test4.py              (hiểu sở thích tr�
 
 Ứng dụng tự bật danh mục mở rộng (`MO_RONG=1` trong `web/backend/dich_vu.py`, `ung_dung/app_vn.py`); các script đánh giá mặc định tắt nên kết quả đã báo cáo không đổi. Giao diện web còn có: sửa kết quả hiểu câu bằng chip, đề xuất ghép tuyến khi vùng ít điểm, tìm và thêm nơi bất kỳ, chế độ trong chuyến (lập lại phần còn lại hôm nay).
 
-**Thử nghiệm với người dùng:** tab **⚖️ So sánh hai lịch** của giao diện web (so sánh mù 2 lịch + phiếu khảo sát SUS); quy trình ở `bao_cao/ke_hoach_thu_nghiem_nguoi_dung.md`.
+**Thử nghiệm với người dùng:** tab **⚖️ So sánh hai lịch** của giao diện web (so sánh mù 2 lịch + phiếu khảo sát SUS); kịch bản ở `results/kich_ban_thu_nguoi_dung.md`.
 
 **Giao diện web mới (ViteJS + FastAPI)** – dùng lại toàn bộ mô hình và bộ lập lịch của `ung_dung/`; cách cài và chạy
 trong [web/README.md](web/README.md). Bản đóng gói chạy ở một cổng:
@@ -114,6 +116,12 @@ trong [web/README.md](web/README.md). Bản đóng gói chạy ở một cổng:
 cd web\frontend && npm run build
 cd ..\backend && ..\..\.venv\Scripts\python.exe -m uvicorn main:app --port 8000     → http://localhost:8000
 ```
+
+**Mở app ra Internet (miễn phí, không cần tài khoản):** chạy `deploy\cloudflare\chay_cong_khai.bat`. Script dựng image Docker
+từ `deploy\docker\tao_goi.py`, chạy app với CSDL riêng (không ghi vào `ung_dung\du_lieu_app`), rồi mở Cloudflare Tunnel và in
+địa chỉ `https://….trycloudflare.com`. Địa chỉ đổi mỗi lần chạy, máy phải bật trong lúc dùng. Cần Docker Desktop, `cloudflared`
+và tệp `deploy\cloudflare\.env` (`QT_EMAIL`, `QT_MAT_KHAU` – không đưa lên GitHub); khóa Groq / WeatherAPI lấy từ biến môi
+trường Windows. `chay_cong_khai.bat cap_nhat` dựng lại sau khi sửa code; `tat_cong_khai.bat` để tắt.
 
 ## Chạy lại train / đánh giá (ví dụ)
 

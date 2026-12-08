@@ -43,3 +43,19 @@ bao_cao/ban_truoc_*/
 data_tour/
 # ---- Cache anh thu nho (thu_thap/anh_nhan_dien.py tai lai khi chay)
 data_vn/toan_quoc/_anh_nhan_dien_cache/
+
+# ---- Bao cao (08/12/2026): GitHub chi giu ban cuoi cung + video gioi thieu moi nhat.
+#      Script tao Word / ve hinh, chuong rieng, ban nhap, thu muc hinh, video cu: chi giu tren may.
+bao_cao/*
+!bao_cao/BAOCAO_TruongPhiHoang_v3.docx
+!bao_cao/BAOCAO_TruongPhiHoang_v3.pdf
+!bao_cao/video/
+bao_cao/video/*
+!bao_cao/video/Gioi_thieu_DiDauDay_v6.mp4
+!bao_cao/video/Gioi_thieu_DiDauDay_v6.srt
+# script chi de ve hinh cho bao cao
+train/huong2_cosine/bao_cao_vong3.py
+train/huong2_cosine/bieu_do_*.py
+# ban sao luu du lieu tren may
+ung_dung/_sao_luu_*/
+data_vn/**/_*_truoc_*.csv

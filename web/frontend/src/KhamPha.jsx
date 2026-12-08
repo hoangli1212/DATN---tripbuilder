@@ -240,12 +240,13 @@ export default function KhamPha({ ch, bao }) {
     }
   }
 
-  async function hanhDong(loai, ma, i_ngay) {
+  async function hanhDong(loai, ma, i_ngay, them = {}) {
     datBan(true);
     try {
-      const r = await api.hanhDong({ loai, ma, i_ngay, so_thich });
+      const r = await api.hanhDong({ loai, ma, i_ngay, so_thich, ...them });
       if (r.lich) datLich(r.lich);
-      bao(r.thong_bao);
+      if (r.thong_bao) bao(r.thong_bao);
+      return r;
     } catch (e) {
       bao(e.message, "loi");
     } finally {
@@ -469,7 +470,7 @@ export default function KhamPha({ ch, bao }) {
                 <div className="da-chon-anh">
                   {da_chon.map((d) => (
                     <button key={d.ma} type="button" className="da-chon-muc" onClick={() => ct?.moChiTiet(d.ma)}
-                            title={_t("Xem chi tiết")}>
+                            title={d.anh?.minh_hoa ? `${_t("Xem chi tiết")} (${_t("Ảnh minh họa")}: ${_t("chụp")} ${d.anh.chup})` : _t("Xem chi tiết")}>
                       {d.anh?.url ? <img src={d.anh.url} alt="" loading="lazy" onError={(e) => (e.currentTarget.style.visibility = "hidden")} />
                         : <BT e={d.bieu_tuong || "📍"} />}
                       <span>{d.ten}</span>

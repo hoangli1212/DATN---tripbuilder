@@ -1202,6 +1202,8 @@ class TroLy:
         # (03/12/2026) tra TUYEN + SO NGAY THAT de mo hinh khong noi "da them Hue" khi lich khong co Hue
         return {"da_lam": r.get("ket_qua", []), "phan_chua_hieu": r.get("khong_hieu", []),
                 "diem_den_sau_khi_sua": [t["ten"] for t in lich.get("tuyen", [])], "so_ngay": lich.get("so_ngay"),
+                # (07/12/2026) thieu so_nguoi -> mo hinh tu doan "1 người" khi tom tat lich vua sua
+                "so_nguoi": lich.get("so_nguoi"), "ngay_bat_dau": lich.get("ngay_bat_dau"),
                 "tong_chi_phi": round(float(lich.get("tong", 0))), "ngan_sach": lich.get("ngan_sach"),
                 "canh_bao": (lich.get("canh_bao") or [])[:2],
                 "diem_yeu_cau_khong_xep_duoc": lich.get("khong_xep") or [],

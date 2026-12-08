@@ -1,0 +1,29 @@
+# Moi truong CHAY APP trong image Docker (Linux, Python 3.12) - cung phien ban requirements.txt da kiem thu.
+# Bo: streamlit / plotly (giao dien cu), playwright / httpx2 (kiem thu), faster-whisper / av (giong noi may chu, ASR_BAT tat).
+fastapi==0.162.0
+starlette==1.8.0
+uvicorn==0.54.0
+pydantic==2.14.2
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+lightgbm==4.7.0
+ortools==9.15.6755
+requests==2.34.2
+slowapi==0.1.10
+holidays==0.109
+sse-starlette==3.7.0
+pywebpush==2.5.0
+apscheduler==3.11.3
+authlib==1.9.10
+httpx==0.28.1
+trafilatura==2.3.1
+underthesea==9.5.0
+sentry-sdk==2.75.0
+defusedxml==0.7.1
+pillow==12.3.0
+onnxruntime==1.32.0
+itsdangerous==2.2.0        # starlette SessionMiddleware (dang nhap Google) - phu thuoc ngam, .venv co san
+python-multipart==0.0.33   # FastAPI UploadFile / Form (anh nhat ky, GPX / KML, ICS)

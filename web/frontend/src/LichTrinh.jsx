@@ -158,9 +158,10 @@ function AnhNho({ x, onMo }) {
   const [loi, datLoi] = useState(false);
   return (
     <button type="button" className={`dd-anh${!x.anh || loi ? " trong" : ""}`} onClick={onMo}
-            title={_t("Xem ảnh, giới thiệu và đánh giá")} aria-label={`${_t("Xem chi tiết")} ${x.ten}`}>
+            title={x.anh?.minh_hoa ? `${_t("Ảnh minh họa")}: ${_t("chụp")} ${x.anh.chup}, ${_t("không phải ảnh nơi này")}`
+              : _t("Xem ảnh, giới thiệu và đánh giá")} aria-label={`${_t("Xem chi tiết")} ${x.ten}`}>
       {x.anh && !loi ? <img src={x.anh.url} alt="" loading="lazy" onError={() => datLoi(true)} /> : <BT e={x.bieu_tuong} />}
-      <span className="dd-anh-nhan">{x.so_anh > 1 ? <><BT e="📷" /> {x.so_anh}</> : _t("Chi tiết")}</span>
+      <span className="dd-anh-nhan">{x.anh?.minh_hoa && !loi ? _t("Ảnh minh họa") : x.so_anh > 1 ? <><BT e="📷" /> {x.so_anh}</> : _t("Chi tiết")}</span>
     </button>
   );
 }
@@ -1167,7 +1168,61 @@ function SuaBangCau({ onDoiLich, bao }) {
   );
 }
 
-export default function LichTrinh({ lich, ban: ban_ngoai, onHanhDong, onChot, onLamMoi, onGhep, onLapLai, bao, id_luu, onDaLuu,
+// (07/12/2026) Bam "Thêm vào lịch" ma diem khong vua ngan sach / kin gio -> may chu tra xac_nhan (CHUA doi lich):
+// nguoi dung chon xep lai trong ngan sach, ha muc khach san + an, hoac chap nhan vuot; "Giữ lịch cũ" la dong hop.
+function HopThemDiem({ xn, ban, onChon, onDong }) {
+  const ns = xn.ngan_sach;
+  const thay = (s, d) => Object.entries(d).reduce((r, [k, v]) => r.replaceAll(`{${k}}`, v), _t(s));
+  const chi_tiet = (p) => [
+    thay("Vào ngày {n}", { n: p.ngay }),
+    ...(p.doi || []),
+    p.bo?.length ? thay("bỏ bớt {ds}", { ds: p.bo.join(", ") }) : null,
+    p.them?.length ? thay("thay bằng {ds}", { ds: p.them.join(", ") }) : null,
+  ].filter(Boolean).join("; ") + ".";
+  const tien_ = xn.van_de === "tien";
+  const pa = [
+    xn.xep_lai && { k: "xep_lai", nhan: tien_ ? "Xếp lại trong ngân sách" : "Xếp lại, bỏ bớt điểm khác", p: xn.xep_lai },
+    xn.ha_muc && { k: "ha_muc", nhan: "Hạ mức khách sạn, ăn uống", p: xn.ha_muc },
+    xn.vuot && { k: "vuot", nhan: "Vẫn thêm, chấp nhận vượt ngân sách", p: xn.vuot },
+  ].filter(Boolean);
+  return (
+    <HopThoai tieu_de={thay(tien_ ? "Thêm {ten} sẽ vượt ngân sách" : "Thêm {ten} cần bỏ bớt điểm khác", { ten: xn.ten })}
+              onDong={ban ? null : onDong} rong={520} lop="them-diem">
+      <p className="htd-mo">
+        {tien_
+          ? thay("Lịch đang tính {cu} trên ngân sách {ns}; riêng đi lại và vé tới {ten} khoảng {toi}. Chọn cách xếp:",
+                 { cu: tien(xn.tong_cu), ns: tien(ns), ten: xn.ten, toi: tien(xn.tien_toi) })
+          : _t("Ngân sách vẫn đủ nhưng các ngày đã kín giờ. Chọn cách xếp:")}
+      </p>
+      <ul className="htd-ds">
+        {pa.map(({ k, nhan, p }) => {
+          const vuot = p.tong - ns;
+          return (
+            <li key={k}>
+              <button className={"htd-pa" + (k === "vuot" ? " htd-vuot" : "")} disabled={ban} onClick={() => onChon(k)}>
+                <span className="htd-nhan">{_t(nhan)}</span>
+                <span className="htd-tong">{tien(p.tong)}</span>
+                <span className="htd-ct nho">{chi_tiet(p)}</span>
+                <span className={"htd-so nho" + (vuot > 0 ? " htd-so-vuot" : "")}>
+                  {vuot > 0 ? thay("vượt {x}", { x: tien(vuot) }) : _t("trong ngân sách")}
+                </span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+      {tien_ && !xn.xep_lai && xn.ly_do_xep_lai && (
+        <p className="htd-chu nho">{thay("Không xếp lại được trong ngân sách: {ly}.", { ly: xn.ly_do_xep_lai })}</p>
+      )}
+      <div className="htd-cuoi">
+        {ban && <span className="nho" role="status">{_t("Đang áp dụng…")}</span>}
+        <button className="nut nut-vien" disabled={ban} onClick={onDong}>{_t("Giữ lịch cũ")}</button>
+      </div>
+    </HopThoai>
+  );
+}
+
+export default function LichTrinh({ lich, ban: ban_ngoai, onHanhDong: onHanhDongGoc, onChot, onLamMoi, onGhep, onLapLai, bao, id_luu, onDaLuu,
                                     phien_ban, onTaiBanMoi,
                                     onDoiLich, so_thich = [], link_chia_se = null, onSuaNhanh }) {
   const [ngay, datNgay] = useState(0);
@@ -1191,8 +1246,28 @@ export default function LichTrinh({ lich, ban: ban_ngoai, onHanhDong, onChot, on
     useSensor(TouchSensor, { activationConstraint: { delay: 180, tolerance: 8 } }),   // cham giu ⠿ roi keo
     useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates }),
   );
+  const [xac_nhan, datXacNhan] = useState(null);         // phuong an khi them diem vuot ngan sach / kin gio
+  useEffect(() => datXacNhan(null), [lich]);
   const ban = ban_ngoai || !!dang;
   const bao_ = bao || (() => {});
+  // moi lan goi "them" deu qua day: may chu tra xac_nhan -> mo hop chon phuong an thay vi bao loi / tu vuot
+  const [cho_them, datChoThem] = useState(false);       // may chu dang thu cac cach xep (co the ~30 giay)
+  const onHanhDong = onHanhDongGoc && (async (loai, ma, i_ngay, them) => {
+    const hen = loai === "them" && !them?.chon ? setTimeout(() => datChoThem(true), 1200) : null;
+    try {
+      const r = await onHanhDongGoc(loai, ma, i_ngay, them);
+      if (r?.xac_nhan) datXacNhan({ ...r.xac_nhan, i_ngay });
+      return r;
+    } finally {
+      if (hen) clearTimeout(hen);
+      datChoThem(false);
+    }
+  });
+  const chonThem = async (chon) => {
+    const x = xac_nhan;
+    const r = await onHanhDong("them", x.ma, x.i_ngay, { chon });
+    if (!r?.xac_nhan) datXacNhan(null);           // xong, hoac loi (vd phuong an het han) -> dong hop
+  };
   if (!lich) return null;
   if (lich.loi) {
     return (
@@ -1498,8 +1573,8 @@ export default function LichTrinh({ lich, ban: ban_ngoai, onHanhDong, onChot, on
         <section className="ke">
           <div className="ke-dau">
             <h2>{boBieuTuong(_t("➕ Gợi ý thêm cho lịch này"))}</h2>
-            <p className="nho">người đến các điểm trong lịch của bạn cũng hay ghé những nơi này – app tự sắp lại giờ và giữ
-              trong ngân sách</p>
+            <p className="nho">người đến các điểm trong lịch của bạn cũng hay ghé những nơi này – app tự sắp lại giờ; nếu
+              vượt ngân sách sẽ hỏi bạn chọn cách xếp</p>
           </div>
           <div className="luoi luoi-4">
             {lich.goi_y_them.map((d) => (
@@ -1625,6 +1700,14 @@ export default function LichTrinh({ lich, ban: ban_ngoai, onHanhDong, onChot, on
         Giá vé, giờ mở cửa, chi phí ăn ở là thông tin tra cứu hoặc ước lượng (có ghi mức tin cậy) – hãy kiểm tra lại trước
         khi đi.
       </p>
+      {xac_nhan && <HopThemDiem xn={xac_nhan} ban={ban} onChon={chonThem} onDong={() => datXacNhan(null)} />}
+      {cho_them && !xac_nhan && (
+        <HopThoai tieu_de={_t("Đang tìm cách xếp điểm mới")} rong={520} lop="them-diem">
+          <p className="htd-cho" role="status">
+            {_t("App thử vài cách xếp lại giờ, đi lại và chi phí cho cả chuyến – có thể mất nửa phút.")}
+          </p>
+        </HopThoai>
+      )}
     </div>
   );
 }

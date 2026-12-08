@@ -156,6 +156,10 @@ with TestClient(main.app) as c:
     kt("ham phuong_an_mua: chi diem trong nha -> None", GT.phuong_an_mua(dv, chi_trong, "hue", 0) is None)
     ma_them = co_pa[0]["phuong_an_mua"]["ds"][0]["ma"] if co_pa else None
     r = c.post("/api/hanh_dong", json={"loai": "them", "ma": ma_them, "i_ngay": co_pa[0]["so"] - 1 if co_pa else 0}, headers=H2)
+    xn = r.json().get("xac_nhan")
+    if xn:                                   # (07/12/2026) diem them vuot ngan sach -> hop xac nhan; chon 1 phuong an
+        r = c.post("/api/hanh_dong", json={"loai": "them", "ma": ma_them, "chon": "xep_lai" if xn.get("xep_lai") else "vuot"},
+                   headers=H2)
     kt("➕ them diem trong nha vao lich", r.status_code == 200 and ma_them in {m["ma"] for n in r.json()["lich"]["ngay"]
                                                                             for m in n["muc"] if m.get("loai_nut") == "dia_danh"},
        r.text[:200])

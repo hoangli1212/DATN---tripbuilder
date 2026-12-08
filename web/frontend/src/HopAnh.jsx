@@ -25,7 +25,7 @@ export default function HopAnh({ ds, i = 0, ten, onDong }) {
         src: a.url,
         alt: `${ten} – ${_t("ảnh")} ${k + 1}`,
         title: ten,
-        description: a.mo_ta ?? bt(`📷 ${a.tac_gia || "Wikimedia Commons"}${a.giay_phep ? `, ${a.giay_phep}` : ""}, Wikimedia Commons`),
+        description: a.mo_ta ?? bt(`${a.minh_hoa ? `${_t("Ảnh minh họa")}: ${_t("chụp")} ${a.chup}, ${_t("không phải ảnh nơi này")}. ` : ""}📷 ${a.tac_gia || "Wikimedia Commons"}${a.giay_phep ? `, ${a.giay_phep}` : ""}, Wikimedia Commons`),
       }))}
       plugins={mot ? [Captions, Zoom] : [Captions, Counter, Zoom]}
       carousel={{ finite: mot }}

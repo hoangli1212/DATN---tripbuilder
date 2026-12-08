@@ -426,11 +426,65 @@ class DichVu:
         d = self.b.dd[k]
         khop = self.kp.khop(k, thich)
         return dict(ma=int(k), ten=d["ten"], nhom=d["nhom"], bieu_tuong=BIEU_TUONG.get(d["nhom"], "📍"),
-                    vung=d["vung"], ten_vung=self.vung.get(d["vung"], d["vung"]), anh=self._anh_lich(k, [])[0],
+                    vung=d["vung"], ten_vung=self.vung.get(d["vung"], d["vung"]),
+                    anh=self._anh_lich(k, [])[0] or self.anh_minh_hoa(k),
                     gia=sach(self.b.gia_1(k, "viet")) or 0, **self.don_vi_gia(k),
                     chips=[dict(chu=f"{THE_CHU_DE.get(t, '')} {t}", loai="hop") for t in khop]
                     + [dict(chu=c, loai=l) for c, l in chips if l != "hop"],
                     lat=sach(d.get("lat")), lon=sach(d.get("lon")))
+
+    def anh_minh_hoa(self, k):
+        """ANH MINH HOA (07/12/2026) cho diem KHONG co anh that nao (Commons / Wikidata / anh bo sung deu khong co): anh
+        THAT cua mot diem CUNG LOAI (nhom) trong CUNG VUNG (5 diem pho bien nhat co anh, chon theo k cho do lap lai), khong
+        co thi anh bia vung. Danh dau minh_hoa=True + chup=<ten diem trong anh> -> giao dien ghi ro "Ảnh minh họa, không
+        phải ảnh nơi này". Khong dung cho logic chon diem (chi hien thi)."""
+        if not 0 <= k < len(self.b.dd):
+            return None
+        d = self.b.dd[k]
+        dem_ = self.__dict__.setdefault("_anh_mh_dem", {})
+        kieu = lambda j: str(self.b.dd[j]["ten"]).split(" ")[0].lower()   # noqa: E731 - "bãi", "thác", "chùa", "hòn"...
+        khoa = (d["vung"], d.get("nhom"), kieu(k))
+        if khoa not in dem_:
+            try:
+                pb = [j for j in self.kp.pho_bien(d["vung"], n=200) if self.kp.anh_cua(j)]
+                cung = [j for j in pb if self.b.dd[j].get("nhom") == d.get("nhom")]
+                # uu tien CUNG KIEU theo tu dau ten (bai bien -> anh bai bien), roi cung nhom, roi anh bia vung
+                ung = [j for j in cung if kieu(j) == kieu(k)][:5] or cung[:5] or pb[:1]
+                if not ung:                                      # vung chua co anh nao (vd Khe Sanh) -> vung GAN NHAT co anh
+                    ung = self._anh_vung_gan(d["vung"], d.get("nhom"))
+            except Exception:                                    # noqa: BLE001 - anh la phu
+                ung = []
+            dem_[khoa] = ung
+        ung = [j for j in dem_[khoa] if j != k]
+        if not ung:
+            return None
+        j = ung[k % len(ung)]
+        dj = self.b.dd[j]
+        chup = dj["ten"] if dj["vung"] == d["vung"] else f'{dj["ten"]} ({self.vung.get(dj["vung"], dj["vung"])})'
+        return dict(self.kp.anh_cua(j), minh_hoa=True, chup=chup)
+
+    def _anh_vung_gan(self, v, nhom):
+        """[diem co anh] o vung GAN NHAT (tam cac diem) co anh: uu tien cung nhom."""
+        def tam(vg):
+            xs = [(self.b.dd[j]["lat"], self.b.dd[j]["lon"]) for j in self.kp.ung_vien(vg)]
+            xs = [(float(a), float(b_)) for a, b_ in xs if a == a and b_ == b_]
+            return (sum(a for a, _ in xs) / len(xs), sum(b_ for _, b_ in xs) / len(xs)) if xs else None
+        t0 = tam(v)
+        if t0 is None:
+            return []
+        xa = []
+        for vg in self.vung:
+            if vg == v:
+                continue
+            t1 = tam(vg)
+            if t1:
+                xa.append(((t1[0] - t0[0]) ** 2 + (t1[1] - t0[1]) ** 2, vg))
+        for _, vg in sorted(xa):
+            pb = [j for j in self.kp.pho_bien(vg, n=200) if self.kp.anh_cua(j)]
+            if pb:
+                cung = [j for j in pb if self.b.dd[j].get("nhom") == nhom]
+                return cung[:3] or pb[:1]
+        return []
 
     def anh_vung(self, v):
         """anh BIA cua vung (01/12/2026 - dau trang lich trinh): cung cach the vung o Kham pha (anh dau tien trong cac
@@ -1193,11 +1247,114 @@ class DichVu:
                 gom.setdefault(l_, []).append(str(i + 1))
         return "; ".join(f"ngày {', '.join(d)}: {l_}" for l_, d in gom.items())
 
-    def hanh_dong(self, ph, loai, ma, i_ngay=0, thich=(), luu=True):
-        """luu = False khi goi tu sua_bang_cau (cau sua da ghi 1 buoc hoan tac cho ca cau)."""
+    def _chon_them(self, ph, ma, chon, thich, luu=True):
+        """Ap dung phuong an nguoi dung chon trong hop "Them diem nay se vuot ngan sach" (07/12/2026):
+        chon = 'xep_lai' (giu diem moi + diem nguoi dung chon, bo lap lich bo / thay diem khac cho vua ngan sach),
+        'ha_muc' (giu cac diem, ha khach san + an uong 1 bac cho vua ngan sach)
+        hoac 'vuot' (giu nguyen cac diem, chap nhan vuot). Phuong an da tinh san o hanh_dong(hoi_vuot=True)."""
+        b = self.b
+        cx = getattr(ph, "cho_them", None)
+        if not cx or cx["ma"] != ma or cx["kq_cu"] is not ph.kq or not cx.get(chon):
+            raise ValueError("Phương án này đã hết hạn vì lịch vừa thay đổi – hãy bấm thêm điểm lại")
+        kq_moi, yc_moi, vuot = cx[chon]
+        ph.cho_them = None
+        ten = b.dd[ma]["ten"]
+        if luu:
+            self._ghi_lich_su(ph, "thêm " + ten)
+        self._luu_lich(ph, kq_moi, yc_moi, *cx["tuyen"])
+        moi = {x["ma"]: i for i, n_ in enumerate(kq_moi["ngay"]) for x in n_["lich"] if x.get("loai_nut") == "dia_danh"}
+        mat = [b.dd[k]["ten"] for k in cx["cu"] if k not in moi]
+        vao = [b.dd[k]["ten"] for k in moi if k not in cx["cu"] and k != ma]
+        tb = (f"Đã thêm {ten} vào ngày {moi[ma] + 1}" + (f"; bỏ bớt: {', '.join(mat)}" if mat else "")
+              + (f"; thay bằng: {', '.join(vao)}" if vao else ""))
+        if chon == "xep_lai":
+            tb += " – lịch vẫn trong ngân sách."
+        elif chon == "ha_muc":
+            ha = cx.get("ha") or {}
+            doi = (([f"khách sạn {HANG_KS[ha['hang_ks']]}"] if "hang_ks" in ha else [])
+                   + ([f"ăn {MUC_AN[ha['muc_an']].lower()}"] if "muc_an" in ha else []))
+            tb += f" – đổi sang {', '.join(doi)} nên lịch vẫn trong ngân sách."
+        else:
+            tb += (f" – bạn chọn vượt ngân sách khoảng {_so_tien(vuot)}." if vuot and vuot > 0
+                   else " – dùng thêm phần tiền dự phòng của chuyến.")
+        return dict(thong_bao=tb, lich=self.ket_qua(ph, thich))
+
+    def _de_xuat_them(self, ph, ma, yc_moi, y_v, kq_v, nd, cu_ds, tuyen, luu, dat):
+        """Diem nguoi dung bam them KHONG xep duoc ma van giu du cac diem dang co -> tinh san cac phuong an, CHUA doi lich:
+          xep_lai: chi bat buoc diem nguoi dung da chon + diem moi -> bo lap lich tu bo / thay diem khac (trong ngan sach);
+          ha_muc:  (chi khi thieu TIEN) giu cac diem, ha khach san + an uong 1 bac cho vua ngan sach;
+          vuot:    (chi khi thieu TIEN) cho diem moi vuot ngan sach (kq_v - cach cu cua cau "thêm X").
+        van_de = 'tien' (thieu tien) | 'gio' (du tien, chi thieu gio trong ngay -> chi hoi bo bot diem khac).
+        Tra 'xac_nhan' de giao dien hoi; phuong an luu o ph.cho_them, ap dung bang hanh_dong(chon=...)."""
+        b = self.b
+        ten = b.dd[ma]["ten"]
+        ns = float(yc_moi.ngan_sach)
+        # (07/12/2026) phuong an hop le = giu DU diem nguoi dung chon dang co trong lich + diem moi (bo lap lich coi
+        # "bat buoc" la mem khi thieu tien -> truoc day "Hạ mức" co the lang le bo diem nguoi dung chon)
+        giu = [k for k in dict.fromkeys(nd) if k in cu_ds or k == ma]
+        ok = lambda kq_: not kq_.get("loi") and all(k in dat(kq_) for k in giu)  # noqa: E731
+        vns = [k for k in (getattr(yc_moi, "vuot_ngan_sach", None) or []) if k in nd and k != ma]
+        y_a = dataclasses.replace(yc_moi, bat_buoc=list(dict.fromkeys(nd)), vuot_ngan_sach=vns)
+        kq_a = self._lap(b, y_a, *tuyen)
+        ok_a, ok_v = ok(kq_a), ok(kq_v)
+        vuot = float(kq_v.get("tong", 0)) - ns if ok_v else None
+        if ok_v and vuot <= 0:                           # du tien, chi thieu gio: phuong an "vuot" thuc ra nam trong
+            if not ok_a:                                 # ngan sach -> dung lam phuong an xep lai, khong hoi vuot
+                y_a, kq_a, ok_a = y_v, kq_v, True
+            ok_v = False
+        tien = ok_v                                      # thieu tien = chi xep duoc khi vuot ngan sach
+        # ha_muc: chi phi co dinh (khach san + an) chiem phan lon ngan sach -> bo diem thuong khong du tien cho diem xa /
+        # dat; ha 1 bac moi du. Thu giu du diem truoc, khong duoc thi chi giu diem nguoi dung chon.
+        ha, ok_h, kq_h, y_h = {}, False, None, None
+        hk, ma_ = list(HANG_KS), list(MUC_AN)
+        if tien and yc_moi.hang_ks in hk and hk.index(yc_moi.hang_ks) > 0:
+            ha["hang_ks"] = hk[hk.index(yc_moi.hang_ks) - 1]
+        if tien and yc_moi.muc_an in ma_ and ma_.index(yc_moi.muc_an) > 0:
+            ha["muc_an"] = ma_[ma_.index(yc_moi.muc_an) - 1]
+        if ha:
+            for y0 in (yc_moi, y_a):
+                y_h = dataclasses.replace(y0, **ha)
+                kq_h = self._lap(b, y_h, *tuyen)
+                if ok(kq_h) and float(kq_h.get("tong", 0)) <= ns + 1:
+                    ok_h = True
+                    break
+        if luu and ph.lich_su:
+            ph.lich_su.pop()                             # lich chua doi -> bo buoc hoan tac vua ghi
+        if not ok_a and not ok_v and not ok_h:
+            ly = self.ly_do_khong_xep(kq_v if not kq_v.get("loi") else kq_a, ten)
+            return dict(thong_bao=f"Không xếp được {ten} vào lịch – giữ lịch cũ. Lý do: "
+                        + (ly or "không còn khung giờ phù hợp trong các ngày của chuyến") + ".", lich=None)
+        cu = set(cu_ds)
+        ph.cho_them = dict(ma=ma, kq_cu=ph.kq, cu=cu, tuyen=tuyen, ha=ha,
+                           xep_lai=(kq_a, y_a, None) if ok_a else None, vuot=(kq_v, y_v, vuot) if ok_v else None,
+                           ha_muc=(kq_h, y_h, None) if ok_h else None)
+        bo_ = lambda kq_: [b.dd[k]["ten"] for k in dict.fromkeys(cu_ds) if k not in dat(kq_)]  # noqa: E731
+        them_ = lambda kq_: [b.dd[k]["ten"] for k in dat(kq_) if k not in cu and k != ma]  # noqa: E731
+        doi_muc = (([f"khách sạn {HANG_KS[yc_moi.hang_ks]} → {HANG_KS[ha['hang_ks']]}"] if "hang_ks" in ha else [])
+                   + ([f"ăn {MUC_AN[yc_moi.muc_an].lower()} → {MUC_AN[ha['muc_an']].lower()}"] if "muc_an" in ha else []))
+        xn = dict(ma=ma, ten=ten, ngan_sach=ns, tong_cu=float(ph.kq.get("tong", 0)), van_de="tien" if tien else "gio",
+                  tien_toi=float(b.tien_toi_diem(ma, y_v)),
+                  xep_lai=dict(tong=float(kq_a.get("tong", 0)), ngay=dat(kq_a)[ma] + 1, bo=bo_(kq_a),
+                               them=them_(kq_a)) if ok_a else None,
+                  ly_do_xep_lai=None if ok_a else (
+                      self.ly_do_khong_xep(kq_a, ten) or "kể cả bỏ bớt các điểm khác, tiền đi lại và vé tới điểm này "
+                                                         "vẫn vượt mức chi của chuyến"),
+                  vuot=dict(tong=float(kq_v.get("tong", 0)), vuot=vuot, ngay=dat(kq_v)[ma] + 1, bo=bo_(kq_v),
+                            them=them_(kq_v)) if ok_v else None,
+                  ha_muc=dict(tong=float(kq_h.get("tong", 0)), ngay=dat(kq_h)[ma] + 1, doi=doi_muc, bo=bo_(kq_h),
+                              them=them_(kq_h)) if ok_h else None)
+        return dict(thong_bao=None, lich=None, xac_nhan=xn)
+
+    def hanh_dong(self, ph, loai, ma, i_ngay=0, thich=(), luu=True, hoi_vuot=False, chon=None, bo_bot=True):
+        """luu = False khi goi tu sua_bang_cau (cau sua da ghi 1 buoc hoan tac cho ca cau).
+        hoi_vuot = True (nut "Thêm vào lịch" tren giao dien): diem them KHONG vua ngan sach -> KHONG tu cho vuot ma tra
+        'xac_nhan' gom 2 phuong an (xep lai trong ngan sach / chap nhan vuot) de nguoi dung chon; chon = ten phuong an.
+        Cau "thêm X" (sua_bang_cau, tro ly AI) giu cach cu: cho vuot + bao ly do."""
         b = self.b
         if ph.kq is None:
             raise ValueError("Chưa có lịch trình")
+        if loai == "them" and chon in ("xep_lai", "ha_muc", "vuot"):
+            return self._chon_them(ph, ma, chon, thich, luu)
         if loai == "giu":
             ph.nk.ghi("giu", ten=b.dd[ma]["ten"], vung=b.dd[ma]["vung"], ngay=i_ngay)
             ph.hs.cap_nhat("giu", ma)
@@ -1219,8 +1376,10 @@ class DichVu:
             if khu and any(b.khu_cua(khu, k) == b.khu_cua(khu, ma) for k in ung):
                 ung = [k for k in ung if b.khu_cua(khu, k) == b.khu_cua(khu, ma)]
             bo = min(ung, key=lambda k: (he.get(k, 1.0), b.so_tour[k])) if ung else None
+            # (07/12/2026) diem tung bi "Bỏ" nam trong tranh -> them lai phai go khoi tranh (truoc: khong bao gio xep lai duoc)
             yc_moi = dataclasses.replace(yc_cu, bat_buoc=[k for k in dict.fromkeys(list(yc_cu.bat_buoc) + cu_ds)
-                                                          if k != bo] + [ma], nguoi_chon=nd, **ph.ca_nhan_yc())
+                                                          if k != bo] + [ma], nguoi_chon=nd,
+                                         tranh=[k for k in yc_cu.tranh if k != ma], **ph.ca_nhan_yc())
         else:
             giu = [k for k in dict.fromkeys(list(yc_cu.bat_buoc) + cu_ds) if k != ma]
             yc_moi = dataclasses.replace(yc_cu, tranh=list(yc_cu.tranh) + [ma], bat_buoc=giu, nguoi_chon=nd,
@@ -1238,15 +1397,33 @@ class DichVu:
         if kq_moi is None:
             kq_moi = self._lap(b, yc_moi, tuyen_l, nmv)
         vuot, kq_v = None, None
-        if loai == "them" and ma not in dat(kq_moi):
+        giu = [k for k in dict.fromkeys(nd) if k in cu_ds or k == ma]     # diem nguoi dung chon dang co + diem moi
+        du = lambda kq_: not kq_.get("loi") and all(k in dat(kq_) for k in giu)  # noqa: E731
+        mat_nd = [k for k in giu if k != ma and k not in dat(kq_moi)]     # diem nguoi dung chon ma lan thu dau lam mat
+        if loai == "them" and not du(kq_moi) and not hoi_vuot and bo_bot:
+            # (07/12/2026) cau "thêm X" (tro ly): giu du diem cu lam mat diem nguoi dung chon -> thu xep lai TRONG ngan
+            # sach, chi giu cung diem nguoi dung chon (app tu bo / thay diem khac) truoc khi cho vuot
+            y_a = dataclasses.replace(yc_moi, bat_buoc=list(dict.fromkeys(nd)))
+            kq_a = self._lap(b, y_a, tuyen_l, nmv)
+            if du(kq_a):
+                kq_moi, yc_moi = kq_a, y_a
+        if loai == "them" and not du(kq_moi):
             # NGUOI DUNG CHU DONG THEM nhung khong vua tien ngay (vd Thac Ban Gioc cach TP Cao Bang 86 km: taxi khu hoi
             # ~2,5 trieu > tran ngay ~0,8 trieu) -> lap lai CHO VUOT ngan sach dung bang tien toi diem do, bao ro so vuot
             # (23/11/2026; truoc: "Không xếp được ..." va tro ly tu doan ly do sai)
             # them KHONG thay cho diem nao (da cho vuot tien thi giu ca diem yeu nhat vua bi bot ra o lan thu dau)
             y_v = dataclasses.replace(yc_moi, bat_buoc=list(dict.fromkeys(
                 list(yc_moi.bat_buoc) + ([bo] if loai == "them" and bo is not None else []))), vuot_ngan_sach=list(
-                dict.fromkeys([k for k in (getattr(yc_moi, "vuot_ngan_sach", None) or []) if k in nd] + [ma])))
+                dict.fromkeys([k for k in (getattr(yc_moi, "vuot_ngan_sach", None) or []) if k in nd] + [ma] + mat_nd)))
             kq_v = self._lap(b, y_v, tuyen_l, nmv)
+            if bo_bot and not du(kq_v) and len(set(y_v.bat_buoc) - set(nd)):
+                # (07/12/2026) giu DU diem cu thi khong du GIO -> cho bo bot diem KHONG do nguoi dung chon
+                y_v2 = dataclasses.replace(y_v, bat_buoc=list(dict.fromkeys(nd)))
+                kq_v2 = self._lap(b, y_v2, tuyen_l, nmv)
+                if du(kq_v2) or (ma in dat(kq_v2) and not kq_v2.get("loi") and ma not in dat(kq_v)):
+                    y_v, kq_v = y_v2, kq_v2
+            if hoi_vuot:
+                return self._de_xuat_them(ph, ma, yc_moi, y_v, kq_v, nd, cu_ds, (tuyen_l, nmv), luu, dat)
             if not kq_v.get("loi") and ma in dat(kq_v):
                 kq_moi, yc_moi = kq_v, y_v
                 vuot = max(0.0, float(kq_v.get("tong", 0)) - float(y_v.ngan_sach))
@@ -1263,7 +1440,12 @@ class DichVu:
         if loai == "them":
             mat = [b.dd[k]["ten"] for k in cu - set(moi)]
             tb = f"Đã thêm {b.dd[ma]['ten']} vào ngày {moi[ma] + 1}" + (f"; thay cho: {', '.join(mat)}" if mat else "")
-            if vuot is not None:
+            giu_lai = [b.dd[k]["ten"] for k in mat_nd if k in moi]
+            if vuot is not None and vuot > 0 and giu_lai:
+                # (07/12/2026) vuot de GIU diem ban da chon (vd vua them qua hop "Hạ mức") -> noi dung ly do
+                tb += (f" – để giữ cả {', '.join(giu_lai)} bạn đã chọn, lịch VƯỢT ngân sách khoảng {_so_tien(vuot)}. "
+                       "Muốn vừa ngân sách: bỏ bớt điểm khác, hạ mức khách sạn hoặc bấm Hoàn tác.")
+            elif vuot is not None:
                 tb += (f" – điểm xa / đắt hơn mức chi một ngày nên lịch VƯỢT ngân sách khoảng {_so_tien(vuot)}"
                        if vuot > 0 else " – dùng thêm phần tiền dự phòng của chuyến")
                 tb += (f" (đi lại + vé tới điểm này ước tính {_so_tien(b.tien_toi_diem(ma, yc_moi))}). Muốn rẻ hơn: "
@@ -1620,7 +1802,7 @@ class DichVu:
             return {x["ma"]: i for i, n in enumerate(ph.kq["ngay"]) for x in n["lich"] if x.get("loai_nut") == "dia_danh"}
         tb_them = ""
         if ma not in dat():
-            r = self.hanh_dong(ph, "them", ma, i_ngay, thich)
+            r = self.hanh_dong(ph, "them", ma, i_ngay, thich, bo_bot=False)   # khong vua -> danh ngay (giu diem cu)
             if ma not in dat():
                 # `them` chi doi 1 diem -> le hoi o xa (vd Chua Huong cach Ha Noi ~1 gio 45 phut) khong vao duoc ngay da
                 # day -> DANH NGAY i_ngay cho diem le hoi: ngay do chi xep `ma` + cac diem cu con vua gio
@@ -1963,7 +2145,8 @@ class DichVu:
                         m["doc_bac"] = dict(muc=db_["muc"], ghi_chu=db_["ghi_chu"], ho_tro=db_["ho_tro"], nguon=db_["nguon"])
                     m.update(so=so, bieu_tuong=BIEU_TUONG.get(x.get("nhom"), "📍"), khop=khop_(x["ma"]),
                              bieu_dien=la_bieu_dien(x.get("ten")),
-                             anh=anh_, tom_tat=gt_["tom_tat"] if gt_ and gt_["ngon_ngu"] == "vi" else None,
+                             anh=anh_ or self.anh_minh_hoa(x["ma"]),
+                             tom_tat=gt_["tom_tat"] if gt_ and gt_["ngon_ngu"] == "vi" else None,
                              so_anh=so_anh_, **(self.don_vi_gia(x["ma"]) if 0 <= x["ma"] < len(b.dd) else {}))
                 muc.append(m)
             ngay.append(dict(so=i + 1, thu=TEN_THU[n["thu"]], vung=n.get("vung"), ten_vung=self.vung.get(n.get("vung"), ""),
@@ -2007,8 +2190,11 @@ class DichVu:
             ngan_sach=kq["ngan_sach"], tong=kq["tong"], con_du=kq["con_du"], du_phong=kq["du_phong"],
             canh_bao=kq.get("canh_bao", []), so_nguoi=yc.so_nguoi, so_ngay=yc.so_ngay, so_dem=yc.so_dem,
             # DIEM BAN YEU CAU MA KHONG XEP DUOC (23/11/2026): 1 thong bao cho ca chuyen, ly do tung ngay
+            # (07/12/2026) chi diem NGUOI DUNG chon: khi them diem, cac diem cu do app tu xep cung nam trong bat_buoc ->
+            # bi bo bot de vua ngan sach thi KHONG bao "Không xếp được" (gay hieu nham la diem ban yeu cau)
             khong_xep=[dict(ten=t_, ly_do=self.ly_do_khong_xep(kq, t_))
-                       for t_ in dict.fromkeys(t for n_ in kq.get("ngay", []) for t in (n_.get("bat_buoc_bi_bo") or {}))],
+                       for t_ in dict.fromkeys(t for n_ in kq.get("ngay", []) for t in (n_.get("bat_buoc_bi_bo") or {}))
+                       if t_ in {b.dd[k_]["ten"] for k_ in ph.bat_buoc_nguoi_dung}],
             ngay_bat_dau=yc.ngay_bat_dau, vuot_ngan_sach=kq.get("vuot_ngan_sach"),
             # tuy chon "di thong tha, it di chuyen" (gom cum diem gan nhau theo ngay - lap_lich_vn.lap, chien_luoc "cum")
             it_di_chuyen=None if not getattr(yc, "it_di_chuyen", False) else dict(
@@ -2363,7 +2549,8 @@ class DichVu:
             ngay.append(dict(so=i + 1, thu=TEN_THU[n["thu"]], loi=n.get("loi"),
                              km=round(sum(float(x.get("km") or 0) for x in n.get("lich", [])), 1),
                              muc=[dict(gio=x.get("gio"), roi=x.get("roi"), ten=x["ten"], nhom=x.get("nhom"),
-                                       bieu_tuong=BIEU_TUONG.get(x.get("nhom"), "📍"), anh=self.kp.anh_cua(x["ma"]),
+                                       bieu_tuong=BIEU_TUONG.get(x.get("nhom"), "📍"),
+                                       anh=self.kp.anh_cua(x["ma"]) or self.anh_minh_hoa(x["ma"]),
                                        gia_ve=x.get("gia_ve", 0), tham_quan=x.get("tham_quan")) for x in dd]))
         return sach(dict(tong=kq["tong"], ngan_sach=kq["ngan_sach"], ngay=ngay))
 
@@ -3099,8 +3286,9 @@ class DichVu:
         gia_tt = self.trang_thai_gia(d)
         return sach(dict(bieu_dien=la_bieu_dien(d.get("ten")),
             ma=int(k), ten=d["ten"], nhom=d["nhom"], bieu_tuong=BIEU_TUONG.get(d["nhom"], "📍"), vung=d["vung"],
-            ten_vung=self.vung.get(d["vung"], d["vung"]), anh=self.kp.anh_cua(k), lat=d["lat"], lon=d["lon"],
-            anh_ds=self.anh_chi_tiet(k), gioi_thieu=self.kp.gioi_thieu_cua(k),
+            ten_vung=self.vung.get(d["vung"], d["vung"]), anh=self.kp.anh_cua(k) or self.anh_minh_hoa(k),
+            lat=d["lat"], lon=d["lon"],
+            anh_ds=self.anh_chi_tiet(k) or [a for a in [self.anh_minh_hoa(k)] if a], gioi_thieu=self.kp.gioi_thieu_cua(k),
             gia=b.gia_1(k, "viet") or 0, gia_qt=d.get("gia_ve_qt"), gia_tre=d.get("gia_tre"), **self.don_vi_gia(k),
             mo=d.get("mo"), dong=d.get("dong"), nghi=[thu[i] for i in d.get("nghi_so", []) if 0 <= i < 7],
             nghi_trua=d.get("nghi_trua"), phut=d.get("phut"), tin_cay=tc, uoc_luong="ước lượng" in tc,

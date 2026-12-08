@@ -2033,6 +2033,8 @@ class HanhDong(BaseModel):
     ma: int
     i_ngay: int = 0
     so_thich: List[str] = []
+    # them vuot ngan sach (07/12/2026): lan dau khong gui -> may chu tra 'xac_nhan' 2 phuong an; nguoi dung chon -> gui lai
+    chon: Optional[str] = Field(None, pattern="^(xep_lai|ha_muc|vuot)$")
 
 
 class HoanTac(BaseModel):
@@ -2362,7 +2364,7 @@ def hanh_dong(d: HanhDong, request: Request, x_phien: str = Header(""), u=Depend
         try:
             # them_ngay (03/12/2026): xep diem vao DUNG ngay i_ngay (nut "Xếp ... vào ngày N" cua le hoi)
             out = (dv.them_vao_ngay(p, d.ma, d.i_ngay, d.so_thich) if d.loai == "them_ngay"
-                   else dv.hanh_dong(p, d.loai, d.ma, d.i_ngay, d.so_thich))
+                   else dv.hanh_dong(p, d.loai, d.ma, d.i_ngay, d.so_thich, hoi_vuot=d.loai == "them", chon=d.chon))
         except ValueError as e:
             raise HTTPException(400, str(e))
         _luu_ho_so(p, u)

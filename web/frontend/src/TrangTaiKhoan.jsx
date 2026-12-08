@@ -222,12 +222,13 @@ function LichDaLuu({ bao, onDen }) {
       bao(e.message, "loi");
     }
   }
-  async function hanhDong(loai, ma, i_ngay) {
+  async function hanhDong(loai, ma, i_ngay, them = {}) {
     datBan(true);
     try {
-      const r = await api.hanhDong({ loai, ma, i_ngay, so_thich: [] });
+      const r = await api.hanhDong({ loai, ma, i_ngay, so_thich: [], ...them });
       if (r.lich) datDangMo((x) => ({ ...x, lich: r.lich }));
-      bao(r.thong_bao);
+      if (r.thong_bao) bao(r.thong_bao);
+      return r;
     } catch (e) {
       bao(e.message, "loi");
     } finally {
